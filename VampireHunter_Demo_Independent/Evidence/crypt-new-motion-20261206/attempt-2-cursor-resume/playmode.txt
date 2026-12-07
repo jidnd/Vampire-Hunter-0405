@@ -1,0 +1,26 @@
+Unity 2022.3.62f3 / WindowsEditor
+Real imported motion, CharacterController, blade collision, chapter and save APIs; no OS keyboard/mouse.
+PASS imported Hooded Rogue has a valid Humanoid and real animation graph
+PASS saved chapter HP survives imported fighter initialization
+PASS only CharacterController owns physical movement; legacy motor is disabled
+PASS P14/P16/P17 attack, guard and roll settings are installed
+PASS the original combo and complete draw/sheathe clips resolve
+PASS sampled WASD moves the imported body through actual 04 geometry
+PASS F command starts drawing the original sword
+PASS draw completes and the sword is visible
+PASS F command starts complete sheathing away from enemies
+PASS sheathe completes and hides the sword mesh
+PASS the first uncaptured click captures the cursor without attacking
+PASS a discrete attack continues while WASD moves at the imported reduced speed
+PASS ongoing normal attack steers toward the live camera/mouse heading
+PASS practice swings do not auto-start the ritual or damage its inactive guardian
+PASS the existing required-skill preparation starts the battle
+PASS one actual blade contact against the shield grants BP once with no body damage
+PASS Blood Burst still casts through the chapter action gate
+PASS Blood Burst breaks the original shield and commits the original BP/C transaction
+FAIL unshielded damage uses imported 32-damage blade contact with no duplicate reward
+FAIL System.Exception: unshielded damage uses imported 32-damage blade contact with no duplicate reward
+  at CryptNewMotionDriver.Check (System.Boolean pass, System.String label) [0x0003a] in C:\Users\TX6\Desktop\Vampire-Hunter-main\Vampire-Hunter-main\VampireHunter_Demo_Independent\Assets\Crypt\Editor\CryptNewMotionVerification.cs:38 
+  at CryptNewMotionDriver+<Checks>d__12.MoveNext () [0x008f9] in C:\Users\TX6\Desktop\Vampire-Hunter-main\Vampire-Hunter-main\VampireHunter_Demo_Independent\Assets\Crypt\Editor\CryptNewMotionVerification.cs:91 
+  at CryptNewMotionDriver+<Start>d__11.MoveNext () [0x000f0] in C:\Users\TX6\Desktop\Vampire-Hunter-main\Vampire-Hunter-main\VampireHunter_Demo_Independent\Assets\Crypt\Editor\CryptNewMotionVerification.cs:48 
+Exit=1

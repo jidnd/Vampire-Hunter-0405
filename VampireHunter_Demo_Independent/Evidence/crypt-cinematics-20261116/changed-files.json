@@ -1,0 +1,89 @@
+{
+  "changed": [
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptBuilder.cs",
+      "before": "8d9bff6708620818e13b8a7f8592d67c22d1a85a3bc7c7e5e5cad8f02b9367c4",
+      "after": "992f408dc13349396e170c6fd3da79054b99cd15536e310e4e4f0818cfed5390"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptVerification.cs",
+      "before": "75a3f26565e1db556ac43819ac182ad270c558d7d1dd8d4f9e19dddb8c2cd61a",
+      "after": "6933ce8776d8c4218abbdd2f1dde0d7a19156a116ff9f62a92f570059c2252cc"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CryptVolume.asset",
+      "before": "0243383a874153ff3b2fc09f234931c3accf5f6647d13a97e8541073438a9a6c",
+      "after": "323b246c3af0ec678c8438cbfe523da5b108e957f38d1eb1339825d2c404a94a"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Crypt_04_05.unity",
+      "before": "2a09e264247f556c7d2f1fa572338a5a518260cd2890ae46b1276c1bd4e9e455",
+      "after": "82ce91e60a401d07717e3bdba41075f85ea06eed9bc5d7a02e95bde96b698cac"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptChapter.cs",
+      "before": "538f9a51ae91b90d728ff188d99e6a6a640b2c7a9cd9eed788b4a2652c459f86",
+      "after": "954d26794f0df94e3e2ff7bb0d059e4b0a9dfa7cfde5a9397fe23e38fa94e0be"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptHUDCapture.cs",
+      "before": "ecd854c6a36269878534a7f8ff1bdf0a07383c2eba5e021d29ec03e46f82259a",
+      "after": "3054ae830e5b295a3dc661911cf44cfb8d0b509ebb9206d043a9f7ed03eebe88"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptPerception.cs",
+      "before": "759d7babcefe44c24867e075d7f15591e6f1c0e75618b11c60928f98fc40f3d9",
+      "after": "b98c9336fb3513635cd439ff9c81050f3cb56c9a8783df9aba6eba7986f6a762"
+    },
+    {
+      "path": "Validation/Crypt/Assets/Crypt/Editor/CryptBuilder.cs",
+      "before": "8d9bff6708620818e13b8a7f8592d67c22d1a85a3bc7c7e5e5cad8f02b9367c4",
+      "after": "992f408dc13349396e170c6fd3da79054b99cd15536e310e4e4f0818cfed5390"
+    },
+    {
+      "path": "Validation/Crypt/Assets/Crypt/Editor/CryptVerification.cs",
+      "before": "75a3f26565e1db556ac43819ac182ad270c558d7d1dd8d4f9e19dddb8c2cd61a",
+      "after": "6933ce8776d8c4218abbdd2f1dde0d7a19156a116ff9f62a92f570059c2252cc"
+    },
+    {
+      "path": "Validation/Crypt/Assets/Crypt/Generated/CryptVolume.asset",
+      "before": "0243383a874153ff3b2fc09f234931c3accf5f6647d13a97e8541073438a9a6c",
+      "after": "323b246c3af0ec678c8438cbfe523da5b108e957f38d1eb1339825d2c404a94a"
+    },
+    {
+      "path": "Validation/Crypt/Assets/Crypt/Generated/Crypt_04_05.unity",
+      "before": "2a09e264247f556c7d2f1fa572338a5a518260cd2890ae46b1276c1bd4e9e455",
+      "after": "82ce91e60a401d07717e3bdba41075f85ea06eed9bc5d7a02e95bde96b698cac"
+    },
+    {
+      "path": "Validation/Crypt/Assets/Crypt/Runtime/CryptChapter.cs",
+      "before": "538f9a51ae91b90d728ff188d99e6a6a640b2c7a9cd9eed788b4a2652c459f86",
+      "after": "954d26794f0df94e3e2ff7bb0d059e4b0a9dfa7cfde5a9397fe23e38fa94e0be"
+    },
+    {
+      "path": "Validation/Crypt/Assets/Crypt/Runtime/CryptHUDCapture.cs",
+      "before": "ecd854c6a36269878534a7f8ff1bdf0a07383c2eba5e021d29ec03e46f82259a",
+      "after": "3054ae830e5b295a3dc661911cf44cfb8d0b509ebb9206d043a9f7ed03eebe88"
+    },
+    {
+      "path": "Validation/Crypt/Assets/Crypt/Runtime/CryptPerception.cs",
+      "before": "759d7babcefe44c24867e075d7f15591e6f1c0e75618b11c60928f98fc40f3d9",
+      "after": "b98c9336fb3513635cd439ff9c81050f3cb56c9a8783df9aba6eba7986f6a762"
+    }
+  ],
+  "new": [
+    "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptCinematicVerification.cs",
+    "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptCinematicVerification.cs.meta",
+    "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptCinematics.cs",
+    "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptCinematics.cs.meta",
+    "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptCinematicShowcase.cs",
+    "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptCinematicShowcase.cs.meta",
+    "Validation/Crypt/Assets/Crypt/Editor/CryptCinematicVerification.cs",
+    "Validation/Crypt/Assets/Crypt/Editor/CryptCinematicVerification.cs.meta",
+    "Validation/Crypt/Assets/Crypt/Runtime/CryptCinematics.cs",
+    "Validation/Crypt/Assets/Crypt/Runtime/CryptCinematics.cs.meta",
+    "Validation/Crypt/Assets/Crypt/Runtime/CryptCinematicShowcase.cs",
+    "Validation/Crypt/Assets/Crypt/Runtime/CryptCinematicShowcase.cs.meta"
+  ],
+  "protected_shared_and_build_files_unchanged": 6
+}

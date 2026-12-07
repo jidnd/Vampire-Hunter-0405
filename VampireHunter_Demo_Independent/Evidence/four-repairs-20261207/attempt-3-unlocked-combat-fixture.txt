@@ -1,0 +1,37 @@
+Unity=2022.3.62f3
+Platform=WindowsEditor
+GPU=NVIDIA GeForce RTX 5060 Laptop GPU
+Actual chapter input/controller/camera/physics/AI; explicit fixtures, isolated saves; not a complete OS input playthrough.
+PASS five solid body colliders installed separately from activation triggers
+PASS four physical prop navigation footprints carve around solid objects
+PASS all original activation triggers and components retained
+PASS same approach point selects visible central rune stone instead of closer lectern
+PASS minor camera motion retains selected target without flicker
+PASS turning camera at same point selects open book preparation
+PASS E executes the displayed preparation target
+PASS E executes central rune stone and begins original battle
+PASS battle start target no longer advertises another begin-battle interaction during combat
+PASS old early exit point no longer offers exit interaction
+PASS pressing E at old early point cannot complete the chapter
+PASS door-front approach offers exit at aligned anchor
+PASS exit still requires guardian defeat
+PASS exit still requires antidote fragment
+PASS exit still requires survivor testimony
+PASS all original requirements open completion at door front
+PASS east short-pier camera keeps third-person distance and visible hero; reach=4.50
+PASS near-wall camera finds safe lifted/side position; reach=3.92
+PASS continuous orbit near wall stays outside wall and keeps hero visible
+PASS continuous orbit avoids large camera jumps; maximum frame displacement=0.09
+PASS navigation route remains complete (0.00, 0.00, 3.00) to (0.00, 0.00, 20.00)
+PASS navigation route remains complete (0.00, 0.00, 23.50) to (0.00, 0.00, 31.00)
+PASS navigation route remains complete (0.00, 0.00, 35.50) to (0.00, 0.00, 50.40)
+PASS navigation route remains complete (0.00, 0.00, 56.00) to (0.00, 0.00, 59.00)
+PASS actual AI regression battle starts in preparation area
+FAIL unchanged guardian AI battle clears through paid blood burst and real sword contact; casts=1, clicks=12, HP=0
+FAIL System.Exception: unchanged guardian AI battle clears through paid blood burst and real sword contact; casts=1, clicks=12, HP=0
+  at VampireHunter.Crypt.CryptTraversalRepairReview.Check (System.Boolean pass, System.String text) [0x0003a] in C:\Users\TX6\Desktop\Vampire-Hunter-main\Vampire-Hunter-main\VampireHunter_Demo_Independent\Assets\Crypt\Runtime\CryptTraversalRepairReview.cs:27 
+  at VampireHunter.Crypt.CryptTraversalRepairReview+<Cases>d__19.MoveNext () [0x00e9e] in C:\Users\TX6\Desktop\Vampire-Hunter-main\Vampire-Hunter-main\VampireHunter_Demo_Independent\Assets\Crypt\Runtime\CryptTraversalRepairReview.cs:135 
+  at VampireHunter.Crypt.CryptTraversalRepairReview+<Start>d__12.MoveNext () [0x000e4] in C:\Users\TX6\Desktop\Vampire-Hunter-main\Vampire-Hunter-main\VampireHunter_Demo_Independent\Assets\Crypt\Runtime\CryptTraversalRepairReview.cs:33 
+RuntimeErrors=0
+
+Exit=1

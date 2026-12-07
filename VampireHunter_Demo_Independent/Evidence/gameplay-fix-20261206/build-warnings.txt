@@ -1,0 +1,4 @@
+Build summary: see build-player.txt. Log excerpts (duplicates collapsed):
+Renderer at index 1 is missing, falling back to Default Renderer Renderer
+Assets\Viking Village\Scripts\FlyingRigidbodyFirstPersonController.cs(8,24): warning CS0109: The member 'FlyingRigidbodyFirstPersonController.rigidbody' does not hide an accessible member. The new keyword is not required.
+Assets\Viking Village\Scripts\ForceToAcessibleVolume.cs(17,24): warning CS0109: The member 'ForceToAcessibleVolume.rigidbody' does not hide an accessible member. The new keyword is not required.

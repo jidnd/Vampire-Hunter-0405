@@ -1,0 +1,1 @@
+Particle-only render contributions compared after 0.45 seconds; changed pixels=1063

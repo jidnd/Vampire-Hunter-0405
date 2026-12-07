@@ -1,0 +1,8 @@
+Windows native free-play review, 2026-11-16; fresh --crypt-review-session/native-04-save with no cinematic-showcase or dev-tools flags.
+PASS normal Human controls and hidden blood HUD after opening.
+Used actual mouse ground clicks and W key movement to approach the room. Some attempted ground points reported unreachable; this is not claimed as a complete ground-navigation audit.
+PASS clicked visible lower blood-seal ring; saw ANCIENT BLOOD SEAL / Left click to investigate and the hunter automatically approach.
+PASS observed the resulting infection scene, then normal HP 100 / BP 20 / C 25 and the return-to-old-seal objective.
+LIMIT: during the return attempt, Raise failed with failed to activate captured window. Refreshed inventory and rebound the returned window, retried once, same error; stopped UI input. No claim of a full native 04 completion or native old-seal attunement.
+Old-seal center/ring approach and event are covered by production sampled mouse Update checks, including no repeats or added costs.
+Original normal-save SHA-256 matched before and after native review. Native window images were displayed in tool output; no saved native recording.

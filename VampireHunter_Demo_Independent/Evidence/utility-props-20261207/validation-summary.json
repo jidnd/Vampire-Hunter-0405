@@ -1,0 +1,21 @@
+{
+  "checks": {
+    "utility": 38,
+    "scene": 33,
+    "gameplay": 29,
+    "player_utility": 9,
+    "player_effects": 28
+  },
+  "total": 137,
+  "buildErrors": 0,
+  "buildWarnings": 10,
+  "runtimeErrors": 0,
+  "originalAuthorityUnchanged": true,
+  "existingArtFilesUnchanged": 550,
+  "status": "Testing",
+  "limits": [
+    "No full native keyboard/mouse playthrough",
+    "No long-term performance acceptance",
+    "Subjective art review pending"
+  ]
+}

@@ -1,0 +1,8 @@
+Windows native Development preview, 2026-11-16.
+PASS observed 04 walk-in paused with Escape; visible PAUSED/resume/skip hint; Escape resumed.
+PASS observed 05 preparation return shot and readable English subtitle while paused.
+PASS final full-screen preview completion card visible without preparation HUD overlap.
+PASS clicked Replay button and observed fresh 04 coffin shot, English title/subtitle, and pause/skip hint.
+Earlier completion-card overlap was found and corrected by suspending the chapter menu component only on the preview end card, restoring it before replay.
+The final preview log is native-showcase-reviewed.log; no script exceptions or NavMesh initialization failures found.
+Limited native visual/input sampling only, not a full human playthrough, full audio listening test or all-resolution review. Screenshots shown in tool output; no saved native GUI recording.

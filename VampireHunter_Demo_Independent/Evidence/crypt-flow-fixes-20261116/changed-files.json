@@ -1,0 +1,81 @@
+{
+  "changed": [
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptCinematicVerification.cs",
+      "before": "3a4b88eafe5844be5745be5882b301c9362fbf7a86a253dbc9708b61b5799fbb",
+      "after": "ec28a8d8cf4a0d05ae4eaf81bab550b05956c51c0cd0e6a2746f7148e7948cff"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptVerification.cs",
+      "before": "6933ce8776d8c4218abbdd2f1dde0d7a19156a116ff9f62a92f570059c2252cc",
+      "after": "dcef8b6aa647a75acac4cf1cde09211a372f2308cc0bce98d9364954dfc48924"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CryptVolume.asset",
+      "before": "323b246c3af0ec678c8438cbfe523da5b108e957f38d1eb1339825d2c404a94a",
+      "after": "146fbca9eac2d9d26890b9091f28c3fbd97a7366173b0b49cdf3801c5b0b4388"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Crypt_04_05.unity",
+      "before": "82ce91e60a401d07717e3bdba41075f85ea06eed9bc5d7a02e95bde96b698cac",
+      "after": "f4717ee6e73d34f6690f79c2d6e6d43c0cfbecd5910c0e1c85fb82eb975f2586"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptChapter.cs",
+      "before": "954d26794f0df94e3e2ff7bb0d059e4b0a9dfa7cfde5a9397fe23e38fa94e0be",
+      "after": "5b6cd7924474fcbfcee78c169f81b1e707c12042ea13b19f4f00bc6941556687"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptCinematics.cs",
+      "before": "06e5bd164f5aa847968602a70747982a511e029f86115bb2ac48d17be8f87e48",
+      "after": "88eea554062876aaedc5efca86ec8b9136ef812524963653c776c917cc12c23c"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptSoundscape.cs",
+      "before": "9f4960b6d2c632abe0b25e1bdb65dc3e4ab0feaf1be1b94775bec11069a7696c",
+      "after": "14e47fe062cd4d304a33d11a58d415cdfd5e6c77c87be18b2246137bf7374f79"
+    },
+    {
+      "path": "Validation/Crypt/Assets/Crypt/Editor/CryptCinematicVerification.cs",
+      "before": "3a4b88eafe5844be5745be5882b301c9362fbf7a86a253dbc9708b61b5799fbb",
+      "after": "ec28a8d8cf4a0d05ae4eaf81bab550b05956c51c0cd0e6a2746f7148e7948cff"
+    },
+    {
+      "path": "Validation/Crypt/Assets/Crypt/Editor/CryptVerification.cs",
+      "before": "6933ce8776d8c4218abbdd2f1dde0d7a19156a116ff9f62a92f570059c2252cc",
+      "after": "dcef8b6aa647a75acac4cf1cde09211a372f2308cc0bce98d9364954dfc48924"
+    },
+    {
+      "path": "Validation/Crypt/Assets/Crypt/Generated/CryptVolume.asset",
+      "before": "323b246c3af0ec678c8438cbfe523da5b108e957f38d1eb1339825d2c404a94a",
+      "after": "146fbca9eac2d9d26890b9091f28c3fbd97a7366173b0b49cdf3801c5b0b4388"
+    },
+    {
+      "path": "Validation/Crypt/Assets/Crypt/Generated/Crypt_04_05.unity",
+      "before": "82ce91e60a401d07717e3bdba41075f85ea06eed9bc5d7a02e95bde96b698cac",
+      "after": "f4717ee6e73d34f6690f79c2d6e6d43c0cfbecd5910c0e1c85fb82eb975f2586"
+    },
+    {
+      "path": "Validation/Crypt/Assets/Crypt/Runtime/CryptChapter.cs",
+      "before": "954d26794f0df94e3e2ff7bb0d059e4b0a9dfa7cfde5a9397fe23e38fa94e0be",
+      "after": "5b6cd7924474fcbfcee78c169f81b1e707c12042ea13b19f4f00bc6941556687"
+    },
+    {
+      "path": "Validation/Crypt/Assets/Crypt/Runtime/CryptCinematics.cs",
+      "before": "06e5bd164f5aa847968602a70747982a511e029f86115bb2ac48d17be8f87e48",
+      "after": "88eea554062876aaedc5efca86ec8b9136ef812524963653c776c917cc12c23c"
+    },
+    {
+      "path": "Validation/Crypt/Assets/Crypt/Runtime/CryptSoundscape.cs",
+      "before": "9f4960b6d2c632abe0b25e1bdb65dc3e4ab0feaf1be1b94775bec11069a7696c",
+      "after": "14e47fe062cd4d304a33d11a58d415cdfd5e6c77c87be18b2246137bf7374f79"
+    }
+  ],
+  "new": [
+    "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptFlowFixVerification.cs",
+    "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptFlowFixVerification.cs.meta",
+    "Validation/Crypt/Assets/Crypt/Editor/CryptFlowFixVerification.cs",
+    "Validation/Crypt/Assets/Crypt/Editor/CryptFlowFixVerification.cs.meta"
+  ],
+  "protected_shared_and_config_files_unchanged": 234
+}

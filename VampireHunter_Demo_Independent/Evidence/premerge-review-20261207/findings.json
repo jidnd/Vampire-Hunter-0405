@@ -1,0 +1,38 @@
+[
+  {
+    "id": "chapter_portals",
+    "priority": "P1",
+    "title": "章节出入口仍是试玩边界",
+    "evidence": "exit 完成后仍停在 Crypt_04_05；return 只提示 Library is not included。",
+    "impact": "不能从藏书大厅进入/返回，也不会由05继续下一章。",
+    "proposal": "增加配置化目标场景与出生点，保留守卫、碎片、证词的现有完成条件。",
+    "source": "Assets/Crypt/Runtime/CryptChapter.cs:267"
+  },
+  {
+    "id": "cross_chapter_state",
+    "priority": "P1",
+    "title": "跨章节玩家状态尚未移交",
+    "evidence": "在隔离的有效已清房档设置并保存HP67/C45/BP37/药剂1；直接加载本地已有旧序章后HP100。回到Crypt能恢复67/45/37/1，说明单章存档有效，但没有统一承接。",
+    "impact": "直接拼接场景会使用各章默认资源，不能保证HP/BP/C、消耗和剧情状态连续。",
+    "proposal": "统一跨场景玩家快照与章节本地状态入口/出口适配；定义首次进入与重入规则。",
+    "source": "Assets/Crypt/Runtime/CryptChapter.cs:87"
+  },
+  {
+    "id": "build_profile",
+    "priority": "P1",
+    "title": "构建校验会覆盖整合场景列表",
+    "evidence": "临时把序章与Crypt两场景加入Build Settings；执行CryptBuildProfile.Validate后只剩Crypt。探针后已恢复原设置字节。",
+    "impact": "整合后再次调用现有单章构建脚本，会移除其它章节的构建条目。",
+    "proposal": "将显式单章配置与只读Validate分离，增加使用完整场景列表的整合构建入口。",
+    "source": "Assets/Crypt/Editor/CryptBuildProfile.cs:17"
+  },
+  {
+    "id": "shared_script_transfer",
+    "priority": "P1",
+    "title": "只上传Crypt目录会遗漏共享脚本接口",
+    "evidence": "当前远端CombatArena无TargetEligible/CanTarget/FeedbackAudio，CombatCameraRig无ResolvePosition；本地Crypt直接引用这些成员。",
+    "impact": "只迁移Assets/Crypt及场景到当前远端，将出现缺成员编译问题；共享战斗行为也会不一致。",
+    "proposal": "在远端最新分支上逐项合并CombatArena.cs、CombatCameraRig.cs、CombatFighter.cs及本轮Crypt变更与meta，再做整合编译和回归。",
+    "source": "Assets/Crypt/Runtime/CryptCombatDriver.cs:49"
+  }
+]

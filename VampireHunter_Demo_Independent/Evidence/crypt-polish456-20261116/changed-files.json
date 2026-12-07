@@ -1,0 +1,225 @@
+{
+  "changed": [
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptBuilder.cs",
+      "before": "992f408dc13349396e170c6fd3da79054b99cd15536e310e4e4f0818cfed5390",
+      "after": "4689c8406f55b7e1843cde84284223fa504e935f9fcd3d56fea23e8a490ec536"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptBuilder.Experience.cs",
+      "before": "89620b3c832d4741757ee42245c2c6800c21c85f562c4491f00b6b728cfb7d32",
+      "after": "39d2639d47f66ee11b646e19cb82fbd11fa2ab8e9e57be6a9006172aa368b8a1"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptCinematicVerification.cs",
+      "before": "ec28a8d8cf4a0d05ae4eaf81bab550b05956c51c0cd0e6a2746f7148e7948cff",
+      "after": "774e7f0b62be4a9ed6a0c3a3440da7e4a5ef39f6d2dd05a951b7bc05a862cbc3"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptVerification.cs",
+      "before": "dcef8b6aa647a75acac4cf1cde09211a372f2308cc0bce98d9364954dfc48924",
+      "after": "06a2a2c105d119cfa2b819e36b81866f9d4e88bfc120803c5838e669dda6f23d"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CryptVolume.asset",
+      "before": "146fbca9eac2d9d26890b9091f28c3fbd97a7366173b0b49cdf3801c5b0b4388",
+      "after": "b613e5883d6f619c10437cdacb6d9475540bc5b338d0c0011784533e054eebad"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Crypt_04_05.unity",
+      "before": "f4717ee6e73d34f6690f79c2d6e6d43c0cfbecd5910c0e1c85fb82eb975f2586",
+      "after": "fdcb0904e5afbd58f8e01622058ac7222e74b7a04f1a36972f7df16edc2c25dd"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptCameraCutaway.cs",
+      "before": "be5029a679f83752ae360265f104d86cd3a284e89db8d48ba322483404526dff",
+      "after": "b50e8ca7a3910d0038baf76f449bdc4f79f17851812f1d5a9d7cffcba546855a"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptChapter.cs",
+      "before": "5b6cd7924474fcbfcee78c169f81b1e707c12042ea13b19f4f00bc6941556687",
+      "after": "267ed52a79b8b1282f06b8f60e03784ad2fd24453f5f69c1e4c502df0b8b9f33"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptCinematics.cs",
+      "before": "88eea554062876aaedc5efca86ec8b9136ef812524963653c776c917cc12c23c",
+      "after": "87578286daff13b3b23a2c5febb1e81d7a242e46d597359be7571da696f420ba"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptPerception.cs",
+      "before": "b98c9336fb3513635cd439ff9c81050f3cb56c9a8783df9aba6eba7986f6a762",
+      "after": "e78db5b7278b6c6cda080d15f17c46aa196435a63c15395f957fe848aec6978e"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptSurvivorPose.cs",
+      "before": "360f29fc0011e525010bb6963196cc7d74c79be06028654d7da16a201d628660",
+      "after": "bb0dc6209678cd6cd05946224ba4d9744404c57bb52ea4d6986dd086f0e38e69"
+    },
+    {
+      "path": "Validation/Crypt/Assets/Crypt/Editor/CryptBuilder.cs",
+      "before": "992f408dc13349396e170c6fd3da79054b99cd15536e310e4e4f0818cfed5390",
+      "after": "4689c8406f55b7e1843cde84284223fa504e935f9fcd3d56fea23e8a490ec536"
+    },
+    {
+      "path": "Validation/Crypt/Assets/Crypt/Editor/CryptBuilder.Experience.cs",
+      "before": "89620b3c832d4741757ee42245c2c6800c21c85f562c4491f00b6b728cfb7d32",
+      "after": "39d2639d47f66ee11b646e19cb82fbd11fa2ab8e9e57be6a9006172aa368b8a1"
+    },
+    {
+      "path": "Validation/Crypt/Assets/Crypt/Editor/CryptCinematicVerification.cs",
+      "before": "ec28a8d8cf4a0d05ae4eaf81bab550b05956c51c0cd0e6a2746f7148e7948cff",
+      "after": "774e7f0b62be4a9ed6a0c3a3440da7e4a5ef39f6d2dd05a951b7bc05a862cbc3"
+    },
+    {
+      "path": "Validation/Crypt/Assets/Crypt/Editor/CryptVerification.cs",
+      "before": "dcef8b6aa647a75acac4cf1cde09211a372f2308cc0bce98d9364954dfc48924",
+      "after": "06a2a2c105d119cfa2b819e36b81866f9d4e88bfc120803c5838e669dda6f23d"
+    },
+    {
+      "path": "Validation/Crypt/Assets/Crypt/Generated/CryptVolume.asset",
+      "before": "146fbca9eac2d9d26890b9091f28c3fbd97a7366173b0b49cdf3801c5b0b4388",
+      "after": "b613e5883d6f619c10437cdacb6d9475540bc5b338d0c0011784533e054eebad"
+    },
+    {
+      "path": "Validation/Crypt/Assets/Crypt/Generated/Crypt_04_05.unity",
+      "before": "f4717ee6e73d34f6690f79c2d6e6d43c0cfbecd5910c0e1c85fb82eb975f2586",
+      "after": "fdcb0904e5afbd58f8e01622058ac7222e74b7a04f1a36972f7df16edc2c25dd"
+    },
+    {
+      "path": "Validation/Crypt/Assets/Crypt/Runtime/CryptCameraCutaway.cs",
+      "before": "be5029a679f83752ae360265f104d86cd3a284e89db8d48ba322483404526dff",
+      "after": "b50e8ca7a3910d0038baf76f449bdc4f79f17851812f1d5a9d7cffcba546855a"
+    },
+    {
+      "path": "Validation/Crypt/Assets/Crypt/Runtime/CryptChapter.cs",
+      "before": "5b6cd7924474fcbfcee78c169f81b1e707c12042ea13b19f4f00bc6941556687",
+      "after": "267ed52a79b8b1282f06b8f60e03784ad2fd24453f5f69c1e4c502df0b8b9f33"
+    },
+    {
+      "path": "Validation/Crypt/Assets/Crypt/Runtime/CryptCinematics.cs",
+      "before": "88eea554062876aaedc5efca86ec8b9136ef812524963653c776c917cc12c23c",
+      "after": "87578286daff13b3b23a2c5febb1e81d7a242e46d597359be7571da696f420ba"
+    },
+    {
+      "path": "Validation/Crypt/Assets/Crypt/Runtime/CryptPerception.cs",
+      "before": "b98c9336fb3513635cd439ff9c81050f3cb56c9a8783df9aba6eba7986f6a762",
+      "after": "e78db5b7278b6c6cda080d15f17c46aa196435a63c15395f957fe848aec6978e"
+    },
+    {
+      "path": "Validation/Crypt/Assets/Crypt/Runtime/CryptSurvivorPose.cs",
+      "before": "360f29fc0011e525010bb6963196cc7d74c79be06028654d7da16a201d628660",
+      "after": "bb0dc6209678cd6cd05946224ba4d9744404c57bb52ea4d6986dd086f0e38e69"
+    }
+  ],
+  "new": [
+    "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptBuilder.Details.cs",
+    "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptBuilder.Details.cs.meta",
+    "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptPolish456Verification.cs",
+    "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptPolish456Verification.cs.meta",
+    "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Aged candle wax.mat",
+    "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Aged candle wax.mat.meta",
+    "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Antidote vial glass.mat",
+    "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Antidote vial glass.mat.meta",
+    "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CarvedDetail_0.asset",
+    "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CarvedDetail_0.asset.meta",
+    "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CarvedDetail_1.asset",
+    "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CarvedDetail_1.asset.meta",
+    "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CarvedDetail_10.asset",
+    "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CarvedDetail_10.asset.meta",
+    "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CarvedDetail_11.asset",
+    "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CarvedDetail_11.asset.meta",
+    "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CarvedDetail_12.asset",
+    "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CarvedDetail_12.asset.meta",
+    "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CarvedDetail_13.asset",
+    "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CarvedDetail_13.asset.meta",
+    "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CarvedDetail_14.asset",
+    "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CarvedDetail_14.asset.meta",
+    "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CarvedDetail_15.asset",
+    "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CarvedDetail_15.asset.meta",
+    "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CarvedDetail_16.asset",
+    "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CarvedDetail_16.asset.meta",
+    "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CarvedDetail_17.asset",
+    "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CarvedDetail_17.asset.meta",
+    "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CarvedDetail_18.asset",
+    "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CarvedDetail_18.asset.meta",
+    "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CarvedDetail_19.asset",
+    "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CarvedDetail_19.asset.meta",
+    "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CarvedDetail_2.asset",
+    "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CarvedDetail_2.asset.meta",
+    "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CarvedDetail_3.asset",
+    "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CarvedDetail_3.asset.meta",
+    "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CarvedDetail_4.asset",
+    "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CarvedDetail_4.asset.meta",
+    "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CarvedDetail_5.asset",
+    "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CarvedDetail_5.asset.meta",
+    "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CarvedDetail_6.asset",
+    "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CarvedDetail_6.asset.meta",
+    "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CarvedDetail_7.asset",
+    "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CarvedDetail_7.asset.meta",
+    "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CarvedDetail_8.asset",
+    "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CarvedDetail_8.asset.meta",
+    "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CarvedDetail_9.asset",
+    "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CarvedDetail_9.asset.meta",
+    "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Worn village leather.mat",
+    "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Worn village leather.mat.meta",
+    "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptGuidance.cs",
+    "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptGuidance.cs.meta",
+    "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptInfectionPerformance.cs",
+    "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptInfectionPerformance.cs.meta",
+    "Validation/Crypt/Assets/Crypt/Editor/CryptBuilder.Details.cs",
+    "Validation/Crypt/Assets/Crypt/Editor/CryptBuilder.Details.cs.meta",
+    "Validation/Crypt/Assets/Crypt/Editor/CryptPolish456Verification.cs",
+    "Validation/Crypt/Assets/Crypt/Editor/CryptPolish456Verification.cs.meta",
+    "Validation/Crypt/Assets/Crypt/Generated/Aged candle wax.mat",
+    "Validation/Crypt/Assets/Crypt/Generated/Aged candle wax.mat.meta",
+    "Validation/Crypt/Assets/Crypt/Generated/Antidote vial glass.mat",
+    "Validation/Crypt/Assets/Crypt/Generated/Antidote vial glass.mat.meta",
+    "Validation/Crypt/Assets/Crypt/Generated/CarvedDetail_0.asset",
+    "Validation/Crypt/Assets/Crypt/Generated/CarvedDetail_0.asset.meta",
+    "Validation/Crypt/Assets/Crypt/Generated/CarvedDetail_1.asset",
+    "Validation/Crypt/Assets/Crypt/Generated/CarvedDetail_1.asset.meta",
+    "Validation/Crypt/Assets/Crypt/Generated/CarvedDetail_10.asset",
+    "Validation/Crypt/Assets/Crypt/Generated/CarvedDetail_10.asset.meta",
+    "Validation/Crypt/Assets/Crypt/Generated/CarvedDetail_11.asset",
+    "Validation/Crypt/Assets/Crypt/Generated/CarvedDetail_11.asset.meta",
+    "Validation/Crypt/Assets/Crypt/Generated/CarvedDetail_12.asset",
+    "Validation/Crypt/Assets/Crypt/Generated/CarvedDetail_12.asset.meta",
+    "Validation/Crypt/Assets/Crypt/Generated/CarvedDetail_13.asset",
+    "Validation/Crypt/Assets/Crypt/Generated/CarvedDetail_13.asset.meta",
+    "Validation/Crypt/Assets/Crypt/Generated/CarvedDetail_14.asset",
+    "Validation/Crypt/Assets/Crypt/Generated/CarvedDetail_14.asset.meta",
+    "Validation/Crypt/Assets/Crypt/Generated/CarvedDetail_15.asset",
+    "Validation/Crypt/Assets/Crypt/Generated/CarvedDetail_15.asset.meta",
+    "Validation/Crypt/Assets/Crypt/Generated/CarvedDetail_16.asset",
+    "Validation/Crypt/Assets/Crypt/Generated/CarvedDetail_16.asset.meta",
+    "Validation/Crypt/Assets/Crypt/Generated/CarvedDetail_17.asset",
+    "Validation/Crypt/Assets/Crypt/Generated/CarvedDetail_17.asset.meta",
+    "Validation/Crypt/Assets/Crypt/Generated/CarvedDetail_18.asset",
+    "Validation/Crypt/Assets/Crypt/Generated/CarvedDetail_18.asset.meta",
+    "Validation/Crypt/Assets/Crypt/Generated/CarvedDetail_19.asset",
+    "Validation/Crypt/Assets/Crypt/Generated/CarvedDetail_19.asset.meta",
+    "Validation/Crypt/Assets/Crypt/Generated/CarvedDetail_2.asset",
+    "Validation/Crypt/Assets/Crypt/Generated/CarvedDetail_2.asset.meta",
+    "Validation/Crypt/Assets/Crypt/Generated/CarvedDetail_3.asset",
+    "Validation/Crypt/Assets/Crypt/Generated/CarvedDetail_3.asset.meta",
+    "Validation/Crypt/Assets/Crypt/Generated/CarvedDetail_4.asset",
+    "Validation/Crypt/Assets/Crypt/Generated/CarvedDetail_4.asset.meta",
+    "Validation/Crypt/Assets/Crypt/Generated/CarvedDetail_5.asset",
+    "Validation/Crypt/Assets/Crypt/Generated/CarvedDetail_5.asset.meta",
+    "Validation/Crypt/Assets/Crypt/Generated/CarvedDetail_6.asset",
+    "Validation/Crypt/Assets/Crypt/Generated/CarvedDetail_6.asset.meta",
+    "Validation/Crypt/Assets/Crypt/Generated/CarvedDetail_7.asset",
+    "Validation/Crypt/Assets/Crypt/Generated/CarvedDetail_7.asset.meta",
+    "Validation/Crypt/Assets/Crypt/Generated/CarvedDetail_8.asset",
+    "Validation/Crypt/Assets/Crypt/Generated/CarvedDetail_8.asset.meta",
+    "Validation/Crypt/Assets/Crypt/Generated/CarvedDetail_9.asset",
+    "Validation/Crypt/Assets/Crypt/Generated/CarvedDetail_9.asset.meta",
+    "Validation/Crypt/Assets/Crypt/Generated/Worn village leather.mat",
+    "Validation/Crypt/Assets/Crypt/Generated/Worn village leather.mat.meta",
+    "Validation/Crypt/Assets/Crypt/Runtime/CryptGuidance.cs",
+    "Validation/Crypt/Assets/Crypt/Runtime/CryptGuidance.cs.meta",
+    "Validation/Crypt/Assets/Crypt/Runtime/CryptInfectionPerformance.cs",
+    "Validation/Crypt/Assets/Crypt/Runtime/CryptInfectionPerformance.cs.meta"
+  ],
+  "protected_shared_and_configuration_hashes_unchanged": 234
+}

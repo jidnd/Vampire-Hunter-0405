@@ -1,0 +1,99 @@
+{
+  "changed": [
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptBuilder.Experience.cs",
+      "before": "39d2639d47f66ee11b646e19cb82fbd11fa2ab8e9e57be6a9006172aa368b8a1",
+      "after": "a7082132a6195761ee8026ef0d98ddf11c37439a3486aaba3b95d150c4678247"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptCinematicVerification.cs",
+      "before": "774e7f0b62be4a9ed6a0c3a3440da7e4a5ef39f6d2dd05a951b7bc05a862cbc3",
+      "after": "aaba9e09fa2e4ae6b2e99e2ba129738d8618cd915d43df37efa9b243db1e8329"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptVerification.cs",
+      "before": "06a2a2c105d119cfa2b819e36b81866f9d4e88bfc120803c5838e669dda6f23d",
+      "after": "5ba6f6f89ed89aa1760f8110a602e50e1b826284bfdfa6137f8879a851fc0dd7"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CryptVolume.asset",
+      "before": "b613e5883d6f619c10437cdacb6d9475540bc5b338d0c0011784533e054eebad",
+      "after": "dda99d32cf8bbcc238fbf53b80d9ea525d29020f2b489df3109ca60e812db180"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Crypt_04_05.unity",
+      "before": "fdcb0904e5afbd58f8e01622058ac7222e74b7a04f1a36972f7df16edc2c25dd",
+      "after": "4ff25bd8f5a2265f34e1ab128a8cff81ef32ba3d94ffe8c9f91fcf8d6a2ec2b3"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Crypt_NavMesh.asset",
+      "before": "1123a7516fe89bf0825fb8ac75ca8f8aceea4d70c85aea3ea75e894044b0b510",
+      "after": "42d25339a46d7846c395e0bf9b15f43ef1e90a7137ccbb1b8dbc0d41420e48f5"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptChapter.cs",
+      "before": "267ed52a79b8b1282f06b8f60e03784ad2fd24453f5f69c1e4c502df0b8b9f33",
+      "after": "7fa8dd827878ef2c2bb9a044915279efc45e3f647c92c6066a164c8e923acaa7"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptChapter.Input.cs",
+      "before": "9ed21e24e63fc03bfb6712b992082d5b351eb7c3f8a789574f4013aa187abf3f",
+      "after": "fe4321ee0aba405256420a71e649465b0c0089a47194dd24dc83a6bcc58c6525"
+    },
+    {
+      "path": "Validation/Crypt/Assets/Crypt/Editor/CryptBuilder.Experience.cs",
+      "before": "39d2639d47f66ee11b646e19cb82fbd11fa2ab8e9e57be6a9006172aa368b8a1",
+      "after": "a7082132a6195761ee8026ef0d98ddf11c37439a3486aaba3b95d150c4678247"
+    },
+    {
+      "path": "Validation/Crypt/Assets/Crypt/Editor/CryptCinematicVerification.cs",
+      "before": "774e7f0b62be4a9ed6a0c3a3440da7e4a5ef39f6d2dd05a951b7bc05a862cbc3",
+      "after": "aaba9e09fa2e4ae6b2e99e2ba129738d8618cd915d43df37efa9b243db1e8329"
+    },
+    {
+      "path": "Validation/Crypt/Assets/Crypt/Editor/CryptVerification.cs",
+      "before": "06a2a2c105d119cfa2b819e36b81866f9d4e88bfc120803c5838e669dda6f23d",
+      "after": "5ba6f6f89ed89aa1760f8110a602e50e1b826284bfdfa6137f8879a851fc0dd7"
+    },
+    {
+      "path": "Validation/Crypt/Assets/Crypt/Generated/CryptVolume.asset",
+      "before": "b613e5883d6f619c10437cdacb6d9475540bc5b338d0c0011784533e054eebad",
+      "after": "dda99d32cf8bbcc238fbf53b80d9ea525d29020f2b489df3109ca60e812db180"
+    },
+    {
+      "path": "Validation/Crypt/Assets/Crypt/Generated/Crypt_04_05.unity",
+      "before": "fdcb0904e5afbd58f8e01622058ac7222e74b7a04f1a36972f7df16edc2c25dd",
+      "after": "4ff25bd8f5a2265f34e1ab128a8cff81ef32ba3d94ffe8c9f91fcf8d6a2ec2b3"
+    },
+    {
+      "path": "Validation/Crypt/Assets/Crypt/Generated/Crypt_NavMesh.asset",
+      "before": "1123a7516fe89bf0825fb8ac75ca8f8aceea4d70c85aea3ea75e894044b0b510",
+      "after": "42d25339a46d7846c395e0bf9b15f43ef1e90a7137ccbb1b8dbc0d41420e48f5"
+    },
+    {
+      "path": "Validation/Crypt/Assets/Crypt/Runtime/CryptChapter.cs",
+      "before": "267ed52a79b8b1282f06b8f60e03784ad2fd24453f5f69c1e4c502df0b8b9f33",
+      "after": "7fa8dd827878ef2c2bb9a044915279efc45e3f647c92c6066a164c8e923acaa7"
+    },
+    {
+      "path": "Validation/Crypt/Assets/Crypt/Runtime/CryptChapter.Input.cs",
+      "before": "9ed21e24e63fc03bfb6712b992082d5b351eb7c3f8a789574f4013aa187abf3f",
+      "after": "fe4321ee0aba405256420a71e649465b0c0089a47194dd24dc83a6bcc58c6525"
+    }
+  ],
+  "new": [
+    "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptInteractionVerification.cs",
+    "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptInteractionVerification.cs.meta",
+    "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptChapter.Interaction.cs",
+    "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptChapter.Interaction.cs.meta",
+    "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptClickTarget.cs",
+    "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptClickTarget.cs.meta",
+    "Validation/Crypt/Assets/Crypt/Editor/CryptInteractionVerification.cs",
+    "Validation/Crypt/Assets/Crypt/Editor/CryptInteractionVerification.cs.meta",
+    "Validation/Crypt/Assets/Crypt/Runtime/CryptChapter.Interaction.cs",
+    "Validation/Crypt/Assets/Crypt/Runtime/CryptChapter.Interaction.cs.meta",
+    "Validation/Crypt/Assets/Crypt/Runtime/CryptClickTarget.cs",
+    "Validation/Crypt/Assets/Crypt/Runtime/CryptClickTarget.cs.meta"
+  ],
+  "protected_shared_config_hashes_unchanged": 234
+}

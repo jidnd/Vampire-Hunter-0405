@@ -1,0 +1,48 @@
+Unity 2022.3.62f3 / WindowsEditor
+API-driven real Play Mode; no synthetic keyboard/mouse.
+PASS first launch without save files remains a playable new game
+PASS first save creates a readable primary
+PASS two unreadable saves stop gameplay and pause instead of silently starting over
+PASS automatic and quit saves cannot overwrite unreadable originals
+PASS save recovery blocks menu, combat and healing input
+PASS a failed recovery retry keeps the original files protected
+PASS repairing a save and retrying restores play without replacing its progress
+PASS backup recovery is reported to the player
+PASS saving recovered progress preserves the last valid backup instead of rotating corrupt bytes over it
+PASS new-game recovery fixture protects both unreadable files
+PASS explicit new game creates fresh progress only after preserving the old files
+PASS recovery copies preserve exact primary and backup bytes
+PASS the explicit new game persists and loads normally
+PASS storage errors are caught and displayed without destroying the existing file
+PASS retrying into writable storage saves current progress and clears the error
+PASS a locked destination leaves primary and backup unchanged and reports the failed save
+PASS releasing a locked file allows a normal save retry
+PASS Escape after death cannot open preparation or leave a hidden pause
+PASS death rejects direct preparation, healing and skill requests
+PASS death retry restores health, controls, selection and pause state together
+PASS a real screen ray on the unstarted guardian shows preparation guidance without chasing or swinging
+PASS preparation clicks neither start combat nor grant damage or blood
+PASS the timed attack entry also rejects an unstarted guardian selected through another caller
+PASS explicit start in preparation still begins the ritual normally
+PASS after explicit start shield hits still grant their original BP without body damage
+PASS returning to 04 after clearing records room 04
+PASS cleared 04 exploration save reloads
+PASS cleared exploration resumes in 04 instead of being forced to 05
+PASS room restoration preserves completion, unique rewards and saved resources
+PASS cleared 05 exploration save reloads
+PASS cleared exploration in 05 still resumes at its safe entry
+PASS an explicit retry while back in cleared 04 also keeps the correct checkpoint
+PASS combat interruption still rolls back pending C and restores 05 while retaining used supplies
+PASS window loss freezes the game clock, damage and a pending ritual warning
+PASS unfocused play cannot cast, open preparation or resume itself
+PASS regaining window focus leaves the game paused for explicit confirmation
+PASS manual resume restores time and preserves the unfinished warning
+PASS focus resume preserves an already open preparation menu and its pause
+PASS closing the preserved menu restores the original game clock
+PASS focus resume also preserves an open story page
+PASS focus fixture starts the real pre-commit infection sequence
+PASS focus loss suspends cinematic input and clock without prematurely committing infection
+PASS focus resume retains a cinematic that the player had already paused
+PASS resuming and skipping still commits infection once and returns control
+PASS no runtime errors during the complete regression
+Exit=0

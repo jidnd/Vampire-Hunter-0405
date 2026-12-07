@@ -1,0 +1,61 @@
+Unity=2022.3.62f3
+Platform=WindowsPlayer
+GPU=NVIDIA GeForce RTX 5060 Laptop GPU
+Actual chapter input/controller/camera/physics/AI; explicit fixtures, isolated saves; not a complete OS input playthrough.
+PASS five solid body colliders installed separately from activation triggers
+PASS four physical prop navigation footprints carve around solid objects
+PASS all original activation triggers and components retained
+PASS 04 ancient seal remains selectable above its low physical plinth
+PASS 04 field notes remain selectable
+PASS solid checkpoint retains its original E target
+PASS checkpoint E still records original progress once
+PASS start blocks physical approach (0.00, 0.00, 1.00); minimum clearance=0.34; start=(2.00, 0.00, 34.84); end=(2.00, 0.02, 35.21)
+PASS start blocks physical approach (0.00, 0.00, -1.00); minimum clearance=0.34; start=(2.00, 0.00, 37.16); end=(2.00, 0.02, 36.79)
+PASS start blocks physical approach (1.00, 0.00, 0.00); minimum clearance=0.34; start=(0.93, 0.00, 36.00); end=(1.31, 0.02, 36.00)
+PASS start blocks physical approach (-1.00, 0.00, 0.00); minimum clearance=0.34; start=(3.07, 0.00, 36.00); end=(2.69, 0.02, 36.00)
+PASS preparation blocks physical approach (0.00, 0.00, 1.00); minimum clearance=0.34; start=(-2.00, 0.00, 34.15); end=(-2.00, 0.02, 34.43)
+PASS preparation blocks physical approach (0.00, 0.00, -1.00); minimum clearance=0.34; start=(-2.00, 0.00, 35.85); end=(-2.00, 0.02, 35.57)
+PASS preparation blocks physical approach (1.00, 0.00, 0.00); minimum clearance=0.34; start=(-2.85, 0.00, 35.00); end=(-2.61, 0.02, 35.00)
+PASS preparation blocks physical approach (-1.00, 0.00, 0.00); minimum clearance=0.35; start=(-1.15, 0.00, 35.00); end=(-1.39, 0.02, 35.00)
+PASS checkpoint blocks physical approach (0.00, 0.00, 1.00); minimum clearance=0.32; start=(2.00, 0.00, 3.93); end=(2.00, 0.02, 4.33)
+PASS checkpoint blocks physical approach (0.00, 0.00, -1.00); minimum clearance=0.32; start=(2.00, 0.00, 6.07); end=(2.00, 0.02, 5.67)
+PASS checkpoint blocks physical approach (1.00, 0.00, 0.00); minimum clearance=0.32; start=(0.93, 0.00, 5.00); end=(1.33, 0.02, 5.00)
+PASS checkpoint blocks physical approach (-1.00, 0.00, 0.00); minimum clearance=0.32; start=(3.07, 0.00, 5.00); end=(2.67, 0.02, 5.00)
+PASS checkpoint blocks physical approach (0.00, 0.00, 1.00); minimum clearance=0.32; start=(1.80, 0.00, 26.93); end=(1.80, 0.02, 27.33)
+PASS checkpoint blocks physical approach (0.00, 0.00, -1.00); minimum clearance=0.32; start=(1.80, 0.00, 29.07); end=(1.80, 0.02, 28.67)
+PASS checkpoint blocks physical approach (1.00, 0.00, 0.00); minimum clearance=0.32; start=(0.73, 0.00, 28.00); end=(1.13, 0.02, 28.00)
+PASS checkpoint blocks physical approach (-1.00, 0.00, 0.00); minimum clearance=0.32; start=(2.87, 0.00, 28.00); end=(2.31, 0.02, 28.63)
+PASS same approach point selects visible central rune stone instead of closer lectern
+PASS minor camera motion retains selected target without flicker
+PASS turning camera at same point selects open book preparation
+PASS E executes the displayed preparation target
+PASS E executes central rune stone and begins original battle
+PASS battle start target no longer advertises another begin-battle interaction during combat
+PASS old early exit point no longer offers exit interaction
+PASS pressing E at old early point cannot complete the chapter
+PASS door-front approach offers exit at aligned anchor
+PASS exit still requires guardian defeat
+PASS exit still requires antidote fragment
+PASS exit still requires survivor testimony
+PASS all original requirements open completion at door front
+PASS east short-pier camera keeps third-person distance and visible hero; reach=4.50
+PASS near-wall camera finds safe lifted/side position; reach=3.92
+PASS continuous orbit near wall stays outside wall and keeps hero visible
+PASS continuous orbit avoids large camera jumps; maximum frame displacement=0.06
+PASS camera-only faded pier does not hide the reachable survivor interaction
+PASS visible survivor E retains testimony and story modal
+PASS closer essence preserves its deliberate hold-E priority
+PASS closer visible fragment remains selectable when essence is nearby
+PASS fragment E keeps original story and does not consume nearby essence
+PASS navigation route remains complete (0.00, 0.00, 3.00) to (0.00, 0.00, 20.00)
+PASS navigation route remains complete (0.00, 0.00, 23.50) to (0.00, 0.00, 31.00)
+PASS navigation route remains complete (0.00, 0.00, 35.50) to (0.00, 0.00, 50.40)
+PASS navigation route remains complete (0.00, 0.00, 56.00) to (0.00, 0.00, 59.00)
+PASS actual AI regression battle starts in preparation area
+PASS unchanged guardian AI battle clears through paid blood burst and real sword contact; casts=1, clicks=4, HP=82
+PASS existing entrance presentation can still start with chapter camera repairs
+PASS fade restoration preserves cinematic-owned rendering flags
+PASS repair views and runtime checks completed without errors
+RuntimeErrors=0
+
+Exit=0

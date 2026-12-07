@@ -1,0 +1,55 @@
+{
+  "baseline": 1618,
+  "changed": [
+    "Assets/Crypt/Runtime/CryptCameraCutaway.cs",
+    "Assets/Crypt/Runtime/CryptCameraObstruction.cs",
+    "Assets/Crypt/Runtime/CryptCameraVisibility.cs",
+    "Assets/Crypt/Runtime/CryptElite.cs",
+    "Assets/Crypt/Runtime/CryptFunctionalFixReview.cs",
+    "Assets/Crypt/Runtime/CryptTraversalRepairReview.cs"
+  ],
+  "added": [
+    "Assets/Crypt/Editor/CryptVisibilityBalancePass.cs",
+    "Assets/Crypt/Editor/CryptVisibilityBalancePass.cs.meta",
+    "Assets/Crypt/Runtime/CryptVisibilityBalanceReview.cs",
+    "Assets/Crypt/Runtime/CryptVisibilityBalanceReview.cs.meta"
+  ],
+  "runs": [
+    {
+      "run": "editor",
+      "passed": 76,
+      "runtimeErrors": 0,
+      "exit": 0
+    },
+    {
+      "run": "editor-traversal",
+      "passed": 54,
+      "runtimeErrors": 0,
+      "exit": 0
+    },
+    {
+      "run": "player",
+      "passed": 76,
+      "runtimeErrors": 0,
+      "exit": 0
+    },
+    {
+      "run": "four-repairs-final",
+      "passed": 54,
+      "runtimeErrors": 0,
+      "exit": 0
+    },
+    {
+      "run": "functional-regression",
+      "passed": 75,
+      "runtimeErrors": 0,
+      "exit": 0
+    },
+    {
+      "run": "audio-regression",
+      "passed": 64,
+      "runtimeErrors": 0,
+      "exit": 0
+    }
+  ]
+}

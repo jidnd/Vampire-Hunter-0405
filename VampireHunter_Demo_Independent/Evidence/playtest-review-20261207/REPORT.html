@@ -1,0 +1,42 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>04–05 试玩审查 · 2026-12-07</title><style>
+body{background:#10141d;color:#e6e8ee;font:16px/1.8 system-ui,sans-serif;max-width:1140px;margin:auto;padding:30px}h1,h2{line-height:1.4}a{color:#9ecbff}p{max-width:1000px}.lead{font-size:20px;color:#fff}.note,section{background:#1b2331;border:1px solid #344157;padding:24px;margin:24px 0;border-radius:10px}.tag{color:#f6c689;font-weight:700}table{border-collapse:collapse;width:100%}td,th{border:1px solid #344157;padding:12px;text-align:left;vertical-align:top}img{display:block;width:100%;height:auto;margin-top:20px;border-radius:5px}code{overflow-wrap:anywhere}li{margin:8px 0}
+</style><h1>04–05 试玩审查</h1><p>2026-12-07 · Unity 2022.3.62f3 · URP 14.0.12 · Windows / D3D11</p>
+<p class="lead">建议先修实体碰撞、近柱镜头、交互选中和出口锚点，再处理战斗可读性、界面与残留方块模型。本轮仅审查与提案，未实施修复。</p>
+<div class="note"><b>实际检查范围</b><ul>
+<li>原生 WindowsPlayer：04 入口与准备菜单、05 开场与准备区、E 开战、死亡面板与 Enter 返回检查点。使用隔离开发存档，未进行完整原生键鼠通关。</li>
+<li>Unity Play Mode：当前控制器、物理、镜头和未改守卫 AI；临时脚本注入输入，11 条运行观察，运行时错误 0。明确设置测试位置与出口前置状态；不能把运行观察当作 11 项缺陷修复通过。</li>
+<li>一次真实 AI 战斗样本：血爆破盾、普通攻击清房，约 6.17 秒，角色剩 82 HP。不是难度或长期性能验收。</li>
+<li>以下图片为实际游戏窗口截图或当前场景摄像机渲染，无 AI 生成、亮度调整或外观修饰。原生截图包含 HUD，运行摄像机图片无 HUD。</li>
+<li>核对 1362 个 Assets/Crypt、Packages、ProjectSettings 文件：0 改动、0 增删；临时脚本及 meta 已移除。场景未保存，无新构建。文档与审查证据单独登记。</li>
+</ul></div><table><thead><tr><th>编号</th><th>顺序</th><th>发现</th><th>方案</th></tr></thead><tbody><tr><td><a href="#R01">R01</a></td><td>P1</td><td>实体道具可以穿过</td><td>为石体、底座和桌体增加简单实体碰撞，原交互 Trigger 单独保留；检查 AI 绕行和通道宽度。相机遮挡层另行处理，避免补碰撞后镜头问题扩大。</td></tr><tr><td><a href="#R02">R02</a></td><td>P1</td><td>侧柱和墙边使镜头骤然缩进</td><td>先在 04/05 调整受阻时的侧向偏移和抬高，前景短柱按需淡出；镜头收缩增加平滑过渡。仍保持墙体约束，避免简单强制最小距离造成穿墙。</td></tr><tr><td><a href="#R03">R03</a></td><td>P1</td><td>准备台与开战石的 E 交互竞争</td><td>屏幕中心与可见性优先，距离辅助；给当前目标明确描边及名称，加入切换迟滞。必要时适当分开两件物品或缩小各自范围。</td></tr><tr><td><a href="#R04">R04</a></td><td>P1</td><td>出口交互位置落后于新门的位置</td><td>将出口交互锚点对齐新门门前，并缩短提示距离；保留原有清房、碎片与剧情条件。</td></tr><tr><td><a href="#R05">R05</a></td><td>P2</td><td>血盾抢过敌人动作与危险预警</td><td>降低护盾中心透明度和发光，保留边缘及少量脉冲；提高武器轮廓，危险预警使用更清楚的橙色边界。破盾时给短促明确的视觉和声音反馈。</td></tr><tr><td><a href="#R06">R06</a></td><td>P2</td><td>HUD 重复、提示还在引用旧模型</td><td>合并为一套精简 HUD；完整键位放帮助页，调试入口默认隐藏。改为“符文石”，开战后立即切换为战斗状态提示。检查点、书台和出口增加统一的功能与已使用状态反馈。</td></tr><tr><td><a href="#R07">R07</a></td><td>P2</td><td>大面积冷蓝与深黑压低了模型细节</td><td>保留墓穴暗氛围，局部提高角色、交互物件及路径的中间调；降低全局蓝色饱和度，在功能点用克制暖光和轮廓光。控制火焰与护盾高亮。</td></tr><tr><td><a href="#R08">R08</a></td><td>P2</td><td>剩余规则方块与已换石材风格不统一</td><td>优先入口塌石，再处理石棺和近镜头碎石：破角、裂面、厚度与少量不规则组合，统一石材尺度、粗糙度和接地阴影。限制小碎石数量，保留通道和镜头空间。</td></tr><tr><td><a href="#R09">R09</a></td><td>P3</td><td>守卫战节奏需要多组样本再调</td><td>先记录首次玩家与熟练玩家各 3–5 场，覆盖低 BP、未锁定、一次破盾失败等情况；再决定是否调整破盾窗口、追击节奏或第二轮机制，暂不直接加血量。</td></tr></tbody></table>
+<section id="R01"><div class="tag">P1 · 实际运行复现</div>
+<h2>R01 实体道具可以穿过</h2><p><b>证据：</b>持续移动穿过 C1 符文石、D1 书台和 B1 检查点底座。三处新模型均没有非 Trigger 碰撞体；角色采样点进入可见模型包围范围，随后走到另一侧。符文石 z=34.45→37.31。</p>
+<p><b>影响：</b>看起来坚硬的物件没有实体阻挡，靠近时角色和模型重叠。此前保留旧碰撞并不等于新模型形状已有碰撞。</p><p><b>修改方案：</b>为石体、底座和桌体增加简单实体碰撞，原交互 Trigger 单独保留；检查 AI 绕行和通道宽度。相机遮挡层另行处理，避免补碰撞后镜头问题扩大。</p>
+<p><b>验收：</b>从前后左右接近时角色与桌腿、石体无明显穿插；交互范围正常，主要通道及守卫寻路可用。</p><a href="images/C1-solid-stone-overlap.png"><img loading="lazy" src="images/C1-solid-stone-overlap.png" alt="实体道具可以穿过"></a></section><section id="R02"><div class="tag">P1 · 实际运行复现</div>
+<h2>R02 侧柱和墙边使镜头骤然缩进</h2><p><b>证据：</b>05 右侧短柱旁，设定镜距 4.5m，实际 1.022m，角色隐藏；靠侧墙为 0.940m，同样隐藏。截取了实际摄像机画面。</p>
+<p><b>影响：</b>第三人称突然接近第一人称，角色消失；与幸存者对话或绕柱战斗时难判断自身位置。</p><p><b>修改方案：</b>先在 04/05 调整受阻时的侧向偏移和抬高，前景短柱按需淡出；镜头收缩增加平滑过渡。仍保持墙体约束，避免简单强制最小距离造成穿墙。</p>
+<p><b>验收：</b>绕柱、贴墙、到 NPC 旁连续转镜头，角色位置持续可辨，镜头不穿墙且不突然跳到身体内。</p><a href="images/05-camera-east-pier-compression.png"><img loading="lazy" src="images/05-camera-east-pier-compression.png" alt="侧柱和墙边使镜头骤然缩进"></a></section><section id="R03"><div class="tag">P1 · 实际运行复现＋选择逻辑核对</div>
+<h2>R03 准备台与开战石的 E 交互竞争</h2><p><b>证据：</b>共同接近点 (-0.2,35.5) 同时有 preparation=2.11m、start=2.46m。角色朝向改成 0/90/180/270 度均选 preparation，按 E 打开准备菜单而未开战。当前选择只按距离，未考虑屏幕中心。</p>
+<p><b>影响：</b>同一片准备区内，玩家想操作符文石时可能打开书台，目标选择难预测。</p><p><b>修改方案：</b>屏幕中心与可见性优先，距离辅助；给当前目标明确描边及名称，加入切换迟滞。必要时适当分开两件物品或缩小各自范围。</p>
+<p><b>验收：</b>看向书台与符文石能稳定切换；提示名称与 E 实际执行一致，移动时提示不频繁跳动。</p><a href="images/05-overlapping-interaction-zone.png"><img loading="lazy" src="images/05-overlapping-interaction-zone.png" alt="准备台与开战石的 E 交互竞争"></a></section><section id="R04"><div class="tag">P1 · 完成前置条件后的实际运行复现</div>
+<h2>R04 出口交互位置落后于新门的位置</h2><p><b>证据：</b>先设置清房、碎片和幸存者条件已满足的夹具；在 z=56.2、离可见门框约 4.28m 处已选中 exit，按 E 打开完成面板。此用例不是完整剧情通关。</p>
+<p><b>影响：</b>玩家还没走到门前就能结束，削弱到达出口的空间感。</p><p><b>修改方案：</b>将出口交互锚点对齐新门门前，并缩短提示距离；保留原有清房、碎片与剧情条件。</p>
+<p><b>验收：</b>门前合理距离内才显示并执行出口交互；缺少任一前置条件仍不能结束。</p><a href="images/05-exit-early-trigger-position.png"><img loading="lazy" src="images/05-exit-early-trigger-position.png" alt="出口交互位置落后于新门的位置"></a></section><section id="R05"><div class="tag">P2 · 原生窗口＋运行画面观感</div>
+<h2>R05 血盾抢过敌人动作与危险预警</h2><p><b>证据：</b>血盾的大面积红色亮面和六边形纹路覆盖守卫身体；仪式地面同样为强红色。原生窗口开战后近距离更明显。</p>
+<p><b>影响：</b>较难辨认抬手、刀刃与重击动作，危险预警也容易混在红色背景中。</p><p><b>修改方案：</b>降低护盾中心透明度和发光，保留边缘及少量脉冲；提高武器轮廓，危险预警使用更清楚的橙色边界。破盾时给短促明确的视觉和声音反馈。</p>
+<p><b>验收：</b>有盾和无盾时均能看清起手动作与预警边界；正常镜距和近距离都检查。</p><a href="images/05-combat-shield-readability.png"><img loading="lazy" src="images/05-combat-shield-readability.png" alt="血盾抢过敌人动作与危险预警"></a></section><section id="R06"><div class="tag">P2 · 原生窗口直接观察</div>
+<h2>R06 HUD 重复、提示还在引用旧模型</h2><p><b>证据：</b>左下动作模组说明和底部章节说明重复；F8 Motions 混在常用操作中。05 目标仍称 red pillar，实际已是符文石；开战瞬间画面仍有 begin battle 的 E 提示。</p>
+<p><b>影响：</b>界面较拥挤，物件名与视觉不符，战斗前后状态反馈不清。</p><p><b>修改方案：</b>合并为一套精简 HUD；完整键位放帮助页，调试入口默认隐藏。改为“符文石”，开战后立即切换为战斗状态提示。检查点、书台和出口增加统一的功能与已使用状态反馈。</p>
+<p><b>验收：</b>同一按键不重复显示；目标描述、选中名称与模型一致，开战/清房后没有过时操作提示。</p><a href="images/native-05-ready.jpg"><img loading="lazy" src="images/native-05-ready.jpg" alt="HUD 重复、提示还在引用旧模型"></a></section><section id="R07"><div class="tag">P2 · 原生窗口＋运行画面观感</div>
+<h2>R07 大面积冷蓝与深黑压低了模型细节</h2><p><b>证据：</b>入口与战场有大片接近黑色的道具侧面，石材和角色轮廓难分辨；火光、血盾与暗部的亮度差很大。水洼在原生视角能看到火光反射，并非完全不可见。</p>
+<p><b>影响：</b>新模型的细节收益被压暗，可交互物件与普通装饰不易区分。</p><p><b>修改方案：</b>保留墓穴暗氛围，局部提高角色、交互物件及路径的中间调；降低全局蓝色饱和度，在功能点用克制暖光和轮廓光。控制火焰与护盾高亮。</p>
+<p><b>验收：</b>普通游戏视角能分清门、书台、符文石与行走边界；无需全场提亮，也不依赖过强自发光。</p><a href="images/05-preparation-affordance.png"><img loading="lazy" src="images/05-preparation-affordance.png" alt="大面积冷蓝与深黑压低了模型细节"></a></section><section id="R08"><div class="tag">P2 · 原生窗口观察＋场景物件核对</div>
+<h2>R08 剩余规则方块与已换石材风格不统一</h2><p><b>证据：</b>04 入口塌落石块仍是规则大长方体；若干石棺、墙边碎石和短柱的规则边线与新粗石墙、雕刻道具存在落差。</p>
+<p><b>影响：</b>局部仍有灰盒感；重复替换已改善的火把或石墙，收益小于处理这些残留物。</p><p><b>修改方案：</b>优先入口塌石，再处理石棺和近镜头碎石：破角、裂面、厚度与少量不规则组合，统一石材尺度、粗糙度和接地阴影。限制小碎石数量，保留通道和镜头空间。</p>
+<p><b>验收：</b>入口与近镜头位置不再出现主导画面的规则方块；材质尺度统一，碰撞和行走宽度同时核对。</p><a href="images/native-04-hud.jpg"><img loading="lazy" src="images/native-04-hud.jpg" alt="剩余规则方块与已换石材风格不统一"></a></section><section id="R09"><div class="tag">P3 · 单次自动输入实战样本，非平衡结论</div>
+<h2>R09 守卫战节奏需要多组样本再调</h2><p><b>证据：</b>同一控制器和未改 AI 的一次战斗：1 次血爆输入、4 次普攻点击，约 6.17 秒清房，角色剩 82 HP，无闪避输入；无强制伤害、回血或无敌。原生窗口另检查了死亡和 Enter 恢复准备区。</p>
+<p><b>影响：</b>当前样本可能在破盾后很快结束，玩家未必经历完整的辨招与反击循环；不能据单次最优输入断言整体过于简单。</p><p><b>修改方案：</b>先记录首次玩家与熟练玩家各 3–5 场，覆盖低 BP、未锁定、一次破盾失败等情况；再决定是否调整破盾窗口、追击节奏或第二轮机制，暂不直接加血量。</p>
+<p><b>验收：</b>有足够真人样本后再定目标时长；确认成功路径包含可理解的预警、应对和反击，而非纯粹延长战斗。</p><a href="images/05-combat-sample-end.png"><img loading="lazy" src="images/05-combat-sample-end.png" alt="守卫战节奏需要多组样本再调"></a></section><section><h2>证据与限制</h2><p>桌面方式启动原生包成功。此前命令行启动异常未复现为游戏缺陷，没有列入问题清单。当前包的已有构建警告不在本轮重编译核验范围。</p>
+<p>原始证据：<a href="runtime-findings.json">运行记录</a> · <a href="unity-runtime-audit.log">Unity 完整日志</a> · <a href="source-preservation.json">源码保全</a> · <a href="CryptPlaytestAuditTemporary.cs">临时审查器副本（不在 Assets 内）</a>。</p>
+<p>没有改变正式系统审批（0/13）、T01–T16、冻结设计或 Demo Testing 状态；没有上传、发布或推送。</p></section></html>

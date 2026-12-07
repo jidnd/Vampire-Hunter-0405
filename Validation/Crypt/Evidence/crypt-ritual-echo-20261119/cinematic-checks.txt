@@ -1,0 +1,130 @@
+Real Unity Play Mode; authored natural camera captures exclude IMGUI overlays.
+PASS scene binds one chapter director, camera and audio listener
+PASS 04 entrance can begin in Human state
+PASS pause suspends the authored camera motion
+PASS pause also freezes the actor animation and carried flame simulation
+PASS 04-entrance runs its natural camera timeline and captures real rendered frames
+PASS 04 entrance reveals no blood system and cannot infect the player
+PASS 04 walk-in returns to the safe original spawn and hands back input
+PASS completed 04 opening is remembered and does not replay on a return visit
+PASS investigating the seal starts the 13-second infection sequence
+PASS infection resources remain uncommitted during the initial response and pain
+PASS 04-infection runs its natural camera timeline and captures real rendered frames
+PASS natural infection commits the original result exactly once and ends the action
+PASS infection restores blood sight and the gameplay occlusion target
+PASS infection restores the actor animation clock
+PASS 05 guardian reveal begins in the safe preparation state
+PASS 05-guardian runs its natural camera timeline and captures real rendered frames
+PASS 05 reveal neither locks the arena nor starts combat or ritual hazards
+PASS 05 reveal spends no resources and deals no damage
+PASS 05 reveal leaves player and guardian in their original safe positions / guardian delta=(0.00000, 0.00000, 0.00000)
+PASS 05 arrival is remembered and does not replay on revisits
+PASS guardian turns toward the arriving player without starting its AI encounter
+PASS a new profile can watch 04 independently
+PASS skipping 04 has the same safe Human result as watching
+PASS skipping the new infection still commits its fixed result once
+PASS the infected seal cannot replay or charge again
+PASS an interrupted 05 reveal stays unwatched and releases the content owner
+PASS cancel restores gameplay camera and time
+PASS cancel before infection commit does not fabricate a story result
+PASS cancel after infection commit retains exactly one permanent event through JSON reload
+PASS fresh normal entry automatically starts 04 rather than relying on a test menu
+PASS automatic 04 entry ends without starting infection
+PASS first arrival in 05 automatically reveals the guardian
+PASS 05 still waits for an explicit player battle request after its reveal
+PASS outside or overlapping the gate cannot start battle or dismiss preparation at z=31
+PASS rejected gate entry cannot reveal the guardian, lock the player out or change resources at z=31
+PASS scene start interaction uses the same safe-side check at z=31
+PASS outside or overlapping the gate cannot start battle or dismiss preparation at z=33.4
+PASS rejected gate entry cannot reveal the guardian, lock the player out or change resources at z=33.4
+PASS scene start interaction uses the same safe-side check at z=33.4
+PASS outside or overlapping the gate cannot start battle or dismiss preparation at z=33.7
+PASS rejected gate entry cannot reveal the guardian, lock the player out or change resources at z=33.7
+PASS scene start interaction uses the same safe-side check at z=33.7
+PASS a first safe entry still reveals 05 before accepting a fight request
+PASS watched or skipped guardian arrival cannot bypass the outside gate check
+PASS a clear safe-side request starts battle and preserves exactly one minimum-BP grant
+PASS closing the arena gate leaves the accepted player connected to its preparation area
+PASS infection starts the original chapter heartbeat, room ambience and event sound
+PASS cinematic pause now covers original chapter sounds and director sounds
+PASS paused chapter audio preserves its sample positions and heartbeat mix
+PASS a late event cue cannot restart sound while the sequence is paused
+PASS resuming advances the retained heartbeat and resumes the paused original one-shot / heart=True, ambient=True, event=True, heartSamples=7996, previous=4703
+PASS skipping while paused releases chapter audio and commits one original infection result
+PASS canceling a paused reveal restores chapter audio and gameplay
+PASS watched 04 stays cached through 90 automatic-entry frames even with its JSON unavailable
+PASS watched 05 and repeated GuardianSeen queries use memory while the store is locked for 90 frames
+PASS switching to a fresh normal slot invalidates the previous watched cache
+PASS normal slot caches its completed guardian reveal
+PASS the isolated Development slot does not inherit normal-slot watched markers
+PASS returning to normal progress reloads that slot's own watched marker
+PASS an explicit presentation-store change invalidates the cache before the next play request
+PASS cancel does not add an unwatched reveal to the cache
+PASS 04 binds chapter-local infection acting and its existing return-route guidance
+PASS Human entry has no infection acting or visible blood guidance
+PASS infection pain now bends the actual Humanoid spine instead of relying on one hit animation
+PASS the right hand reaches across to support the affected left forearm
+PASS localized red blood markings are visible on the affected arm
+PASS paused additive acting does not accumulate rotations or drift the supporting hand
+PASS new visual acting retains the original single infection result and does not auto-attune
+PASS the blood pulse travels along the real return route toward the old seal
+PASS infection reveal now gives the old seal an explicitly readable camera shot
+PASS natural completion restores acting and removes temporary arm markings
+PASS guidance alone cannot open the northern passage
+PASS manual old-seal attunement stops guidance without an additional blood or corruption cost
+PASS the survivor's head now sits within the central readable portion of its dedicated shot
+PASS the survivor shot cuts foreground pier or prison-bar occlusion around its subject
+PASS the survivor's weak posture stays stable while the world clock is frozen
+PASS cancel restores every extra foreground detail renderer
+PASS the closer survivor shot grants no rewards and cannot start battle
+PASS four shaped stone coffins and the carved altar use persistent supported geometry
+PASS the camera props now include recognizable satchels, a keepsake and the sealed fragment vial
+PASS canceling the new pain pose before commitment restores Human gameplay without infection
+PASS blood-seal collision follows the low stone mesh instead of an invisible tall capsule
+PASS flat click surfaces stay out of ordinary skill and attack line-of-sight rays
+PASS Human cannot discover an old-seal interaction through its hidden click surface
+PASS visible blood-seal center or ring presents an investigation hint / sample=0
+PASS real sampled mouse click approaches and starts infection without calling Interact directly / sample=0
+PASS the click does not pay infection before its original event point / sample=0
+PASS visible blood-seal center or ring presents an investigation hint / sample=1
+PASS real sampled mouse click approaches and starts infection without calling Interact directly / sample=1
+PASS the click does not pay infection before its original event point / sample=1
+PASS visible blood-seal center or ring presents an investigation hint / sample=2
+PASS real sampled mouse click approaches and starts infection without calling Interact directly / sample=2
+PASS the click does not pay infection before its original event point / sample=2
+PASS old-seal stone or visible left ring is labeled as clickable / sample=0
+PASS mouse click walks to and attunes the old seal exactly once without another cost / sample=0
+PASS old-seal stone or visible left ring is labeled as clickable / sample=1
+PASS mouse click walks to and attunes the old seal exactly once without another cost / sample=1
+PASS the already-attuned visible stone explains that its passage is open
+PASS reclicking a completed old seal gives the next destination without repeating its event
+PASS reclicking a used blood seal points an existing completed-04 save toward 05
+PASS an opaque blocker suppresses the interaction hint instead of selecting through geometry
+PASS an occluded click cannot activate the blood seal through a wall
+PASS HUD regions do not expose a world interaction through the new picker
+PASS interaction-switch check begins during a real pending basic attack
+PASS clicking a clue cancels the pending melee hit, walks to the interaction and opens its story
+PASS scene binds two memory figures and four route torches
+PASS Humans cannot see the return memory
+PASS infected player returning on foot reveals both villager silhouettes
+PASS the optional memory leaves the player in control and the gate locked
+PASS the memory figures have no physical or navigation obstruction
+PASS the memory fades and does not immediately repeat while standing on its route
+PASS attunement commits once, keeps iron closed during the reveal and spends nothing
+PASS the nearest torch lights first with movement available
+PASS preparation pauses the traveling light and iron gate
+PASS center bars rise ahead of outer bars while the passage remains solid
+PASS fully raised iron gate opens a complete path to 05
+PASS loading during the gate reveal retains the committed attunement
+PASS loading the committed state settles the gate open
+PASS guardian introduction starts on a fresh save
+PASS guardian intro sends the current from the conduit toward the shield
+PASS skipping the introduction clears its current without starting a ritual pulse
+PASS 05 encounter starts from the authorized preparation position
+PASS one in-range burst aims between the guardian and a charging conduit
+PASS one paid release breaks the shield and stops the warning with its normal damage and corruption
+PASS the combined action visibly sends blood back to the conduit and labels both results
+PASS backflow fades while the existing ritual interrupt remains active
+PASS ordinary burst remains available without a ritual warning
+PASS shield-only release never shows the simultaneous break effect
+Exit=0

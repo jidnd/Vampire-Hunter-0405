@@ -1,0 +1,21 @@
+Unity=2022.3.62f3
+Platform=WindowsEditor
+GPU=NVIDIA GeForce RTX 5060 Laptop GPU
+Actual chapter input/controller/camera/physics/AI; explicit fixtures, isolated saves; not a complete OS input playthrough.
+PASS five solid body colliders installed separately from activation triggers
+PASS four physical prop navigation footprints carve around solid objects
+PASS all original activation triggers and components retained
+PASS start blocks physical approach (0.00, 0.00, 1.00); minimum clearance=0.34; start=(2.00, 0.00, 34.84); end=(2.00, 0.02, 35.21)
+PASS start blocks physical approach (0.00, 0.00, -1.00); minimum clearance=0.34; start=(2.00, 0.00, 37.16); end=(2.00, 0.02, 36.79)
+PASS start blocks physical approach (1.00, 0.00, 0.00); minimum clearance=0.34; start=(0.93, 0.00, 36.00); end=(1.31, 0.02, 36.00)
+PASS start blocks physical approach (-1.00, 0.00, 0.00); minimum clearance=0.34; start=(3.07, 0.00, 36.00); end=(2.69, 0.02, 36.00)
+PASS preparation blocks physical approach (0.00, 0.00, 1.00); minimum clearance=0.44; start=(-2.00, 0.00, 34.15); end=(-2.00, 0.02, 34.43)
+PASS preparation blocks physical approach (0.00, 0.00, -1.00); minimum clearance=0.44; start=(-2.00, 0.00, 35.85); end=(-2.00, 0.02, 35.57)
+FAIL preparation blocks physical approach (1.00, 0.00, 0.00); minimum clearance=0.48; start=(-2.85, 0.00, 35.00); end=(-2.61, 0.02, 35.00)
+FAIL System.Exception: preparation blocks physical approach (1.00, 0.00, 0.00); minimum clearance=0.48; start=(-2.85, 0.00, 35.00); end=(-2.61, 0.02, 35.00)
+  at VampireHunter.Crypt.CryptTraversalRepairReview.Check (System.Boolean pass, System.String text) [0x0003a] in C:\Users\TX6\Desktop\Vampire-Hunter-main\Vampire-Hunter-main\VampireHunter_Demo_Independent\Assets\Crypt\Runtime\CryptTraversalRepairReview.cs:27 
+  at VampireHunter.Crypt.CryptTraversalRepairReview+<Body>d__18.MoveNext () [0x0047c] in C:\Users\TX6\Desktop\Vampire-Hunter-main\Vampire-Hunter-main\VampireHunter_Demo_Independent\Assets\Crypt\Runtime\CryptTraversalRepairReview.cs:76 
+  at VampireHunter.Crypt.CryptTraversalRepairReview+<Start>d__12.MoveNext () [0x000e4] in C:\Users\TX6\Desktop\Vampire-Hunter-main\Vampire-Hunter-main\VampireHunter_Demo_Independent\Assets\Crypt\Runtime\CryptTraversalRepairReview.cs:33 
+RuntimeErrors=0
+
+Exit=1

@@ -1,0 +1,1284 @@
+{
+  "files": [
+    {
+      "path": "MonoBleedingEdge/EmbedRuntime/mono-2.0-bdwgc.dll",
+      "bytes": 7897512,
+      "sha256": "ee20573d43c95a2e2b9a7e6e68f8237e0ae57be38cc6c64232bfe10cbb56fdf9"
+    },
+    {
+      "path": "MonoBleedingEdge/EmbedRuntime/MonoPosixHelper.dll",
+      "bytes": 611240,
+      "sha256": "9798d1e4c44c926437f0b87fa9650f2c28f8cda600df55b383aad623013b0c25"
+    },
+    {
+      "path": "MonoBleedingEdge/etc/mono/2.0/Browsers/Compat.browser",
+      "bytes": 1605,
+      "sha256": "8a1082057ac5681dcd4e9c227ed7fb8eb42ac1618963b5de3b65739dd77e2741"
+    },
+    {
+      "path": "MonoBleedingEdge/etc/mono/2.0/DefaultWsdlHelpGenerator.aspx",
+      "bytes": 60575,
+      "sha256": "751861040b69ea63a3827507b7c8da9c7f549dc181c1c8af4b7ca78cc97d710a"
+    },
+    {
+      "path": "MonoBleedingEdge/etc/mono/2.0/machine.config",
+      "bytes": 29066,
+      "sha256": "e91782a27fa39fc6c1d6ee8b08529f5d35052310d0006034b878eb04b8f2af30"
+    },
+    {
+      "path": "MonoBleedingEdge/etc/mono/2.0/settings.map",
+      "bytes": 2622,
+      "sha256": "49c6160f9d54af4270a3b4e997fc4a8301f79b9e2070118fa46ddbcbbc44f9a2"
+    },
+    {
+      "path": "MonoBleedingEdge/etc/mono/2.0/web.config",
+      "bytes": 11635,
+      "sha256": "cf2b54339e069b9e42f7d6795eecbf562c50c1011f4ca8f65f578fe52d97ff92"
+    },
+    {
+      "path": "MonoBleedingEdge/etc/mono/4.0/Browsers/Compat.browser",
+      "bytes": 1605,
+      "sha256": "8a1082057ac5681dcd4e9c227ed7fb8eb42ac1618963b5de3b65739dd77e2741"
+    },
+    {
+      "path": "MonoBleedingEdge/etc/mono/4.0/DefaultWsdlHelpGenerator.aspx",
+      "bytes": 60575,
+      "sha256": "751861040b69ea63a3827507b7c8da9c7f549dc181c1c8af4b7ca78cc97d710a"
+    },
+    {
+      "path": "MonoBleedingEdge/etc/mono/4.0/machine.config",
+      "bytes": 33598,
+      "sha256": "e60aec2c5115d65b3acb3c55ea21576dbd770f579166c017125571e46ae560ed"
+    },
+    {
+      "path": "MonoBleedingEdge/etc/mono/4.0/settings.map",
+      "bytes": 2622,
+      "sha256": "ce1db1ad8a9512073164e3eccdc193f7eda036e1a9733caec4635de21b2865c8"
+    },
+    {
+      "path": "MonoBleedingEdge/etc/mono/4.0/web.config",
+      "bytes": 18802,
+      "sha256": "e38bb8cc68fe5b4edecdfd288d094b9e8ced7629039b2a347682aba0d8bd7492"
+    },
+    {
+      "path": "MonoBleedingEdge/etc/mono/4.5/Browsers/Compat.browser",
+      "bytes": 1605,
+      "sha256": "8a1082057ac5681dcd4e9c227ed7fb8eb42ac1618963b5de3b65739dd77e2741"
+    },
+    {
+      "path": "MonoBleedingEdge/etc/mono/4.5/DefaultWsdlHelpGenerator.aspx",
+      "bytes": 60575,
+      "sha256": "751861040b69ea63a3827507b7c8da9c7f549dc181c1c8af4b7ca78cc97d710a"
+    },
+    {
+      "path": "MonoBleedingEdge/etc/mono/4.5/machine.config",
+      "bytes": 34056,
+      "sha256": "ee950004b576fb28dc85f4b0435ed04bf96612de2e8b53be84d07afe85a0de6c"
+    },
+    {
+      "path": "MonoBleedingEdge/etc/mono/4.5/settings.map",
+      "bytes": 2622,
+      "sha256": "ce1db1ad8a9512073164e3eccdc193f7eda036e1a9733caec4635de21b2865c8"
+    },
+    {
+      "path": "MonoBleedingEdge/etc/mono/4.5/web.config",
+      "bytes": 18811,
+      "sha256": "c4cbddd4fd9347b58cc5a72b36dc4ba1ad2bb699e65869d05cd3fb9865f0d824"
+    },
+    {
+      "path": "MonoBleedingEdge/etc/mono/browscap.ini",
+      "bytes": 311984,
+      "sha256": "4ddd50f31fb968f30bedefc253a46dc3f2890192d05cdaa9e0a64a056eee807e"
+    },
+    {
+      "path": "MonoBleedingEdge/etc/mono/config",
+      "bytes": 3815,
+      "sha256": "5776169973a26a387b8b3e5c0f2301a7ab9a6dd7c7d3efa22a96abc47fbf8662"
+    },
+    {
+      "path": "MonoBleedingEdge/etc/mono/mconfig/config.xml",
+      "bytes": 25817,
+      "sha256": "0c56e34c69124510fa8c19e7b4c2ca6c1c4ff460ae19f798dd0ca035809e396d"
+    },
+    {
+      "path": "Play_From04.cmd",
+      "bytes": 112,
+      "sha256": "6745551dd4a01c334d20651efa4d742c984a53e35deaabe66a0b8595b72aef2d"
+    },
+    {
+      "path": "README.txt",
+      "bytes": 380,
+      "sha256": "a62513b09bba8b56d04d2dad66292267cf830cc3fe1f6d03ceb0c41070d3e414"
+    },
+    {
+      "path": "UnityCrashHandler64.exe",
+      "bytes": 1215912,
+      "sha256": "2c20322b608a2cbee67531e78431fbc5d4e8577530efd7fb1c60132a035a5149"
+    },
+    {
+      "path": "UnityPlayer.dll",
+      "bytes": 50125224,
+      "sha256": "1ada7ee20459bbca28dc5824090d56b6c4d14e356e0ce130df33e3b834cd6e21"
+    },
+    {
+      "path": "Vampire Hunter - Crypt Prototype_BurstDebugInformation_DoNotShip/Data/Plugins/x86_64/lib_burst_generated.txt",
+      "bytes": 20445,
+      "sha256": "bd7946cc2cb503fdedd1fd212cc53b706c9ef8811583dfd2519659989ac629fc"
+    },
+    {
+      "path": "VampireHunter_Crypt.exe",
+      "bytes": 666624,
+      "sha256": "76a4560e40ec43334f5300f52d45e74f55579709d5ea01eb838f24c7ac9e568b"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/app.info",
+      "bytes": 47,
+      "sha256": "c5354a161defbf0c21dda8d383c0f634a81f164b3a5443174ecb45240a2fa12c"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/boot.config",
+      "bytes": 363,
+      "sha256": "ec14d3b581e36cc8c7a5996bb731638c1caf76e20532bd52b1e8174b1f82597c"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/globalgamemanagers",
+      "bytes": 164116,
+      "sha256": "81fff9dfff1da7889012ac59012f3f669195a9c65e73332b67722428b34cc0f0"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/globalgamemanagers.assets",
+      "bytes": 873020,
+      "sha256": "6a46a72f842c1549a2a83700632eb0dcc056499efd242a32488ab3f712f44f71"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/globalgamemanagers.assets.resS",
+      "bytes": 6160608,
+      "sha256": "577ae0b920f788b5dc5e440fa9e9362644ce9efe8ca464e506ecbd6ff969051b"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/level0",
+      "bytes": 1546120,
+      "sha256": "f2ddd11c6ba938483630cc38add32286e978b5620e48a6f7b31f38021a5d80cb"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/level0.resS",
+      "bytes": 131232,
+      "sha256": "c5e4cd7568d08e1583f223f30000627669c3b3aa0475e91ef366b27e161eb2bb"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/Assembly-CSharp.dll",
+      "bytes": 350720,
+      "sha256": "608c949113fe5bf6743e4bdcef37a8208ae90b885a2f208f160269c46e75d4e0"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/Assembly-CSharp.pdb",
+      "bytes": 149020,
+      "sha256": "dd9fa2f70df7ebc227cc77455480b2e4cc6199cfbcdf0bdc59c390c55debec79"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/com.cqf.urpvolumetricfog.runtime.dll",
+      "bytes": 19968,
+      "sha256": "b438e811b9ac11a01a0e6703cc588d24d284279c083d337b39b35662c9c9ec39"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/com.cqf.urpvolumetricfog.runtime.pdb",
+      "bytes": 19460,
+      "sha256": "7fe13ba4459fae6699767c32d29005857084f5f3ab0a656954d030302e713dca"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/endel.nativewebsocket.dll",
+      "bytes": 24064,
+      "sha256": "36b1630e4fd8947e04eaeaf4b19f07b4043d236e67704213bc58be5ea6de6f95"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/endel.nativewebsocket.pdb",
+      "bytes": 20924,
+      "sha256": "43222740ff2e612bfbb90a042c639723ac8d2b604668805482da1bcf6ed98c67"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/Google.Protobuf.dll",
+      "bytes": 450560,
+      "sha256": "571e913dc6bb5bfd86f844a56a88b1d386ca56c6048879949e39f952eba9a753"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/Mono.Security.dll",
+      "bytes": 241152,
+      "sha256": "576f911be2e0db795ea78f78828f3faf4b20900baf1ce8e33ca8fe599370fc1d"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/mscorlib.dll",
+      "bytes": 4631552,
+      "sha256": "98c9b62133db5dd33b22bc6aab6f28e4f04f5b5be6559b28ba5c2738241434d0"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/netstandard.dll",
+      "bytes": 90112,
+      "sha256": "6ae62e082dc494a2433984177f60ca4db5fae69b1f360a8b33754172b310b8c5"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/Newtonsoft.Json.dll",
+      "bytes": 691712,
+      "sha256": "a56146202232958f46bd6a28b5a7da166aea123ee0d646735a46e5c341dfbf1f"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/Newtonsoft.Json.pdb",
+      "bytes": 2174464,
+      "sha256": "17cbab4d4207187ed94173c0d59d7a39fabed7c9035b73634c1f02188dd60168"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/System.Buffers.dll",
+      "bytes": 4608,
+      "sha256": "762f8fdbe975e05b76be5fe996c53ce7c75e4a2830f2f50b02a5948ef6ba0aeb"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/System.ComponentModel.Composition.dll",
+      "bytes": 257024,
+      "sha256": "2535fd6fac676852936cb435d917b2d69cc6fcdd391f7b3009898153ba04919f"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/System.Configuration.dll",
+      "bytes": 124928,
+      "sha256": "ec883b49c12ab0e5110337e817a72cf781878d7faf904aa8abb1ab1c4b99bd78"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/System.Core.dll",
+      "bytes": 1113088,
+      "sha256": "f1b33eb1ae8522edcf9ba4c2b85f532d4bab68bfa2a51527264bb61619bed4ea"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/System.Data.DataSetExtensions.dll",
+      "bytes": 29696,
+      "sha256": "1c88d17e686caf77551a18d3672a1589143e6b8ae83bfcf7c306478cdb64ab90"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/System.Data.dll",
+      "bytes": 2125312,
+      "sha256": "534ac87e6a7c1e3ce02ff2d88f4ffa45e7b5fc44e6236922c2f46f8174a29e56"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/System.dll",
+      "bytes": 2639872,
+      "sha256": "ace2dd6a7d534b581bf4a9d316e743d64508ca2135db73dbff0ddb9365fc454e"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/System.Drawing.dll",
+      "bytes": 489984,
+      "sha256": "435cc673a1aba5af488d8af379d96f7e351a4b5ed2a1772892287a8268567deb"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/System.EnterpriseServices.dll",
+      "bytes": 44544,
+      "sha256": "03f240d259b9cf27dbc5c9e8f42b8746a50cc5c52395d8e2de5730321f9de3b8"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/System.IO.Compression.dll",
+      "bytes": 114688,
+      "sha256": "15e84f38fb5e6bb926fe92a79374a083b8dfbabfa11f8cd1d409f21b98447cfd"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/System.IO.Compression.FileSystem.dll",
+      "bytes": 18432,
+      "sha256": "02f749fbe31e54cd8b86a35738e1dddae00ccc2e9fdb8990b93f1a494e6e753a"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/System.Memory.dll",
+      "bytes": 4608,
+      "sha256": "c4f030a2cba7da7cdcf493257c24560e203d355904aee490d645a935842f834a"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/System.Net.Http.dll",
+      "bytes": 122880,
+      "sha256": "85f6d618b5df944d2271e2d028b94a93cd371c6134507997441475b1700623cf"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/System.Numerics.dll",
+      "bytes": 119296,
+      "sha256": "55eda0fb467f9356d8f63933fb4b237732f1b215cb8eb0380398f05d3e8a3461"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/System.Runtime.CompilerServices.Unsafe.dll",
+      "bytes": 17520,
+      "sha256": "1a2318f818b21bda3f4f7c4a5a42ff8afef461bb75feb63079eb24e0d56ea506"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/System.Runtime.dll",
+      "bytes": 12288,
+      "sha256": "e0a7334b7ba419aaab6bd3bb6992d693e689341a9178172c9bf99c2aa6a085bd"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/System.Runtime.Serialization.dll",
+      "bytes": 934400,
+      "sha256": "c1058a78e3828052b92d535d8fb27f9f3c9eb9cbfcdee1904898611b44d7cdb7"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/System.Security.dll",
+      "bytes": 320000,
+      "sha256": "f7f53eb1401f2bd70ea1dcab1c6c30ae7a4a142e26781c4a78bb885d2f6816a3"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/System.ServiceModel.Internals.dll",
+      "bytes": 215040,
+      "sha256": "5f926225818163439d823f9ef0f6e798e16604d8b75b66f22a133b40615f1b05"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/System.Transactions.dll",
+      "bytes": 35328,
+      "sha256": "8983073e9627b1086102a9871a23e2ba53a0bb9fcc76826cab9f5dec9107e21a"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/System.Xml.dll",
+      "bytes": 3160064,
+      "sha256": "7a3587565cabf8294cfc372991545f3ae5790d54264e40069f5e0e460b66bc55"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/System.Xml.Linq.dll",
+      "bytes": 136704,
+      "sha256": "48b11f5d3a51034f9b9d330082f9099a0e68956ee2153d151cdf146bf9e76c78"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/Unity.AI.Navigation.dll",
+      "bytes": 21504,
+      "sha256": "19b69fa857d56c944b73e289fcc0d911e471a857440dfe959799c61580a5b552"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/Unity.AI.Navigation.pdb",
+      "bytes": 23164,
+      "sha256": "640ed1b5229023572fee3b9c73b4236aac4f2cca6698a5a8ff36169b9bdce4de"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/Unity.Burst.dll",
+      "bytes": 347648,
+      "sha256": "138c154e8cc2c0a9f193fc824411c6fd68fb41f3f446041c9da7b4e7de928792"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/Unity.Burst.pdb",
+      "bytes": 219352,
+      "sha256": "d9bbe9b6af065d1bd29d21fca78ee7c2ba19c976b2cbb9ae31b655da4f9d94c8"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/Unity.Burst.Unsafe.dll",
+      "bytes": 5632,
+      "sha256": "9d9c1ff52411decbee5d9f0d1cd61ebeaa222077aa77a52101ea3debafae98e2"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/Unity.Mathematics.dll",
+      "bytes": 873984,
+      "sha256": "f0515c09b9a6254302a94dc1a9b3d404d930e43341c7a7f6a64c73c1bec8868b"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/Unity.Mathematics.pdb",
+      "bytes": 507040,
+      "sha256": "8df56cc41560f27965a5c3ae0317b67bc95f7dc67be8b76c96a14d8b73c77105"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/Unity.RenderPipeline.Universal.ShaderLibrary.dll",
+      "bytes": 8192,
+      "sha256": "254cb5763487534d642a93478364deff46d866fe284ec41dd1d347247ffe2ca0"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/Unity.RenderPipeline.Universal.ShaderLibrary.pdb",
+      "bytes": 16064,
+      "sha256": "9c13fb91fa52ff615d7c9c4d7cc851e4ce7f311fc70bc7fbd1432a1c24f9ae2b"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/Unity.RenderPipelines.Core.Runtime.dll",
+      "bytes": 573440,
+      "sha256": "40e2429e1de5459b07e000f1d3b50c5c92bc31471f56b14b3796ec2e36898152"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/Unity.RenderPipelines.Core.Runtime.pdb",
+      "bytes": 282380,
+      "sha256": "6fe740b1120cfc0e78a1f704c1a8f9dd129f9b6b589d43e7a501abc4d7ccfd50"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/Unity.RenderPipelines.Core.ShaderLibrary.dll",
+      "bytes": 4608,
+      "sha256": "29570eb395f7c5d19b553db5aa32c7e77e3800194e8df63d08d122139697ea33"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/Unity.RenderPipelines.Core.ShaderLibrary.pdb",
+      "bytes": 15572,
+      "sha256": "5d6d890bf9eb494a0096220538b76e76332d8a8b61958f0d892d1f96c226af9c"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/Unity.RenderPipelines.ShaderGraph.ShaderGraphLibrary.dll",
+      "bytes": 4608,
+      "sha256": "bb6f867534a2b5a7e415572bec69a90671a130e300bc2f1ba61d3011ad4f8ac7"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/Unity.RenderPipelines.ShaderGraph.ShaderGraphLibrary.pdb",
+      "bytes": 15564,
+      "sha256": "abe4047b73d04ba2a30964925237da9a8d48db051c99c4a6251bc4ce6adafee2"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/Unity.RenderPipelines.Universal.2D.Internal.dll",
+      "bytes": 5120,
+      "sha256": "b07b09c17dcf91d9e31abb39dc989b7002aaa8702bc69a96ece268ffbdfe6341"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/Unity.RenderPipelines.Universal.2D.Internal.pdb",
+      "bytes": 15820,
+      "sha256": "49aaae5c1c0b7a71449d70d698951f291546003d5e2af4f722023b3c371dd255"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/Unity.RenderPipelines.Universal.Config.Runtime.dll",
+      "bytes": 5632,
+      "sha256": "5ae4b70cfe35eb5ac01be5eaaa6875c98256fbcb6e3d7f13c895263afa3157f1"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/Unity.RenderPipelines.Universal.Config.Runtime.pdb",
+      "bytes": 15732,
+      "sha256": "ad4697a77f8735cd1d58d491107a0fe81dc2f66cb470e25f38f76a8353ea4d0c"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/Unity.RenderPipelines.Universal.Runtime.dll",
+      "bytes": 850432,
+      "sha256": "d673b219693291c406553be34eef4650e053f081865f023788852ccfec3f1c2c"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/Unity.RenderPipelines.Universal.Runtime.pdb",
+      "bytes": 394764,
+      "sha256": "46bfe81accc1c041d624fa8df51c29c97992bca5ff86acbf01dfbe5aba71db1d"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/Unity.RenderPipelines.Universal.Shaders.dll",
+      "bytes": 4608,
+      "sha256": "1f5e695e179f321b5858334c3ef7f5318ec50920e74b3a6b12be8ed280e9ad8b"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/Unity.RenderPipelines.Universal.Shaders.pdb",
+      "bytes": 15568,
+      "sha256": "3bfa7126f392419ef80b21aa1c228652f5a76266dd4fdf7067133d616fb5b565"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/Unity.TextMeshPro.dll",
+      "bytes": 436224,
+      "sha256": "513e4957da1f500895909719928fbc5d50a4457515d33290c1a1698e5e2c4676"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/Unity.TextMeshPro.pdb",
+      "bytes": 233828,
+      "sha256": "b60ddef7b387850928b923dd570b47249a46274055f769f34a1ed8ce5ddb7eda"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/Unity.Timeline.dll",
+      "bytes": 141312,
+      "sha256": "0ff3d733b5cd555b77a77cf88954246da44cc21dacad08f4e625e5112e9abc27"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/Unity.Timeline.pdb",
+      "bytes": 86224,
+      "sha256": "a85dcd1e21c216b3b37e0aed8347e0919229884743efcf5386cb45f5183a4d2d"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/Unity.UOS.Common.dll",
+      "bytes": 150528,
+      "sha256": "ad8508e00ee67b150a270a240605f5b0f9a99b95f5410c6d2b20445048dd23e7"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/Unity.UOS.Common.pdb",
+      "bytes": 77036,
+      "sha256": "b3644614d841afe4a1dbf0fac357c62972be18702d6f5b51a144b05d4e11e076"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/Unity.UOS.Encrypt.dll",
+      "bytes": 6656,
+      "sha256": "01ba15eff816b016387382e42d40849b5e0849ef86742adb9d9b767828856b77"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/Unity.UOS.Encrypt.pdb",
+      "bytes": 16520,
+      "sha256": "d4fc81aeaa08620b41993088aa69ad087e5c0a63a52a46b462f53f154a0fc431"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/Unity.VisualScripting.Antlr3.Runtime.dll",
+      "bytes": 86016,
+      "sha256": "ed7ce205f66eafe39bbb5d084d42e7fe11cb4b386ff208e5d5110891be0b7b37"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/Unity.VisualScripting.Core.dll",
+      "bytes": 668672,
+      "sha256": "10ae10eb1b0b7049b9988191b7b6b83b0f3d7224b9bee66b3374ced82018da62"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/Unity.VisualScripting.Core.pdb",
+      "bytes": 334320,
+      "sha256": "ca7069e32f0470c121e8a0f7db24e04c8e62d537bbd7b198169e71d5690d5356"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/Unity.VisualScripting.Flow.dll",
+      "bytes": 427008,
+      "sha256": "fe8ffcca937eac524f09b02c5b548046bea0501f54cfcf6fa4f8028d15ffe1ac"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/Unity.VisualScripting.Flow.pdb",
+      "bytes": 218424,
+      "sha256": "25995bb6e4b49148bd2d14ee32ebf360d93f9fcbe5bb54ee7de123359c8e6d49"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/Unity.VisualScripting.State.dll",
+      "bytes": 33792,
+      "sha256": "f917ce4920fb2bbebe00072d5210209396a693ea82b8d1edfee82e6c2d084141"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/Unity.VisualScripting.State.pdb",
+      "bytes": 28644,
+      "sha256": "0e65a5e091011c55f8d19ca3f99c7bb6af97812a6d6e99e11221442132b01117"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.AccessibilityModule.dll",
+      "bytes": 23976,
+      "sha256": "dd3076a438eb4f7933a1246af8989b7560ff30607acda034344572cbe33d3b73"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.AccessibilityModule.pdb",
+      "bytes": 10164,
+      "sha256": "9107b0da4c0202fb7fa1a82754d27095800309b3bf47c9bdf1efe924e6054ed9"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.AIModule.dll",
+      "bytes": 58792,
+      "sha256": "37d26f798b1262e8e7f31895ec562a60cdf19bc05edb644a5c8793d7d7ecd86e"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.AIModule.pdb",
+      "bytes": 19676,
+      "sha256": "3d07a902400c4a33752dcc4bd82ff9f15dc3fb630aaee41084279d63bf38888a"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.AndroidJNIModule.dll",
+      "bytes": 95144,
+      "sha256": "c26bd0ad1ba25e04cd3603cb4651c9bfc94322fdeaa2982f77abaa50e60eca6d"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.AndroidJNIModule.pdb",
+      "bytes": 44676,
+      "sha256": "39ce449ab0292ec90de16ff65a6729fc2b3aff51e7d32989c05cef600dcea24a"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.AnimationModule.dll",
+      "bytes": 164272,
+      "sha256": "0098193d001584f7678ebff0aa4a8cfd48d8293a86509c22a3c889b72cade5e2"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.AnimationModule.pdb",
+      "bytes": 52888,
+      "sha256": "5d1feb36fde104417f1bdf08b6d2dbf0766f71d722803f0479f009ec986f1531"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.ARModule.dll",
+      "bytes": 21424,
+      "sha256": "9a38cf5d45ae13c77f54c7f430a6d4ea04e90558e8bb43a3f7507bf308872699"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.ARModule.pdb",
+      "bytes": 9648,
+      "sha256": "c00903f72a55c4793e1e2a33649f812a8a538da3da2673a60458f6dbcdf18d84"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.AssetBundleModule.dll",
+      "bytes": 33192,
+      "sha256": "292f865769c8dde1ff64e03fd545200a198f2e0826ecab3ee9a0528614f9a968"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.AssetBundleModule.pdb",
+      "bytes": 12940,
+      "sha256": "2f32b18d3bb10d4a87957daa04e9902546f7b5484f0f605a11c0b81a22398973"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.AudioModule.dll",
+      "bytes": 71592,
+      "sha256": "024588a29a749c998392bf417ac867c001ff4c2a824cae27e0746803413f0af3"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.AudioModule.pdb",
+      "bytes": 21664,
+      "sha256": "20dbe067d125d76d6d209dbdf6c903145d011f65649147d6f893b97141526724"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.ClothModule.dll",
+      "bytes": 26544,
+      "sha256": "fc47aa364ae043e67560fba37262c0708883b0f8ff560f07652669c8afc5cd3c"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.ClothModule.pdb",
+      "bytes": 10032,
+      "sha256": "08d4070ccd4b98ba3c4076281f33fc6b51e37d3b86eee7c91b0c00878a4c4f9b"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.ClusterInputModule.dll",
+      "bytes": 21936,
+      "sha256": "66278fa549b9fffa3b6a168313679fe6c264417f987e351ac4dde4dd97edf38b"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.ClusterInputModule.pdb",
+      "bytes": 9000,
+      "sha256": "4618821f62e5ab00795a3c2b9d579f77d2a48b6da1e09f825bcdf0505380c4fe"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.ClusterRendererModule.dll",
+      "bytes": 22440,
+      "sha256": "43f8ccfab20ac2dd98b77201f0009901a4f1e10d06a2063412942354fe1b0b6a"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.ClusterRendererModule.pdb",
+      "bytes": 9628,
+      "sha256": "19b913acc4ac19f8c4d30437930a733b51b1a4d5a353bc60c06fcbe8e62940ae"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.ContentLoadModule.dll",
+      "bytes": 27568,
+      "sha256": "51ea7b5ba53d84d8d86857435e8f48e487349fdf42f5928f610164dff6f37a99"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.ContentLoadModule.pdb",
+      "bytes": 10808,
+      "sha256": "004b93621a4426dcdcae9ca014213e0816865bcf9717bda7930327618aa47f05"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.CoreModule.dll",
+      "bytes": 1393584,
+      "sha256": "88bc98e7aafd120747dfdc90581ca8cee0aa2734b7a101122be66f543122a963"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.CoreModule.pdb",
+      "bytes": 455436,
+      "sha256": "a9d0f4014324d36b7919fba2a6ffd93ceb7db07dd485c0e5c9886c59713dcd76"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.CrashReportingModule.dll",
+      "bytes": 21416,
+      "sha256": "0cc31eeed1568d3c0bc8a3fcd213021ee87c007c8688d0c2acfe5f9ea944b414"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.CrashReportingModule.pdb",
+      "bytes": 9560,
+      "sha256": "9dbcd8033c6e0de643f30f4e38bbcaaf0f16401ff94b03320a849e1305499a05"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.DirectorModule.dll",
+      "bytes": 25000,
+      "sha256": "871e699b71aaabb21919f93c341fcc7c74306ff02e0f027d44cec0bca4b7379f"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.DirectorModule.pdb",
+      "bytes": 10280,
+      "sha256": "17afe9c340e792081acd4e927aacb4f6a9d03d8d5bee09486c36fcf0755091b7"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.dll",
+      "bytes": 126896,
+      "sha256": "4b430c7be335874f8f5f6e70c97f684f5c033deceda5701cd6c1505c844c6a41"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.DSPGraphModule.dll",
+      "bytes": 29608,
+      "sha256": "3bd76d2a52d03e5521c3da9ef0a04d09df9bb3a28ee3d7de70e066256c6d675c"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.DSPGraphModule.pdb",
+      "bytes": 10180,
+      "sha256": "9a8dfd9e3063286f53d40328ed522e359967a48c8f27427132ef8dc0de0a4f4e"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.GameCenterModule.dll",
+      "bytes": 40360,
+      "sha256": "0deee1cb8acb1c880ac0c477bc48bb3fb24ec3290b68b1627d145a60401e3e93"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.GameCenterModule.pdb",
+      "bytes": 17124,
+      "sha256": "79812ad2ede7eac6e4ba06dcb5febc51bcd13ecf84c276f31bb92962b8bc87d8"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.GIModule.dll",
+      "bytes": 20392,
+      "sha256": "483dc5ea662240e1cfa53732b00adc269b71d7c91abbb8a4e6a31923b201ece1"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.GIModule.pdb",
+      "bytes": 8912,
+      "sha256": "99d359070dab93f0d5d6939ffc23ce436b05c375bfa437337feb70afe2f0c05d"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.GridModule.dll",
+      "bytes": 25512,
+      "sha256": "fb1dfe8ba8714e3ec2921b2b5af446c6e89ba505335a182d7881163b26604a06"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.GridModule.pdb",
+      "bytes": 9640,
+      "sha256": "59b73dacc82ac04f082d42387baea14bea7565dc033ac2d3d6fca2505da92504"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.HotReloadModule.dll",
+      "bytes": 20392,
+      "sha256": "2a5f7331df0eb8ccf4525d6a1a851191a50e729b421b427eace198cb5f164c34"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.HotReloadModule.pdb",
+      "bytes": 8912,
+      "sha256": "4f7466bcca50360e1fbd4a88203621f6aabfcd773dffce57a38331332c150a6b"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.ImageConversionModule.dll",
+      "bytes": 24496,
+      "sha256": "4dcad3c1af5aab54eaf417e2304ae8adb205916b77296c365ad1183a4d56508c"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.ImageConversionModule.pdb",
+      "bytes": 10048,
+      "sha256": "4e48cb93039c395f234060ebfddf343ddfce5ece278ab382291301b767cb340b"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.IMGUIModule.dll",
+      "bytes": 191400,
+      "sha256": "048dcf9ef4bf51b00fed7858d108e4500d7f5595ce274fdfe2279f1da0792ca0"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.IMGUIModule.pdb",
+      "bytes": 87284,
+      "sha256": "53fa4bb3e482ea330ad669fe5e96860eff47e88b01962e0863094a62f02eba42"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.InputLegacyModule.dll",
+      "bytes": 39336,
+      "sha256": "dac12c4e21e3a0653ae2c0a273880b65366b4e61626ae281bff0aaf4478c2f47"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.InputLegacyModule.pdb",
+      "bytes": 14856,
+      "sha256": "66f6f64681b55c439ba7db9e39ecb03eb4ccb6e77a36d5b5a09610e87645eee7"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.InputModule.dll",
+      "bytes": 23976,
+      "sha256": "7894baeef6f74807f35be9a6b457bff5c02461490093246cecba9524209690d8"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.InputModule.pdb",
+      "bytes": 10264,
+      "sha256": "e02f4c281789fba6d89057787bca987d95d5372c010a53afd1c3f0749bc9cea1"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.JSONSerializeModule.dll",
+      "bytes": 22440,
+      "sha256": "8de6d981502632b385cb608c758e3d444d7e146f685f8f0b71e93ebafbc1f824"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.JSONSerializeModule.pdb",
+      "bytes": 9528,
+      "sha256": "d9ea1f5ed3d27e3f26c8f02e82f8944481e23aa1d46f667adc3e4db9c4cb9141"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.LocalizationModule.dll",
+      "bytes": 21416,
+      "sha256": "5b2639200d382f934abcdb0a2eb8812748f305ab00bdf2b9158285dfa99bf88f"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.LocalizationModule.pdb",
+      "bytes": 9296,
+      "sha256": "802ac662fd53803e6da35149bc15995825d89821129464f6ae983b59e91fab1d"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.NVIDIAModule.dll",
+      "bytes": 34216,
+      "sha256": "faab5c955079b38b08098a6b08fb597d0c6a5b6488b78bed49f8aa7f1f4c419e"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.NVIDIAModule.pdb",
+      "bytes": 15344,
+      "sha256": "f30aeb03e27793e839e2781e6b75eab30363194a77457bbb8142d704f25ef99a"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.ParticleSystemModule.dll",
+      "bytes": 161704,
+      "sha256": "3c0544c52e38556d48edf74212d91e858bfa24c89f7276b549e8462a7abe48d7"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.ParticleSystemModule.pdb",
+      "bytes": 35736,
+      "sha256": "a9c0511264f3ff3789c062635fdc1da012c68528d1edcfaa9513e545233a257a"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.pdb",
+      "bytes": 11680,
+      "sha256": "91481ef15e1da3003e695e563f8004814d9b7da84a1bcd7f5a530aa1bcc838ca"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.PerformanceReportingModule.dll",
+      "bytes": 20904,
+      "sha256": "92baaa65c802986cc7bf0a987801123ff2939ecb40baee154edcb4c00ff42fb8"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.PerformanceReportingModule.pdb",
+      "bytes": 9120,
+      "sha256": "d876c20af180c1288f2aea5cb4bcd5b712b8f090479c5e39ee4d2cdcc22f3d1a"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.Physics2DModule.dll",
+      "bytes": 141736,
+      "sha256": "9899bb003e274bcd6b4d3f6d4f7bb501305ec27a2be7a9cae2323a556fb2a0bd"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.Physics2DModule.pdb",
+      "bytes": 42396,
+      "sha256": "d1ec14d11ae4c50a805727db668405c5bf3517f41bdeb7621ad559f01d796f5e"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.PhysicsModule.dll",
+      "bytes": 138672,
+      "sha256": "114ebc1394f13a32d9b3e6d2978484f36d6c8c41abf611cda2281d2431890b8e"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.PhysicsModule.pdb",
+      "bytes": 40840,
+      "sha256": "76619a4de6d367b10970b990485b5a6c0c9cab0dcebc97e4475d0beebf0df22d"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.ProfilerModule.dll",
+      "bytes": 20400,
+      "sha256": "82535d4c50ea36588f9f67bd8cddd766377cc741f82df63410434bbb18a824cb"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.ProfilerModule.pdb",
+      "bytes": 8912,
+      "sha256": "bdf008eb0b0d9472f7f23a0f3bbed3d73076b6af4d7e5f24080c391f6b2ba58b"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.PropertiesModule.dll",
+      "bytes": 155560,
+      "sha256": "32cb16f92e3f221d73d56835d4f90a0602d9e45a9b39eacb78014cddcc005c27"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.PropertiesModule.pdb",
+      "bytes": 58432,
+      "sha256": "e872b214411b55b47d82339281ace1071c6fda575c21dc88f768a14e6423a67f"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll",
+      "bytes": 20400,
+      "sha256": "1baebf59a0d3210e418604854b621ee4834a219c233e865426fc3571532a00ae"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.pdb",
+      "bytes": 8976,
+      "sha256": "44b6de01351714d31601fe6682d7079d3ebab1d3ab11900117fe69cf31de721a"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.ScreenCaptureModule.dll",
+      "bytes": 21424,
+      "sha256": "477c637df1c17b2da760f7374ea21b5fc8abee5813acd805139324488a484e53"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.ScreenCaptureModule.pdb",
+      "bytes": 9496,
+      "sha256": "6bc8dee0f4a651c0a67910fa9f02ab710939335536b9920120b228408461f253"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.SharedInternalsModule.dll",
+      "bytes": 33192,
+      "sha256": "9ccc73fb48d8d1d57d6eb2e89a2dfcb3462a35c9013f3ad1d23a94ff19a6f9e1"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.SharedInternalsModule.pdb",
+      "bytes": 13880,
+      "sha256": "803eaf94c5e64c0548d0d7ca3dd554e7f7852874d876b9f09ed3960a4e7d17dc"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.SpriteMaskModule.dll",
+      "bytes": 22440,
+      "sha256": "0273104cf540a559f5ce16bf82819af6ecb1b0fddc8eb787aec91900ece5f780"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.SpriteMaskModule.pdb",
+      "bytes": 9024,
+      "sha256": "7f7f41b34b6e9ce32d4a811ad289b7b07fc21b99165aad335c336ca0102f4da2"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.SpriteShapeModule.dll",
+      "bytes": 26544,
+      "sha256": "9e7ef99cd58a271381a4f57c8e690864ba5529c9b6746d374b734c2796081c2b"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.SpriteShapeModule.pdb",
+      "bytes": 10444,
+      "sha256": "6c4885ebb7a973406b9a11ddec53b89b3acb51b9dc2a48991608edcd6baabb83"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.StreamingModule.dll",
+      "bytes": 20904,
+      "sha256": "cbf601f57e29fd9d159d56aa51e44569749a1fd6e63ce008d8065c6a399d4aee"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.StreamingModule.pdb",
+      "bytes": 8964,
+      "sha256": "2fdff124318966ec55852b52e01d539074fe68efbf194aeb2978f50f63e356b6"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.SubstanceModule.dll",
+      "bytes": 25008,
+      "sha256": "ee34542331c1b425bf015fb6586a65dd5e846749ac6b3aa6e28474afb0975697"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.SubstanceModule.pdb",
+      "bytes": 11116,
+      "sha256": "cb22ddf004eb51d90cdf61f0736970c2a74bca2871d86be5473b3daef7803991"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.SubsystemsModule.dll",
+      "bytes": 35240,
+      "sha256": "fea5b3ca7431d95723564347b0be638a818dac9cc57a5e731a17bf748f59d2b8"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.SubsystemsModule.pdb",
+      "bytes": 15184,
+      "sha256": "3288b09bfc8e9f18e26db80c51e96c49f0d107c0a7b5a43fc5efe0f92485de9f"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.TerrainModule.dll",
+      "bytes": 101296,
+      "sha256": "5f7ed70cbebcd20ae9e3bc7c9ffe3d0728ade0d314ed574fa87121cc0d54acec"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.TerrainModule.pdb",
+      "bytes": 32404,
+      "sha256": "b6913bfca77e3b4a6d25abefb4d6912001d45bc37853525e2ecf000726e08e69"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.TerrainPhysicsModule.dll",
+      "bytes": 21424,
+      "sha256": "0fd12376d619047bff9a91d79dcb968cd22dbb5f518773e23593cc23421dcea1"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.TerrainPhysicsModule.pdb",
+      "bytes": 9364,
+      "sha256": "30a04e92a53c9bedd28cffa0cc842f46f780f8965f89efcd122eb02750c3b675"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.TextCoreFontEngineModule.dll",
+      "bytes": 72624,
+      "sha256": "23c48967255583a226d4d253bbdee0865598cbfd2ff83cee450d0c142af183cb"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.TextCoreFontEngineModule.pdb",
+      "bytes": 27288,
+      "sha256": "04aabe5a085cb42a8dcdfeb0f5c084f560e8495393e993cc6287eb3115990599"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.TextCoreTextEngineModule.dll",
+      "bytes": 249264,
+      "sha256": "bb0ea62b907ff494273ca428bfa0fd42f4f596a3ed70eea5a5f2193bc93b2c80"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.TextCoreTextEngineModule.pdb",
+      "bytes": 110792,
+      "sha256": "7e82fd4e0e49c338a1e08f4f4656fb9f72a3557a76a4aa25dd37e5fd3b638226"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.TextRenderingModule.dll",
+      "bytes": 39336,
+      "sha256": "e8ab28e29cd3dc25755e5d1c36e4a9f6caa90ab817fc3bf35d9b9a98876923a0"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.TextRenderingModule.pdb",
+      "bytes": 14576,
+      "sha256": "aadfad56b5d17afc51d4abf887d25915475453a6b1d5b78eb5f3698ab5e2187d"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.TilemapModule.dll",
+      "bytes": 47016,
+      "sha256": "ab57edb0c52771b3c57226f04905192cbb441694a9ff214d480795429d55e883"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.TilemapModule.pdb",
+      "bytes": 18144,
+      "sha256": "cb634c238af22ef8001bcdf925c90a955b045178606e9e0a4bacfea15ce9ed75"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.TLSModule.dll",
+      "bytes": 27048,
+      "sha256": "72171bc1468908097449102e1289238410ea287cddd99735be75e2a0c69bc91a"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.TLSModule.pdb",
+      "bytes": 8932,
+      "sha256": "f7f4d35b59774b5f747a6fd3def5b3b9b95d31684a5f58c4d37f817b1d7ec241"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.UI.dll",
+      "bytes": 297472,
+      "sha256": "27e8a6f3ff33e5d7ad8fcf0b4ceb91c160656d4676101b4289d29f52f65cf250"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.UI.pdb",
+      "bytes": 181240,
+      "sha256": "71b6670b8873af71488801ff421e7be6bd7ed09d06057233a13e91389ab1bf0a"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.UIElementsModule.dll",
+      "bytes": 1536424,
+      "sha256": "d593a3047c74108191cc669045ddb37e4525fa71a028bdba7da22b88c55a95fa"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.UIElementsModule.pdb",
+      "bytes": 701972,
+      "sha256": "f8d7102fec15297517fd946ca9249cc1a8d2fb9537fa5e2da974d38a65e2aaf4"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.UIModule.dll",
+      "bytes": 36784,
+      "sha256": "1cc1d7f5c8ad299ecb9213e989c6568ced8c9173c64ef60f67ac9c66787dc5d8"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.UIModule.pdb",
+      "bytes": 13160,
+      "sha256": "253c3298dbee5af8f252e26a2023ac0b62c479abf0c121dd883faafeb9319746"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.UmbraModule.dll",
+      "bytes": 20400,
+      "sha256": "28345aed4143ad7910a8bc33660c8392909cd5f38cab86b9f5a679ef84516692"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.UmbraModule.pdb",
+      "bytes": 8912,
+      "sha256": "e0f06dc8537d707f4c77f628bced7ecfd6799f0e578112854e2d9e361bb6be02"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.UnityAnalyticsCommonModule.dll",
+      "bytes": 21416,
+      "sha256": "a0349402a10e1b0ea74b963694115ae45568cf08b5dc3e209222e397202bc443"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.UnityAnalyticsCommonModule.pdb",
+      "bytes": 9328,
+      "sha256": "9b14da2ccaad5867f1144cd07fbfc1b90a16ab99c432fa81ec34e147d8e91ad9"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.UnityAnalyticsModule.dll",
+      "bytes": 44976,
+      "sha256": "6a20ad410e5baba50dda1bde7077547cbbc38e155c00979f80684b912e17139d"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.UnityAnalyticsModule.pdb",
+      "bytes": 17264,
+      "sha256": "996beea6f99438a31780cd50112b2592be5fe3bdf81d5e79cbad44cad46213aa"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.UnityConnectModule.dll",
+      "bytes": 22440,
+      "sha256": "f5be41662e846ed52192b817336a8fb9c545ec5f9d65a26ac043256b2121500f"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.UnityConnectModule.pdb",
+      "bytes": 9472,
+      "sha256": "84dbe15e9b4283542eba17f99a95fdc013cc20a84d03838e2aadfac0d7b2119f"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.UnityCurlModule.dll",
+      "bytes": 21936,
+      "sha256": "66943720627bd82b6858b68f90892e4ae9a8686d251e5b007a2d1c1dea6712a4"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.UnityCurlModule.pdb",
+      "bytes": 9304,
+      "sha256": "1eb21079fa6506b9879dbc8566452cf12e35b8bc6f144e243b95bb2b1763eeca"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.UnityTestProtocolModule.dll",
+      "bytes": 20392,
+      "sha256": "08fd944375e36775eae61a8c44a39b97bd4b3f7c40c53efb522b1228656503d1"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.UnityTestProtocolModule.pdb",
+      "bytes": 8976,
+      "sha256": "f9e1093f8c2957ecfcbf4f40d1be72c178b8a0d272764fc566b41c9fc4e5b83c"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.UnityWebRequestAssetBundleModule.dll",
+      "bytes": 23472,
+      "sha256": "de2b93867eacfca8cbc5f82e40e4a3f02c3ce7b75751fd6e226bbabe9fa576fa"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.UnityWebRequestAssetBundleModule.pdb",
+      "bytes": 10432,
+      "sha256": "a03680fb7ca8a7fbe590c4c8449994dd2e4d0ae9bd54e4c26b3d1551b05efcee"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.UnityWebRequestAudioModule.dll",
+      "bytes": 22960,
+      "sha256": "14046b9f4b55869dde81e1f4389def69eda96528c333f01dfe869bead52c7643"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.UnityWebRequestAudioModule.pdb",
+      "bytes": 10228,
+      "sha256": "8c97939ec536d0f2fea055fc5e67ed6efde2573453617e9712e2ce7cd2a1cf91"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.UnityWebRequestModule.dll",
+      "bytes": 58800,
+      "sha256": "6725a5690ac91baa2840c87da0d99772a9ca77781e792572eccd4e72d683e4b2"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.UnityWebRequestModule.pdb",
+      "bytes": 27416,
+      "sha256": "ab112a2ca1ad3f0ced7e0480b8ef08a23fa533bdf41058bac88168cd237f2ae4"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.UnityWebRequestTextureModule.dll",
+      "bytes": 21928,
+      "sha256": "e21f123a103f5f5708e59d8a9c76f7d51b4a22ce6751732a0da1e0684a382e1e"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.UnityWebRequestTextureModule.pdb",
+      "bytes": 9988,
+      "sha256": "00dd22ab3a106c00e5af4b9cc12a8d4d52ad24d07738373a0541c5fef8d81fcc"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.UnityWebRequestWWWModule.dll",
+      "bytes": 31664,
+      "sha256": "3d2a1cef8429f3a150e284ae7d2ecde85731bab5e8ee3745f922fec92b8a2d9a"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.UnityWebRequestWWWModule.pdb",
+      "bytes": 13348,
+      "sha256": "d8caf8ddb2ba9fac3eac1ad8a9fcb69193c1cd5dd3b74053f9c094c0da470712"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.VehiclesModule.dll",
+      "bytes": 24496,
+      "sha256": "9e72285cc2efe6d580b29697b86a8be08de8f2afe755a71bbed0db35cd129d0f"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.VehiclesModule.pdb",
+      "bytes": 10056,
+      "sha256": "5cae0339c37ff7f6ae9a95b20617a1ff3fd2ac3e5b8b097cdbad32ebb6f6beee"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.VFXModule.dll",
+      "bytes": 58800,
+      "sha256": "4f015593739d923ea1dbb499dd67a1aee5305bf49b16b55ba10a8c5bc9710007"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.VFXModule.pdb",
+      "bytes": 17492,
+      "sha256": "6b3d354209aaa51490c614533c94346b7c90f1dc6307068bba95be40b6126853"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.VideoModule.dll",
+      "bytes": 41384,
+      "sha256": "c6fc1f87e22da91da6b1036542c9ab679a528f30dd8779d201e1e205ff5dd990"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.VideoModule.pdb",
+      "bytes": 13100,
+      "sha256": "a3e28f4e62eb6c592e38fdb2bd69bcd55f24e1b47b031ec09b5dd5f70ed13c15"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.VirtualTexturingModule.dll",
+      "bytes": 36272,
+      "sha256": "4abd1ca25dce04cac3b8aa53e92a4160b1461ca22e8dde2266b780779304132c"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.VirtualTexturingModule.pdb",
+      "bytes": 13072,
+      "sha256": "519142cdafe44d5bba7c47f7ef18e1ddb531cd2a8204d485159e0d9675831fe4"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.VRModule.dll",
+      "bytes": 27056,
+      "sha256": "b853c5ecf2da7fa060e4a62f750124aaa8c6f93f9dae85dde7d57acbdaccb26a"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.VRModule.pdb",
+      "bytes": 9960,
+      "sha256": "06c417a43542cec4f9dc6856c20fcdfba3b9cd5e1055c7806ad9858bcd622785"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.WindModule.dll",
+      "bytes": 21416,
+      "sha256": "2bed9078fe2f3f8610b216c740f28d5de1587b94652987e0e758ad43fe7ba7f3"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.WindModule.pdb",
+      "bytes": 8996,
+      "sha256": "c6bfe517cf148236a106115837018deb66f9ad6d2fc6da503c32eb8827569506"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.XRModule.dll",
+      "bytes": 71080,
+      "sha256": "9c0dc96213b194c67983245430ebb7e79db07c9446832c9e47199040fc420b67"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/UnityEngine.XRModule.pdb",
+      "bytes": 23032,
+      "sha256": "b25e24da94cddea8ae017b00af5b582fa90ced01117adb34c709204d9245c4d9"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/WaterSystem.dll",
+      "bytes": 39424,
+      "sha256": "efcbcff92e0f9fa287931a1b737390d26cbee6c918fbfb8ac3b0dff89e09a86a"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Managed/WaterSystem.pdb",
+      "bytes": 29032,
+      "sha256": "a0919b31962fc792f0720fdb0bc9e073d34ed1e73cbb0292ba8c4b79bf91db37"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Plugins/x86_64/lib_burst_generated.dll",
+      "bytes": 97280,
+      "sha256": "56348e2071d1c2cadd1ecb723b39ce6f8309e9b417e44d9822945dbc9dd35a47"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Plugins/x86_64/lib_burst_generated.pdb",
+      "bytes": 307200,
+      "sha256": "fbe1544fe4960d9d04d836326671e0c160326a4fbcbf29a335b2d05c373336aa"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Resources/unity default resources",
+      "bytes": 1564240,
+      "sha256": "a11e3e24520676183b3750564b4d9f5a90e8f41fd3523cbfb0c49f3989453da2"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/Resources/unity_builtin_extra",
+      "bytes": 382660,
+      "sha256": "a7865d093f13a80bb4699fd0fd3ad3304aec26796540968ae175c82ddf0e573d"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/resources.assets",
+      "bytes": 275120,
+      "sha256": "4ff198a2277dc16e12bc8b66224193b7be9f9a1af6ad4e4685f672193d4f5c8d"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/resources.assets.resS",
+      "bytes": 707712,
+      "sha256": "eb074df36509dd31865abafc373235dba218a50d8cfb4ea2b57d29647b12c917"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/RuntimeInitializeOnLoads.json",
+      "bytes": 1501,
+      "sha256": "24ee75688c10d88846324b049d4779f8d779359f73afed133515618f688593cf"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/ScriptingAssemblies.json",
+      "bytes": 3589,
+      "sha256": "982fd739dbe3b153af31affb0cdf0d0c2559fa89034ba0fd0592cdb5e1ad78f5"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/sharedassets0.assets",
+      "bytes": 51124536,
+      "sha256": "becf43e75debf0063352a78aa0b35665c621085ebd07db77907e4eae910eec7d"
+    },
+    {
+      "path": "VampireHunter_Crypt_Data/sharedassets0.assets.resS",
+      "bytes": 964440496,
+      "sha256": "aaaf21be73d4333c9c93574a3c24693a8d74f1882198e83e49676f9d64e237b4"
+    },
+    {
+      "path": "WinPixEventRuntime.dll",
+      "bytes": 33360,
+      "sha256": "23ef5b23f1cf6f1b7132542c4063b5e9da532572634afa41f27139bbf02468fc"
+    }
+  ]
+}

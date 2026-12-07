@@ -1,0 +1,24 @@
+Unity 2022.3.62f3 / WindowsEditor
+API-driven real Play Mode; no synthetic keyboard/mouse.
+PASS Human has no blood system / no Fallen transition
+PASS infection commits exactly once and remains below threshold
+PASS missing equipped Burst prevents combat lock
+PASS zero BP entry supplies exactly one Burst
+PASS repeated start cannot stack blood supply
+PASS successful release records pending battle corruption
+PASS failure retains infection / permanent consumption and discards pending corruption
+PASS battle threshold enters temporary Fallen
+PASS failed battle removes temporary state and excess blood capacity
+PASS victory commits corruption and locks permanent Fallen
+PASS permanent Fallen survives failure
+PASS main fragment can be collected once only
+PASS repeated victory does not award more kill blood
+PASS original hunter Humanoid model is present
+PASS only player owns movement and its camera is bound
+PASS scene has exactly one audio listener
+PASS chapter has a single camera with foreground cutaway
+FAIL System.Exception: saved crypt post-processing keeps all three components as persistent sub-assets
+  at CryptVerificationDriver.Check (System.Boolean value, System.String label) [0x00030] in C:\Users\TX6\Desktop\Vampire-Hunter-main\Vampire-Hunter-main\Validation\Crypt\Assets\Crypt\Editor\CryptVerification.cs:54 
+  at CryptVerificationDriver+<Checks>d__17.MoveNext () [0x003a0] in C:\Users\TX6\Desktop\Vampire-Hunter-main\Vampire-Hunter-main\Validation\Crypt\Assets\Crypt\Editor\CryptVerification.cs:76 
+  at CryptVerificationDriver+<Start>d__15.MoveNext () [0x0006d] in C:\Users\TX6\Desktop\Vampire-Hunter-main\Vampire-Hunter-main\Validation\Crypt\Assets\Crypt\Editor\CryptVerification.cs:48 
+Exit=1

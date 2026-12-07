@@ -1,0 +1,8 @@
+Unity 2022.3.62f3 / WindowsEditor / NVIDIA GeForce RTX 5060 Laptop GPU
+Actual chapter orbit-camera captures exclude native HUD.
+PASS chapter route remains traversable (0.00, 0.00, 3.00) to (0.00, 0.00, 20.00)
+PASS chapter route remains traversable (0.00, 0.00, 35.50) to (0.00, 0.00, 50.40)
+PASS both rooms render with the real character and camera without runtime errors
+RuntimeErrors=0
+
+Exit=0

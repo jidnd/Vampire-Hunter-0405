@@ -1,0 +1,351 @@
+--- before/VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptChapter.cs
++++ after/VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptChapter.cs
+@@ -46,11 +46,11 @@
+         public string InterruptNotice => Time.time < interruptNoticeUntil
+             ? (doubleBreak ? "SHIELD SHATTERED / RITUAL INTERRUPTED" : "RITUAL INTERRUPTED — source silenced") : null;
+         public bool CanBeginAction => !DemoGameplayGate.InputBlocked && health && !health.IsDead && !BlocksActions && movement && !movement.IsDodging;
+-        bool CanRequestAction => !DemoGameplayGate.InputBlocked && health && !health.IsDead && !menu && !ModalOpen && !EvidenceInspection.IsOpen && movement && !movement.IsDodging && (string.IsNullOrEmpty(Action) || Action=="Basic Attack");
++        bool CanRequestAction => !SessionBlocked && !DemoGameplayGate.InputBlocked && health && !health.IsDead && !menu && !ModalOpen && !EvidenceInspection.IsOpen && movement && !movement.IsDodging && (string.IsNullOrEmpty(Action) || Action=="Basic Attack");
+         public bool BasicAttackPending => Action=="Basic Attack" && !released;
+         float presentationProgress=-1;
+         public float ActionProgress => string.IsNullOrEmpty(Action)?0:Action=="Infection" && presentationProgress>=0?presentationProgress:Mathf.Clamp01((Time.time-actionStarted)/Mathf.Max(.01f,actionDuration));
+-        public bool BlocksActions => DemoGameplayGate.WorldBlocked || !string.IsNullOrEmpty(Action) || ModalOpen || menu || EvidenceInspection.IsOpen;
++        public bool BlocksActions => SessionBlocked || DemoGameplayGate.WorldBlocked || !string.IsNullOrEmpty(Action) || ModalOpen || menu || EvidenceInspection.IsOpen;
+         public bool BurstReady => Time.time >= burstReadyAt;
+         public Vector3 Aim { get; set; }
+         DemoMovement movement;
+@@ -105,6 +105,7 @@
+         }
+         void Update()
+         {
++            if(SessionBlocked){ProcessSessionInput();return;}
+             if (DemoGameplayGate.InputBlocked || EvidenceInspection.IsOpen || Time.frameCount <= EvidenceInspection.BlockWorldInputThroughFrame) return;
+             ReadAndProcessInput();
+             if (health.IsDead) return;
+@@ -132,6 +133,7 @@
+         public bool TryBeginBasicAttack(DemoEnemy target)
+         {
+             if(!CanBeginAction || target!=movement.Target || !movement.CanHitTarget(target))return false;
++            if(RejectUnstartedGuardian(target))return false;
+             basicTarget=target;
+             float duration=Mathf.Max(.2f,movement.attackInterval);
+             BeginAction("Basic Attack",duration*.4f,duration);return true;
+@@ -213,7 +215,7 @@
+             if(!released && !string.IsNullOrEmpty(Action))Notice="Interrupted before release. No resource cost.";
+             basicTarget=null;BeginAction("Hit",.18f,.18f);
+         }
+-        public void TickHealthInput() { if (health.IsDead && Input.GetKeyDown(KeyCode.R)) Retry(); }
++        public void TickHealthInput() { if (!SessionBlocked && !DemoGameplayGate.InputBlocked && health.IsDead && Input.GetKeyDown(KeyCode.R)) Retry(); }
+         public void Interact(string id)
+         {
+             if (!CanBeginAction) return;
+@@ -266,7 +268,7 @@
+         }
+         public bool BeginBattle()
+         {
+-            if(DemoGameplayGate.InputBlocked)return false;
++            if(SessionBlocked || DemoGameplayGate.InputBlocked)return false;
+             if(!progress.echoAttuned){Notice="Follow the revealed veins back to the old seal first.";return false;}
+             if(!InBattlePreparationArea){Notice="Enter the ritual hall and its preparation area before beginning the fight.";return false;}
+             var arrival=movement.viewCamera.GetComponent<CryptCinematics>();
+@@ -319,8 +321,9 @@
+         }
+         public void Retry()
+         {
++            if(SessionBlocked)return;
+             bool returnToPreparation = progress.echoAttuned &&
+-                (progress.InCombat || progress.cleared || progress.resumeRoom == 5 || CurrentRoom == 5);
++                (progress.InCombat || CurrentRoom == 5);
+             if (setPieces) setPieces.ResetTransient();
+             ClearBurstAim();
+             navigationNoticeUntil=interruptNoticeUntil=0;
+@@ -335,7 +338,7 @@
+         }
+         public void SetPreset(int index)
+         {
+-            if(DemoGameplayGate.WorldBlocked)return;
++            if(SessionBlocked || DemoGameplayGate.WorldBlocked)return;
+             if(index<0 || index>4)throw new ArgumentOutOfRangeException(nameof(index));
+             if(!DevelopmentSession && string.IsNullOrEmpty(saveDirectoryOverride))Save();
+             DevelopmentSession=true;
+@@ -349,7 +352,7 @@
+         }
+         public void ReturnToNormalSave()
+         {
+-            if(!DevelopmentSession || DemoGameplayGate.WorldBlocked)return;
++            if(SessionBlocked || !DevelopmentSession || DemoGameplayGate.WorldBlocked)return;
+             ClearBurstAim();Action=null;basicTarget=null;menu=false;CloseModal();
+             DevelopmentSession=false;progress=new CryptProgress();Load();
+             if (setPieces) setPieces.ResetTransient(true);
+@@ -357,7 +360,8 @@
+             health.RestoreChapterHealth(progress.savedHP);movement.ResetAfterFailure();
+             burstReadyAt=regenerationReadyAt=0;navigationNoticeUntil=interruptNoticeUntil=0;
+             ApplyWorld();RestoreSavedLocation();
+-            Notice="Normal play save restored.";
++            Notice=SaveRecoveryRequired?"Your normal save could not be read.":"Normal play save restored.";
++            ApplyPause();
+         }
+         public void Warp(Vector3 point)
+         {
+@@ -365,7 +369,7 @@
+         }
+         public void RestoreSavedLocation()
+         {
+-            Warp(progress.infected?(progress.cleared || progress.resumeRoom==5?preparationSpawn.position:postInfectionSpawn.position):preInfectionSpawn.position);
++            Warp(progress.infected?(progress.resumeRoom==5?preparationSpawn.position:postInfectionSpawn.position):preInfectionSpawn.position);
+         }
+         void SyncPresentationStore()
+         {
+@@ -396,42 +400,6 @@
+             if(essencePoint)essencePoint.position=drop;
+             if(essenceVisual)essenceVisual.transform.position=drop+Vector3.up*.65f;
+         }
+-        public void Save()
+-        {
+-            progress.savedHP=health ? health.Health : 100;
+-            Directory.CreateDirectory(SaveDirectory);
+-            string temp=SavePath+".tmp";
+-            File.WriteAllText(temp,JsonUtility.ToJson(progress,true));
+-            if (File.Exists(SavePath)) File.Replace(temp,SavePath,SavePath+".bak"); else File.Move(temp,SavePath);
+-        }
+-        public bool Load()
+-        {
+-            foreach(var path in new[]{SavePath,SavePath+".bak"})
+-            {
+-                if (!File.Exists(path)) continue;
+-                try
+-                {
+-                    var restored=JsonUtility.FromJson<CryptProgress>(File.ReadAllText(path));
+-                    if (restored==null || restored.schemaVersion<1 || restored.schemaVersion>3 || restored.committedC<0 || restored.committedC>100 || restored.potions<0 || restored.bp<0 || restored.fragment&&!restored.cleared || restored.infected&&restored.committedC<CryptProgress.FallenThreshold&&restored.permanentFallen) continue;
+-                    if(restored.hasEssencePosition && (float.IsNaN(restored.essenceX) || float.IsInfinity(restored.essenceX) || float.IsNaN(restored.essenceY) || float.IsInfinity(restored.essenceY) || float.IsNaN(restored.essenceZ) || float.IsInfinity(restored.essenceZ)))continue;
+-                    if(restored.schemaVersion==1 && restored.cleared)restored.echoAttuned=true;
+-                    restored.schemaVersion=3;
+-                    if(restored.resumeRoom!=4 && restored.resumeRoom!=5)restored.resumeRoom=4;
+-                    if(!restored.echoAttuned)restored.resumeRoom=4;
+-                    if (restored.InCombat || restored.savedHP <= 0)
+-                    {
+-                        // Older encounter saves can still carry room 04 from before the first room update.
+-                        if (restored.InCombat && restored.echoAttuned) restored.resumeRoom = 5;
+-                        restored.Fail();
+-                    }
+-                    progress=restored;
+-                    if (setPieces) setPieces.ResetTransient(true);
+-                    progress.bp=Math.Min(progress.bp,progress.MaxBP); return true;
+-                }
+-                catch(Exception) { /* Try the previous coherent snapshot. */ }
+-            }
+-            return false;
+-        }
+         void OnApplicationQuit() { if (health) Save(); }
+         public void OpenModal(string title,string text)
+         {
+@@ -443,24 +411,26 @@
+             ApplyPause();
+         }
+         public void CloseModal() { CompletionOpen=false;modalTitle=null; modalText=null; if(backdrop) Destroy(backdrop); backdrop=null;ApplyPause(); }
+-        void SetMenu(bool value){menu=value;movement.TakeManualControl();GetComponent<HunterGameplayAnimator>()?.SetState("Idle");ApplyPause();}
++        void SetMenu(bool value){if(value && (SessionBlocked || health.IsDead))return;menu=value;movement.TakeManualControl();GetComponent<HunterGameplayAnimator>()?.SetState("Idle");ApplyPause();}
+         public bool TogglePreparation()
+         {
+-            if(DemoGameplayGate.InputBlocked || ModalOpen || EvidenceInspection.IsOpen)return false;
++            if(SessionBlocked || health.IsDead || DemoGameplayGate.InputBlocked || ModalOpen || EvidenceInspection.IsOpen)return false;
+             if(Action=="Basic Attack")TryCancelBasicAttack();
+             if(!string.IsNullOrEmpty(Action))return false;
+             SetMenu(!menu);return true;
+         }
+         void ApplyPause()
+         {
+-            if((menu || ModalOpen) && !ownsPause){previousTimeScale=Time.timeScale;ownsPause=true;Time.timeScale=0;}
+-            else if(!menu && !ModalOpen && ownsPause){ownsPause=false;Time.timeScale=previousTimeScale;}
++            bool paused=menu || ModalOpen || SessionBlocked;
++            if(paused && !ownsPause && !DemoPresentation.Active){previousTimeScale=Time.timeScale;ownsPause=true;Time.timeScale=0;}
++            else if(!paused && ownsPause){ownsPause=false;Time.timeScale=previousTimeScale;}
+         }
+         void ClearBurstAim(){if(burstAim){burstAim.SetActive(false);Destroy(burstAim);}burstAim=null;}
+-        void OnDestroy() { ClearBurstAim();if(movement)movement.NavigationFailed-=OnNavigationFailed;if(backdrop) Destroy(backdrop);if(ownsPause)Time.timeScale=previousTimeScale; }
++        void OnDestroy() { ReleaseSessionPause();ClearBurstAim();if(movement)movement.NavigationFailed-=OnNavigationFailed;if(backdrop) Destroy(backdrop);if(ownsPause)Time.timeScale=previousTimeScale; }
+ 
+         void OnGUI()
+         {
++            if(health && DrawSessionOverlay())return;
+             if (!health || DemoPresentation.Active || EvidenceInspection.IsOpen) return;
+             GUI.matrix=Matrix4x4.Scale(new Vector3(Screen.width/1440f,Screen.height/900f,1));
+             if(titleStyle==null)
+@@ -473,7 +443,7 @@
+             Panel(ChapterHud); GUI.color=gold;
+             GUI.Label(new Rect(42,27,390,34),CurrentRoom==5 ? "05 / THE LAST RITUAL" : "04 / BENEATH THE SEAL",titleStyle);
+             GUI.color=Color.white; GUI.Label(new Rect(42,66,390,24),"CRYPT  /  VAMPIRE HUNTER",smallStyle);
+-            if(ShowPreparationButton && GUI.Button(PreparationButton,"Preparation / Esc"))TogglePreparation();
++            if(!health.IsDead && ShowPreparationButton && GUI.Button(PreparationButton,"Preparation / Esc"))TogglePreparation();
+             Panel(ObjectiveHud); GUI.color=gold; GUI.Label(new Rect(1117,130,280,28),"OBJECTIVE",textStyle); GUI.color=Color.white;
+             GUI.Label(new Rect(1117,167,270,110),ObjectiveText,textStyle);
+             Panel(StatusHud);
+@@ -534,6 +504,7 @@
+                 else if(GUI.Button(new Rect(350,610,740,44),"Close / Esc"))CloseModal();
+             }
+             DrawInteractionHint();GUI.matrix=Matrix4x4.identity; GUI.color=Color.white;
++            DrawSaveNotice();
+         }
+         void EndPlaytest()
+         {
+--- before/VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptChapter.Input.cs
++++ after/VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptChapter.Input.cs
+@@ -29,7 +29,7 @@
+         public bool IsHudPoint(Vector2 point)
+         {
+             var gui = new Vector2(point.x * 1440 / Screen.width, (Screen.height - point.y) * 900 / Screen.height);
+-            return ChapterHud.Contains(gui) || ObjectiveHud.Contains(gui) || StatusHud.Contains(gui)
++            return (!string.IsNullOrEmpty(SaveNotice) && SaveNoticeHud.Contains(gui)) || ChapterHud.Contains(gui) || ObjectiveHud.Contains(gui) || StatusHud.Contains(gui)
+                 || (ShowPreparationButton && PreparationButton.Contains(gui))
+                 || (ShowGuardianHud && GuardianHud.Contains(gui))
+                 || (ShowMemoryHud && MemoryHud.Contains(gui))
+@@ -42,8 +42,9 @@
+ #else
+             inputFrame=CryptInputFrame.Read();
+ #endif
++            if(health.IsDead)return;
+             if(inputFrame.Escape){if(ModalOpen)CloseModal();else TogglePreparation();return;}
+-            if(health.IsDead || !CanRequestAction)return;
++            if(!CanRequestAction)return;
+             // Explicit actions take precedence over locomotion; the motor remains the only mover.
+             if(inputFrame.Burst && TryPointerBurst())return;
+             if(inputFrame.Potion && TryHeal(false))return;
+@@ -61,7 +62,20 @@
+                 if(TryCancelBasicAttack()){movement.TakeManualControl();GetComponent<HunterGameplayAnimator>()?.SetState("Run");}
+                 return;
+             }
+-            if(inputFrame.Click && !TryCryptInteractionClick(inputFrame.Pointer,inputFrame.PointerOverUI))movement.TryWorldClick(inputFrame.Pointer,inputFrame.PointerOverUI);
++            if(inputFrame.Click && !TryPreparationGuardianClick(inputFrame.Pointer,inputFrame.PointerOverUI) && !TryCryptInteractionClick(inputFrame.Pointer,inputFrame.PointerOverUI))movement.TryWorldClick(inputFrame.Pointer,inputFrame.PointerOverUI);
++        }
++        bool TryPreparationGuardianClick(Vector2 pointer,bool overUI)
++        {
++            if(overUI || IsHudPoint(pointer) || !elite || progress.InCombat)return false;
++            if(!Physics.Raycast(movement.viewCamera.ScreenPointToRay(pointer),out var hit,200))return false;
++            return RejectUnstartedGuardian(hit.collider.GetComponentInParent<DemoEnemy>());
++        }
++        bool RejectUnstartedGuardian(DemoEnemy target)
++        {
++            if(!target || !elite || target.gameObject!=elite.gameObject || progress.InCombat)return false;
++            TryCancelBasicAttack();movement.SelectEnemy(null);movement.TakeManualControl();
++            Notice="The ritual has not begun. Equip Blood Burst, then begin the fight from Preparation (Esc) or the red pillar.";
++            return true;
+         }
+         bool TryPointerBurst()
+         {
+--- before/VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptChapter.Skills.cs
++++ after/VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptChapter.Skills.cs
+@@ -22,7 +22,7 @@
+             float duration=burst?3:blood?6:0,remaining=Mathf.Max(0,(burst?burstReadyAt:blood?regenerationReadyAt:0)-Time.time);
+             CryptSkillStatus State(bool ready,string status,string reason)=>new CryptSkillStatus(ready,title,status,cost,reason,remaining,duration);
+             if(!health || health.IsDead)return State(false,"DEFEATED","Return to the checkpoint before using a skill.");
+-            if(DemoGameplayGate.InputBlocked || menu || ModalOpen || EvidenceInspection.IsOpen)return State(false,"PAUSED","Resume play before using a skill.");
++            if(SessionBlocked || DemoGameplayGate.InputBlocked || menu || ModalOpen || EvidenceInspection.IsOpen)return State(false,"PAUSED","Resume play before using a skill.");
+             if(movement && movement.IsDodging)return State(false,"DODGING","Finish Dodge before starting another action.");
+             if(!string.IsNullOrEmpty(Action) && Action!="Basic Attack")
+             {
+--- before/VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptVerification.cs
++++ after/VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptVerification.cs
+@@ -12,7 +12,7 @@
+ public static class CryptVerification
+ {
+     const string Key="CryptVerification.Running";
+-    public const string Evidence="Evidence/crypt-visual-fixes-20261123";
++    public const string Evidence="Evidence/crypt-operations-20261130";
+     static CryptVerification(){EditorApplication.playModeStateChanged+=Changed;}
+     public static void Run()
+     {
+@@ -23,7 +23,9 @@
+     }
+     public static void BuildAndRun(){CryptBuilder.BuildMenu();Run();}
+     public static void RunInfrastructure(){SessionState.SetBool("CryptVerification.InfrastructureOnly",true);Run();}
++    public static void RunOperations(){SessionState.SetBool("CryptVerification.OperationsOnly",true);Run();}
+     public static void RunAll(){SessionState.SetBool("CryptVerification.BuildPlayer",true);BuildAndRun();}
++    public static void RunAndBuild(){SessionState.SetBool("CryptVerification.BuildPlayer",true);Run();}
+     static void Changed(PlayModeStateChange state)
+     {
+         if(state==PlayModeStateChange.EnteredEditMode && SessionState.GetBool("CryptVerification.BuildPlayer",false))
+@@ -38,6 +40,7 @@
+     readonly List<string> results=new List<string>();
+     CryptChapter chapter;
+     bool infrastructureOnly;
++    bool operationsOnly;
+     readonly List<string> runtimeErrors = new List<string>();
+     void OnEnable(){Application.logMessageReceived+=OnLog;}
+     void OnDisable(){Application.logMessageReceived-=OnLog;}
+@@ -49,7 +52,8 @@
+         chapter.saveDirectoryOverride=Path.GetFullPath(CryptVerification.Evidence+"/test-saves");
+         yield return null;
+         infrastructureOnly=SessionState.GetBool("CryptVerification.InfrastructureOnly",false);SessionState.SetBool("CryptVerification.InfrastructureOnly",false);
+-        IEnumerator run=infrastructureOnly?InfrastructureChecks():Checks();
++        operationsOnly=SessionState.GetBool("CryptVerification.OperationsOnly",false);SessionState.SetBool("CryptVerification.OperationsOnly",false);
++        IEnumerator run=operationsOnly?OperationChecks():infrastructureOnly?InfrastructureChecks():Checks();
+         while(true)
+         {
+             object next;
+@@ -206,6 +210,7 @@
+         var feedback=FeedbackChecks();while(feedback.MoveNext())yield return feedback.Current;
+         var balance=BalanceChecks();while(balance.MoveNext())yield return balance.Current;
+         var infrastructure=InfrastructureChecks();while(infrastructure.MoveNext())yield return infrastructure.Current;
++        var operations=OperationChecks();while(operations.MoveNext())yield return operations.Current;
+         yield return null;
+     }
+     void Screenshot(string name)
+@@ -221,7 +226,7 @@
+     {
+         if(runtimeErrors.Count>0){code=1;results.Add("FAIL Runtime errors: "+string.Join("\n",runtimeErrors));}
+         else if(code==0)results.Add("PASS no runtime errors during the complete regression");
+-        File.WriteAllText(Path.Combine(CryptVerification.Evidence,infrastructureOnly?"playmode-infrastructure.txt":"playmode.txt"),"Unity "+Application.unityVersion+" / "+Application.platform+"\nAPI-driven real Play Mode; no synthetic keyboard/mouse.\n"+string.Join("\n",results)+"\nExit="+code);
++        File.WriteAllText(Path.Combine(CryptVerification.Evidence,operationsOnly?"playmode-operations.txt":infrastructureOnly?"playmode-infrastructure.txt":"playmode.txt"),"Unity "+Application.unityVersion+" / "+Application.platform+"\nAPI-driven real Play Mode; no synthetic keyboard/mouse.\n"+string.Join("\n",results)+"\nExit="+code);
+         if(code==0 && SessionState.GetBool("CryptVerification.BuildPlayer",false))EditorApplication.isPlaying=false;
+         else EditorApplication.Exit(code);
+     }
+--- before/VampireHunter_Demo_Independent/Assets/Demo/Scripts/DemoPresentation.cs
++++ after/VampireHunter_Demo_Independent/Assets/Demo/Scripts/DemoPresentation.cs
+@@ -23,6 +23,7 @@
+     static DemoPresentation current;
+     public bool IsPlaying { get; private set; }
+     public bool Paused { get; private set; }
++    public bool Suspended { get; private set; }
+     public string SaveDirectoryOverride;
+     public string Subtitle { get; set; }
+     public float Progress => duration > 0 ? Mathf.Clamp01(elapsed / duration) : 0;
+@@ -81,6 +82,8 @@
+         return true;
+     }
+     public void SetPaused(bool paused) { if (IsPlaying) Paused = paused; }
++    // A chapter may suspend input as well as playback while its window is unfocused.
++    public void SetSuspended(bool suspended) { Suspended = suspended; escapeHeld = false; }
+     public void Skip() { if (IsPlaying) Finish(true); }
+     public void Cancel() { if (IsPlaying) Finish(false); }
+     void Finish(bool commit)
+@@ -100,7 +103,7 @@
+     }
+     void Update()
+     {
+-        if (!IsPlaying) return;
++        if (!IsPlaying || Suspended) return;
+         if (Input.GetKeyDown(KeyCode.Escape)) { escapeHeld = true; escapeStarted = Time.unscaledTime; }
+         if (escapeHeld && Input.GetKey(KeyCode.Escape) && Time.unscaledTime - escapeStarted >= 1) { Skip(); return; }
+         if (escapeHeld && Input.GetKeyUp(KeyCode.Escape)) { escapeHeld = false; SetPaused(!Paused); }
+--- before/VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptElite.cs
++++ after/VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptElite.cs
+@@ -36,7 +36,7 @@
+         void Update()
+         {
+             if(!chapter || !player) { Cache(); return; }
+-            if(DemoGameplayGate.WorldBlocked || !chapter.progress.InCombat || player.IsDead || EvidenceInspection.IsOpen || chapter.ModalOpen || chapter.PreparationOpen)
++            if(chapter.SessionBlocked || DemoGameplayGate.WorldBlocked || !chapter.progress.InCombat || player.IsDead || EvidenceInspection.IsOpen || chapter.ModalOpen || chapter.PreparationOpen)
+             { if(agent.isOnNavMesh)agent.isStopped=true; return; }
+             if(!body.IsAlive || !agent.isOnNavMesh)return;
+             if(shield)shield.SetActive(Shielded);
+--- before/VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptRitualPulse.cs
++++ after/VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptRitualPulse.cs
+@@ -37,7 +37,7 @@
+         }
+         void Update()
+         {
+-            if(DemoGameplayGate.WorldBlocked)return;
++            if(DemoGameplayGate.WorldBlocked || chapter && chapter.SessionBlocked)return;
+             if(!chapter || !chapter.progress.InCombat || chapter.GetComponent<DemoHealth>().IsDead)
+             {CancelVisual();Warning=false;return;}
+             if(chapter.ModalOpen || EvidenceInspection.IsOpen || chapter.PreparationOpen)return;

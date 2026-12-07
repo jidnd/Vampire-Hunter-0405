@@ -1,0 +1,105 @@
+--- before/Assets/Demo/Scripts/DemoMovement.cs
++++ after/Assets/Demo/Scripts/DemoMovement.cs
+@@ -34,6 +34,8 @@
+     void Update()
+     {
+         if (EvidenceInspection.IsOpen || Time.frameCount <= EvidenceInspection.BlockWorldInputThroughFrame) return;
++        var chapter = GetComponent<IDemoChapterHooks>();
++        if (chapter != null && chapter.BlocksActions) { if (agent.isOnNavMesh && agent.hasPath) agent.ResetPath(); return; }
+         var health = GetComponent<DemoHealth>();
+         if (health && health.IsDead) { if (agent.isOnNavMesh && agent.hasPath) agent.ResetPath(); return; }
+         if (!agent.isOnNavMesh) { message = "Player is outside the walkable area."; return; }
+@@ -98,6 +100,7 @@
+         }
+         var investigation = GetComponent<DemoInvestigation>();
+         if (Input.GetMouseButtonDown(0) && (EventSystem.current == null || !EventSystem.current.IsPointerOverGameObject())
++            && (chapter == null || !chapter.BlocksWorldClick(Input.mousePosition))
+             && (!investigation || !investigation.BlocksWorldClick(Input.mousePosition)))
+         {
+             interaction = null;
+@@ -122,6 +125,8 @@
+     public bool TryDodge(Vector3 direction)
+     {
+         if (EvidenceInspection.IsOpen) return false;
++        var chapter = GetComponent<IDemoChapterHooks>();
++        if (chapter != null && chapter.BlocksActions) return false;
+         var health = GetComponent<DemoHealth>();
+         if (!agent || !agent.isOnNavMesh || (health && health.IsDead) || IsDodging || Time.time < dodgeReady) return false;
+         direction.y = 0;
+@@ -179,6 +184,7 @@
+     }
+     void OnGUI()
+     {
++        if (GetComponent<IDemoChapterHooks>() != null) return;
+         if (EvidenceInspection.IsOpen) return;
+         DemoUiStyle.Apply();
+         GUI.Box(new Rect(12, 12, 430, 55), "Independent demo: movement test\n" + message);
+--- before/Assets/Demo/Scripts/DemoHealth.cs
++++ after/Assets/Demo/Scripts/DemoHealth.cs
+@@ -15,6 +15,8 @@
+         if (IsDead || Victory || amount <= 0 || (movement && movement.IsInvulnerable)) return;
+         Health = Mathf.Max(0, Health - amount);
+         feedbackUntil = Time.time + 1f;
++        var chapter = GetComponent<IDemoChapterHooks>();
++        if (chapter != null) chapter.OnPlayerDamaged();
+     }
+     public void ShowVictory()
+     {
+@@ -24,9 +26,12 @@
+     }
+     public void CompletePrologue() { if (!IsDead) Victory = true; }
+     public void RestoreForRetry() { Health = maxHealth; Victory = false; feedbackUntil = 0; }
++    public void RestoreChapterHealth(int value) { Health = Mathf.Clamp(value, 0, maxHealth); Victory = false; }
+     void Update()
+     {
+         if (EvidenceInspection.IsOpen || Time.frameCount <= EvidenceInspection.BlockWorldInputThroughFrame) return;
++        var chapter = GetComponent<IDemoChapterHooks>();
++        if (chapter != null) { chapter.TickHealthInput(); return; }
+         if ((IsDead || Victory) && Input.GetKeyDown(KeyCode.R))
+         {
+             var flow = GetComponent<DemoPrologueFlow>();
+@@ -36,6 +41,7 @@
+     }
+     void OnGUI()
+     {
++        if (GetComponent<IDemoChapterHooks>() != null) return;
+         if (EvidenceInspection.IsOpen) return;
+         DemoUiStyle.Apply();
+         GUI.Box(new Rect(12, 72, 200, 45), "HP " + Health + " / " + maxHealth + (Time.time < feedbackUntil ? "  HIT!" : ""));
+--- before/Assets/Demo/Scripts/DemoEnemy.cs
++++ after/Assets/Demo/Scripts/DemoEnemy.cs
+@@ -21,6 +21,7 @@
+     void Start() { agent = GetComponent<NavMeshAgent>(); player = FindObjectOfType<DemoHealth>(); }
+     void Update()
+     {
++        if (GetComponent<IDemoEnemyHooks>() != null) return;
+         if (EvidenceInspection.IsOpen || Time.frameCount <= EvidenceInspection.BlockWorldInputThroughFrame) return;
+         if (!IsAlive || !player || player.IsDead || !agent || !agent.isOnNavMesh) return;
+         Vector3 difference = player.transform.position - transform.position;
+@@ -57,9 +58,15 @@
+     }
+     public void TakeDamage(int amount)
+     {
++        var chapter = GetComponent<IDemoEnemyHooks>();
++        if (chapter != null) { chapter.ReceiveBasicHit(amount); return; }
++        ApplyChapterDamage(amount, true);
++    }
++    public void ApplyChapterDamage(int amount, bool notifyVictory = false)
++    {
+         if (!IsAlive || amount <= 0) return;
+         Health = Mathf.Max(0, Health - amount);
+-        if (!IsAlive) { if (player) player.ShowVictory(); gameObject.SetActive(false); }
++        if (!IsAlive) { if (notifyVictory && player) player.ShowVictory(); gameObject.SetActive(false); }
+     }
+     public void ResetForRetry(Vector3 position)
+     {
+--- before/Assets/Demo/Characters/Hunter/Integration/HunterGameplayAnimator.cs
++++ after/Assets/Demo/Characters/Hunter/Integration/HunterGameplayAnimator.cs
+@@ -9,6 +9,7 @@
+  void Start(){movement=GetComponent<DemoMovement>();health=GetComponent<DemoHealth>();previous=transform.position;hp=health?health.Health:0;animator.applyRootMotion=false;}
+  void LateUpdate(){if(!animator)return;float velocity=Vector3.Distance(transform.position,previous)/Mathf.Max(Time.deltaTime,.001f);previous=transform.position;
+  string next=velocity>.15f?"Run":"Idle";
++ var chapter=GetComponent<IDemoChapterHooks>();if(chapter!=null&&chapter.BlocksActions&&health&&!health.IsDead)return;
+  if(health&&health.IsDead)next="Death";
+  else if(movement&&movement.IsDodging)next="Dodge";
+  else {float clock=movement&&AttackClock!=null?(float)AttackClock.GetValue(movement):0;if(clock>observedAttack){observedAttack=clock;actionUntil=Time.time+movement.attackInterval;state="";next="Attack";}else if(health&&health.Health<hp){actionUntil=Time.time+.35f;state="";next="Hit";}else if(Time.time<actionUntil)return;}

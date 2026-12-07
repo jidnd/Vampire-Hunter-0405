@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-07",
+  "scope": "User screenshot04/05 requirements, read-only review",
+  "core_requirements": [
+    {
+      "requirement": "04 调查血印后固定剧情感染",
+      "status": "已实现",
+      "basis": "CryptChapter.cs:231–239、301–316；CryptProgress.cs:24–29；调查是主线前提，过场完成/跳过只提交一次。"
+    },
+    {
+      "requirement": "04 感染后BP/C显示和Fallen判定",
+      "status": "已实现",
+      "basis": "CryptChapter.cs:477–485；CryptProgress.cs:22–23、45–66；Human不显示BP/C、不触发Fallen，感染后启用临时/永久形态规则。"
+    },
+    {
+      "requirement": "04 尸体精华长按E恢复HP/BP且不加C",
+      "status": "已实现",
+      "basis": "CryptCombatDriver.cs:122–128；CryptChapter.cs:168–177、217–219；当前单敌房在05守卫死亡清房后产生精华，长按E启动引导，成功+35HP/+8BP，不修改C，每份只用一次。"
+    },
+    {
+      "requirement": "04 解锁第一个血系技能Blood Burst",
+      "status": "已实现",
+      "basis": "CryptChapter.Skills.cs:32–33及准备菜单；感染前锁定，感染后可装备并使用，仍需准备区装备检查。"
+    },
+    {
+      "requirement": "04 感染前没有强制血系路障",
+      "status": "已实现",
+      "basis": "CryptChapter.cs:236–251；调查血印不扣BP、不需要血爆。感染后回访封印打开04→05通路，不要求Human施放血技。"
+    },
+    {
+      "requirement": "04 感染前后检查点",
+      "status": "已实现",
+      "basis": "CryptBuilder.cs:99–102；当前场景保留两处检查点；CryptChapter.cs:253–256、Retry；前/后感染使用状态分别保存。"
+    },
+    {
+      "requirement": "05 准备区装备检查与最低BP保障",
+      "status": "已实现",
+      "basis": "CryptChapter.cs:281–298；CryptProgress.cs:31–36；未装备必要血爆且非Fallen不能锁门开战，BP不足时补到20，只保证一次血爆。"
+    },
+    {
+      "requirement": "05 用Blood Burst破精英血盾",
+      "status": "已实现",
+      "basis": "CryptElite.cs:118–143；普通命中有盾时不伤本体，血爆付费释放破盾7秒并伤害30。Parried只打断动作，不破盾。敌人基于DemoEnemy，无另设中Boss。"
+    },
+    {
+      "requirement": "05 普攻获取BP、防资源卡死",
+      "status": "已实现",
+      "basis": "CryptElite.cs:118–124、CryptCombatReceiver.cs:15–21；持盾和破盾状态的有效普攻均+4BP，空血爆后仍可用有效命中攒回20BP。"
+    },
+    {
+      "requirement": "05 第一份主线解药碎片1/3",
+      "status": "已实现",
+      "basis": "CryptChapter.cs:259–260；CryptProgress.cs:76–80；清房后允许领取并保存fragment，重复领取无效，单片不解除感染。"
+    }
+  ],
+  "current_manifest_files_matched": 1625,
+  "current_manifest_changes": 0,
+  "remaining": [
+    {
+      "id": "chapter-transition",
+      "scope": "整合缺项",
+      "detail": "入口return仍提示Library未包含，出口仅显示04/05完成页；没有03/02→04、05→06的实际场景衔接。",
+      "source": "Assets/Crypt/Runtime/CryptChapter.cs:267–278"
+    },
+    {
+      "id": "cross-chapter-state",
+      "scope": "整合缺项",
+      "detail": "现有碎片/感染/资源在Crypt自己的存档有效；尚无整游戏统一HP/BP/C、药水、剧情/碎片状态移交。之前运行探针已见HP67跨到本地旧序章后变100。",
+      "source": "Evidence/premerge-review-20261207/runtime-observations.json"
+    },
+    {
+      "id": "legacy-test-values",
+      "scope": "验证工具收尾，静态发现",
+      "detail": "CryptVerification.cs:166仍固定期待一次血爆后HP90，沿用旧120HP；当前守卫EncounterHealth=150，一次30伤害应剩120。CryptBalanceVerification.cs:60的漏空判断也仍固定Health==120。应改为当前配置/实际开战血量推导。该发现本轮未运行旧工具复现，不是当前游戏血爆失败；新版本399项定向检查已通过。",
+      "source": "Assets/Crypt/Editor/CryptVerification.cs:166; Assets/Crypt/Editor/CryptBalanceVerification.cs:60"
+    }
+  ],
+  "new_unity_test_run": false
+}

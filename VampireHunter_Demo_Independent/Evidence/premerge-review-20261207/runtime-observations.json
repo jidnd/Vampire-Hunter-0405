@@ -1,0 +1,92 @@
+{
+    "unity": "2022.3.62f3",
+    "method": "Read-only production audit using temporary editor probe. Normal fresh Crypt startup, real story/skill APIs and legacy prologue scene-switch fixtures. Isolated save, no saved scene or production source edits. Not full OS keyboard playthrough or integration with unavailable remote chapters.",
+    "observations": [
+        {
+            "id": "missing-scripts",
+            "detail": "Missing scene components=0",
+            "issue": false
+        },
+        {
+            "id": "normal-start",
+            "detail": "AutoLoad=True, Development=False, fresh entrance played=True, HP=100, FighterHP=100, infected=False, gate=False",
+            "issue": false
+        },
+        {
+            "id": "normal-infection",
+            "detail": "infected=True, C=25, BP=20, Action=",
+            "issue": false
+        },
+        {
+            "id": "normal-echo",
+            "detail": "Echo attuned=True, passageOpening=False",
+            "issue": false
+        },
+        {
+            "id": "normal-guardian-start",
+            "detail": "Reveal=True, combat=True, guardianSeen=True",
+            "issue": false
+        },
+        {
+            "id": "normal-burst-start-probe",
+            "detail": "Cast=False, notice=Finish or cancel the current sword action first., state=Draw, guard=False, pos=(0.00, 0.02, 43.20), enemy=(0.00, 0.04, 45.00), collider=Ritual guardian — armored prototype, trigger=False",
+            "issue": false
+        },
+        {
+            "id": "normal-auto-draw-busy",
+            "detail": "State=Draw, motion=Mixamo Draw Sword, duration=1.5, phase=0.0222336",
+            "issue": false
+        },
+        {
+            "id": "normal-burst-after-draw",
+            "detail": "Cast=True, notice=Finish or cancel the current sword action first., state=Free, motion=Sword Stance, phase=0.2099695",
+            "issue": false
+        },
+        {
+            "id": "normal-burst",
+            "detail": "BP=0, pendingC=5, shielded=False, guardianHP=90",
+            "issue": false
+        },
+        {
+            "id": "normal-settlement",
+            "detail": "Cleared=True, fragment=True, survivor=True, C=30, pending=0",
+            "issue": false
+        },
+        {
+            "id": "exit-does-not-transition",
+            "detail": "CompletionOpen=True, active scene remains=Assets/Crypt/Generated/Crypt_04_05.unity, next chapter loaded=False",
+            "issue": true
+        },
+        {
+            "id": "library-return-unwired",
+            "detail": "Notice=This 04 / 05 playtest begins here. The Library is not included., same scene=True",
+            "issue": true
+        },
+        {
+            "id": "handoff-source-fixture",
+            "detail": "Saved valid cleared state: HP67/C45/BP37/potions1 at C:\\Users\\TX6\\Desktop\\Vampire-Hunter-main\\Vampire-Hunter-main\\VampireHunter_Demo_Independent\\Evidence\\premerge-review-20261207\\isolated-normal-save\\4c30f24204cc449fa2eb40035c9ac340",
+            "issue": false
+        },
+        {
+            "id": "cross-chapter-state",
+            "detail": "Loaded legacy existing Assets/Demo/Scenes/PrologueSettlement.unity, health component=Player, HP=100; no Crypt BP/C/potion import adapter",
+            "issue": true
+        },
+        {
+            "id": "unload-cleanup",
+            "detail": "Remaining Crypt audio voices=0, active listeners=1, timeScale=1, WorldBlocked=False, cursor=None",
+            "issue": false
+        },
+        {
+            "id": "crypt-save-reentry",
+            "detail": "Restored HP=67, FighterHP=67, C=45, BP=37, potions=1, cleared=True",
+            "issue": false
+        },
+        {
+            "id": "paused-unload-cleanup",
+            "detail": "TimeScale=1, WorldBlocked=False, stale Crypt voices=0",
+            "issue": false
+        }
+    ],
+    "errors": []
+}

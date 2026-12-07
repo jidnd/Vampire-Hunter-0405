@@ -1,0 +1,62 @@
+{
+  "slug": "vault-pillar",
+  "name": "Stone Vault Pillar",
+  "category": "buildings",
+  "tags": [
+    "vault",
+    "pillar",
+    "pier",
+    "column",
+    "cellar",
+    "crypt",
+    "dungeon",
+    "stone",
+    "granite",
+    "masonry",
+    "modular",
+    "kit",
+    "village",
+    "halloween"
+  ],
+  "description": "Square granite cellar pillar, 0.6 m across and 4 m tall, on a chamfered plinth with a simple chamfered capital. Dressed blocks in courses with crisp edges and damp at the foot. It stands centred on a grid corner, covering where two walls meet or carrying vaults.",
+  "license": "CC0-1.0",
+  "version": 1,
+  "changes": "First release.",
+  "created": "2026-10-27",
+  "updated": "2026-10-27",
+  "units": "meters",
+  "up": "+Y",
+  "forward": "+Z",
+  "dimensions": {
+    "x": 0.819,
+    "y": 4,
+    "z": 0.823
+  },
+  "parts": [],
+  "animations": [],
+  "wind": false,
+  "preview": "/models/vault-pillar/v1/preview.webp",
+  "files": [
+    {
+      "lod": 0,
+      "path": "/models/vault-pillar/v1/lod0.glb",
+      "bytes": 870920,
+      "sha256": "22ba65b632b40ed8f41860baf995e0132aff4a2a54f5220d97e50b9f75134b88",
+      "triangles": 6514
+    },
+    {
+      "lod": 1,
+      "path": "/models/vault-pillar/v1/lod1.glb",
+      "bytes": 288800,
+      "sha256": "f6950be6fcab8f6511ff934d0e74acfa0fed4f06916a82006ebdd93f485da85c",
+      "triangles": 2946
+    },
+    {
+      "lod": 2,
+      "path": "/models/vault-pillar/v1/lod2.glb",
+      "bytes": 68408,
+      "sha256": "cfcb37a7a9e8a3ee300d953a0e0ed6e73643d9d3e33269c41d4368f7d3769f7e",
+      "triangles": 250
+    }
+  ]
+}

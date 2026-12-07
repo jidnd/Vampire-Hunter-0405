@@ -1,0 +1,17 @@
+[
+  "Assets/Crypt/Editor/CryptBuilder.cs",
+  "Assets/Crypt/Editor/CryptBuilder.Experience.cs",
+  "Assets/Crypt/Editor/CryptBuilder.Masonry.cs",
+  "Assets/Crypt/Editor/CryptBuilder.SetPieces.cs",
+  "Assets/Crypt/Editor/CryptBuilder.VisualUpgrade.cs",
+  "Assets/Crypt/Runtime/CryptEffects.cs",
+  "Assets/Crypt/Runtime/CryptTorchFlicker.cs",
+  "Assets/Crypt/Shaders/CryptBlood.shader",
+  "Assets/Crypt/Shaders/CryptEnergy.shader",
+  "Assets/Crypt/Shaders/CryptLightHalo.shader",
+  "Assets/Crypt/Shaders/CryptMist.shader",
+  "Assets/Crypt/Shaders/CryptRitualCircle.shader",
+  "Assets/Crypt/Shaders/CryptShield.shader",
+  "Assets/Crypt/Shaders/CryptTelegraph.shader",
+  "Assets/Crypt/Shaders/CryptVein.shader"
+]

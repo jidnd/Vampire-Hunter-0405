@@ -1,0 +1,173 @@
+{
+    "unity": "2022.3.62f3",
+    "platform": "WindowsEditor",
+    "method": "Actual current chapter, controller, camera, physics and AI. Scripted input frames and explicit fixtures; not a native keyboard/mouse full playthrough. No scene/material saves.",
+    "records": [
+        {
+            "name": "C1-solid-stone",
+            "detail": "Sustained controller movement from (2.00, 0.02, 34.45) to (2.00, 0.02, 37.31); frames inside supplied visual bounds=5; replacement non-trigger colliders=0",
+            "value": 5.0,
+            "player": {
+                "x": 2.0,
+                "y": 0.024999946355819703,
+                "z": 37.30900573730469
+            },
+            "camera": {
+                "x": 2.0,
+                "y": 3.71624755859375,
+                "z": 32.50788879394531
+            }
+        },
+        {
+            "name": "D1-book-lectern",
+            "detail": "Sustained controller movement from (-1.96, 0.03, 33.65) to (-1.96, 0.02, 36.15); frames inside supplied visual bounds=1; replacement non-trigger colliders=0",
+            "value": 1.0,
+            "player": {
+                "x": -1.9550000429153443,
+                "y": 0.02499982714653015,
+                "z": 36.15437698364258
+            },
+            "camera": {
+                "x": -1.9550002813339234,
+                "y": 3.7162389755249025,
+                "z": 31.341922760009767
+            }
+        },
+        {
+            "name": "B1-stone-base",
+            "detail": "Sustained controller movement from (2.00, 0.02, 3.60) to (2.00, 0.02, 5.87); frames inside supplied visual bounds=1; replacement non-trigger colliders=0",
+            "value": 1.0,
+            "player": {
+                "x": 2.0,
+                "y": 0.024999916553497316,
+                "z": 5.871008396148682
+            },
+            "camera": {
+                "x": 2.0,
+                "y": 3.4300200939178469,
+                "z": 1.570828914642334
+            }
+        },
+        {
+            "name": "E-overlapping-targets",
+            "detail": "Nearby=preparation=2.11,start=2.46; selection by hero facing=0:preparation,90:preparation,180:preparation,270:preparation",
+            "value": 0.0,
+            "player": {
+                "x": -0.20000000298023225,
+                "y": 0.02499977871775627,
+                "z": 35.5
+            },
+            "camera": {
+                "x": -3.404473066329956,
+                "y": 2.7392663955688478,
+                "z": 34.760189056396487
+            }
+        },
+        {
+            "name": "E-menu-result",
+            "detail": "At common approach point: selected=preparation; preparation opened=True; combat=False",
+            "value": 0.0,
+            "player": {
+                "x": -0.20000000298023225,
+                "y": 0.02499977871775627,
+                "z": 35.5
+            },
+            "camera": {
+                "x": -3.404473066329956,
+                "y": 2.739264488220215,
+                "z": 34.760189056396487
+            }
+        },
+        {
+            "name": "E-exit-before-reaching-door",
+            "detail": "Nearest=exit; distance from hero to visible door surround=4.28",
+            "value": 4.278504371643066,
+            "player": {
+                "x": 0.0,
+                "y": 0.024999871850013734,
+                "z": 56.20000076293945
+            },
+            "camera": {
+                "x": 0.0,
+                "y": 3.1053543090820314,
+                "z": 52.089046478271487
+            }
+        },
+        {
+            "name": "E-exit-completion",
+            "detail": "Original completion modal opens=True at this earlier position",
+            "value": 1.0,
+            "player": {
+                "x": 0.0,
+                "y": 0.024999871850013734,
+                "z": 56.20000076293945
+            },
+            "camera": {
+                "x": 0.0,
+                "y": 3.105349063873291,
+                "z": 52.089046478271487
+            }
+        },
+        {
+            "name": "camera-east-pier",
+            "detail": "Requested reach=4.5; actual=1.022; hero hidden=True",
+            "value": 1.0220019817352296,
+            "player": {
+                "x": 7.0,
+                "y": 0.016666680574417115,
+                "z": 47.5
+            },
+            "camera": {
+                "x": 6.066354751586914,
+                "y": 1.6823523044586182,
+                "z": 47.5
+            }
+        },
+        {
+            "name": "camera-near-wall",
+            "detail": "Requested reach=4.5; actual=0.940; hero hidden=True",
+            "value": 0.939903736114502,
+            "player": {
+                "x": 9.800000190734864,
+                "y": 0.016666680574417115,
+                "z": 43.0
+            },
+            "camera": {
+                "x": 10.658644676208496,
+                "y": 1.6489598751068116,
+                "z": 43.0
+            }
+        },
+        {
+            "name": "first-attack-click",
+            "detail": "First click from free cursor; fighter state=Draw; chapter action=",
+            "value": 0.0,
+            "player": {
+                "x": 0.0,
+                "y": 0.022435905411839486,
+                "z": 43.20000076293945
+            },
+            "camera": {
+                "x": 0.0,
+                "y": 3.7136878967285158,
+                "z": 38.608673095703128
+            }
+        },
+        {
+            "name": "real-AI-combat-sample",
+            "detail": "Seconds=6.17; cleared=True; player HP=82; enemy HP=0; attack clicks=4; burst input frames=1; dodge inputs=0; shield broken observed=True",
+            "value": 6.169894218444824,
+            "player": {
+                "x": -0.00035966496216133237,
+                "y": 0.02499988302588463,
+                "z": 42.813777923583987
+            },
+            "camera": {
+                "x": -0.0003596650203689933,
+                "y": 3.7162513732910158,
+                "z": 38.22245788574219
+            }
+        }
+    ],
+    "errors": []
+}

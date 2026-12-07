@@ -1,0 +1,67 @@
+{
+  "removed_packages": [
+    {
+      "name": "CryptCinematicPreview_20261116",
+      "bytes": 987667239
+    },
+    {
+      "name": "CryptCinematics_20261116",
+      "bytes": 963805133
+    },
+    {
+      "name": "CryptFeedbackReview",
+      "bytes": 987496353
+    },
+    {
+      "name": "CryptFlowFixes_20261116",
+      "bytes": 963808701
+    },
+    {
+      "name": "CryptFlowFixesPreview_20261116",
+      "bytes": 987671705
+    },
+    {
+      "name": "CryptInteraction_20261116",
+      "bytes": 963910033
+    },
+    {
+      "name": "CryptInteractionPreview_20261116",
+      "bytes": 987780062
+    },
+    {
+      "name": "CryptPolish456_20261116",
+      "bytes": 963904305
+    },
+    {
+      "name": "CryptPolish456Preview_20261116",
+      "bytes": 987773509
+    },
+    {
+      "name": "CryptPrototype",
+      "bytes": 987649958
+    },
+    {
+      "name": "CryptPrototype_20261116",
+      "bytes": 963795682
+    },
+    {
+      "name": "CryptReview_20261116",
+      "bytes": 987644498
+    },
+    {
+      "name": "CryptRitualEcho_20261119",
+      "bytes": 964150729
+    },
+    {
+      "name": "CryptRitualEchoPreview_20261119",
+      "bytes": 988023490
+    }
+  ],
+  "removed_bytes": 13685081397,
+  "preserved_files": 17,
+  "verified_current_build_files": 376,
+  "remaining_builds": [
+    "CryptMasonry_20261120",
+    "CryptMasonryPreview_20261120"
+  ]
+}

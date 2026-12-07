@@ -1,0 +1,1780 @@
+[
+  {
+    "slug": "anthracite-column-radiator",
+    "name": "Anthracite Column Radiator",
+    "category": "props",
+    "tags": [
+      "radiator",
+      "column radiator",
+      "heater",
+      "heating",
+      "anthracite",
+      "grey",
+      "valve",
+      "home",
+      "interior",
+      "fixture",
+      "prop"
+    ],
+    "description": "A floor standing column radiator in anthracite grey, 12 sections and about 55 cm wide by 66 cm tall. Three rows of round steel columns between rounded headers, with brass valves at both ends.",
+    "license": "CC0-1.0",
+    "version": 1,
+    "changes": "First release.",
+    "created": "2026-11-07",
+    "updated": "2026-11-07",
+    "units": "meters",
+    "up": "+Y",
+    "forward": "+Z",
+    "dimensions": {
+      "x": 0.658,
+      "y": 0.76,
+      "z": 0.16
+    },
+    "parts": [],
+    "animations": [],
+    "wind": false,
+    "preview": "/models/anthracite-column-radiator/v1/preview.webp",
+    "files": [
+      {
+        "lod": 0,
+        "path": "/models/anthracite-column-radiator/v1/lod0.glb",
+        "bytes": 297704,
+        "sha256": "16ad80b8d4f7c4eda0075631a9036d9999037ec826738af4684d6fffe3670ca8",
+        "triangles": 16192
+      },
+      {
+        "lod": 1,
+        "path": "/models/anthracite-column-radiator/v1/lod1.glb",
+        "bytes": 155172,
+        "sha256": "8fc5639cd45b69604fd46fde522b1197cf4526eff3d7aa53f6b29c46b59f9978",
+        "triangles": 8336
+      },
+      {
+        "lod": 2,
+        "path": "/models/anthracite-column-radiator/v1/lod2.glb",
+        "bytes": 54128,
+        "sha256": "a9e5994612d9f4f2702a4edd747585775d476ec723d5f11ad4f6c3c164ad7cca",
+        "triangles": 3464
+      }
+    ]
+  },
+  {
+    "slug": "bank-lobby-fluted-column",
+    "name": "Bank Lobby Fluted Column",
+    "category": "buildings",
+    "tags": [
+      "bank",
+      "heist",
+      "lobby",
+      "bank hall",
+      "marble",
+      "modular",
+      "interior",
+      "architecture",
+      "classical",
+      "column",
+      "pillar",
+      "fluted column"
+    ],
+    "description": "A 6 m tall fluted marble column for a classical bank hall, 1.24 m wide at its square black plinth. The tapering shaft has twenty flutes under a moulded capital and a green marble block.",
+    "license": "CC0-1.0",
+    "version": 1,
+    "changes": "First release.",
+    "created": "2026-11-07",
+    "updated": "2026-11-07",
+    "units": "meters",
+    "up": "+Y",
+    "forward": "+Z",
+    "dimensions": {
+      "x": 0.99,
+      "y": 6,
+      "z": 0.99
+    },
+    "parts": [],
+    "animations": [],
+    "wind": false,
+    "preview": "/models/bank-lobby-fluted-column/v1/preview.webp",
+    "files": [
+      {
+        "lod": 0,
+        "path": "/models/bank-lobby-fluted-column/v1/lod0.glb",
+        "bytes": 306284,
+        "sha256": "15e938c8d28b85a2da2004da5d74da6f703920d808ba1d28bf4c83e54cb15a28",
+        "triangles": 8696
+      },
+      {
+        "lod": 1,
+        "path": "/models/bank-lobby-fluted-column/v1/lod1.glb",
+        "bytes": 112204,
+        "sha256": "fc106129a81221c3c16c62c8d868858a1a5e59d022e756aefe96fae413c1b24c",
+        "triangles": 2916
+      },
+      {
+        "lod": 2,
+        "path": "/models/bank-lobby-fluted-column/v1/lod2.glb",
+        "bytes": 47944,
+        "sha256": "4b9529002efea414f2e3e226ae18b78eff5c21049f6879dd91317ea4d1172780",
+        "triangles": 1424
+      }
+    ]
+  },
+  {
+    "slug": "basalt-columns",
+    "name": "Basalt Columns",
+    "category": "rocks",
+    "tags": [
+      "rock",
+      "basalt",
+      "columns",
+      "columnar jointing",
+      "volcanic",
+      "cliff",
+      "scenery",
+      "nature",
+      "set"
+    ],
+    "description": "Cluster of dark hexagonal basalt columns about 4.6 x 3.4 m, up to 6 m high, with broken tops stepping down to the front, plus three loose fallen column pieces. Cross joints, chipped edges, brown weathering, iron stains, lichen on the tops and moss low down.",
+    "license": "CC0-1.0",
+    "version": 1,
+    "changes": "First release.",
+    "created": "2026-10-29",
+    "updated": "2026-10-29",
+    "units": "meters",
+    "up": "+Y",
+    "forward": "+Z",
+    "dimensions": {
+      "x": 5.677,
+      "y": 6.15,
+      "z": 5.389
+    },
+    "parts": [],
+    "animations": [],
+    "wind": false,
+    "preview": "/models/basalt-columns/v1/preview.webp",
+    "files": [
+      {
+        "lod": 0,
+        "path": "/models/basalt-columns/v1/lod0.glb",
+        "bytes": 4564460,
+        "sha256": "344242d3e2711db52de3023bc5f6ea451abdc24a298061d43aa60b23d10d58aa",
+        "triangles": 11196
+      },
+      {
+        "lod": 1,
+        "path": "/models/basalt-columns/v1/lod1.glb",
+        "bytes": 1409044,
+        "sha256": "1469e8cb3894d253bb95b094503647714933b9af99d48b0547e5c669a9754133",
+        "triangles": 3110
+      },
+      {
+        "lod": 2,
+        "path": "/models/basalt-columns/v1/lod2.glb",
+        "bytes": 427924,
+        "sha256": "6126cd00edfc0f83717e2fc56fcc1b0ef46d8212beff58b537af98589971debb",
+        "triangles": 933
+      }
+    ]
+  },
+  {
+    "slug": "broken-doric-column",
+    "name": "Broken Doric Column",
+    "category": "buildings",
+    "tags": [
+      "classical",
+      "ruins",
+      "greek",
+      "roman",
+      "temple",
+      "marble",
+      "ancient",
+      "modular",
+      "column",
+      "doric",
+      "broken",
+      "pillar",
+      "debris"
+    ],
+    "description": "A fluted Doric marble column broken off at about 2.4 m, with a rough fracture on top. Splinters of the lost drum and dry grass lie around its foot.",
+    "license": "CC0-1.0",
+    "version": 1,
+    "changes": "First release.",
+    "created": "2026-11-07",
+    "updated": "2026-11-07",
+    "units": "meters",
+    "up": "+Y",
+    "forward": "+Z",
+    "dimensions": {
+      "x": 2.939,
+      "y": 2.822,
+      "z": 2.194
+    },
+    "parts": [],
+    "animations": [],
+    "wind": false,
+    "preview": "/models/broken-doric-column/v1/preview.webp",
+    "files": [
+      {
+        "lod": 0,
+        "path": "/models/broken-doric-column/v1/lod0.glb",
+        "bytes": 1606664,
+        "sha256": "914c67319e8bcc246a8514cecc0f61d98d0e81a39dc3087060196bd8dfb92a09",
+        "triangles": 3870
+      },
+      {
+        "lod": 1,
+        "path": "/models/broken-doric-column/v1/lod1.glb",
+        "bytes": 433776,
+        "sha256": "781e91783d712d0e28a6276f72714429a5af109473541294b69fa5672497f61e",
+        "triangles": 1256
+      },
+      {
+        "lod": 2,
+        "path": "/models/broken-doric-column/v1/lod2.glb",
+        "bytes": 29856,
+        "sha256": "ef9e5cc4ce1da560164b3378f4713be1120b156da31e06a40d78337fea8ea5cd",
+        "triangles": 124
+      }
+    ]
+  },
+  {
+    "slug": "crypt-altar-with-candles",
+    "name": "Crypt Altar with Candles",
+    "category": "props",
+    "tags": [
+      "crypt",
+      "tomb",
+      "catacomb",
+      "dungeon",
+      "stone",
+      "limestone",
+      "medieval",
+      "fantasy",
+      "halloween",
+      "altar",
+      "candles"
+    ],
+    "description": "A grey limestone altar with a carved front, about 1.9 m wide and 1.2 m high, with melted candle stubs on its top. Worn and stained.",
+    "license": "CC0-1.0",
+    "version": 1,
+    "changes": "First release.",
+    "created": "2026-11-07",
+    "updated": "2026-11-07",
+    "units": "meters",
+    "up": "+Y",
+    "forward": "+Z",
+    "dimensions": {
+      "x": 1.857,
+      "y": 1.232,
+      "z": 1.137
+    },
+    "parts": [],
+    "animations": [],
+    "wind": false,
+    "preview": "/models/crypt-altar-with-candles/v1/preview.webp",
+    "files": [
+      {
+        "lod": 0,
+        "path": "/models/crypt-altar-with-candles/v1/lod0.glb",
+        "bytes": 236812,
+        "sha256": "fdaf088c286158bc2b6e261ae6c855f7de774d64cd66df131858d084dbddbd5a",
+        "triangles": 6720
+      },
+      {
+        "lod": 1,
+        "path": "/models/crypt-altar-with-candles/v1/lod1.glb",
+        "bytes": 90172,
+        "sha256": "ffc9b38227acee18394d325b5687252e4f653897f84b0c074a73070ef449160a",
+        "triangles": 2980
+      },
+      {
+        "lod": 2,
+        "path": "/models/crypt-altar-with-candles/v1/lod2.glb",
+        "bytes": 27032,
+        "sha256": "26c15c836802b95782a405061b5646d06a4a4b966dba3722dea98cbd58b01323",
+        "triangles": 402
+      }
+    ]
+  },
+  {
+    "slug": "dungeon-stone-pillar",
+    "name": "Dungeon Stone Pillar",
+    "category": "buildings",
+    "tags": [
+      "dungeon",
+      "pillar",
+      "column",
+      "limestone",
+      "stone",
+      "medieval",
+      "fantasy",
+      "kit piece"
+    ],
+    "description": "Freestanding limestone pillar 4 m tall and about 0.9 m wide, sized to carry the dungeon vaults. Rough-cut grey stone with damp stains.",
+    "license": "CC0-1.0",
+    "version": 1,
+    "changes": "First release.",
+    "created": "2026-11-07",
+    "updated": "2026-11-07",
+    "units": "meters",
+    "up": "+Y",
+    "forward": "+Z",
+    "dimensions": {
+      "x": 0.92,
+      "y": 4.06,
+      "z": 0.92
+    },
+    "parts": [],
+    "animations": [],
+    "wind": false,
+    "preview": "/models/dungeon-stone-pillar/v1/preview.webp",
+    "files": [
+      {
+        "lod": 0,
+        "path": "/models/dungeon-stone-pillar/v1/lod0.glb",
+        "bytes": 194016,
+        "sha256": "19e413edb98d1f243580073e8f2f52f6949c462c1563e1fdd77938315f975756",
+        "triangles": 2782
+      },
+      {
+        "lod": 1,
+        "path": "/models/dungeon-stone-pillar/v1/lod1.glb",
+        "bytes": 65216,
+        "sha256": "d04603d2e33228030fcc495fc206f59aa56c3546cb66726ec63571e0aa93465b",
+        "triangles": 1006
+      },
+      {
+        "lod": 2,
+        "path": "/models/dungeon-stone-pillar/v1/lod2.glb",
+        "bytes": 25016,
+        "sha256": "58b678cc6cf44810189beb1a9f17d08ccebea07804f52d7fa7069a36e5bb2e5b",
+        "triangles": 256
+      }
+    ]
+  },
+  {
+    "slug": "fallen-doric-column",
+    "name": "Fallen Doric Column",
+    "category": "buildings",
+    "tags": [
+      "classical",
+      "ruins",
+      "greek",
+      "roman",
+      "temple",
+      "marble",
+      "ancient",
+      "modular",
+      "column",
+      "doric",
+      "fallen",
+      "debris",
+      "drum"
+    ],
+    "description": "A Doric marble column fallen in a line of four fluted drums, about 7 m long, with its capital tumbled at the end. Chips and dry grass lie along the fall.",
+    "license": "CC0-1.0",
+    "version": 1,
+    "changes": "First release.",
+    "created": "2026-11-07",
+    "updated": "2026-11-07",
+    "units": "meters",
+    "up": "+Y",
+    "forward": "+Z",
+    "dimensions": {
+      "x": 6.801,
+      "y": 1.137,
+      "z": 3.243
+    },
+    "parts": [],
+    "animations": [],
+    "wind": false,
+    "preview": "/models/fallen-doric-column/v1/preview.webp",
+    "files": [
+      {
+        "lod": 0,
+        "path": "/models/fallen-doric-column/v1/lod0.glb",
+        "bytes": 1692252,
+        "sha256": "6bb229f7e541799d700e8e76fdb550e7c3f44b8beaa712f05c3826ad49366b88",
+        "triangles": 8136
+      },
+      {
+        "lod": 1,
+        "path": "/models/fallen-doric-column/v1/lod1.glb",
+        "bytes": 473416,
+        "sha256": "a958652f2c41455e71a98aaab60e3527b5a038a32c95e9ad0b93e737651e41ae",
+        "triangles": 2918
+      },
+      {
+        "lod": 2,
+        "path": "/models/fallen-doric-column/v1/lod2.glb",
+        "bytes": 37224,
+        "sha256": "f136c13b0ab83e4efc2c3dc6aa958f920d4b9416b932de16681d5cb28e884782",
+        "triangles": 406
+      }
+    ]
+  },
+  {
+    "slug": "fluted-doric-column-drum",
+    "name": "Fluted Doric Column Drum",
+    "category": "buildings",
+    "tags": [
+      "classical",
+      "ruins",
+      "greek",
+      "roman",
+      "temple",
+      "marble",
+      "ancient",
+      "modular",
+      "column",
+      "drum",
+      "doric",
+      "block",
+      "debris"
+    ],
+    "description": "A single fluted marble column drum, about 1 m tall and 0.95 m across, as a loose block. Its arrises are chipped and its faces weathered, with dry grass at its foot.",
+    "license": "CC0-1.0",
+    "version": 1,
+    "changes": "First release.",
+    "created": "2026-11-07",
+    "updated": "2026-11-07",
+    "units": "meters",
+    "up": "+Y",
+    "forward": "+Z",
+    "dimensions": {
+      "x": 1.204,
+      "y": 0.99,
+      "z": 1.044
+    },
+    "parts": [],
+    "animations": [],
+    "wind": false,
+    "preview": "/models/fluted-doric-column-drum/v1/preview.webp",
+    "files": [
+      {
+        "lod": 0,
+        "path": "/models/fluted-doric-column-drum/v1/lod0.glb",
+        "bytes": 1561240,
+        "sha256": "80b888172f5e2424f9637a62d76ad3ab4ebfdebab25615cd6c371935c9d88a37",
+        "triangles": 1448
+      },
+      {
+        "lod": 1,
+        "path": "/models/fluted-doric-column-drum/v1/lod1.glb",
+        "bytes": 414496,
+        "sha256": "3ab67e967832f75b4d106c88d7ac0a80818145f620e78ed59c0e212c6e9ffd57",
+        "triangles": 488
+      },
+      {
+        "lod": 2,
+        "path": "/models/fluted-doric-column-drum/v1/lod2.glb",
+        "bytes": 29120,
+        "sha256": "b84b813b65914cbca33008243b078f4afad59ac7298738e259db7f2151a39870",
+        "triangles": 60
+      }
+    ]
+  },
+  {
+    "slug": "gravestone-set",
+    "name": "Old Gravestone Set",
+    "category": "seasonal",
+    "tags": [
+      "halloween",
+      "gravestone",
+      "headstone",
+      "tombstone",
+      "grave",
+      "cemetery",
+      "graveyard",
+      "churchyard",
+      "stone",
+      "cross",
+      "spooky",
+      "prop"
+    ],
+    "description": "Five weathered churchyard headstones, 0.2 to 1.2 m tall: round-top, pointed-top, cross, ledger and a leaning cracked slab. Granite and limestone with lichen, black crust and moss toward the base; the front panels are blank and worn.",
+    "deprecated": true,
+    "replacedBy": [
+      "weathered-round-top-gravestone",
+      "weathered-pointed-top-gravestone",
+      "weathered-stone-cross-gravestone",
+      "weathered-ledger-gravestone",
+      "leaning-cracked-gravestone"
+    ],
+    "license": "CC0-1.0",
+    "version": 1,
+    "changes": "First release.",
+    "created": "2026-10-27",
+    "updated": "2026-10-27",
+    "units": "meters",
+    "up": "+Y",
+    "forward": "+Z",
+    "dimensions": {
+      "x": 5.484,
+      "y": 1.332,
+      "z": 1.956
+    },
+    "parts": [],
+    "animations": [],
+    "wind": false,
+    "preview": "/models/gravestone-set/v1/preview.webp",
+    "files": [
+      {
+        "lod": 0,
+        "path": "/models/gravestone-set/v1/lod0.glb",
+        "bytes": 667596,
+        "sha256": "95f00caa6f4596e120cf054b6a7a294cb4d1cdc489a3c541faa2ceb9df68cbf3",
+        "triangles": 8100
+      },
+      {
+        "lod": 1,
+        "path": "/models/gravestone-set/v1/lod1.glb",
+        "bytes": 214932,
+        "sha256": "fe3f8ae2f21f6e810f8bf2ee54693faabce6cb6f399a0d9c101013566b2f1931",
+        "triangles": 2138
+      },
+      {
+        "lod": 2,
+        "path": "/models/gravestone-set/v1/lod2.glb",
+        "bytes": 66556,
+        "sha256": "5f53c25d37b2861ca3a566e3fcf672213dbf6ce91d18d3c713c8f84d7786ec0f",
+        "triangles": 318
+      }
+    ]
+  },
+  {
+    "slug": "jungle-temple-altar",
+    "name": "Jungle Temple Altar",
+    "category": "props",
+    "tags": [
+      "temple",
+      "jungle",
+      "stone",
+      "dungeon",
+      "adventure",
+      "ancient",
+      "altar",
+      "interior"
+    ],
+    "description": "A carved stone temple altar with a shallow bowl in its top, about 1.8 m wide and 1.1 m high. Weathered grey-green stone with moss in the carvings.",
+    "license": "CC0-1.0",
+    "version": 1,
+    "changes": "First release.",
+    "created": "2026-11-07",
+    "updated": "2026-11-07",
+    "units": "meters",
+    "up": "+Y",
+    "forward": "+Z",
+    "dimensions": {
+      "x": 1.803,
+      "y": 1.104,
+      "z": 1.104
+    },
+    "parts": [],
+    "animations": [],
+    "wind": false,
+    "preview": "/models/jungle-temple-altar/v1/preview.webp",
+    "files": [
+      {
+        "lod": 0,
+        "path": "/models/jungle-temple-altar/v1/lod0.glb",
+        "bytes": 2011760,
+        "sha256": "c5eb72c552ba9a5b6b786ed5af1e37efc34d383432b6bceafb0925156c364244",
+        "triangles": 7000
+      },
+      {
+        "lod": 1,
+        "path": "/models/jungle-temple-altar/v1/lod1.glb",
+        "bytes": 556476,
+        "sha256": "794233b1bc52461347b0196075827dc066a1a0bfcb96358fdb9251e9a989d396",
+        "triangles": 2310
+      },
+      {
+        "lod": 2,
+        "path": "/models/jungle-temple-altar/v1/lod2.glb",
+        "bytes": 84848,
+        "sha256": "c17c66b9c452d61f4b89fabbb285a428734d615564157a1710db42be7111038b",
+        "triangles": 700
+      }
+    ]
+  },
+  {
+    "slug": "jungle-temple-ruin-column",
+    "name": "Jungle Temple Ruin Column",
+    "category": "buildings",
+    "tags": [
+      "temple",
+      "ruin",
+      "jungle",
+      "ancient",
+      "stone",
+      "limestone",
+      "moss",
+      "kit piece",
+      "modular",
+      "adventure",
+      "column"
+    ],
+    "description": "A standing square stone column of a jungle temple, about 5.1 m tall on a 1.3 m base. Weathered grey-green limestone with moss, water streaks and vines.",
+    "license": "CC0-1.0",
+    "version": 1,
+    "changes": "First release.",
+    "created": "2026-11-07",
+    "updated": "2026-11-07",
+    "units": "meters",
+    "up": "+Y",
+    "forward": "+Z",
+    "dimensions": {
+      "x": 1.319,
+      "y": 5.113,
+      "z": 1.322
+    },
+    "parts": [],
+    "animations": [],
+    "wind": false,
+    "preview": "/models/jungle-temple-ruin-column/v1/preview.webp",
+    "files": [
+      {
+        "lod": 0,
+        "path": "/models/jungle-temple-ruin-column/v1/lod0.glb",
+        "bytes": 130892,
+        "sha256": "6d65099e5a40ac289e67874aad3de94ba782a19372fd8c17ea57aa7e3ccae98c",
+        "triangles": 1960
+      },
+      {
+        "lod": 1,
+        "path": "/models/jungle-temple-ruin-column/v1/lod1.glb",
+        "bytes": 49740,
+        "sha256": "8c291b4d7ee3526e441d33ab6b0c76b72bc4fb6a3dd228821b0a754968330e3c",
+        "triangles": 1152
+      },
+      {
+        "lod": 2,
+        "path": "/models/jungle-temple-ruin-column/v1/lod2.glb",
+        "bytes": 15496,
+        "sha256": "c70bb10ae92e61f116df3414d581befe555054ccffe6cc93806f346d53fc7c0d",
+        "triangles": 460
+      }
+    ]
+  },
+  {
+    "slug": "jungle-temple-ruin-column-broken",
+    "name": "Broken Jungle Temple Ruin Column",
+    "category": "buildings",
+    "tags": [
+      "temple",
+      "ruin",
+      "jungle",
+      "ancient",
+      "stone",
+      "limestone",
+      "moss",
+      "kit piece",
+      "modular",
+      "adventure",
+      "column",
+      "broken"
+    ],
+    "description": "The snapped lower half of a square temple column, about 2.8 m tall on a 1.3 m base. Weathered grey-green limestone with moss, water streaks and vines.",
+    "license": "CC0-1.0",
+    "version": 1,
+    "changes": "First release.",
+    "created": "2026-11-07",
+    "updated": "2026-11-07",
+    "units": "meters",
+    "up": "+Y",
+    "forward": "+Z",
+    "dimensions": {
+      "x": 1.311,
+      "y": 2.814,
+      "z": 1.315
+    },
+    "parts": [],
+    "animations": [],
+    "wind": false,
+    "preview": "/models/jungle-temple-ruin-column-broken/v1/preview.webp",
+    "files": [
+      {
+        "lod": 0,
+        "path": "/models/jungle-temple-ruin-column-broken/v1/lod0.glb",
+        "bytes": 118292,
+        "sha256": "63a3b6b9ff518886ba0efa8c16fc265d5181a2814870b7a2dc339d849ec787da",
+        "triangles": 1004
+      },
+      {
+        "lod": 1,
+        "path": "/models/jungle-temple-ruin-column-broken/v1/lod1.glb",
+        "bytes": 41024,
+        "sha256": "33e9cad7cdaa99f37dac16eff22ef0ec2b22fc93cfba9bdeb9538ebc812e2707",
+        "triangles": 596
+      },
+      {
+        "lod": 2,
+        "path": "/models/jungle-temple-ruin-column-broken/v1/lod2.glb",
+        "bytes": 11024,
+        "sha256": "55b629eb08fe49477ebc74fb4ea4d9f17363b43e0b93d2461d5320a1c5ec7626",
+        "triangles": 236
+      }
+    ]
+  },
+  {
+    "slug": "jungle-temple-ruin-column-fallen",
+    "name": "Fallen Jungle Temple Ruin Column",
+    "category": "buildings",
+    "tags": [
+      "temple",
+      "ruin",
+      "jungle",
+      "ancient",
+      "stone",
+      "limestone",
+      "moss",
+      "kit piece",
+      "modular",
+      "adventure",
+      "column",
+      "fallen"
+    ],
+    "description": "A toppled temple column lying in broken pieces on the ground, about 6 m long and 0.9 m high. Weathered grey-green limestone with moss, water streaks and vines.",
+    "license": "CC0-1.0",
+    "version": 1,
+    "changes": "First release.",
+    "created": "2026-11-07",
+    "updated": "2026-11-07",
+    "units": "meters",
+    "up": "+Y",
+    "forward": "+Z",
+    "dimensions": {
+      "x": 5.979,
+      "y": 0.845,
+      "z": 2.642
+    },
+    "parts": [],
+    "animations": [],
+    "wind": false,
+    "preview": "/models/jungle-temple-ruin-column-fallen/v1/preview.webp",
+    "files": [
+      {
+        "lod": 0,
+        "path": "/models/jungle-temple-ruin-column-fallen/v1/lod0.glb",
+        "bytes": 142904,
+        "sha256": "4ace8e296875ec2ac436ed4ee12713a4cf524ea0273c10959aacd7288c2dee66",
+        "triangles": 1692
+      },
+      {
+        "lod": 1,
+        "path": "/models/jungle-temple-ruin-column-fallen/v1/lod1.glb",
+        "bytes": 54848,
+        "sha256": "fa3710c983498a66385572fc609d896917fdbb801ff88ab25d8afb7c4af53069",
+        "triangles": 940
+      },
+      {
+        "lod": 2,
+        "path": "/models/jungle-temple-ruin-column-fallen/v1/lod2.glb",
+        "bytes": 16004,
+        "sha256": "a988c6f64172645ca1f0f656dbbf52acf8de5db9f87011194a90b272cb6710ae",
+        "triangles": 328
+      }
+    ]
+  },
+  {
+    "slug": "leaning-cracked-gravestone",
+    "name": "Leaning Cracked Gravestone",
+    "category": "seasonal",
+    "tags": [
+      "gravestone",
+      "headstone",
+      "tombstone",
+      "grave",
+      "cemetery",
+      "churchyard",
+      "stone",
+      "halloween",
+      "cracked",
+      "spooky"
+    ],
+    "description": "An old slab headstone tilting in the ground with a chipped corner and cracks across its face, about 1 m tall. Weathered, with lichen, black crust and moss toward the base; the front is blank and worn.",
+    "license": "CC0-1.0",
+    "version": 1,
+    "changes": "First release.",
+    "created": "2026-11-07",
+    "updated": "2026-11-07",
+    "units": "meters",
+    "up": "+Y",
+    "forward": "+Z",
+    "dimensions": {
+      "x": 0.656,
+      "y": 1.005,
+      "z": 0.315
+    },
+    "parts": [],
+    "animations": [],
+    "wind": false,
+    "preview": "/models/leaning-cracked-gravestone/v1/preview.webp",
+    "files": [
+      {
+        "lod": 0,
+        "path": "/models/leaning-cracked-gravestone/v1/lod0.glb",
+        "bytes": 170032,
+        "sha256": "657a14f0f455af78a920980ff28e87c6740d72519fb785a9b9ff7887506052be",
+        "triangles": 1700
+      },
+      {
+        "lod": 1,
+        "path": "/models/leaning-cracked-gravestone/v1/lod1.glb",
+        "bytes": 51728,
+        "sha256": "d032f503c0845f833d0ce1a0e03fbbd9d915878c744f9110ecd520e541166b89",
+        "triangles": 480
+      },
+      {
+        "lod": 2,
+        "path": "/models/leaning-cracked-gravestone/v1/lod2.glb",
+        "bytes": 20452,
+        "sha256": "a8b51720b6032fbd9299075b81e1cf298ac0a550298cd2a68bbaa58ed75f5591",
+        "triangles": 60
+      }
+    ]
+  },
+  {
+    "slug": "marble-altar",
+    "name": "Marble Altar",
+    "category": "props",
+    "tags": [
+      "classical",
+      "ruins",
+      "ancient",
+      "greek",
+      "roman",
+      "temple",
+      "altar",
+      "marble",
+      "offering",
+      "shrine"
+    ],
+    "description": "A weathered marble altar about 1.2 m long and 1.2 m tall, with scroll bolsters along its top and a heap of ash on its hearth. A garland relief with ribbons and a rosette runs across the front panel.",
+    "license": "CC0-1.0",
+    "version": 1,
+    "changes": "First release.",
+    "created": "2026-11-07",
+    "updated": "2026-11-07",
+    "units": "meters",
+    "up": "+Y",
+    "forward": "+Z",
+    "dimensions": {
+      "x": 1.665,
+      "y": 1.2,
+      "z": 1.108
+    },
+    "parts": [],
+    "animations": [],
+    "wind": false,
+    "preview": "/models/marble-altar/v1/preview.webp",
+    "files": [
+      {
+        "lod": 0,
+        "path": "/models/marble-altar/v1/lod0.glb",
+        "bytes": 1828860,
+        "sha256": "9bc28dacb6e03371c52d5096cf34deb11158fcbda44b8db79183d87d8e6b136b",
+        "triangles": 9636
+      },
+      {
+        "lod": 1,
+        "path": "/models/marble-altar/v1/lod1.glb",
+        "bytes": 507324,
+        "sha256": "665a0c37fc8422f6ef520cb89fada31c0c1bc8094192c0005b95f3a9bfc6e664",
+        "triangles": 2692
+      },
+      {
+        "lod": 2,
+        "path": "/models/marble-altar/v1/lod2.glb",
+        "bytes": 49708,
+        "sha256": "7649178f8b95041d3e077b01b6b89330fdc28a142a0edc7494e574c297b492d2",
+        "triangles": 772
+      }
+    ]
+  },
+  {
+    "slug": "metro-platform-column",
+    "name": "Metro Platform Column",
+    "category": "buildings",
+    "tags": [
+      "metro",
+      "subway",
+      "column",
+      "pillar",
+      "station",
+      "underground",
+      "kit piece"
+    ],
+    "description": "Square platform column about 0.6 m wide and 4.6 m tall for a metro station. Finished to match the cream tiled station walls.",
+    "license": "CC0-1.0",
+    "version": 1,
+    "changes": "First release.",
+    "created": "2026-11-07",
+    "updated": "2026-11-07",
+    "units": "meters",
+    "up": "+Y",
+    "forward": "+Z",
+    "dimensions": {
+      "x": 0.6,
+      "y": 4.611,
+      "z": 0.6
+    },
+    "parts": [],
+    "animations": [],
+    "wind": false,
+    "preview": "/models/metro-platform-column/v1/preview.webp",
+    "files": [
+      {
+        "lod": 0,
+        "path": "/models/metro-platform-column/v1/lod0.glb",
+        "bytes": 96836,
+        "sha256": "e90a70b9cfe25ed5f0a17f3396ab8ce7d04f74c6ba76dece7fdf32601abd01aa",
+        "triangles": 352
+      },
+      {
+        "lod": 1,
+        "path": "/models/metro-platform-column/v1/lod1.glb",
+        "bytes": 41864,
+        "sha256": "c870af24a987fcaf75a39082c803808a7b35d141a0e6c9ce934ae84c9b742d9e",
+        "triangles": 252
+      },
+      {
+        "lod": 2,
+        "path": "/models/metro-platform-column/v1/lod2.glb",
+        "bytes": 18660,
+        "sha256": "aaab7f67b1b9baa6d729f0fb806ddf475306efc912cd3793e5bd1082b86f00c6",
+        "triangles": 40
+      }
+    ]
+  },
+  {
+    "slug": "museum-fluted-column",
+    "name": "Museum Fluted Column",
+    "category": "buildings",
+    "tags": [
+      "museum",
+      "classical",
+      "neoclassical",
+      "column",
+      "fluted column",
+      "pillar",
+      "marble",
+      "interior",
+      "modular",
+      "kit piece"
+    ],
+    "description": "A free standing fluted marble column 8 m tall on a square limestone plinth. It carries a plain block at the top to meet a cornice or vault springing.",
+    "license": "CC0-1.0",
+    "version": 1,
+    "changes": "First release.",
+    "created": "2026-11-07",
+    "updated": "2026-11-07",
+    "units": "meters",
+    "up": "+Y",
+    "forward": "+Z",
+    "dimensions": {
+      "x": 1.22,
+      "y": 8,
+      "z": 1.22
+    },
+    "parts": [],
+    "animations": [],
+    "wind": false,
+    "preview": "/models/museum-fluted-column/v1/preview.webp",
+    "files": [
+      {
+        "lod": 0,
+        "path": "/models/museum-fluted-column/v1/lod0.glb",
+        "bytes": 195300,
+        "sha256": "300ac9bb650ad2451bee3935631d785f11ddcd1ab6688e023cadeab43582d513",
+        "triangles": 4248
+      },
+      {
+        "lod": 1,
+        "path": "/models/museum-fluted-column/v1/lod1.glb",
+        "bytes": 88376,
+        "sha256": "ca01ed30e150069cb0a1e716fac081abb8b034a7fe12b6858777adb98d532b5c",
+        "triangles": 2776
+      },
+      {
+        "lod": 2,
+        "path": "/models/museum-fluted-column/v1/lod2.glb",
+        "bytes": 32480,
+        "sha256": "26e84d1ab0794f76f1b100b63adf984426e5e7974c66aa1acff78dd1adf89ecc",
+        "triangles": 968
+      }
+    ]
+  },
+  {
+    "slug": "sunken-broken-column",
+    "name": "Sunken Broken Column",
+    "category": "props",
+    "tags": [
+      "ruins",
+      "stone",
+      "classical",
+      "underwater",
+      "seabed",
+      "ocean",
+      "atlantis",
+      "diving",
+      "column",
+      "pillar",
+      "broken"
+    ],
+    "description": "The lower part of a fluted classical column snapped off about 2.2 m up, standing on the seabed. Pale stone pitted and crusted with algae, sponges and silt.",
+    "license": "CC0-1.0",
+    "version": 1,
+    "changes": "First release.",
+    "created": "2026-11-07",
+    "updated": "2026-11-07",
+    "units": "meters",
+    "up": "+Y",
+    "forward": "+Z",
+    "dimensions": {
+      "x": 1.255,
+      "y": 2.178,
+      "z": 1.243
+    },
+    "parts": [],
+    "animations": [],
+    "wind": false,
+    "preview": "/models/sunken-broken-column/v1/preview.webp",
+    "files": [
+      {
+        "lod": 0,
+        "path": "/models/sunken-broken-column/v1/lod0.glb",
+        "bytes": 456096,
+        "sha256": "09ca8985bd3ef7c1dbe76d50e60775ed60bc2d0f25effea5cdada99fdb82b3cc",
+        "triangles": 1928
+      },
+      {
+        "lod": 1,
+        "path": "/models/sunken-broken-column/v1/lod1.glb",
+        "bytes": 162004,
+        "sha256": "8d402cd28efa2ef6d832a2ec7c46a533bb2067a279de3018dce486b9a5db891e",
+        "triangles": 604
+      },
+      {
+        "lod": 2,
+        "path": "/models/sunken-broken-column/v1/lod2.glb",
+        "bytes": 67888,
+        "sha256": "2c44a9662bd7acc20e29a1e2f4c0317a3a1fe76bf3960d276e67faad4dfa4188",
+        "triangles": 108
+      }
+    ]
+  },
+  {
+    "slug": "sunken-fallen-column",
+    "name": "Sunken Fallen Column",
+    "category": "props",
+    "tags": [
+      "ruins",
+      "stone",
+      "classical",
+      "underwater",
+      "seabed",
+      "ocean",
+      "atlantis",
+      "diving",
+      "column",
+      "fallen"
+    ],
+    "description": "A classical fluted column fallen on the seabed and broken into drums, about 4 m long and 1 m high. Pale stone pitted and crusted with algae, sponges and silt.",
+    "license": "CC0-1.0",
+    "version": 1,
+    "changes": "First release.",
+    "created": "2026-11-07",
+    "updated": "2026-11-07",
+    "units": "meters",
+    "up": "+Y",
+    "forward": "+Z",
+    "dimensions": {
+      "x": 4.014,
+      "y": 0.988,
+      "z": 1.979
+    },
+    "parts": [],
+    "animations": [],
+    "wind": false,
+    "preview": "/models/sunken-fallen-column/v1/preview.webp",
+    "files": [
+      {
+        "lod": 0,
+        "path": "/models/sunken-fallen-column/v1/lod0.glb",
+        "bytes": 620188,
+        "sha256": "db530e227cd7380b262bd3c062093c13b52323cd82c09c77d84ca6828db410b0",
+        "triangles": 3792
+      },
+      {
+        "lod": 1,
+        "path": "/models/sunken-fallen-column/v1/lod1.glb",
+        "bytes": 269728,
+        "sha256": "fa6c38a14bbb95fd57d762fdcde24787711873768c08cae199f9fd10813e5ba6",
+        "triangles": 1196
+      },
+      {
+        "lod": 2,
+        "path": "/models/sunken-fallen-column/v1/lod2.glb",
+        "bytes": 132740,
+        "sha256": "b79966f5c901f0a770b3f54d24f7c0f0e61c60d98d3560746dd7faf34a90e8d2",
+        "triangles": 228
+      }
+    ]
+  },
+  {
+    "slug": "sunken-fluted-column",
+    "name": "Sunken Fluted Column",
+    "category": "props",
+    "tags": [
+      "ruins",
+      "stone",
+      "classical",
+      "underwater",
+      "seabed",
+      "ocean",
+      "atlantis",
+      "diving",
+      "column",
+      "pillar"
+    ],
+    "description": "A whole classical fluted stone column standing on the seabed, about 4 m tall and 1.1 m wide at its base and capital. Pale stone pitted and crusted with algae, sponges and silt.",
+    "license": "CC0-1.0",
+    "version": 1,
+    "changes": "First release.",
+    "created": "2026-11-07",
+    "updated": "2026-11-07",
+    "units": "meters",
+    "up": "+Y",
+    "forward": "+Z",
+    "dimensions": {
+      "x": 1.112,
+      "y": 3.966,
+      "z": 1.132
+    },
+    "parts": [],
+    "animations": [],
+    "wind": false,
+    "preview": "/models/sunken-fluted-column/v1/preview.webp",
+    "files": [
+      {
+        "lod": 0,
+        "path": "/models/sunken-fluted-column/v1/lod0.glb",
+        "bytes": 1100416,
+        "sha256": "80c1f34d4dbf54f9e66a94a0091490fb78d0cdd80f7af200fce3241b4c7054d6",
+        "triangles": 3572
+      },
+      {
+        "lod": 1,
+        "path": "/models/sunken-fluted-column/v1/lod1.glb",
+        "bytes": 307728,
+        "sha256": "f554de529c7e45ab8da20fcc6d6a205f5574caba486b0deacac6366a056f3ac7",
+        "triangles": 1092
+      },
+      {
+        "lod": 2,
+        "path": "/models/sunken-fluted-column/v1/lod2.glb",
+        "bytes": 131340,
+        "sha256": "c4d74b7e2e7cd4eebf6681aa8bcb720a67ff0724c5db6caec93816931f17d034",
+        "triangles": 188
+      }
+    ]
+  },
+  {
+    "slug": "tiled-pool-room-pillar",
+    "name": "Tiled Pool Room Pillar",
+    "category": "buildings",
+    "tags": [
+      "liminal",
+      "horror",
+      "interior",
+      "modular",
+      "kit",
+      "building",
+      "pool",
+      "swimming pool",
+      "tiles",
+      "ceramic tile",
+      "walking sim",
+      "pillar",
+      "column",
+      "pier"
+    ],
+    "description": "A 0.5 m square tiled pier 4.05 m tall with rounded corners and aqua bands, for the grid nodes of a pool hall.",
+    "license": "CC0-1.0",
+    "version": 1,
+    "changes": "First release.",
+    "created": "2026-11-07",
+    "updated": "2026-11-07",
+    "units": "meters",
+    "up": "+Y",
+    "forward": "+Z",
+    "dimensions": {
+      "x": 0.5,
+      "y": 4.05,
+      "z": 0.5
+    },
+    "parts": [],
+    "animations": [],
+    "wind": false,
+    "preview": "/models/tiled-pool-room-pillar/v1/preview.webp",
+    "files": [
+      {
+        "lod": 0,
+        "path": "/models/tiled-pool-room-pillar/v1/lod0.glb",
+        "bytes": 586592,
+        "sha256": "6b6e8e995b67ac2a54b439e760a682f2bcd137fb6a69047842814c086b2bce3f",
+        "triangles": 60
+      },
+      {
+        "lod": 1,
+        "path": "/models/tiled-pool-room-pillar/v1/lod1.glb",
+        "bytes": 229656,
+        "sha256": "6d24c649aa810b3050399bf10367aabc42f2c7294d36155f51a3df7508f5ba40",
+        "triangles": 36
+      },
+      {
+        "lod": 2,
+        "path": "/models/tiled-pool-room-pillar/v1/lod2.glb",
+        "bytes": 84368,
+        "sha256": "66145ce01c4806d5417c3148ff1a74872a6a644029d1fdd71d6f60f59a743cc5",
+        "triangles": 34
+      }
+    ]
+  },
+  {
+    "slug": "unfinished-column-drum",
+    "name": "Unfinished Column Drum",
+    "category": "buildings",
+    "tags": [
+      "classical",
+      "ruins",
+      "greek",
+      "roman",
+      "temple",
+      "marble",
+      "ancient",
+      "modular",
+      "column",
+      "drum",
+      "block",
+      "quarry",
+      "unfinished",
+      "debris"
+    ],
+    "description": "A plain, unfluted marble column drum about 1 m tall and 1 m across, with two lifting bosses still on its sides. The stone is weathered and dusty at the foot.",
+    "license": "CC0-1.0",
+    "version": 1,
+    "changes": "First release.",
+    "created": "2026-11-07",
+    "updated": "2026-11-07",
+    "units": "meters",
+    "up": "+Y",
+    "forward": "+Z",
+    "dimensions": {
+      "x": 1.292,
+      "y": 0.99,
+      "z": 1.294
+    },
+    "parts": [],
+    "animations": [],
+    "wind": false,
+    "preview": "/models/unfinished-column-drum/v1/preview.webp",
+    "files": [
+      {
+        "lod": 0,
+        "path": "/models/unfinished-column-drum/v1/lod0.glb",
+        "bytes": 1549900,
+        "sha256": "6ea754a6f7901bd07da8e07b3a53e56f19167f8d9f9f68529c29ce1dfc5f9a6c",
+        "triangles": 430
+      },
+      {
+        "lod": 1,
+        "path": "/models/unfinished-column-drum/v1/lod1.glb",
+        "bytes": 408796,
+        "sha256": "1ed52017278e20be66a30181705ed26d4b8c14708d1f3b8c426b36fe58b1a710",
+        "triangles": 224
+      },
+      {
+        "lod": 2,
+        "path": "/models/unfinished-column-drum/v1/lod2.glb",
+        "bytes": 30572,
+        "sha256": "f2707077516e15307e62506b052e01d2a0fa4af2c5af287c2fc08be8194d0ac8",
+        "triangles": 116
+      }
+    ]
+  },
+  {
+    "slug": "vault-pillar",
+    "name": "Stone Vault Pillar",
+    "category": "buildings",
+    "tags": [
+      "vault",
+      "pillar",
+      "pier",
+      "column",
+      "cellar",
+      "crypt",
+      "dungeon",
+      "stone",
+      "granite",
+      "masonry",
+      "modular",
+      "kit",
+      "village",
+      "halloween"
+    ],
+    "description": "Square granite cellar pillar, 0.6 m across and 4 m tall, on a chamfered plinth with a simple chamfered capital. Dressed blocks in courses with crisp edges and damp at the foot. It stands centred on a grid corner, covering where two walls meet or carrying vaults.",
+    "license": "CC0-1.0",
+    "version": 1,
+    "changes": "First release.",
+    "created": "2026-10-27",
+    "updated": "2026-10-27",
+    "units": "meters",
+    "up": "+Y",
+    "forward": "+Z",
+    "dimensions": {
+      "x": 0.819,
+      "y": 4,
+      "z": 0.823
+    },
+    "parts": [],
+    "animations": [],
+    "wind": false,
+    "preview": "/models/vault-pillar/v1/preview.webp",
+    "files": [
+      {
+        "lod": 0,
+        "path": "/models/vault-pillar/v1/lod0.glb",
+        "bytes": 870920,
+        "sha256": "22ba65b632b40ed8f41860baf995e0132aff4a2a54f5220d97e50b9f75134b88",
+        "triangles": 6514
+      },
+      {
+        "lod": 1,
+        "path": "/models/vault-pillar/v1/lod1.glb",
+        "bytes": 288800,
+        "sha256": "f6950be6fcab8f6511ff934d0e74acfa0fed4f06916a82006ebdd93f485da85c",
+        "triangles": 2946
+      },
+      {
+        "lod": 2,
+        "path": "/models/vault-pillar/v1/lod2.glb",
+        "bytes": 68408,
+        "sha256": "cfcb37a7a9e8a3ee300d953a0e0ed6e73643d9d3e33269c41d4368f7d3769f7e",
+        "triangles": 250
+      }
+    ]
+  },
+  {
+    "slug": "weathered-doric-column",
+    "name": "Weathered Doric Column",
+    "category": "buildings",
+    "tags": [
+      "classical",
+      "ruins",
+      "greek",
+      "roman",
+      "temple",
+      "marble",
+      "ancient",
+      "modular",
+      "column",
+      "doric",
+      "pillar",
+      "fluted"
+    ],
+    "description": "A 5.4 m fluted Doric marble column with entasis, built of five drums under a plain cushion capital. The arrises are chipped and the stone is sun bleached, with lichen and rain streaks.",
+    "license": "CC0-1.0",
+    "version": 1,
+    "changes": "First release.",
+    "created": "2026-11-07",
+    "updated": "2026-11-07",
+    "units": "meters",
+    "up": "+Y",
+    "forward": "+Z",
+    "dimensions": {
+      "x": 1.21,
+      "y": 5.42,
+      "z": 1.139
+    },
+    "parts": [],
+    "animations": [],
+    "wind": false,
+    "preview": "/models/weathered-doric-column/v1/preview.webp",
+    "files": [
+      {
+        "lod": 0,
+        "path": "/models/weathered-doric-column/v1/lod0.glb",
+        "bytes": 1650964,
+        "sha256": "325ccc29e400473d43ae45ea78998d2a0ff4c735d2bfcb04fe0321ee54fc4379",
+        "triangles": 8018
+      },
+      {
+        "lod": 1,
+        "path": "/models/weathered-doric-column/v1/lod1.glb",
+        "bytes": 459332,
+        "sha256": "79e560a47dbc45e7549492a5e96c42d1bacd10cc751a7593707be8a87f13adbf",
+        "triangles": 2938
+      },
+      {
+        "lod": 2,
+        "path": "/models/weathered-doric-column/v1/lod2.glb",
+        "bytes": 32524,
+        "sha256": "382dae631c766aaffd799c0c0d886805403381ca76314008c287c000a46ad4e1",
+        "triangles": 340
+      }
+    ]
+  },
+  {
+    "slug": "weathered-ionic-column",
+    "name": "Weathered Ionic Column",
+    "category": "buildings",
+    "tags": [
+      "classical",
+      "ruins",
+      "greek",
+      "roman",
+      "temple",
+      "marble",
+      "ancient",
+      "modular",
+      "column",
+      "ionic",
+      "pillar",
+      "fluted",
+      "volute"
+    ],
+    "description": "A 5.4 m fluted Ionic marble column on a moulded base, with a scroll capital and egg and dart band. The stone is sun bleached and chipped, with lichen and rain streaks.",
+    "license": "CC0-1.0",
+    "version": 1,
+    "changes": "First release.",
+    "created": "2026-11-07",
+    "updated": "2026-11-07",
+    "units": "meters",
+    "up": "+Y",
+    "forward": "+Z",
+    "dimensions": {
+      "x": 1.146,
+      "y": 5.421,
+      "z": 1.145
+    },
+    "parts": [],
+    "animations": [],
+    "wind": false,
+    "preview": "/models/weathered-ionic-column/v1/preview.webp",
+    "files": [
+      {
+        "lod": 0,
+        "path": "/models/weathered-ionic-column/v1/lod0.glb",
+        "bytes": 1841352,
+        "sha256": "706e9898beb5f86fe783e5a4ad8444b1b8097ff78c11032a5d8d52bc7e24b052",
+        "triangles": 17186
+      },
+      {
+        "lod": 1,
+        "path": "/models/weathered-ionic-column/v1/lod1.glb",
+        "bytes": 537024,
+        "sha256": "671d00cfe690cc213843133dcf2194294ac56cd5fdcd5ed79bedbd5ef28b23e7",
+        "triangles": 6218
+      },
+      {
+        "lod": 2,
+        "path": "/models/weathered-ionic-column/v1/lod2.glb",
+        "bytes": 42408,
+        "sha256": "0ebd706dd9dcd24232a9bc4658f07ace29f1691c674b63b31125adc58c088863",
+        "triangles": 708
+      }
+    ]
+  },
+  {
+    "slug": "weathered-ledger-gravestone",
+    "name": "Weathered Ledger Gravestone",
+    "category": "seasonal",
+    "tags": [
+      "gravestone",
+      "headstone",
+      "tombstone",
+      "grave",
+      "cemetery",
+      "churchyard",
+      "stone",
+      "halloween",
+      "ledger",
+      "tomb"
+    ],
+    "description": "A flat ledger slab lying on a low stepped base over a grave, about 2 m long, 0.9 m wide and 0.4 m high. Weathered, with lichen, black crust and moss toward the base; the front is blank and worn.",
+    "license": "CC0-1.0",
+    "version": 1,
+    "changes": "First release.",
+    "created": "2026-11-07",
+    "updated": "2026-11-07",
+    "units": "meters",
+    "up": "+Y",
+    "forward": "+Z",
+    "dimensions": {
+      "x": 0.933,
+      "y": 0.365,
+      "z": 1.956
+    },
+    "parts": [],
+    "animations": [],
+    "wind": false,
+    "preview": "/models/weathered-ledger-gravestone/v1/preview.webp",
+    "files": [
+      {
+        "lod": 0,
+        "path": "/models/weathered-ledger-gravestone/v1/lod0.glb",
+        "bytes": 351800,
+        "sha256": "5bf1613772fd38e9fc248a32294c34e7325ee844b9690a79ad4935cdaaa2a0fb",
+        "triangles": 1500
+      },
+      {
+        "lod": 1,
+        "path": "/models/weathered-ledger-gravestone/v1/lod1.glb",
+        "bytes": 78616,
+        "sha256": "affe52be5288f96a18ad62fe1fc03d5e0f405854327272221faa59b134fc2835",
+        "triangles": 260
+      },
+      {
+        "lod": 2,
+        "path": "/models/weathered-ledger-gravestone/v1/lod2.glb",
+        "bytes": 27568,
+        "sha256": "2fa15fbde976f9c12e5e327d07d05f085bd870c7453f907900f8b733a81f3ebc",
+        "triangles": 30
+      }
+    ]
+  },
+  {
+    "slug": "weathered-pointed-top-gravestone",
+    "name": "Weathered Pointed-Top Gravestone",
+    "category": "seasonal",
+    "tags": [
+      "gravestone",
+      "headstone",
+      "tombstone",
+      "grave",
+      "cemetery",
+      "churchyard",
+      "stone",
+      "halloween",
+      "granite"
+    ],
+    "description": "An upright headstone with a pointed gothic arch top, about 1.3 m tall and 0.6 m wide, in dark granite. Weathered, with lichen, black crust and moss toward the base; the front is blank and worn.",
+    "license": "CC0-1.0",
+    "version": 1,
+    "changes": "First release.",
+    "created": "2026-11-07",
+    "updated": "2026-11-07",
+    "units": "meters",
+    "up": "+Y",
+    "forward": "+Z",
+    "dimensions": {
+      "x": 0.618,
+      "y": 1.309,
+      "z": 0.162
+    },
+    "parts": [],
+    "animations": [],
+    "wind": false,
+    "preview": "/models/weathered-pointed-top-gravestone/v1/preview.webp",
+    "files": [
+      {
+        "lod": 0,
+        "path": "/models/weathered-pointed-top-gravestone/v1/lod0.glb",
+        "bytes": 182904,
+        "sha256": "7e596830e522a981a2454c06a1dfbbc6ef6918144952b7a877465128aed18a00",
+        "triangles": 1500
+      },
+      {
+        "lod": 1,
+        "path": "/models/weathered-pointed-top-gravestone/v1/lod1.glb",
+        "bytes": 68668,
+        "sha256": "711ae27d221685561ba89d52dd8950978e48dcbd4f2cccd39f70a13bf185b90f",
+        "triangles": 420
+      },
+      {
+        "lod": 2,
+        "path": "/models/weathered-pointed-top-gravestone/v1/lod2.glb",
+        "bytes": 33664,
+        "sha256": "915d96ec13863a7eb288931bf295134ff8de3fb7b510cae6ca26e0a7c2e36126",
+        "triangles": 58
+      }
+    ]
+  },
+  {
+    "slug": "weathered-round-top-gravestone",
+    "name": "Weathered Round-Top Gravestone",
+    "category": "seasonal",
+    "tags": [
+      "gravestone",
+      "headstone",
+      "tombstone",
+      "grave",
+      "cemetery",
+      "churchyard",
+      "stone",
+      "halloween",
+      "limestone"
+    ],
+    "description": "A plain upright headstone with a rounded top, about 1.1 m tall and 0.7 m wide, in pale limestone. Weathered, with lichen, black crust and moss toward the base; the front is blank and worn.",
+    "license": "CC0-1.0",
+    "version": 1,
+    "changes": "First release.",
+    "created": "2026-11-07",
+    "updated": "2026-11-07",
+    "units": "meters",
+    "up": "+Y",
+    "forward": "+Z",
+    "dimensions": {
+      "x": 0.671,
+      "y": 1.071,
+      "z": 0.157
+    },
+    "parts": [],
+    "animations": [],
+    "wind": false,
+    "preview": "/models/weathered-round-top-gravestone/v1/preview.webp",
+    "files": [
+      {
+        "lod": 0,
+        "path": "/models/weathered-round-top-gravestone/v1/lod0.glb",
+        "bytes": 155496,
+        "sha256": "28bef40859f73c270d55a2911344db450ef3b12407451fa29c3d278bca7c1e38",
+        "triangles": 1500
+      },
+      {
+        "lod": 1,
+        "path": "/models/weathered-round-top-gravestone/v1/lod1.glb",
+        "bytes": 87252,
+        "sha256": "38ee087ca476e0af422ec4df8236e35aabc6a9887accca83c7b586de0042623e",
+        "triangles": 418
+      },
+      {
+        "lod": 2,
+        "path": "/models/weathered-round-top-gravestone/v1/lod2.glb",
+        "bytes": 23980,
+        "sha256": "5f6fa8315161e651f9ab0e128f0ed5cc56d10527591ace746692d34f1c9102e2",
+        "triangles": 60
+      }
+    ]
+  },
+  {
+    "slug": "weathered-stone-cross-gravestone",
+    "name": "Weathered Stone Cross Gravestone",
+    "category": "seasonal",
+    "tags": [
+      "gravestone",
+      "headstone",
+      "tombstone",
+      "grave",
+      "cemetery",
+      "churchyard",
+      "stone",
+      "halloween",
+      "cross"
+    ],
+    "description": "A stone cross on a stepped square plinth, about 1.3 m tall, in grey stone. Weathered, with lichen, black crust and moss toward the base; the front is blank and worn.",
+    "license": "CC0-1.0",
+    "version": 1,
+    "changes": "First release.",
+    "created": "2026-11-07",
+    "updated": "2026-11-07",
+    "units": "meters",
+    "up": "+Y",
+    "forward": "+Z",
+    "dimensions": {
+      "x": 0.564,
+      "y": 1.263,
+      "z": 0.382
+    },
+    "parts": [],
+    "animations": [],
+    "wind": false,
+    "preview": "/models/weathered-stone-cross-gravestone/v1/preview.webp",
+    "files": [
+      {
+        "lod": 0,
+        "path": "/models/weathered-stone-cross-gravestone/v1/lod0.glb",
+        "bytes": 370104,
+        "sha256": "74c98be73035affa586a8f50f403fda20aaeb8c7aa761bd1e7b55d584a04fb8d",
+        "triangles": 1900
+      },
+      {
+        "lod": 1,
+        "path": "/models/weathered-stone-cross-gravestone/v1/lod1.glb",
+        "bytes": 89264,
+        "sha256": "bde304ec5308843f54adc6436933357649b469e0ee1fcc6b6af0eb6d05efd984",
+        "triangles": 560
+      },
+      {
+        "lod": 2,
+        "path": "/models/weathered-stone-cross-gravestone/v1/lod2.glb",
+        "bytes": 56616,
+        "sha256": "d298686caefa5f6bfa4cf8182a9893a8a6cec8b4df3f90ab76901ebb0e369369",
+        "triangles": 110
+      }
+    ]
+  },
+  {
+    "slug": "yellow-office-maze-pillar",
+    "name": "Yellow Office Maze Pillar",
+    "category": "buildings",
+    "tags": [
+      "liminal",
+      "horror",
+      "interior",
+      "modular",
+      "kit",
+      "building",
+      "office",
+      "maze",
+      "walking sim",
+      "damp",
+      "pillar",
+      "column",
+      "wallpaper"
+    ],
+    "description": "A 0.6 m square office column 2.75 m tall, papered in faded yellow wallpaper, with steel corner guards and a blank fire alarm call point.",
+    "license": "CC0-1.0",
+    "version": 1,
+    "changes": "First release.",
+    "created": "2026-11-07",
+    "updated": "2026-11-07",
+    "units": "meters",
+    "up": "+Y",
+    "forward": "+Z",
+    "dimensions": {
+      "x": 0.624,
+      "y": 2.75,
+      "z": 0.652
+    },
+    "parts": [],
+    "animations": [],
+    "wind": false,
+    "preview": "/models/yellow-office-maze-pillar/v1/preview.webp",
+    "files": [
+      {
+        "lod": 0,
+        "path": "/models/yellow-office-maze-pillar/v1/lod0.glb",
+        "bytes": 1043008,
+        "sha256": "47dcb9304aee220f4c5c5b830768e3c2c7ab72d8debcbc1161c0ee91c5bf4e6a",
+        "triangles": 204
+      },
+      {
+        "lod": 1,
+        "path": "/models/yellow-office-maze-pillar/v1/lod1.glb",
+        "bytes": 333808,
+        "sha256": "a4149aa3a5de295f881fedcc01cf5dee0e232ead1f7fd52e55ae4142f9ef34d3",
+        "triangles": 164
+      },
+      {
+        "lod": 2,
+        "path": "/models/yellow-office-maze-pillar/v1/lod2.glb",
+        "bytes": 103472,
+        "sha256": "60905ca9cebcc8202cd7b5143ca81fbe3d939557aa05d457546c9a4b19e09e68",
+        "triangles": 26
+      }
+    ]
+  }
+]

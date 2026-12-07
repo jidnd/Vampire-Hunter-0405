@@ -1,0 +1,1 @@
+PASS Development player scene and input initialized using an isolated smoke-test save. No startup exceptions or shader errors detected.

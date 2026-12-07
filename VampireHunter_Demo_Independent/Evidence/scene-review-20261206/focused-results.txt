@@ -1,0 +1,9 @@
+Unity 2022.3.62f3 / WindowsEditor
+Scene review probes: route fixtures and camera renders are not a full OS-input playthrough.
+CAMERA / focused-04-entry-before actor=(0.00, 0.02, 3.00) camera=(0.00, 2.80, 0.34) reach=3.075426 headViewport=(0.50, 0.64, 2.83) feetViewport=(0.50, 0.24, 3.70) inside8=False chestObstruction=none
+ENTRY_FOREGROUND / footObstruction=none cameraMask=layer8 entryLayer=0 entryBounds=Center: (0.00, 1.00, 1.00), Extents: (1.00, 1.00, 0.15)
+CAMERA / focused-05-survivor-before actor=(8.20, 0.02, 49.00) camera=(10.65, 1.79, 49.00) reach=2.506968 headViewport=(0.50, 0.68, 2.40) feetViewport=(0.50, 0.10, 2.77) inside8=False chestObstruction=none
+SURVIVOR_FOREGROUND / NPC=(9.00, 0.00, 49.00) actor=(8.20, 0.02, 49.00) camera=(10.65, 1.79, 49.00) enabledNpcColliders=0 renderers=80
+RuntimeErrors=0
+
+ProbeExit=0

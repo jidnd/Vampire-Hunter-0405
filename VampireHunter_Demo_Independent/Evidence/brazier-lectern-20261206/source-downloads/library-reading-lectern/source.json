@@ -1,0 +1,13 @@
+{
+  "name": "Library Reading Lectern",
+  "sourceUrl": "https://tevy.dev/models/library-reading-lectern",
+  "license": "CC0-1.0",
+  "nodePrefix": "",
+  "files": [
+    {
+      "sha256": "eb0d893d204f62b89fc9dbf458e65d8c1845dda1a55a6f30f1bbe48c661e1e2d"
+    }
+  ],
+  "downloadUrl": "https://tevy.dev/models/library-reading-lectern/v1/lod0.glb",
+  "anonymous_download": true
+}

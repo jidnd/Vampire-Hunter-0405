@@ -1,0 +1,28 @@
+Unity 2022.3.62f3 / WindowsEditor
+API-driven real Play Mode; no synthetic keyboard/mouse.
+PASS both the default build profile and explicit build target the current 04 / 05 scene
+PASS player agent registers after the baked surface becomes available
+PASS guardian agent registers after the baked surface becomes available
+PASS unlocked 04 to 05 passage has a complete real navigation path
+PASS safe 05 arrival persists across JSON reload
+PASS continuing an exploratory 05 save uses its safe preparation entry
+PASS 05 to 04 return path stays physically navigable outside combat
+PASS walking back into 04 preserves the same player's resources and records its room
+PASS loading a development preset does not overwrite the normal save
+PASS development progress is saved to its isolated slot
+PASS normal progress and health can be restored after a destructive test preset
+PASS presentation can take control without a second camera
+PASS presentation owns follow camera and freezes gameplay time
+PASS damage, skills and dodging are blocked during a presentation
+PASS AI movement and ritual deadlines do not advance while control is withheld
+PASS pausing also suspends the unscaled presentation clock
+PASS skip commits exactly once and persists the watched marker
+PASS skip restores camera ownership, FOV and the original gameplay clock
+PASS the frame returning control drains presentation input
+PASS an already watched presentation is not replayed on the same save
+PASS input becomes usable after the release frames
+PASS a new presentation can be started after the previous one ends
+PASS disabling a presenter restores the world without committing an unfinished event
+PASS natural completion uses the same event path as skipping
+PASS natural completion persists exactly one event and releases control
+Exit=0

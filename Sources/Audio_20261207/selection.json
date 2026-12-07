@@ -1,0 +1,202 @@
+{
+  "items": [
+    {
+      "id": "DungeonAmbience",
+      "sourceArchive": null,
+      "sourceFile": "dungeon_ambient_1_0.ogg",
+      "raw": "Assets/Crypt/Audio/Raw/DungeonAmbience.ogg",
+      "loop": true,
+      "maxSeconds": 30,
+      "sha256": "df491823e4877371c34dbda4e9321cd83a4a14fa7573cee0ebca1ae423b70e6e"
+    },
+    {
+      "id": "FireLoop",
+      "sourceArchive": null,
+      "sourceFile": "fire.wav",
+      "raw": "Assets/Crypt/Audio/Raw/FireLoop.wav",
+      "loop": true,
+      "maxSeconds": 16,
+      "sha256": "7614f78cb16f89bb5d68af4f1bd4d584cdf6b6797de63a35cf5b7bc9bb22b54c"
+    },
+    {
+      "id": "Swish1",
+      "sourceArchive": "swishes.zip",
+      "sourceFile": "swishes/swish-1.wav",
+      "raw": "Assets/Crypt/Audio/Raw/Swish1.wav",
+      "loop": false,
+      "maxSeconds": 1.2,
+      "sha256": "9a15c881345c1ce1c39cc31f52f081c8c4dc81fa41111e0079400f39d3ba0e45"
+    },
+    {
+      "id": "Swish3",
+      "sourceArchive": "swishes.zip",
+      "sourceFile": "swishes/swish-3.wav",
+      "raw": "Assets/Crypt/Audio/Raw/Swish3.wav",
+      "loop": false,
+      "maxSeconds": 1.2,
+      "sha256": "55b100e2c67fa43dad8510e31e85bbd51a68d5ce84a6e0259e21e19030083e24"
+    },
+    {
+      "id": "Swish10",
+      "sourceArchive": "swishes.zip",
+      "sourceFile": "swishes/swish-10.wav",
+      "raw": "Assets/Crypt/Audio/Raw/Swish10.wav",
+      "loop": false,
+      "maxSeconds": 1.2,
+      "sha256": "4f7381a76f280d3f36f962ac3f44f16f77eec44797f30715d063c81ea3859024"
+    },
+    {
+      "id": "Clash1",
+      "sourceArchive": "sword_clash_-_starninjas_0.zip",
+      "sourceFile": "sword_clash.1.ogg",
+      "raw": "Assets/Crypt/Audio/Raw/Clash1.ogg",
+      "loop": false,
+      "maxSeconds": 1.2,
+      "sha256": "5c5e78e466ba78fe2414f2b7a2a6eb674822ccfc8a8bc9fda32be22f5dde5e69"
+    },
+    {
+      "id": "Clash3",
+      "sourceArchive": "sword_clash_-_starninjas_0.zip",
+      "sourceFile": "sword_clash.3.ogg",
+      "raw": "Assets/Crypt/Audio/Raw/Clash3.ogg",
+      "loop": false,
+      "maxSeconds": 1.2,
+      "sha256": "6c588bc79b7e4fe202e3b65fa849954d684d2d2342f6ad04813540854c421663"
+    },
+    {
+      "id": "Clash5",
+      "sourceArchive": "sword_clash_-_starninjas_0.zip",
+      "sourceFile": "sword_clash.5.ogg",
+      "raw": "Assets/Crypt/Audio/Raw/Clash5.ogg",
+      "loop": false,
+      "maxSeconds": 1.2,
+      "sha256": "09e36369f2556e6a234ce78ec797447518ef7671f8224fc64747a7fa66ea229a"
+    },
+    {
+      "id": "MetalOpen",
+      "sourceArchive": "100-CC0-wood-metal-SFX.zip",
+      "sourceFile": "metal_open_01.ogg",
+      "raw": "Assets/Crypt/Audio/Raw/MetalOpen.ogg",
+      "loop": false,
+      "maxSeconds": 3,
+      "sha256": "b68844e779fd0d4234bd2511d91db1c72cbf10fa9bc0bbd49f3be6bdb311eb6d"
+    },
+    {
+      "id": "MetalClose",
+      "sourceArchive": "100-CC0-wood-metal-SFX.zip",
+      "sourceFile": "metal_close_01.ogg",
+      "raw": "Assets/Crypt/Audio/Raw/MetalClose.ogg",
+      "loop": false,
+      "maxSeconds": 3,
+      "sha256": "f504b912782760ff3ec25814db6c27bd2d884a94cda2a94d0ffbec921ab478b6"
+    },
+    {
+      "id": "ChainKeys",
+      "sourceArchive": "100-CC0-wood-metal-SFX.zip",
+      "sourceFile": "keys_01.ogg",
+      "raw": "Assets/Crypt/Audio/Raw/ChainKeys.ogg",
+      "loop": false,
+      "maxSeconds": 3,
+      "sha256": "8bc33b2545a8bd9c1b0e2c47665c6bb9ca981ab972415f66a2d468d0b4921a5a"
+    },
+    {
+      "id": "MetalSheet",
+      "sourceArchive": "100-CC0-wood-metal-SFX.zip",
+      "sourceFile": "metal_sheet_01.ogg",
+      "raw": "Assets/Crypt/Audio/Raw/MetalSheet.ogg",
+      "loop": false,
+      "maxSeconds": 3,
+      "sha256": "114002a50404928b5e257d1d188d1da5f197c251868ef37182e9aba15bca7a72"
+    },
+    {
+      "id": "Crack",
+      "sourceArchive": "100-CC0-wood-metal-SFX.zip",
+      "sourceFile": "wood_cracking_01.ogg",
+      "raw": "Assets/Crypt/Audio/Raw/Crack.ogg",
+      "loop": false,
+      "maxSeconds": 3,
+      "sha256": "ee00fa26ec72a2bd05adc71a4edf6627db2adedc6f0416ef6788c4790c1d2724"
+    },
+    {
+      "id": "BodyHit",
+      "sourceArchive": "100-CC0-wood-metal-SFX.zip",
+      "sourceFile": "wood_hit_01.ogg",
+      "raw": "Assets/Crypt/Audio/Raw/BodyHit.ogg",
+      "loop": false,
+      "maxSeconds": 3,
+      "sha256": "cf3211d80094cd363e8e56906ad42a8baf10f31ef9e197f3f63464a957bade3a"
+    },
+    {
+      "id": "BloodWet1",
+      "sourceArchive": "water-splash-slime-sfx.zip",
+      "sourceFile": "slime_03.ogg",
+      "raw": "Assets/Crypt/Audio/Raw/BloodWet1.ogg",
+      "loop": false,
+      "maxSeconds": 2,
+      "sha256": "e78e0702ac671ae098537266cb6f9106d2402ed99b6554b1429327ec603c3dae"
+    },
+    {
+      "id": "BloodWet2",
+      "sourceArchive": "water-splash-slime-sfx.zip",
+      "sourceFile": "slime_08.ogg",
+      "raw": "Assets/Crypt/Audio/Raw/BloodWet2.ogg",
+      "loop": false,
+      "maxSeconds": 2,
+      "sha256": "d658b872438737d4bfd0b3b7c1b325f94a4467796266e02ff6f79cf8f3001666"
+    },
+    {
+      "id": "BloodSplash",
+      "sourceArchive": "water-splash-slime-sfx.zip",
+      "sourceFile": "splash_02.ogg",
+      "raw": "Assets/Crypt/Audio/Raw/BloodSplash.ogg",
+      "loop": false,
+      "maxSeconds": 2,
+      "sha256": "eab0bb4bc01386528ba1e6244c6fd8940ee8d3c91ddb9e9cfea186e8560e04de"
+    },
+    {
+      "id": "PotionBubble",
+      "sourceArchive": "water-splash-slime-sfx.zip",
+      "sourceFile": "bubble_01.ogg",
+      "raw": "Assets/Crypt/Audio/Raw/PotionBubble.ogg",
+      "loop": false,
+      "maxSeconds": 2,
+      "sha256": "1d03d72347019be889280efc6de5ca5ea439d0b24b235e6db87e5bf7583ecb2b"
+    },
+    {
+      "id": "GuardianBreath",
+      "sourceArchive": "80-CC0-creature-SFX_0.zip",
+      "sourceFile": "breath.ogg",
+      "raw": "Assets/Crypt/Audio/Raw/GuardianBreath.ogg",
+      "loop": false,
+      "maxSeconds": 2.5,
+      "sha256": "d6ecfd092c261059701fe81581957ce6e67c1737978449bbd98ec6d4f30abb7f"
+    },
+    {
+      "id": "GuardianGrunt",
+      "sourceArchive": "80-CC0-creature-SFX_0.zip",
+      "sourceFile": "grunt_01.ogg",
+      "raw": "Assets/Crypt/Audio/Raw/GuardianGrunt.ogg",
+      "loop": false,
+      "maxSeconds": 2.5,
+      "sha256": "73ee84f2bb3e1b371a72dd66a09f150c98c9000bcb735c3bdd7f607e59385206"
+    },
+    {
+      "id": "GuardianHurt",
+      "sourceArchive": "80-CC0-creature-SFX_0.zip",
+      "sourceFile": "hurt_01.ogg",
+      "raw": "Assets/Crypt/Audio/Raw/GuardianHurt.ogg",
+      "loop": false,
+      "maxSeconds": 2.5,
+      "sha256": "619f9f2b4bc6cb013b4a62d0ef515a11e4be3a73c9d78c7c12ec5669b166d2cd"
+    },
+    {
+      "id": "GuardianDeath",
+      "sourceArchive": "80-CC0-creature-SFX_0.zip",
+      "sourceFile": "roar_01.ogg",
+      "raw": "Assets/Crypt/Audio/Raw/GuardianDeath.ogg",
+      "loop": false,
+      "maxSeconds": 2.5,
+      "sha256": "e9d44326860a1c3aba917684faccfd967a4fefa284d7df773e05ae890ec242e0"
+    }
+  ]
+}

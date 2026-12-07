@@ -1,0 +1,23 @@
+Real Unity Play Mode; authored natural camera captures exclude IMGUI overlays.
+PASS scene binds one chapter director, camera and audio listener
+PASS 04 entrance can begin in Human state
+PASS pause suspends the authored camera motion
+PASS 04-entrance runs its natural camera timeline and captures real rendered frames
+PASS 04 entrance reveals no blood system and cannot infect the player
+PASS 04 walk-in returns to the safe original spawn and hands back input
+PASS completed 04 opening is remembered and does not replay on a return visit
+PASS investigating the seal starts the 13-second infection sequence
+PASS infection resources remain uncommitted during the initial response and pain
+PASS 04-infection runs its natural camera timeline and captures real rendered frames
+PASS natural infection commits the original result exactly once and ends the action
+PASS infection restores blood sight and the gameplay occlusion target
+PASS infection restores the actor animation clock
+PASS 05 guardian reveal begins in the safe preparation state
+PASS 05-guardian runs its natural camera timeline and captures real rendered frames
+PASS 05 reveal neither locks the arena nor starts combat or ritual hazards
+PASS 05 reveal spends no resources and deals no damage
+FAIL System.Exception: 05 reveal leaves player and guardian in their original safe positions / player delta=5.960464E-08 guardian delta=0.05523531
+  at CryptCinematicVerificationDriver.Check (System.Boolean yes, System.String label) [0x00030] in C:\Users\TX6\Desktop\Vampire-Hunter-main\Vampire-Hunter-main\Validation\Crypt\Assets\Crypt\Editor\CryptCinematicVerification.cs:46 
+  at CryptCinematicVerificationDriver+<Checks>d__9.MoveNext () [0x003ee] in C:\Users\TX6\Desktop\Vampire-Hunter-main\Vampire-Hunter-main\Validation\Crypt\Assets\Crypt\Editor\CryptCinematicVerification.cs:98 
+  at CryptCinematicVerificationDriver+<Start>d__5.MoveNext () [0x000c5] in C:\Users\TX6\Desktop\Vampire-Hunter-main\Vampire-Hunter-main\Validation\Crypt\Assets\Crypt\Editor\CryptCinematicVerification.cs:40 
+Exit=1

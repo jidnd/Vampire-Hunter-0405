@@ -1,0 +1,31 @@
+Unity 2022.3.62f3 / WindowsEditor
+Actual chapter input frames, motion, blade collision, CharacterController and save APIs; no OS keyboard/mouse.
+PASS 04 south entrance blocks the original four-second walk-off reproduction; position=(2.50, 0.02, 0.35)
+PASS a real roll cannot cross the entrance boundary
+PASS forced fall returns to last safe ground without consuming HP or changing progress
+PASS attack fixture uses a paid chapter shield break
+PASS actual sword attack begins
+PASS actual 32-damage contact is committed outside cancellation windows
+PASS Esc freezes the current attack rather than resetting it; phase=0.2651451 -> 0.2651451 state=Attack
+PASS F8 is ignored behind preparation
+PASS Esc still closes preparation after the rejected F8
+PASS reopening control cannot buy another attack before the committed swing ends
+PASS pause/resume preserves contact de-duplication
+PASS F8 cannot cancel a committed attack
+PASS story modal also preserves committed combat motion
+PASS F8 remains available while idle
+PASS idle inspection still previews real animation while combat is paused
+PASS Esc closes inspection and restores normal combat state
+PASS opening a story modal closes inspection instead of stacking it
+PASS overlap fixture displays the fragment target with essence also in range
+PASS E investigates the displayed fragment without consuming nearby essence
+PASS keeping E held after investigation cannot silently start absorption
+PASS after fragment collection the shared prompt explicitly selects hold-E essence
+PASS tapping E at essence does not consume it
+PASS deliberate hold starts the original non-instant absorption channel
+PASS Esc/F8/move/roll do not cancel or hide a running essence channel
+PASS the completed essence channel commits once and retains the investigated fragment
+PASS no runtime Error/Exception/Assert in gameplay repair checks
+RuntimeErrors=0
+
+Exit=0

@@ -1,0 +1,10 @@
+strategy,round,cleared,seconds,hp_remaining,damage_taken,dodges,bursts,pulses,committed_c,paid_opening_miss
+stand,1,True,8.01,34,66,0,2,1,35,False
+stand,2,True,8.02,34,66,0,2,1,35,False
+stand,3,True,8.02,34,66,0,2,1,35,False
+dodge,1,True,11.82,100,0,4,2,1,35,False
+dodge,2,True,9.52,100,0,3,2,1,35,False
+dodge,3,True,14.03,82,18,4,2,1,35,False
+miss_then_recover,1,True,19.04,76,24,6,3,2,40,True
+miss_then_recover,2,True,21.26,76,24,7,3,2,40,True
+miss_then_recover,3,True,19.05,76,24,6,3,2,40,True

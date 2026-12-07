@@ -1,0 +1,16 @@
+Unity 2022.3.62f3 / WindowsEditor
+Actual chapter input frames, motion, blade collision, CharacterController and save APIs; no OS keyboard/mouse.
+PASS 04 south entrance blocks the original four-second walk-off reproduction; position=(2.50, 0.02, 0.35)
+PASS a real roll cannot cross the entrance boundary
+PASS forced fall returns to last safe ground without consuming HP or changing progress
+PASS attack fixture uses a paid chapter shield break
+PASS actual sword attack begins
+PASS actual 32-damage contact is committed outside cancellation windows
+FAIL Esc freezes the current attack rather than resetting it
+FAIL System.Exception: Esc freezes the current attack rather than resetting it
+  at CryptGameplayFixDriver.Check (System.Boolean pass, System.String detail) [0x00051] in C:\Users\TX6\Desktop\Vampire-Hunter-main\Vampire-Hunter-main\VampireHunter_Demo_Independent\Assets\Crypt\Editor\CryptGameplayFixVerification.cs:40 
+  at CryptGameplayFixDriver+<Cases>d__12.MoveNext () [0x005f4] in C:\Users\TX6\Desktop\Vampire-Hunter-main\Vampire-Hunter-main\VampireHunter_Demo_Independent\Assets\Crypt\Editor\CryptGameplayFixVerification.cs:71 
+  at CryptGameplayFixDriver+<Start>d__11.MoveNext () [0x000bd] in C:\Users\TX6\Desktop\Vampire-Hunter-main\Vampire-Hunter-main\VampireHunter_Demo_Independent\Assets\Crypt\Editor\CryptGameplayFixVerification.cs:46 
+RuntimeErrors=0
+
+Exit=1

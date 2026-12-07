@@ -1,0 +1,73 @@
+Unity 2022.3.62f3 / WindowsEditor
+Scene review probes: route fixtures and camera renders are not a full OS-input playthrough.
+INVENTORY / missingScripts=0 unsupportedOrNullMaterials=0 renderers=1146 controllers=0.25 navStep=0.75
+CAMERA / 04-spawn actor=(0.00, 0.02, 3.00) camera=(0.00, 2.80, 0.34) reach=3.075426 headViewport=(0.50, 0.64, 2.83) feetViewport=(0.50, 0.24, 3.70) inside8=False chestObstruction=none
+ROUTE_REACHED / 04 entrance to seal approach start=(0.00, 0.02, 3.00) end=(0.03, 0.02, 19.09) target=(0.00, 0.26, 19.20) remaining=0.1167627 corners=4/4 state=Free
+CAMERA / 04-seal-approach actor=(0.02, 0.02, 19.10) camera=(0.02, 3.78, 14.77) reach=5 headViewport=(0.50, 0.58, 4.75) feetViewport=(0.50, 0.33, 5.63) inside8=False chestObstruction=none
+ROUTE_REACHED / 04 seal approach to old seal start=(0.02, 0.02, 19.10) end=(-2.37, 0.02, 10.11) target=(-2.40, 0.02, 10.00) remaining=0.1132515 corners=2/2 state=Free
+ROUTE_REACHED / 04 old seal to north gate start=(-2.38, 0.02, 10.09) end=(-0.02, 0.02, 28.39) target=(0.00, 0.08, 28.50) remaining=0.1156673 corners=2/2 state=Free
+ROUTE_REACHED / 04 gate to 05 preparation start=(-0.02, 0.02, 28.39) end=(0.00, 0.02, 35.40) target=(0.00, 0.05, 35.50) remaining=0.1023258 corners=2/2 state=Free
+ROUTE_REACHED / 05 preparation to fragment approach start=(0.00, 0.02, 35.50) end=(0.00, 0.02, 50.58) target=(0.00, 0.44, 50.70) remaining=0.1168404 corners=2/2 state=Free
+ROUTE_REACHED / 05 fragment approach to survivor start=(0.00, 0.02, 50.58) end=(7.89, 0.02, 49.02) target=(8.00, 0.02, 49.00) remaining=0.1138602 corners=2/2 state=Free
+ROUTE_REACHED / 05 survivor to exit passage start=(7.89, 0.02, 49.02) end=(0.05, 0.02, 57.91) target=(0.00, 0.04, 58.00) remaining=0.1082999 corners=4/4 state=Free
+CAMERA / 04-west-wall-yaw0 actor=(-3.33, 0.02, 5.00) camera=(-3.33, 1.98, 3.76) reach=1.429978 headViewport=(0.50, 0.83, 1.18) feetViewport=(0.50, 0.02, 2.05) inside8=False chestObstruction=none
+CAMERA / 04-west-wall-yaw45 actor=(-3.33, 0.02, 5.00) camera=(-3.69, 1.56, 4.64) reach=0.5804129 headViewport=(0.50, 1.68, 0.33) feetViewport=(0.50, -0.31, 1.21) inside8=False chestObstruction=none
+CAMERA / 04-west-wall-yaw90 actor=(-3.33, 0.02, 5.00) camera=(-3.66, 1.46, 5.00) reach=0.3811246 headViewport=(0.50, 3.48, 0.13) feetViewport=(0.50, -0.47, 1.01) inside8=False chestObstruction=none
+CAMERA / 04-west-wall-yaw135 actor=(-3.33, 0.02, 5.00) camera=(-3.69, 1.56, 5.36) reach=0.5804129 headViewport=(0.50, 1.68, 0.33) feetViewport=(0.50, -0.31, 1.21) inside8=False chestObstruction=none
+CAMERA / 04-west-wall-yaw180 actor=(-3.33, 0.02, 5.00) camera=(-3.33, 2.56, 7.24) reach=2.584679 headViewport=(0.50, 0.67, 2.33) feetViewport=(0.50, 0.20, 3.21) inside8=False chestObstruction=none
+CAMERA / 04-west-wall-yaw225 actor=(-3.33, 0.02, 5.00) camera=(-0.27, 3.77, 8.06) reach=5 headViewport=(0.50, 0.58, 4.75) feetViewport=(0.50, 0.33, 5.63) inside8=False chestObstruction=none
+CAMERA / 04-west-wall-yaw270 actor=(-3.33, 0.02, 5.00) camera=(1.00, 3.77, 5.00) reach=5 headViewport=(0.50, 0.58, 4.75) feetViewport=(0.50, 0.33, 5.63) inside8=False chestObstruction=none
+CAMERA / 04-west-wall-yaw315 actor=(-3.33, 0.02, 5.00) camera=(-0.27, 3.77, 1.94) reach=5 headViewport=(0.50, 0.58, 4.75) feetViewport=(0.50, 0.33, 5.62) inside8=False chestObstruction=none
+CAMERA / 04-east-wall-yaw0 actor=(3.50, 0.02, 5.00) camera=(3.50, 1.98, 3.76) reach=1.429978 headViewport=(0.50, 0.83, 1.18) feetViewport=(0.50, 0.02, 2.05) inside8=False chestObstruction=none
+CAMERA / 04-east-wall-yaw45 actor=(3.50, 0.02, 5.00) camera=(0.44, 3.77, 1.94) reach=5 headViewport=(0.50, 0.58, 4.75) feetViewport=(0.50, 0.33, 5.63) inside8=False chestObstruction=none
+CAMERA / 04-east-wall-yaw90 actor=(3.50, 0.02, 5.00) camera=(-0.83, 3.77, 5.00) reach=5 headViewport=(0.50, 0.58, 4.75) feetViewport=(0.50, 0.33, 5.63) inside8=False chestObstruction=none
+CAMERA / 04-east-wall-yaw135 actor=(3.50, 0.02, 5.00) camera=(0.44, 3.77, 8.06) reach=5 headViewport=(0.50, 0.58, 4.75) feetViewport=(0.50, 0.33, 5.62) inside8=False chestObstruction=none
+CAMERA / 04-east-wall-yaw180 actor=(3.50, 0.02, 5.00) camera=(3.50, 2.56, 7.24) reach=2.584679 headViewport=(0.50, 0.67, 2.33) feetViewport=(0.50, 0.20, 3.21) inside8=False chestObstruction=none
+CAMERA / 04-east-wall-yaw225 actor=(3.50, 0.02, 5.00) camera=(3.69, 1.42, 5.19) reach=0.3082486 headViewport=(0.50, 7.21, 0.06) feetViewport=(0.50, -0.55, 0.93) inside8=False chestObstruction=none
+CAMERA / 04-east-wall-yaw270 actor=(3.50, 0.02, 5.00) camera=(3.66, 1.36, 5.00) reach=0.1886753 headViewport=(0.50, -5.87, -0.06) feetViewport=(0.50, -0.70, 0.81) inside8=False chestObstruction=none
+CAMERA / 04-east-wall-yaw315 actor=(3.50, 0.02, 5.00) camera=(3.69, 1.42, 4.81) reach=0.3082485 headViewport=(0.50, 7.21, 0.06) feetViewport=(0.50, -0.55, 0.93) inside8=False chestObstruction=none
+CAMERA / 04-coffin-yaw0 actor=(-5.22, 0.02, 17.31) camera=(-5.22, 2.31, 12.42) reach=5 headViewport=(0.50, 0.59, 4.90) feetViewport=(0.50, 0.29, 5.26) inside8=False chestObstruction=none
+CAMERA / 04-coffin-yaw45 actor=(-5.22, 0.02, 17.31) camera=(-7.68, 2.01, 14.85) reach=3.55191 headViewport=(0.50, 0.63, 3.45) feetViewport=(0.50, 0.21, 3.81) inside8=False chestObstruction=none
+CAMERA / 04-coffin-yaw90 actor=(-5.22, 0.02, 17.31) camera=(-7.65, 1.78, 17.31) reach=2.482291 headViewport=(0.50, 0.69, 2.38) feetViewport=(0.50, 0.10, 2.74) inside8=False chestObstruction=none
+CAMERA / 04-coffin-yaw135 actor=(-5.22, 0.02, 17.31) camera=(-7.68, 2.01, 19.77) reach=3.55191 headViewport=(0.50, 0.63, 3.45) feetViewport=(0.50, 0.21, 3.81) inside8=False chestObstruction=none
+CAMERA / 04-coffin-yaw180 actor=(-5.22, 0.02, 17.31) camera=(-5.22, 2.31, 22.20) reach=5 headViewport=(0.50, 0.59, 4.90) feetViewport=(0.50, 0.29, 5.26) inside8=False chestObstruction=none
+CAMERA / 04-coffin-yaw225 actor=(-5.22, 0.02, 17.31) camera=(-1.77, 2.31, 20.77) reach=5 headViewport=(0.50, 0.59, 4.90) feetViewport=(0.50, 0.29, 5.26) inside8=False chestObstruction=none
+CAMERA / 04-coffin-yaw270 actor=(-5.22, 0.02, 17.31) camera=(-0.33, 2.31, 17.31) reach=5 headViewport=(0.50, 0.59, 4.90) feetViewport=(0.50, 0.29, 5.26) inside8=False chestObstruction=none
+CAMERA / 04-coffin-yaw315 actor=(-5.22, 0.02, 17.31) camera=(-1.77, 2.31, 13.85) reach=5 headViewport=(0.50, 0.59, 4.90) feetViewport=(0.50, 0.29, 5.26) inside8=False chestObstruction=none
+CAMERA / 04-passage-yaw0 actor=(0.00, 0.02, 30.00) camera=(0.00, 2.32, 25.11) reach=5 headViewport=(0.50, 0.59, 4.90) feetViewport=(0.50, 0.29, 5.26) inside8=False chestObstruction=none
+CAMERA / 04-passage-yaw45 actor=(0.00, 0.02, 30.00) camera=(-2.33, 1.98, 27.67) reach=3.367371 headViewport=(0.50, 0.64, 3.26) feetViewport=(0.50, 0.20, 3.63) inside8=False chestObstruction=none
+CAMERA / 04-passage-yaw90 actor=(0.00, 0.02, 30.00) camera=(-2.65, 1.84, 30.00) reach=2.711437 headViewport=(0.50, 0.67, 2.61) feetViewport=(0.50, 0.13, 2.97) inside8=False chestObstruction=none
+CAMERA / 04-passage-yaw135 actor=(0.00, 0.02, 30.00) camera=(-2.33, 1.98, 32.33) reach=3.36737 headViewport=(0.50, 0.64, 3.26) feetViewport=(0.50, 0.20, 3.63) inside8=False chestObstruction=none
+CAMERA / 04-passage-yaw180 actor=(0.00, 0.02, 30.00) camera=(0.00, 2.31, 34.89) reach=5 headViewport=(0.50, 0.59, 4.90) feetViewport=(0.50, 0.29, 5.26) inside8=False chestObstruction=none
+CAMERA / 04-passage-yaw225 actor=(0.00, 0.02, 30.00) camera=(2.33, 1.98, 32.33) reach=3.367371 headViewport=(0.50, 0.64, 3.26) feetViewport=(0.50, 0.20, 3.63) inside8=False chestObstruction=none
+CAMERA / 04-passage-yaw270 actor=(0.00, 0.02, 30.00) camera=(2.65, 1.84, 30.00) reach=2.711437 headViewport=(0.50, 0.67, 2.61) feetViewport=(0.50, 0.13, 2.97) inside8=False chestObstruction=none
+CAMERA / 04-passage-yaw315 actor=(0.00, 0.02, 30.00) camera=(2.33, 1.98, 27.67) reach=3.36737 headViewport=(0.50, 0.64, 3.26) feetViewport=(0.50, 0.20, 3.63) inside8=False chestObstruction=none
+CAMERA / 05-column-yaw0 actor=(-3.76, 0.02, 41.00) camera=(-3.76, 2.31, 36.11) reach=5 headViewport=(0.50, 0.59, 4.90) feetViewport=(0.50, 0.29, 5.26) inside8=False chestObstruction=none
+CAMERA / 05-column-yaw45 actor=(-3.76, 0.02, 41.00) camera=(-4.06, 1.37, 40.70) reach=0.4349491 headViewport=(0.50, 1.83, 0.33) feetViewport=(0.50, -1.09, 0.69) inside8=False chestObstruction=none
+CAMERA / 05-column-yaw90 actor=(-3.76, 0.02, 41.00) camera=(-4.03, 1.33, 41.00) reach=0.2782661 headViewport=(0.50, 3.03, 0.17) feetViewport=(0.50, -1.55, 0.54) inside8=False chestObstruction=none
+CAMERA / 05-column-yaw135 actor=(-3.76, 0.02, 41.00) camera=(-4.06, 1.37, 41.30) reach=0.434949 headViewport=(0.50, 1.83, 0.33) feetViewport=(0.50, -1.09, 0.69) inside8=False chestObstruction=none
+CAMERA / 05-column-yaw180 actor=(-3.76, 0.02, 41.00) camera=(-3.76, 2.31, 45.89) reach=5 headViewport=(0.50, 0.59, 4.90) feetViewport=(0.50, 0.29, 5.26) inside8=False chestObstruction=none
+CAMERA / 05-column-yaw225 actor=(-3.76, 0.02, 41.00) camera=(-0.30, 2.31, 44.46) reach=5 headViewport=(0.50, 0.59, 4.90) feetViewport=(0.50, 0.29, 5.26) inside8=False chestObstruction=none
+CAMERA / 05-column-yaw270 actor=(-3.76, 0.02, 41.00) camera=(1.14, 2.31, 41.00) reach=5 headViewport=(0.50, 0.59, 4.90) feetViewport=(0.50, 0.29, 5.26) inside8=False chestObstruction=none
+CAMERA / 05-column-yaw315 actor=(-3.76, 0.02, 41.00) camera=(-0.30, 2.31, 37.54) reach=5 headViewport=(0.50, 0.59, 4.90) feetViewport=(0.50, 0.29, 5.26) inside8=False chestObstruction=none
+CAMERA / 05-survivor-yaw0 actor=(8.20, 0.02, 49.00) camera=(8.20, 1.95, 45.77) reach=3.299282 headViewport=(0.50, 0.64, 3.20) feetViewport=(0.50, 0.19, 3.56) inside8=False chestObstruction=none
+CAMERA / 05-survivor-yaw45 actor=(8.20, 0.02, 49.00) camera=(4.74, 2.31, 45.54) reach=5 headViewport=(0.50, 0.59, 4.90) feetViewport=(0.50, 0.29, 5.26) inside8=False chestObstruction=none
+CAMERA / 05-survivor-yaw90 actor=(8.20, 0.02, 49.00) camera=(3.31, 2.31, 49.00) reach=5 headViewport=(0.50, 0.59, 4.90) feetViewport=(0.50, 0.29, 5.26) inside8=False chestObstruction=none
+CAMERA / 05-survivor-yaw135 actor=(8.20, 0.02, 49.00) camera=(4.74, 2.31, 52.46) reach=5 headViewport=(0.50, 0.59, 4.90) feetViewport=(0.50, 0.29, 5.26) inside8=False chestObstruction=none
+CAMERA / 05-survivor-yaw180 actor=(8.20, 0.02, 49.00) camera=(8.20, 1.95, 52.23) reach=3.299282 headViewport=(0.50, 0.64, 3.20) feetViewport=(0.50, 0.19, 3.56) inside8=False chestObstruction=none
+CAMERA / 05-survivor-yaw225 actor=(8.20, 0.02, 49.00) camera=(10.68, 2.01, 51.48) reach=3.586811 headViewport=(0.50, 0.63, 3.48) feetViewport=(0.50, 0.21, 3.85) inside8=False chestObstruction=none
+CAMERA / 05-survivor-yaw270 actor=(8.20, 0.02, 49.00) camera=(10.65, 1.79, 49.00) reach=2.506968 headViewport=(0.50, 0.68, 2.40) feetViewport=(0.50, 0.10, 2.77) inside8=False chestObstruction=none
+CAMERA / 05-survivor-yaw315 actor=(8.20, 0.02, 49.00) camera=(10.68, 2.01, 46.52) reach=3.58681 headViewport=(0.50, 0.63, 3.48) feetViewport=(0.50, 0.21, 3.85) inside8=False chestObstruction=none
+CAMERA / 05-altar-yaw0 actor=(0.00, 0.02, 50.20) camera=(0.00, 2.32, 45.31) reach=5 headViewport=(0.50, 0.59, 4.90) feetViewport=(0.50, 0.29, 5.26) inside8=False chestObstruction=none
+CAMERA / 05-altar-yaw45 actor=(0.00, 0.02, 50.20) camera=(-3.46, 2.31, 46.74) reach=5 headViewport=(0.50, 0.59, 4.90) feetViewport=(0.50, 0.29, 5.26) inside8=False chestObstruction=none
+CAMERA / 05-altar-yaw90 actor=(0.00, 0.02, 50.20) camera=(-4.89, 2.31, 50.20) reach=5 headViewport=(0.50, 0.59, 4.90) feetViewport=(0.50, 0.29, 5.26) inside8=False chestObstruction=none
+CAMERA / 05-altar-yaw135 actor=(0.00, 0.02, 50.20) camera=(-3.46, 2.31, 53.66) reach=5 headViewport=(0.50, 0.59, 4.90) feetViewport=(0.50, 0.29, 5.26) inside8=False chestObstruction=none
+CAMERA / 05-altar-yaw180 actor=(0.00, 0.02, 50.20) camera=(0.00, 2.31, 55.09) reach=5 headViewport=(0.50, 0.59, 4.90) feetViewport=(0.50, 0.29, 5.26) inside8=False chestObstruction=none
+CAMERA / 05-altar-yaw225 actor=(0.00, 0.02, 50.20) camera=(3.46, 2.31, 53.66) reach=5 headViewport=(0.50, 0.59, 4.90) feetViewport=(0.50, 0.29, 5.26) inside8=False chestObstruction=none
+CAMERA / 05-altar-yaw270 actor=(0.00, 0.02, 50.20) camera=(4.89, 2.31, 50.20) reach=5 headViewport=(0.50, 0.59, 4.90) feetViewport=(0.50, 0.29, 5.26) inside8=False chestObstruction=none
+CAMERA / 05-altar-yaw315 actor=(0.00, 0.02, 50.20) camera=(3.46, 2.31, 46.74) reach=5 headViewport=(0.50, 0.59, 4.90) feetViewport=(0.50, 0.29, 5.26) inside8=False chestObstruction=none
+BUG ESSENCE_THROUGH_COLUMN / wall=True collider=Gothic stone pier prompt=Hold E / Absorb guardian essence range=True action=Essence consumed=True player=(-3.76, 0.02, 41.00) corpse=(-5.83, 0.02, 41.00)
+CAMERA / 05-column-essence actor=(-3.76, 0.02, 41.00) camera=(-4.03, 1.33, 41.00) reach=0.2782661 headViewport=(0.50, 3.03, 0.17) feetViewport=(0.50, -1.55, 0.54) inside8=False chestObstruction=none
+RuntimeErrors=0
+
+ProbeExit=0

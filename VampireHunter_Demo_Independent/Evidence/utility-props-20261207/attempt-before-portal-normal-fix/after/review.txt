@@ -1,0 +1,42 @@
+Unity 2022.3.62f3 / WindowsEditor / NVIDIA GeForce RTX 5060 Laptop GPU
+Actual chapter, E input path, NavMesh and URP rendering; isolated saves.
+PASS reapplying the pass leaves one visual inventory
+PASS all five approved replacement categories are installed
+PASS all nine rectangular placeholder renderers are hidden
+PASS both checkpoints and preparation/start/exit keep original authority
+PASS new art introduces no duplicate interaction or collision
+PASS original transforms, triggers, ranges, chapter scripts and NavMesh obstacles serialize identically
+PASS both old checkpoint lights are replaced once without doubled light
+PASS every replacement uses a supported URP shader
+PASS C1 uses strongly darkened moss and restrained crimson runes
+PASS C1 preserves authored albedo, normal and roughness detail
+PASS A1 is transparent water rather than an opaque plate
+PASS A1 retains supplied pool outlines with feathered shoreline and no underside
+PASS D1 shares the already-adapted reading lectern material
+PASS existing masonry, wall torches and natural-fire braziers are retained
+PASS both checkpoint lanterns emit the shared natural flame atlas
+PASS original target remains nearest for E: checkpoint at (2.00, 0.00, 4.30)
+PASS first checkpoint records through actual E input
+PASS original target remains nearest for E: checkpoint at (1.80, 0.00, 27.25)
+PASS return checkpoint records through actual E input
+PASS original target remains nearest for E: preparation at (-2.00, 0.00, 34.10)
+PASS open-book preparation desk opens the original preparation menu
+PASS original target remains nearest for E: exit at (0.00, 0.00, 58.20)
+PASS oak exit still refuses passage before the guardian is defeated
+PASS original target remains nearest for E: start at (2.00, 0.00, 35.20)
+PASS crimson stone begins the original battle and closes its gate
+PASS original target remains nearest for E: exit at (0.00, 0.00, 58.20)
+PASS exit still requires the original antidote fragment after clear
+PASS original target remains nearest for E: exit at (0.00, 0.00, 58.20)
+PASS exit still requires survivor testimony
+PASS original target remains nearest for E: exit at (0.00, 0.00, 58.20)
+PASS oak exit opens the original completion panel only after all requirements
+PASS original chapter navigation remains complete (0.00, 0.00, 3.00) to (0.00, 0.00, 20.00)
+PASS original chapter navigation remains complete (0.00, 0.00, 23.50) to (0.00, 0.00, 31.00)
+PASS original chapter navigation remains complete (0.00, 0.00, 35.50) to (0.00, 0.00, 50.40)
+PASS original chapter navigation remains complete (0.00, 0.00, 56.00) to (0.00, 0.00, 59.00)
+PASS transparent water makes a measurable contribution in the real chapter render
+PASS all 04/05 review views render without runtime errors
+RuntimeErrors=0
+
+Exit=0

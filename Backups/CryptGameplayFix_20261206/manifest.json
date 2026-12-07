@@ -1,0 +1,22 @@
+[
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptCombatDriver.cs",
+    "sha256": "b3f0f9cae13ed6c44d7116fb07627f28f8b94519b4760cb5ad293d21ca712eb1"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptChapter.cs",
+    "sha256": "cf01cb0d2c9ffd3c1ca710872e37157e54645c423f685e7eb16f6e7980ba5202"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptCombatIntegration.cs",
+    "sha256": "325d46e1bd2555ab79a684463891ddba150de3c8e0afd51b0f6b98fe5a611147"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/ProjectSettings/ProjectSettings.asset",
+    "sha256": "8a9c827e05ac68db456d48e2e5f2da2c0f06da9c2ec2f07bf1cdacda19dcfaf7"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/ProjectSettings/EditorBuildSettings.asset",
+    "sha256": "d48555273e5d444df99baab6483e891c04ce67599c1af3e8fcdaa4ebfb0d2eb4"
+  }
+]

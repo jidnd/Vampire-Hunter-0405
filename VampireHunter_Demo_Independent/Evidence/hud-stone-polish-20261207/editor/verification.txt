@@ -1,0 +1,42 @@
+Unity=2022.3.62f3
+Platform=WindowsEditor
+GPU=NVIDIA GeForce RTX 5060 Laptop GPU
+Capture=actual camera render, without HUD
+Scripted chapter and actual rendering; isolated saves; not a complete OS input playthrough.
+PASS reapplying polish leaves one inventory
+PASS entrance obstruction uses three fractured masses
+PASS all four coffins use layered bodies and split lids
+PASS near-ground rubble uses twelve irregular shared mesh variants; objects=60
+PASS visual polish adds no collision or interaction authority
+PASS replaced placeholder renderers stay hidden
+PASS all fracture meshes retain normals UVs tangents and separate cut surfaces
+PASS all generated fracture faces point outward with nonzero closed volume
+PASS foreground stone materials use supported URP shaders
+PASS previous solid prop repairs remain installed
+PASS previous safe orbit policy remains installed
+PASS human HUD identifies exploration phase
+PASS removed left instruction panel no longer blocks world pointer input
+PASS review image contains presented scene pixels: 04-entry-hud-and-fractured-pier / 898568
+PASS review image contains presented scene pixels: 04-carved-cracked-sarcophagus / 1101304
+PASS review image contains presented scene pixels: 04-irregular-vault-fragments / 988671
+PASS preparation objective names the Rune Stone
+PASS selected E prompt uses the same Rune Stone name
+PASS review image contains presented scene pixels: 05-preparation-unified-hud / 747477
+PASS preparation and full controls still open through existing menu path
+PASS review image contains presented scene pixels: 05-preparation-and-full-controls / 747477
+PASS original battle can start from preparation
+PASS battle start immediately replaces preparation guidance with shield state
+PASS old begin-battle E prompt stays suppressed during combat
+PASS review image contains presented scene pixels: 05-battle-unified-hud / 1051378
+PASS HUD state fixture uses the original guardian shield-break entry point
+PASS broken shield updates phase and action prompt immediately
+PASS review image contains presented scene pixels: 05-shield-broken-hud / 1016436
+PASS clear state asks for fragment without stale start instructions
+PASS fragment collection advances objective to survivor
+PASS testimony advances phase to exit ready
+PASS original route stays complete (0.00, 0.00, 3.00) to (0.00, 0.00, 20.00)
+PASS original route stays complete (0.00, 0.00, 35.50) to (0.00, 0.00, 50.40)
+PASS HUD and stone review completes without runtime errors
+RuntimeErrors=0
+
+Exit=0

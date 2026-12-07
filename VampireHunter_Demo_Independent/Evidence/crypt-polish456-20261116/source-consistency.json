@@ -1,0 +1,2552 @@
+[
+  {
+    "path": "Assets/Crypt/Editor/CryptBalanceVerification.cs",
+    "sha256": "4f81b726d0224acf5b15c28849435a1eb57b24698f20bfabeb9549de3bb300d4",
+    "stage_sha256": "4f81b726d0224acf5b15c28849435a1eb57b24698f20bfabeb9549de3bb300d4"
+  },
+  {
+    "path": "Assets/Crypt/Editor/CryptBalanceVerification.cs.meta",
+    "sha256": "c2caf3e8527af72c1d8c9039bd9a8d79292bdb6c333a31b367df7df428e0fe8b",
+    "stage_sha256": "c2caf3e8527af72c1d8c9039bd9a8d79292bdb6c333a31b367df7df428e0fe8b"
+  },
+  {
+    "path": "Assets/Crypt/Editor/CryptBuilder.cs",
+    "sha256": "4689c8406f55b7e1843cde84284223fa504e935f9fcd3d56fea23e8a490ec536",
+    "stage_sha256": "4689c8406f55b7e1843cde84284223fa504e935f9fcd3d56fea23e8a490ec536"
+  },
+  {
+    "path": "Assets/Crypt/Editor/CryptBuilder.cs.meta",
+    "sha256": "da23d6030084152ed4cc791ef08406823f4f6521a186e0027885648418f17d45",
+    "stage_sha256": "da23d6030084152ed4cc791ef08406823f4f6521a186e0027885648418f17d45"
+  },
+  {
+    "path": "Assets/Crypt/Editor/CryptBuilder.Details.cs",
+    "sha256": "9899c6460b8ac3cb5eecd1c0c1f4a39cdff43e0a85433d61aac21971f2096f75",
+    "stage_sha256": "9899c6460b8ac3cb5eecd1c0c1f4a39cdff43e0a85433d61aac21971f2096f75"
+  },
+  {
+    "path": "Assets/Crypt/Editor/CryptBuilder.Details.cs.meta",
+    "sha256": "27605013a917da7d48c299afc4c2bdb9d24f85f8a98914a9c87a8bb83118b9ff",
+    "stage_sha256": "27605013a917da7d48c299afc4c2bdb9d24f85f8a98914a9c87a8bb83118b9ff"
+  },
+  {
+    "path": "Assets/Crypt/Editor/CryptBuilder.Experience.cs",
+    "sha256": "39d2639d47f66ee11b646e19cb82fbd11fa2ab8e9e57be6a9006172aa368b8a1",
+    "stage_sha256": "39d2639d47f66ee11b646e19cb82fbd11fa2ab8e9e57be6a9006172aa368b8a1"
+  },
+  {
+    "path": "Assets/Crypt/Editor/CryptBuilder.Experience.cs.meta",
+    "sha256": "e14bec503a45893288999a8cc5a235bad75258dc0e8a5f3d99c1ed6807ff1d92",
+    "stage_sha256": "e14bec503a45893288999a8cc5a235bad75258dc0e8a5f3d99c1ed6807ff1d92"
+  },
+  {
+    "path": "Assets/Crypt/Editor/CryptBuilder.Optimization.cs",
+    "sha256": "0631b2d6d6a0c93d490ff92f818137e8d4c558f6632ffef333e538cb4401d79c",
+    "stage_sha256": "0631b2d6d6a0c93d490ff92f818137e8d4c558f6632ffef333e538cb4401d79c"
+  },
+  {
+    "path": "Assets/Crypt/Editor/CryptBuilder.Optimization.cs.meta",
+    "sha256": "1f4b2f409454532437a6a3c875a6952f808609da7ba53c8552eb75eb2e2094de",
+    "stage_sha256": "1f4b2f409454532437a6a3c875a6952f808609da7ba53c8552eb75eb2e2094de"
+  },
+  {
+    "path": "Assets/Crypt/Editor/CryptBuildProfile.cs",
+    "sha256": "cda984a6bb5b7fd3f8f99cd5f449d27c0f6ab5865d9c39114670b888bfb65d1c",
+    "stage_sha256": "cda984a6bb5b7fd3f8f99cd5f449d27c0f6ab5865d9c39114670b888bfb65d1c"
+  },
+  {
+    "path": "Assets/Crypt/Editor/CryptBuildProfile.cs.meta",
+    "sha256": "27d635590c27ae79bedbec98ad761322ac32ad96881e0924d761116d5370cea1",
+    "stage_sha256": "27d635590c27ae79bedbec98ad761322ac32ad96881e0924d761116d5370cea1"
+  },
+  {
+    "path": "Assets/Crypt/Editor/CryptCinematicVerification.cs",
+    "sha256": "774e7f0b62be4a9ed6a0c3a3440da7e4a5ef39f6d2dd05a951b7bc05a862cbc3",
+    "stage_sha256": "774e7f0b62be4a9ed6a0c3a3440da7e4a5ef39f6d2dd05a951b7bc05a862cbc3"
+  },
+  {
+    "path": "Assets/Crypt/Editor/CryptCinematicVerification.cs.meta",
+    "sha256": "dc1cadef2e7650206d0ea524a066632b204c3313a1a31232cb9a7dc3f0f677e4",
+    "stage_sha256": "dc1cadef2e7650206d0ea524a066632b204c3313a1a31232cb9a7dc3f0f677e4"
+  },
+  {
+    "path": "Assets/Crypt/Editor/CryptFeedbackVerification.cs",
+    "sha256": "db114df5bc881ef76b747e8b96beca046ed283d0d2470725284090a7a826034b",
+    "stage_sha256": "db114df5bc881ef76b747e8b96beca046ed283d0d2470725284090a7a826034b"
+  },
+  {
+    "path": "Assets/Crypt/Editor/CryptFeedbackVerification.cs.meta",
+    "sha256": "0c8f46cd713848a3985198ce204315444bf4415b70a964e80f0fc454417d4788",
+    "stage_sha256": "0c8f46cd713848a3985198ce204315444bf4415b70a964e80f0fc454417d4788"
+  },
+  {
+    "path": "Assets/Crypt/Editor/CryptFlowFixVerification.cs",
+    "sha256": "11977faef745f035d8b257d9a2c1d59a1b523bd4849e317284bb4beba39df659",
+    "stage_sha256": "11977faef745f035d8b257d9a2c1d59a1b523bd4849e317284bb4beba39df659"
+  },
+  {
+    "path": "Assets/Crypt/Editor/CryptFlowFixVerification.cs.meta",
+    "sha256": "bea2cf044d6528f5c01ec613a23b681dacd98b40b1cbe24e2a3bdb6ddfd0e0af",
+    "stage_sha256": "bea2cf044d6528f5c01ec613a23b681dacd98b40b1cbe24e2a3bdb6ddfd0e0af"
+  },
+  {
+    "path": "Assets/Crypt/Editor/CryptFourFixVerification.cs",
+    "sha256": "023c6806e2b0521c757e1a259ff263f257844e305f5d38da44261ed029db7c53",
+    "stage_sha256": "023c6806e2b0521c757e1a259ff263f257844e305f5d38da44261ed029db7c53"
+  },
+  {
+    "path": "Assets/Crypt/Editor/CryptFourFixVerification.cs.meta",
+    "sha256": "299d06030b2dee880f6ead6db089a60429fe4694e369cd32c10e576a79edd1e3",
+    "stage_sha256": "299d06030b2dee880f6ead6db089a60429fe4694e369cd32c10e576a79edd1e3"
+  },
+  {
+    "path": "Assets/Crypt/Editor/CryptInfrastructureVerification.cs",
+    "sha256": "f226219ec368e003f5180ed3bfc838edfeb30791ceb87bec1aa41b626af34168",
+    "stage_sha256": "f226219ec368e003f5180ed3bfc838edfeb30791ceb87bec1aa41b626af34168"
+  },
+  {
+    "path": "Assets/Crypt/Editor/CryptInfrastructureVerification.cs.meta",
+    "sha256": "bb8f0c761c3440f02505fea481fcbc589ff94b688da7f9c035e421f284d173c6",
+    "stage_sha256": "bb8f0c761c3440f02505fea481fcbc589ff94b688da7f9c035e421f284d173c6"
+  },
+  {
+    "path": "Assets/Crypt/Editor/CryptInputVerification.cs",
+    "sha256": "b74f8a04da313b0b3f2416383911026fff3983280120f76fdf6fd85b6a89b2ce",
+    "stage_sha256": "b74f8a04da313b0b3f2416383911026fff3983280120f76fdf6fd85b6a89b2ce"
+  },
+  {
+    "path": "Assets/Crypt/Editor/CryptInputVerification.cs.meta",
+    "sha256": "cbc01cf9a81ce490344f57fbcb7fff4cf80dc473cd42252b38a8e0fe5634cd0a",
+    "stage_sha256": "cbc01cf9a81ce490344f57fbcb7fff4cf80dc473cd42252b38a8e0fe5634cd0a"
+  },
+  {
+    "path": "Assets/Crypt/Editor/CryptPerformanceVerification.cs",
+    "sha256": "4ec34ec1db4ccf01d219f56691747b0601557a7db93a8e100fbf2d26a7b923f3",
+    "stage_sha256": "4ec34ec1db4ccf01d219f56691747b0601557a7db93a8e100fbf2d26a7b923f3"
+  },
+  {
+    "path": "Assets/Crypt/Editor/CryptPerformanceVerification.cs.meta",
+    "sha256": "5e430c4c343f1b339302e2836cadf14e1df0acb71bf906758f07d860ecb65ffa",
+    "stage_sha256": "5e430c4c343f1b339302e2836cadf14e1df0acb71bf906758f07d860ecb65ffa"
+  },
+  {
+    "path": "Assets/Crypt/Editor/CryptPolish456Verification.cs",
+    "sha256": "20eb3d10588342ebee5a36f844368a304978023a4dc786b630cb6854b9fe1e01",
+    "stage_sha256": "20eb3d10588342ebee5a36f844368a304978023a4dc786b630cb6854b9fe1e01"
+  },
+  {
+    "path": "Assets/Crypt/Editor/CryptPolish456Verification.cs.meta",
+    "sha256": "9709381d7f27d1001ccd533b28a65ac714334a31c043fc53695d2f553a50eb10",
+    "stage_sha256": "9709381d7f27d1001ccd533b28a65ac714334a31c043fc53695d2f553a50eb10"
+  },
+  {
+    "path": "Assets/Crypt/Editor/CryptPolishVerification.cs",
+    "sha256": "cc12dbcf45003166af0ffc094fce9ab7ab0249b469c332d7134451dbf405679b",
+    "stage_sha256": "cc12dbcf45003166af0ffc094fce9ab7ab0249b469c332d7134451dbf405679b"
+  },
+  {
+    "path": "Assets/Crypt/Editor/CryptPolishVerification.cs.meta",
+    "sha256": "4edcfa9c36b1a4f5fe8a0106a1b73183c2b0a3d9f297992d168d198bef176ee0",
+    "stage_sha256": "4edcfa9c36b1a4f5fe8a0106a1b73183c2b0a3d9f297992d168d198bef176ee0"
+  },
+  {
+    "path": "Assets/Crypt/Editor/CryptScopedSoak.cs",
+    "sha256": "c47431399075347974f7ddf57aed7268feeff769d9902c101051d4fa60f1bdbf",
+    "stage_sha256": "c47431399075347974f7ddf57aed7268feeff769d9902c101051d4fa60f1bdbf"
+  },
+  {
+    "path": "Assets/Crypt/Editor/CryptScopedSoak.cs.meta",
+    "sha256": "ebb7aed99a1d95baad2a6b8fde40649af40614e9ce57c5526ccab50392b83a99",
+    "stage_sha256": "ebb7aed99a1d95baad2a6b8fde40649af40614e9ce57c5526ccab50392b83a99"
+  },
+  {
+    "path": "Assets/Crypt/Editor/CryptVerification.cs",
+    "sha256": "06a2a2c105d119cfa2b819e36b81866f9d4e88bfc120803c5838e669dda6f23d",
+    "stage_sha256": "06a2a2c105d119cfa2b819e36b81866f9d4e88bfc120803c5838e669dda6f23d"
+  },
+  {
+    "path": "Assets/Crypt/Editor/CryptVerification.cs.meta",
+    "sha256": "eb8c5797b5d9f0928034cb050b779c0ade41db62f1094ddf3e5c8c4fcf18e134",
+    "stage_sha256": "eb8c5797b5d9f0928034cb050b779c0ade41db62f1094ddf3e5c8c4fcf18e134"
+  },
+  {
+    "path": "Assets/Crypt/Editor/CryptVisualReview.cs",
+    "sha256": "4b2679b011adfc9be09baadcc87801c66cf9cdd34fb16711f202e9de9d022d77",
+    "stage_sha256": "4b2679b011adfc9be09baadcc87801c66cf9cdd34fb16711f202e9de9d022d77"
+  },
+  {
+    "path": "Assets/Crypt/Editor/CryptVisualReview.cs.meta",
+    "sha256": "98d88101f2b098730f42bd2fff2b6ad5123df669d88cd2eac6b07a78f9f598e7",
+    "stage_sha256": "98d88101f2b098730f42bd2fff2b6ad5123df669d88cd2eac6b07a78f9f598e7"
+  },
+  {
+    "path": "Assets/Crypt/Editor/CryptVisualVerification.cs",
+    "sha256": "7e97320cee373070896fb1b28773a8df349058ebcdbca902ec5dae6108e9704c",
+    "stage_sha256": "7e97320cee373070896fb1b28773a8df349058ebcdbca902ec5dae6108e9704c"
+  },
+  {
+    "path": "Assets/Crypt/Editor/CryptVisualVerification.cs.meta",
+    "sha256": "8746487579b9da8a3e26fac1707bfdc4eff1ade100a9d6bd9e2d2ec9472c6bbf",
+    "stage_sha256": "8746487579b9da8a3e26fac1707bfdc4eff1ade100a9d6bd9e2d2ec9472c6bbf"
+  },
+  {
+    "path": "Assets/Crypt/Editor.meta",
+    "sha256": "21cd18b7b2897706887d53abb2485e5e767100afd2ec899f7683ec9ed9a92d01",
+    "stage_sha256": "21cd18b7b2897706887d53abb2485e5e767100afd2ec899f7683ec9ed9a92d01"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Aged candle wax.mat",
+    "sha256": "c01b1ffc0cf3ee46ff27076a2450dbf4cb5e24b6ca86800d0007d493be4d75c5",
+    "stage_sha256": "c01b1ffc0cf3ee46ff27076a2450dbf4cb5e24b6ca86800d0007d493be4d75c5"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Aged candle wax.mat.meta",
+    "sha256": "df1090ead6c73dde04876e380699d1cb87e9e04d1cc3de4f30d6cc744048a285",
+    "stage_sha256": "df1090ead6c73dde04876e380699d1cb87e9e04d1cc3de4f30d6cc744048a285"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Antidote vial glass.mat",
+    "sha256": "94db8f4414e727675c8b90e9b0a51c622363b8677739f55b363eb76cf477cb86",
+    "stage_sha256": "94db8f4414e727675c8b90e9b0a51c622363b8677739f55b363eb76cf477cb86"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Antidote vial glass.mat.meta",
+    "sha256": "a1bc363c92510a4746983ce4aaa562c77a7416fd0595dc0ca1f3b8d25a4833c6",
+    "stage_sha256": "a1bc363c92510a4746983ce4aaa562c77a7416fd0595dc0ca1f3b8d25a4833c6"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Black iron.mat",
+    "sha256": "204b6d28a40b1fdcdc8ab8d32c05fb405228515deb952cceb7fb02c4b82678f3",
+    "stage_sha256": "204b6d28a40b1fdcdc8ab8d32c05fb405228515deb952cceb7fb02c4b82678f3"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Black iron.mat.meta",
+    "sha256": "4ad48a4fc386f72ad26b366477c17cf7c4d37ffaf6cff2f05180be2e5de4bf6c",
+    "stage_sha256": "4ad48a4fc386f72ad26b366477c17cf7c4d37ffaf6cff2f05180be2e5de4bf6c"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Blood runes.mat",
+    "sha256": "92c437aaa14a8840ade8208997792d576cb680a32a479c7418ff00b37454a0b4",
+    "stage_sha256": "92c437aaa14a8840ade8208997792d576cb680a32a479c7418ff00b37454a0b4"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Blood runes.mat.meta",
+    "sha256": "d50e10601ca0922ded16773e2fa9663e8097bd0cd13b1ece798c93f7ca4ee3ef",
+    "stage_sha256": "d50e10601ca0922ded16773e2fa9663e8097bd0cd13b1ece798c93f7ca4ee3ef"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Blood shield.mat",
+    "sha256": "7ef353e14e32b71d52af06350b085e92f0c6bab7607c046e5c1ff5c6cad7c367",
+    "stage_sha256": "7ef353e14e32b71d52af06350b085e92f0c6bab7607c046e5c1ff5c6cad7c367"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Blood shield.mat.meta",
+    "sha256": "54611e052fd457e77bb62c8ae80e9b8180c24e9bdc30b45730d421d0b94659d7",
+    "stage_sha256": "54611e052fd457e77bb62c8ae80e9b8180c24e9bdc30b45730d421d0b94659d7"
+  },
+  {
+    "path": "Assets/Crypt/Generated/BloodCore.mat",
+    "sha256": "13a1913405b98e18fde20133fe8018676cd16537fe8b00fe9f24345dfe9499eb",
+    "stage_sha256": "13a1913405b98e18fde20133fe8018676cd16537fe8b00fe9f24345dfe9499eb"
+  },
+  {
+    "path": "Assets/Crypt/Generated/BloodCore.mat.meta",
+    "sha256": "0f33cd7998e780cde8d914917c124c1b9193b4900f5a1daf21235ccd0586016e",
+    "stage_sha256": "0f33cd7998e780cde8d914917c124c1b9193b4900f5a1daf21235ccd0586016e"
+  },
+  {
+    "path": "Assets/Crypt/Generated/BloodInStoneCracks.mat",
+    "sha256": "dee405d7fc7c5d0470f37d4a95789b1e49079a878a62cbe35fd2650630f39efa",
+    "stage_sha256": "dee405d7fc7c5d0470f37d4a95789b1e49079a878a62cbe35fd2650630f39efa"
+  },
+  {
+    "path": "Assets/Crypt/Generated/BloodInStoneCracks.mat.meta",
+    "sha256": "29bedaaa64abb4068e521c978b7c3e1d6edb1baf16b33e4f997428a902046e15",
+    "stage_sha256": "29bedaaa64abb4068e521c978b7c3e1d6edb1baf16b33e4f997428a902046e15"
+  },
+  {
+    "path": "Assets/Crypt/Generated/CarvedDetail_0.asset",
+    "sha256": "1966c55a80054ebbc056a243ad03f4e8d0940c10746d86eee50c2777a80d018e",
+    "stage_sha256": "1966c55a80054ebbc056a243ad03f4e8d0940c10746d86eee50c2777a80d018e"
+  },
+  {
+    "path": "Assets/Crypt/Generated/CarvedDetail_0.asset.meta",
+    "sha256": "7440380a4ff96a48927ea9166a2d8510540295cef6379fb707e75aaeacb95062",
+    "stage_sha256": "7440380a4ff96a48927ea9166a2d8510540295cef6379fb707e75aaeacb95062"
+  },
+  {
+    "path": "Assets/Crypt/Generated/CarvedDetail_1.asset",
+    "sha256": "422b607a3e6348931c0a13a0aea65e55fc465b23685e1854ef2a74cbe2cb2b5d",
+    "stage_sha256": "422b607a3e6348931c0a13a0aea65e55fc465b23685e1854ef2a74cbe2cb2b5d"
+  },
+  {
+    "path": "Assets/Crypt/Generated/CarvedDetail_1.asset.meta",
+    "sha256": "b9dcedc2b1e5e0da9fc9c48607559d5f6bcdd154fca7330207510b5a2a48defc",
+    "stage_sha256": "b9dcedc2b1e5e0da9fc9c48607559d5f6bcdd154fca7330207510b5a2a48defc"
+  },
+  {
+    "path": "Assets/Crypt/Generated/CarvedDetail_10.asset",
+    "sha256": "e7875f42f8cbf7ad5d2c1c3756c918e210a26bd2678c9ea31393181fd50d2fbf",
+    "stage_sha256": "e7875f42f8cbf7ad5d2c1c3756c918e210a26bd2678c9ea31393181fd50d2fbf"
+  },
+  {
+    "path": "Assets/Crypt/Generated/CarvedDetail_10.asset.meta",
+    "sha256": "ef3660001beb10a6470070aa2a3e53637c294ccff9a36a8b13fa27fb59dafd79",
+    "stage_sha256": "ef3660001beb10a6470070aa2a3e53637c294ccff9a36a8b13fa27fb59dafd79"
+  },
+  {
+    "path": "Assets/Crypt/Generated/CarvedDetail_11.asset",
+    "sha256": "286ece050ff60c4adb31b73d1f50145cdd20d9f15818898b3bc7179750671af1",
+    "stage_sha256": "286ece050ff60c4adb31b73d1f50145cdd20d9f15818898b3bc7179750671af1"
+  },
+  {
+    "path": "Assets/Crypt/Generated/CarvedDetail_11.asset.meta",
+    "sha256": "1609d4f132256a7588baa7a470daaedef296fe4d0041d796985676908cc834c4",
+    "stage_sha256": "1609d4f132256a7588baa7a470daaedef296fe4d0041d796985676908cc834c4"
+  },
+  {
+    "path": "Assets/Crypt/Generated/CarvedDetail_12.asset",
+    "sha256": "ea22cb800adfd13acebb63c362a3dda19512055677c98a1169b0cd1885caf3e0",
+    "stage_sha256": "ea22cb800adfd13acebb63c362a3dda19512055677c98a1169b0cd1885caf3e0"
+  },
+  {
+    "path": "Assets/Crypt/Generated/CarvedDetail_12.asset.meta",
+    "sha256": "52aa94c9b73744cf799766426ca855c03d110807fda83d8a429325a05640cebd",
+    "stage_sha256": "52aa94c9b73744cf799766426ca855c03d110807fda83d8a429325a05640cebd"
+  },
+  {
+    "path": "Assets/Crypt/Generated/CarvedDetail_13.asset",
+    "sha256": "0e189129a6c15534a5de1a122828fd266b468a9f98b947620cbc9a1211f359d7",
+    "stage_sha256": "0e189129a6c15534a5de1a122828fd266b468a9f98b947620cbc9a1211f359d7"
+  },
+  {
+    "path": "Assets/Crypt/Generated/CarvedDetail_13.asset.meta",
+    "sha256": "c8b0c7455e471d54043d7fa87b33a68c4040aea0337102b31df0c409c298097f",
+    "stage_sha256": "c8b0c7455e471d54043d7fa87b33a68c4040aea0337102b31df0c409c298097f"
+  },
+  {
+    "path": "Assets/Crypt/Generated/CarvedDetail_14.asset",
+    "sha256": "996ea60bc5280c5c58e780ebe3f53ad9e262fb560b6480bf90f8aff026c5312a",
+    "stage_sha256": "996ea60bc5280c5c58e780ebe3f53ad9e262fb560b6480bf90f8aff026c5312a"
+  },
+  {
+    "path": "Assets/Crypt/Generated/CarvedDetail_14.asset.meta",
+    "sha256": "8347b8015e3922528bb2b96e779d27d0f88c9be6cd0ca0675b3cb0aea1cfca0e",
+    "stage_sha256": "8347b8015e3922528bb2b96e779d27d0f88c9be6cd0ca0675b3cb0aea1cfca0e"
+  },
+  {
+    "path": "Assets/Crypt/Generated/CarvedDetail_15.asset",
+    "sha256": "820b7cd1a4a4ca06663c87934976e7e9a2b8329bf4ddac42da49a16951952a68",
+    "stage_sha256": "820b7cd1a4a4ca06663c87934976e7e9a2b8329bf4ddac42da49a16951952a68"
+  },
+  {
+    "path": "Assets/Crypt/Generated/CarvedDetail_15.asset.meta",
+    "sha256": "82268791ee4144840982cad834717dc463e75510e6cf411b29bbd55c3bcda394",
+    "stage_sha256": "82268791ee4144840982cad834717dc463e75510e6cf411b29bbd55c3bcda394"
+  },
+  {
+    "path": "Assets/Crypt/Generated/CarvedDetail_16.asset",
+    "sha256": "f8e462cdb0ca6ca3dcfd72618fdfa6481a0f0536c786a2c46023bb4decb71306",
+    "stage_sha256": "f8e462cdb0ca6ca3dcfd72618fdfa6481a0f0536c786a2c46023bb4decb71306"
+  },
+  {
+    "path": "Assets/Crypt/Generated/CarvedDetail_16.asset.meta",
+    "sha256": "a288107a783f3e69de89d3ce206a7a7943642bd34a73a41c4e8393a925f31fac",
+    "stage_sha256": "a288107a783f3e69de89d3ce206a7a7943642bd34a73a41c4e8393a925f31fac"
+  },
+  {
+    "path": "Assets/Crypt/Generated/CarvedDetail_17.asset",
+    "sha256": "33b1129c5c6581ba08457ae35fd321aaca03cac388a432fbda3d316932411527",
+    "stage_sha256": "33b1129c5c6581ba08457ae35fd321aaca03cac388a432fbda3d316932411527"
+  },
+  {
+    "path": "Assets/Crypt/Generated/CarvedDetail_17.asset.meta",
+    "sha256": "c46d9a4a52fb1cafab610f69ea9fc0b27cda8be390bedebc172698e953f14663",
+    "stage_sha256": "c46d9a4a52fb1cafab610f69ea9fc0b27cda8be390bedebc172698e953f14663"
+  },
+  {
+    "path": "Assets/Crypt/Generated/CarvedDetail_18.asset",
+    "sha256": "880397fcc38f45b0070551f278e00534a96764cc20474c01f4e0bc03e47e0baf",
+    "stage_sha256": "880397fcc38f45b0070551f278e00534a96764cc20474c01f4e0bc03e47e0baf"
+  },
+  {
+    "path": "Assets/Crypt/Generated/CarvedDetail_18.asset.meta",
+    "sha256": "3a52b3ca0d60b83db82fe7c898534da8c63256fdc022c0cdc41f58e97c73adbc",
+    "stage_sha256": "3a52b3ca0d60b83db82fe7c898534da8c63256fdc022c0cdc41f58e97c73adbc"
+  },
+  {
+    "path": "Assets/Crypt/Generated/CarvedDetail_19.asset",
+    "sha256": "464c0869af4ffb0c28736345f69210499954a8141fcae6ff56d1badd49810d98",
+    "stage_sha256": "464c0869af4ffb0c28736345f69210499954a8141fcae6ff56d1badd49810d98"
+  },
+  {
+    "path": "Assets/Crypt/Generated/CarvedDetail_19.asset.meta",
+    "sha256": "2f88d706dd263ea74dfbd66de1620d75b235939dc78fe99550a26a126eb9339f",
+    "stage_sha256": "2f88d706dd263ea74dfbd66de1620d75b235939dc78fe99550a26a126eb9339f"
+  },
+  {
+    "path": "Assets/Crypt/Generated/CarvedDetail_2.asset",
+    "sha256": "173d151a42bae5771edecff498d82b8d58ff412df59ba9e8f1055a6a968addc5",
+    "stage_sha256": "173d151a42bae5771edecff498d82b8d58ff412df59ba9e8f1055a6a968addc5"
+  },
+  {
+    "path": "Assets/Crypt/Generated/CarvedDetail_2.asset.meta",
+    "sha256": "e30074f9ab805bd0ede90331eb54d892619ab7a4ff5124e1a158a737748269a8",
+    "stage_sha256": "e30074f9ab805bd0ede90331eb54d892619ab7a4ff5124e1a158a737748269a8"
+  },
+  {
+    "path": "Assets/Crypt/Generated/CarvedDetail_3.asset",
+    "sha256": "ef54dc7684a7982b8aecc80caf1051508f88ec55565f31d08863910915341243",
+    "stage_sha256": "ef54dc7684a7982b8aecc80caf1051508f88ec55565f31d08863910915341243"
+  },
+  {
+    "path": "Assets/Crypt/Generated/CarvedDetail_3.asset.meta",
+    "sha256": "88f334d65a66fbbd3a4d086743a6c16cb9c9510973e0f118d40281881c255c28",
+    "stage_sha256": "88f334d65a66fbbd3a4d086743a6c16cb9c9510973e0f118d40281881c255c28"
+  },
+  {
+    "path": "Assets/Crypt/Generated/CarvedDetail_4.asset",
+    "sha256": "1b684e8c80c6b57327c343905abfba0d3c22a3d4a9f454a4363dd45b1cf93a32",
+    "stage_sha256": "1b684e8c80c6b57327c343905abfba0d3c22a3d4a9f454a4363dd45b1cf93a32"
+  },
+  {
+    "path": "Assets/Crypt/Generated/CarvedDetail_4.asset.meta",
+    "sha256": "59c32332a43cf310c3bef6a1dd2a73fcd9f70706797723ebdffd5fd38f0a9cdb",
+    "stage_sha256": "59c32332a43cf310c3bef6a1dd2a73fcd9f70706797723ebdffd5fd38f0a9cdb"
+  },
+  {
+    "path": "Assets/Crypt/Generated/CarvedDetail_5.asset",
+    "sha256": "8d7578cf4ee773e2110f02dc9e4dba4c33f7c18d5bfed1f338e2d38d1789d52d",
+    "stage_sha256": "8d7578cf4ee773e2110f02dc9e4dba4c33f7c18d5bfed1f338e2d38d1789d52d"
+  },
+  {
+    "path": "Assets/Crypt/Generated/CarvedDetail_5.asset.meta",
+    "sha256": "58ea4195493fce8d6b61f97dff0f4408ea5bf787fa70f94648d8b02f8b5a7367",
+    "stage_sha256": "58ea4195493fce8d6b61f97dff0f4408ea5bf787fa70f94648d8b02f8b5a7367"
+  },
+  {
+    "path": "Assets/Crypt/Generated/CarvedDetail_6.asset",
+    "sha256": "acda2dc7348409b926ae4fd5738e317e7f7034c64b38d0d14c552842d418bd51",
+    "stage_sha256": "acda2dc7348409b926ae4fd5738e317e7f7034c64b38d0d14c552842d418bd51"
+  },
+  {
+    "path": "Assets/Crypt/Generated/CarvedDetail_6.asset.meta",
+    "sha256": "45b9b5fd7251abf5035e2ec306a075bc5c76ddf9f33eb7de9019a27c207111bd",
+    "stage_sha256": "45b9b5fd7251abf5035e2ec306a075bc5c76ddf9f33eb7de9019a27c207111bd"
+  },
+  {
+    "path": "Assets/Crypt/Generated/CarvedDetail_7.asset",
+    "sha256": "6c0941e336fb1af60d4f54307845fc702a1f09e6bf72fc3a09465ca508a9451d",
+    "stage_sha256": "6c0941e336fb1af60d4f54307845fc702a1f09e6bf72fc3a09465ca508a9451d"
+  },
+  {
+    "path": "Assets/Crypt/Generated/CarvedDetail_7.asset.meta",
+    "sha256": "5c1847ec3e57c15cc58af917a689ba0c8361c35744dffba48249ad8134f9bf18",
+    "stage_sha256": "5c1847ec3e57c15cc58af917a689ba0c8361c35744dffba48249ad8134f9bf18"
+  },
+  {
+    "path": "Assets/Crypt/Generated/CarvedDetail_8.asset",
+    "sha256": "7f4f04f72e1d94997bbffd06839cab5be1819d692caf778badae80815186d871",
+    "stage_sha256": "7f4f04f72e1d94997bbffd06839cab5be1819d692caf778badae80815186d871"
+  },
+  {
+    "path": "Assets/Crypt/Generated/CarvedDetail_8.asset.meta",
+    "sha256": "b6c70812c6b86a4cd5ce5dda4fb895ef3e19cd5f311c0cca8a94aa5602277d08",
+    "stage_sha256": "b6c70812c6b86a4cd5ce5dda4fb895ef3e19cd5f311c0cca8a94aa5602277d08"
+  },
+  {
+    "path": "Assets/Crypt/Generated/CarvedDetail_9.asset",
+    "sha256": "2e485d26b05a727cd0b9789ad13854361635bdc8665e35cb0c25c94d991543ab",
+    "stage_sha256": "2e485d26b05a727cd0b9789ad13854361635bdc8665e35cb0c25c94d991543ab"
+  },
+  {
+    "path": "Assets/Crypt/Generated/CarvedDetail_9.asset.meta",
+    "sha256": "1199af010cd0de773cc3ecc901fc0d729217a14a883e27715a270049733f2d6e",
+    "stage_sha256": "1199af010cd0de773cc3ecc901fc0d729217a14a883e27715a270049733f2d6e"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Charcoal.mat",
+    "sha256": "6851a24f644674f70910f7e6993ccf5e6f57a96da0a48b9ed9f2add0edf4ae16",
+    "stage_sha256": "6851a24f644674f70910f7e6993ccf5e6f57a96da0a48b9ed9f2add0edf4ae16"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Charcoal.mat.meta",
+    "sha256": "6d9c87fe3ff52473eaae246b3112141c729001519a8261c3a4411eb3f0c4ab1d",
+    "stage_sha256": "6d9c87fe3ff52473eaae246b3112141c729001519a8261c3a4411eb3f0c4ab1d"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Crypt_04_05.unity",
+    "sha256": "fdcb0904e5afbd58f8e01622058ac7222e74b7a04f1a36972f7df16edc2c25dd",
+    "stage_sha256": "fdcb0904e5afbd58f8e01622058ac7222e74b7a04f1a36972f7df16edc2c25dd"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Crypt_04_05.unity.meta",
+    "sha256": "9f5e7f06bb54178c8bfa589e89073b63b79904cd73c0e9e72411d4e54807627f",
+    "stage_sha256": "9f5e7f06bb54178c8bfa589e89073b63b79904cd73c0e9e72411d4e54807627f"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Crypt_NavMesh.asset",
+    "sha256": "1123a7516fe89bf0825fb8ac75ca8f8aceea4d70c85aea3ea75e894044b0b510",
+    "stage_sha256": "1123a7516fe89bf0825fb8ac75ca8f8aceea4d70c85aea3ea75e894044b0b510"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Crypt_NavMesh.asset.meta",
+    "sha256": "3e7444d4f20f862126afc81e174d7b008f1f9f7d7563c0a61f32a72f08643f65",
+    "stage_sha256": "3e7444d4f20f862126afc81e174d7b008f1f9f7d7563c0a61f32a72f08643f65"
+  },
+  {
+    "path": "Assets/Crypt/Generated/CryptRenderer.asset",
+    "sha256": "16d70c29f47cecec869b9530492d8dbd4a76a8ae3a55fcb40b957a6b5bdde3a5",
+    "stage_sha256": "16d70c29f47cecec869b9530492d8dbd4a76a8ae3a55fcb40b957a6b5bdde3a5"
+  },
+  {
+    "path": "Assets/Crypt/Generated/CryptRenderer.asset.meta",
+    "sha256": "e275ef9d360fd78bc99b0e96f1fc5c99a1b536323e40ee605109f5c9d39125dc",
+    "stage_sha256": "e275ef9d360fd78bc99b0e96f1fc5c99a1b536323e40ee605109f5c9d39125dc"
+  },
+  {
+    "path": "Assets/Crypt/Generated/CryptURP.asset",
+    "sha256": "e5fe97b418b55825aefeb083b0f7f9da5456dfb7a4e9175ec938cd1ea4bba2f3",
+    "stage_sha256": "e5fe97b418b55825aefeb083b0f7f9da5456dfb7a4e9175ec938cd1ea4bba2f3"
+  },
+  {
+    "path": "Assets/Crypt/Generated/CryptURP.asset.meta",
+    "sha256": "8b8b4767563e475dbaef8ec0150c75b1d03ddf1b94378914284903b39ab3b1a5",
+    "stage_sha256": "8b8b4767563e475dbaef8ec0150c75b1d03ddf1b94378914284903b39ab3b1a5"
+  },
+  {
+    "path": "Assets/Crypt/Generated/CryptVolume.asset",
+    "sha256": "b613e5883d6f619c10437cdacb6d9475540bc5b338d0c0011784533e054eebad",
+    "stage_sha256": "b613e5883d6f619c10437cdacb6d9475540bc5b338d0c0011784533e054eebad"
+  },
+  {
+    "path": "Assets/Crypt/Generated/CryptVolume.asset.meta",
+    "sha256": "54bdf9cfd96c481b65d90770223375197bea497694bc30def34edccecabf3d0f",
+    "stage_sha256": "54bdf9cfd96c481b65d90770223375197bea497694bc30def34edccecabf3d0f"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Ember.mat",
+    "sha256": "c24ad3c4b0e2e8b84569f36a1e9983dcef6220b6d035031c028a95ef943d8863",
+    "stage_sha256": "c24ad3c4b0e2e8b84569f36a1e9983dcef6220b6d035031c028a95ef943d8863"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Ember.mat.meta",
+    "sha256": "791e214820711385553c058befd4c06efad435a5e99780eafd69b130fdd3dbd8",
+    "stage_sha256": "791e214820711385553c058befd4c06efad435a5e99780eafd69b130fdd3dbd8"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Essence glow.mat",
+    "sha256": "874f42a5c9baec17935c6d487678898ec6fa9e3bd4eb647c01ff2faecff99780",
+    "stage_sha256": "874f42a5c9baec17935c6d487678898ec6fa9e3bd4eb647c01ff2faecff99780"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Essence glow.mat.meta",
+    "sha256": "1ce9c292b3aab856fd29815356f9215a2d29542bfa1c87410b47ce035667a2cd",
+    "stage_sha256": "1ce9c292b3aab856fd29815356f9215a2d29542bfa1c87410b47ce035667a2cd"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Mist.mat",
+    "sha256": "7991b929a7693194a7f30594c36b79d27dee53bc701f732959fc918c9dc50e9f",
+    "stage_sha256": "7991b929a7693194a7f30594c36b79d27dee53bc701f732959fc918c9dc50e9f"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Mist.mat.meta",
+    "sha256": "ba082dd9c2b6d921b74258171b5e2106afb6087aed2046d1a52b04940e8499c6",
+    "stage_sha256": "ba082dd9c2b6d921b74258171b5e2106afb6087aed2046d1a52b04940e8499c6"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Old brass.mat",
+    "sha256": "7ef5442ada81a0ba8ba969feec206ac9d26eeb8f3f44413936c54ef023f86fd4",
+    "stage_sha256": "7ef5442ada81a0ba8ba969feec206ac9d26eeb8f3f44413936c54ef023f86fd4"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Old brass.mat.meta",
+    "sha256": "0c367e760f5d790237cf09a124567718c2a75d0d5fedf75bffc10c8367f9dbeb",
+    "stage_sha256": "0c367e760f5d790237cf09a124567718c2a75d0d5fedf75bffc10c8367f9dbeb"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Pulse.mat",
+    "sha256": "5652067bf1ebf33cb82cab8a1994c96f464f7a048cfe4366881620c8adce0c9f",
+    "stage_sha256": "5652067bf1ebf33cb82cab8a1994c96f464f7a048cfe4366881620c8adce0c9f"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Pulse.mat.meta",
+    "sha256": "8fd3560d69f16394b598f826b3165fbfd4579a6bce18483cfe186c031cdba62f",
+    "stage_sha256": "8fd3560d69f16394b598f826b3165fbfd4579a6bce18483cfe186c031cdba62f"
+  },
+  {
+    "path": "Assets/Crypt/Generated/RevealedVeins.mat",
+    "sha256": "8931d41127ddf19c92a4541ed1c6e31f0b9dfd2a2596563fb303ffd15184e3af",
+    "stage_sha256": "8931d41127ddf19c92a4541ed1c6e31f0b9dfd2a2596563fb303ffd15184e3af"
+  },
+  {
+    "path": "Assets/Crypt/Generated/RevealedVeins.mat.meta",
+    "sha256": "30f95abb9337003e552cc70ad0042d36e985746b618620401ad29e7b61308168",
+    "stage_sha256": "30f95abb9337003e552cc70ad0042d36e985746b618620401ad29e7b61308168"
+  },
+  {
+    "path": "Assets/Crypt/Generated/RitualSpire.asset",
+    "sha256": "42b4727e9d543aca7bc12bcd388b0bf9e5e5373a12d6f200b559478b7086c356",
+    "stage_sha256": "42b4727e9d543aca7bc12bcd388b0bf9e5e5373a12d6f200b559478b7086c356"
+  },
+  {
+    "path": "Assets/Crypt/Generated/RitualSpire.asset.meta",
+    "sha256": "35230029cf6a96afaae701e7c0664da498fd723511799f8567ea5b2578ed6dd1",
+    "stage_sha256": "35230029cf6a96afaae701e7c0664da498fd723511799f8567ea5b2578ed6dd1"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Still water.mat",
+    "sha256": "37a16954371406c81c4f584409ae6c024e5586f21a6130d8f0a70328969028f6",
+    "stage_sha256": "37a16954371406c81c4f584409ae6c024e5586f21a6130d8f0a70328969028f6"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Still water.mat.meta",
+    "sha256": "51e17d4a272a192c2c3567105f5d5834fe56ccd88d9b4a67913cd71d565d92d1",
+    "stage_sha256": "51e17d4a272a192c2c3567105f5d5834fe56ccd88d9b4a67913cd71d565d92d1"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Stone cold.mat",
+    "sha256": "51a5000a2a7f92632b71d6027dab7e2aa9c24f0b370880e81fa1ba359bdb928a",
+    "stage_sha256": "51a5000a2a7f92632b71d6027dab7e2aa9c24f0b370880e81fa1ba359bdb928a"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Stone cold.mat.meta",
+    "sha256": "742adf9afc04cb4b00328e749604016befed8d96cce3fe0a50ac51fb8d25efdc",
+    "stage_sha256": "742adf9afc04cb4b00328e749604016befed8d96cce3fe0a50ac51fb8d25efdc"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Stone warm.mat",
+    "sha256": "78ac2adfbae66d9f76c9f99db3ee3cd22ec5a75e2995267bf77fdf0e5296cb5f",
+    "stage_sha256": "78ac2adfbae66d9f76c9f99db3ee3cd22ec5a75e2995267bf77fdf0e5296cb5f"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Stone warm.mat.meta",
+    "sha256": "3fbf0879906e86dbbf49f849620008c5b51d76706c925a0a51ee71912ebfbc85",
+    "stage_sha256": "3fbf0879906e86dbbf49f849620008c5b51d76706c925a0a51ee71912ebfbc85"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Stone.mat",
+    "sha256": "ed51a1ebd284006e7d07acbddfdd63df5bef5084e3de7bb60f65c6971aefa3d1",
+    "stage_sha256": "ed51a1ebd284006e7d07acbddfdd63df5bef5084e3de7bb60f65c6971aefa3d1"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Stone.mat.meta",
+    "sha256": "64bd22b279ba05df538da0b2738070126dc9de5852eed1186811ddae48c76cf4",
+    "stage_sha256": "64bd22b279ba05df538da0b2738070126dc9de5852eed1186811ddae48c76cf4"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_0.asset",
+    "sha256": "64fc8faa768e0e99ec620024b216dbfd37c348c09abf513137778111f82d1f2b",
+    "stage_sha256": "64fc8faa768e0e99ec620024b216dbfd37c348c09abf513137778111f82d1f2b"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_0.asset.meta",
+    "sha256": "a97cbba98e7829cb36de409c0584546559c83183aab3ae157be3c7c60348aec9",
+    "stage_sha256": "a97cbba98e7829cb36de409c0584546559c83183aab3ae157be3c7c60348aec9"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_1.asset",
+    "sha256": "0033a85d1f38f78294299774c81e2baef361a23631e8c9d0201fc2fb1a8b28f2",
+    "stage_sha256": "0033a85d1f38f78294299774c81e2baef361a23631e8c9d0201fc2fb1a8b28f2"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_1.asset.meta",
+    "sha256": "c7aff7f1eeb87e03353af8ce6b419495a17a06fe991c5f6a5da66e826e9a0e4b",
+    "stage_sha256": "c7aff7f1eeb87e03353af8ce6b419495a17a06fe991c5f6a5da66e826e9a0e4b"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_10.asset",
+    "sha256": "81e9e5139dfe99630e06d8173b38b7389d319caa7e88914d52a573a2b691f03d",
+    "stage_sha256": "81e9e5139dfe99630e06d8173b38b7389d319caa7e88914d52a573a2b691f03d"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_10.asset.meta",
+    "sha256": "32b848f99d8a8016d34ea7ac67b4d314a6b2bbf1adf76a07e05eb51b5b930ac9",
+    "stage_sha256": "32b848f99d8a8016d34ea7ac67b4d314a6b2bbf1adf76a07e05eb51b5b930ac9"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_100.asset",
+    "sha256": "c6edf610663abf67c79094732b65b190c2dbf53e52b9185d4ddc0ce0d8fe50af",
+    "stage_sha256": "c6edf610663abf67c79094732b65b190c2dbf53e52b9185d4ddc0ce0d8fe50af"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_100.asset.meta",
+    "sha256": "e24334b14d8f5c5437dfb23d263e246087ec6073ae111171b4f595138309010c",
+    "stage_sha256": "e24334b14d8f5c5437dfb23d263e246087ec6073ae111171b4f595138309010c"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_101.asset",
+    "sha256": "dcb68764dd4e6f8bb82bdfdb41369a6ac3243bed8f43818b88b0ca122f335ac4",
+    "stage_sha256": "dcb68764dd4e6f8bb82bdfdb41369a6ac3243bed8f43818b88b0ca122f335ac4"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_101.asset.meta",
+    "sha256": "b945c68b7b106b178ede0a04c72ccf034c0be84a3f3964ddb29e160f2ba13541",
+    "stage_sha256": "b945c68b7b106b178ede0a04c72ccf034c0be84a3f3964ddb29e160f2ba13541"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_102.asset",
+    "sha256": "4fbf141a3d0c5913a27bf972180df4528547c3f976c6230d9f7e65c074cce689",
+    "stage_sha256": "4fbf141a3d0c5913a27bf972180df4528547c3f976c6230d9f7e65c074cce689"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_102.asset.meta",
+    "sha256": "1371f4d148a2c057525a780333c7b43482321c8ee5ed75eabda30ddd50e39c37",
+    "stage_sha256": "1371f4d148a2c057525a780333c7b43482321c8ee5ed75eabda30ddd50e39c37"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_103.asset",
+    "sha256": "10b4a263799ff9ee5bd00056bcbd0550389f5c5715618a20cb2ed276b11a5e4d",
+    "stage_sha256": "10b4a263799ff9ee5bd00056bcbd0550389f5c5715618a20cb2ed276b11a5e4d"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_103.asset.meta",
+    "sha256": "a27e9420238cdc094a1daf6cbaf4a1ae803ac080ad1cd423d3b51c88db9b6307",
+    "stage_sha256": "a27e9420238cdc094a1daf6cbaf4a1ae803ac080ad1cd423d3b51c88db9b6307"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_104.asset",
+    "sha256": "8cb3a2bc5457bdb048a873117f5823bf36731d52d3c413789e439558a8ccccd3",
+    "stage_sha256": "8cb3a2bc5457bdb048a873117f5823bf36731d52d3c413789e439558a8ccccd3"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_104.asset.meta",
+    "sha256": "031c7f030ec79cccd7ceefbd1652724772e4a1d6e6d56a8f6517a14c87270ceb",
+    "stage_sha256": "031c7f030ec79cccd7ceefbd1652724772e4a1d6e6d56a8f6517a14c87270ceb"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_105.asset",
+    "sha256": "2e86e86e3aab1af6738558d35badaf32140c4633844b0bc5b898d452f216b2fc",
+    "stage_sha256": "2e86e86e3aab1af6738558d35badaf32140c4633844b0bc5b898d452f216b2fc"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_105.asset.meta",
+    "sha256": "5f545eee752b7179914b1609b0b8af25a0fb8020cbcf5ce47038ad1dba3ce4d8",
+    "stage_sha256": "5f545eee752b7179914b1609b0b8af25a0fb8020cbcf5ce47038ad1dba3ce4d8"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_106.asset",
+    "sha256": "0f03a3b626de5da23dd64d58e4a8632b4c2dab20c6633abcccaf41e8530dde80",
+    "stage_sha256": "0f03a3b626de5da23dd64d58e4a8632b4c2dab20c6633abcccaf41e8530dde80"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_106.asset.meta",
+    "sha256": "f2580a6fc8886ff9d6d6ed3000b885ac451d0d4e4f9fe61e8f08ecd28f40552a",
+    "stage_sha256": "f2580a6fc8886ff9d6d6ed3000b885ac451d0d4e4f9fe61e8f08ecd28f40552a"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_107.asset",
+    "sha256": "65a083b8a91d9ca27666ad6cb82f21b09eed640adfa6c056da689ee845026ca9",
+    "stage_sha256": "65a083b8a91d9ca27666ad6cb82f21b09eed640adfa6c056da689ee845026ca9"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_107.asset.meta",
+    "sha256": "236722ac77919eb8615b1f9a21a7927af942c5b1a6f8910d04ea08b819e92839",
+    "stage_sha256": "236722ac77919eb8615b1f9a21a7927af942c5b1a6f8910d04ea08b819e92839"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_108.asset",
+    "sha256": "ac7c8a3ea5efc633ab986c38d11de29c61f686fc8a0bc6ccd50cbb8149f5e7ad",
+    "stage_sha256": "ac7c8a3ea5efc633ab986c38d11de29c61f686fc8a0bc6ccd50cbb8149f5e7ad"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_108.asset.meta",
+    "sha256": "c27244f6ed8a820b51cbd0245a528f694c40cb27bb805aed4469860fe74d7493",
+    "stage_sha256": "c27244f6ed8a820b51cbd0245a528f694c40cb27bb805aed4469860fe74d7493"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_109.asset",
+    "sha256": "626693a56b99f818a1d645b6888961b0a5f41cb079976827bdb7a4b2d49fda94",
+    "stage_sha256": "626693a56b99f818a1d645b6888961b0a5f41cb079976827bdb7a4b2d49fda94"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_109.asset.meta",
+    "sha256": "2350badc8648531161002a9ae985ae792246a3bb7ff8c5cfef6266ec5e0b29ef",
+    "stage_sha256": "2350badc8648531161002a9ae985ae792246a3bb7ff8c5cfef6266ec5e0b29ef"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_11.asset",
+    "sha256": "2dde06811e9418e765e8a7234fbef9a5926410b7d74dfd559507107af0569c20",
+    "stage_sha256": "2dde06811e9418e765e8a7234fbef9a5926410b7d74dfd559507107af0569c20"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_11.asset.meta",
+    "sha256": "48bfcca4aea07f7b04856abf16f861137cc7e98ce9b63c4dc0a8f51f0250abf3",
+    "stage_sha256": "48bfcca4aea07f7b04856abf16f861137cc7e98ce9b63c4dc0a8f51f0250abf3"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_110.asset",
+    "sha256": "900ab3a9348a04e213ae9d22a6a65087c23f20adc92e61aaa9ad87689e4729e7",
+    "stage_sha256": "900ab3a9348a04e213ae9d22a6a65087c23f20adc92e61aaa9ad87689e4729e7"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_110.asset.meta",
+    "sha256": "719bd46cdc285526544e8a2977ccc8de57c02766adf074dad73bdb2c813f4532",
+    "stage_sha256": "719bd46cdc285526544e8a2977ccc8de57c02766adf074dad73bdb2c813f4532"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_111.asset",
+    "sha256": "ed9ad12d25402a9c4217eff7a0af4c8cf2bc7331920f8331e56c7b53b3a4d9de",
+    "stage_sha256": "ed9ad12d25402a9c4217eff7a0af4c8cf2bc7331920f8331e56c7b53b3a4d9de"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_111.asset.meta",
+    "sha256": "a907396d681da73f5981ee4592b018165ce7334bc4c118ff2456a82a55ffe82d",
+    "stage_sha256": "a907396d681da73f5981ee4592b018165ce7334bc4c118ff2456a82a55ffe82d"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_112.asset",
+    "sha256": "b0d1a203efabc6d351c7f472bb4ff1793f6d4dbff75c48262dc0c5c90be80134",
+    "stage_sha256": "b0d1a203efabc6d351c7f472bb4ff1793f6d4dbff75c48262dc0c5c90be80134"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_112.asset.meta",
+    "sha256": "f8d69f20482740e49cbd6bc933f2bed10e657a8e630d9dc3159342b32f60dba2",
+    "stage_sha256": "f8d69f20482740e49cbd6bc933f2bed10e657a8e630d9dc3159342b32f60dba2"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_113.asset",
+    "sha256": "bf59b3a136c02eec72888104d317b221fa9f53cf964de5429c5dd80b5d33e5b9",
+    "stage_sha256": "bf59b3a136c02eec72888104d317b221fa9f53cf964de5429c5dd80b5d33e5b9"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_113.asset.meta",
+    "sha256": "8ab9fded8c9b0fb5f5d9970395a239d464740961843488ffa0b06c6a7a8b28f4",
+    "stage_sha256": "8ab9fded8c9b0fb5f5d9970395a239d464740961843488ffa0b06c6a7a8b28f4"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_114.asset",
+    "sha256": "a5c2f04e998b6333ca156b53cb35db07939d2f181483ba0293bd9c272536e34f",
+    "stage_sha256": "a5c2f04e998b6333ca156b53cb35db07939d2f181483ba0293bd9c272536e34f"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_114.asset.meta",
+    "sha256": "e9afdf4b3b2e3a4a4a2aa8d3d4218f726edbb8d233f4f64c29f25976effdeb64",
+    "stage_sha256": "e9afdf4b3b2e3a4a4a2aa8d3d4218f726edbb8d233f4f64c29f25976effdeb64"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_115.asset",
+    "sha256": "52d4dee7a48e1fdf2d3dbe97de4d5a0128048aba13aa50a75c68d582b290183a",
+    "stage_sha256": "52d4dee7a48e1fdf2d3dbe97de4d5a0128048aba13aa50a75c68d582b290183a"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_115.asset.meta",
+    "sha256": "5ef2c7921d1d73c596da164bc559c08bda72553439356153e0712b0d1d703281",
+    "stage_sha256": "5ef2c7921d1d73c596da164bc559c08bda72553439356153e0712b0d1d703281"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_116.asset",
+    "sha256": "4ebc64248b7b56f62b29bd2534ad1247420495ae46fb3a20f10eca2c23cb0da2",
+    "stage_sha256": "4ebc64248b7b56f62b29bd2534ad1247420495ae46fb3a20f10eca2c23cb0da2"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_116.asset.meta",
+    "sha256": "81070fc3a4f2decd4423048b42f5fb586645f6e96f4c580d8bd1a28299180f72",
+    "stage_sha256": "81070fc3a4f2decd4423048b42f5fb586645f6e96f4c580d8bd1a28299180f72"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_117.asset",
+    "sha256": "26c9a444f4499ba72d799d9da772bbd9b91d6a4b2bbf2dbd807403ba5f2826ab",
+    "stage_sha256": "26c9a444f4499ba72d799d9da772bbd9b91d6a4b2bbf2dbd807403ba5f2826ab"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_117.asset.meta",
+    "sha256": "ecba78dbeba34cc8ed48da7824796df1120cdbfdc8a448ca08686f1a9f9657ac",
+    "stage_sha256": "ecba78dbeba34cc8ed48da7824796df1120cdbfdc8a448ca08686f1a9f9657ac"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_118.asset",
+    "sha256": "32be3b29ca31595d7c4d71b71c7b72f4cae1f9085b2c36c2f9e27146b695d46b",
+    "stage_sha256": "32be3b29ca31595d7c4d71b71c7b72f4cae1f9085b2c36c2f9e27146b695d46b"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_118.asset.meta",
+    "sha256": "435c2c9b2a64efe1249c3b81f181852f53d0a44288c851a54d4946c14df5e112",
+    "stage_sha256": "435c2c9b2a64efe1249c3b81f181852f53d0a44288c851a54d4946c14df5e112"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_119.asset",
+    "sha256": "aada4df5af5e1911f96c68d9cd4e10a79314361e589db4a92b695f1b0004ffa2",
+    "stage_sha256": "aada4df5af5e1911f96c68d9cd4e10a79314361e589db4a92b695f1b0004ffa2"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_119.asset.meta",
+    "sha256": "00355ac6e5d98bab5b2462b51342035d903369fc6be16dcc8f84bd48994203be",
+    "stage_sha256": "00355ac6e5d98bab5b2462b51342035d903369fc6be16dcc8f84bd48994203be"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_12.asset",
+    "sha256": "569b4494dcce41fb58f2cb70176f246c76434b34509bd75b8426e552eabb952b",
+    "stage_sha256": "569b4494dcce41fb58f2cb70176f246c76434b34509bd75b8426e552eabb952b"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_12.asset.meta",
+    "sha256": "2b8e1ff5b2ed8f1f4aa6d41749a3e5172ff6fe10546008b7415efa2424685a6a",
+    "stage_sha256": "2b8e1ff5b2ed8f1f4aa6d41749a3e5172ff6fe10546008b7415efa2424685a6a"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_120.asset",
+    "sha256": "e42949141bfa0ca9e54ad54cc03d5e5b474dbb41d2f5b47477ad4f01dcc2500f",
+    "stage_sha256": "e42949141bfa0ca9e54ad54cc03d5e5b474dbb41d2f5b47477ad4f01dcc2500f"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_120.asset.meta",
+    "sha256": "99812be48c34c50703f516fbbcd1e1cdcc8b3d8232f9dd06e577389030d70f26",
+    "stage_sha256": "99812be48c34c50703f516fbbcd1e1cdcc8b3d8232f9dd06e577389030d70f26"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_121.asset",
+    "sha256": "c16e7118f739bfe6b2a20c9bac314d598b52565c53e09bdeef9180a48fef4fa6",
+    "stage_sha256": "c16e7118f739bfe6b2a20c9bac314d598b52565c53e09bdeef9180a48fef4fa6"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_121.asset.meta",
+    "sha256": "9f6a134d16e4183175f2d2c073ce75bb57c041d10de166eb3d2dd8c1d2db7eed",
+    "stage_sha256": "9f6a134d16e4183175f2d2c073ce75bb57c041d10de166eb3d2dd8c1d2db7eed"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_122.asset",
+    "sha256": "cc05160457523f64c033bcdca8b90e897daff680272dd4ee73f29a7882662f07",
+    "stage_sha256": "cc05160457523f64c033bcdca8b90e897daff680272dd4ee73f29a7882662f07"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_122.asset.meta",
+    "sha256": "263376221923d42ffe08c4355fd9587753bbdbc79d4b5264970c0836a28e4586",
+    "stage_sha256": "263376221923d42ffe08c4355fd9587753bbdbc79d4b5264970c0836a28e4586"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_123.asset",
+    "sha256": "f37f1e885545295ab96abd05f4d4bcb6d51b45d56a873917db32dd791c610b09",
+    "stage_sha256": "f37f1e885545295ab96abd05f4d4bcb6d51b45d56a873917db32dd791c610b09"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_123.asset.meta",
+    "sha256": "7ed334d11bdad3aaecffae0bdb3022dcfbd753c08c1a03a0e45af811d5ea689b",
+    "stage_sha256": "7ed334d11bdad3aaecffae0bdb3022dcfbd753c08c1a03a0e45af811d5ea689b"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_124.asset",
+    "sha256": "6e3d3aa447f2339c07a0463c3c24a7cf123b5f3e49240c0fdfebf6ad0562243d",
+    "stage_sha256": "6e3d3aa447f2339c07a0463c3c24a7cf123b5f3e49240c0fdfebf6ad0562243d"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_124.asset.meta",
+    "sha256": "8d50830980219ebfa703dfde58c8c167fbe8ee992d7553930782c0420e763ff5",
+    "stage_sha256": "8d50830980219ebfa703dfde58c8c167fbe8ee992d7553930782c0420e763ff5"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_125.asset",
+    "sha256": "1359c293900ffc26fa9a0d07ae41c896b28b0334fbf7ce62e799b0dd419b2103",
+    "stage_sha256": "1359c293900ffc26fa9a0d07ae41c896b28b0334fbf7ce62e799b0dd419b2103"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_125.asset.meta",
+    "sha256": "6bfd1df2c9ac0ff6f1896c88988105830721447626914b02061aeb3e23d3c5b0",
+    "stage_sha256": "6bfd1df2c9ac0ff6f1896c88988105830721447626914b02061aeb3e23d3c5b0"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_126.asset",
+    "sha256": "2ac693ebd65f73a9f1a2db95ce3f770e66bf392a7ae7ca1aaec0c73cfa62e5a0",
+    "stage_sha256": "2ac693ebd65f73a9f1a2db95ce3f770e66bf392a7ae7ca1aaec0c73cfa62e5a0"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_126.asset.meta",
+    "sha256": "24c40c60e5df375a92f93889471e3d2a9f317bc777732377fbbd33a046666af3",
+    "stage_sha256": "24c40c60e5df375a92f93889471e3d2a9f317bc777732377fbbd33a046666af3"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_127.asset",
+    "sha256": "a7d18f0705f7b3b5150b89ed46fbc53ccf1d9054afdeb7294e11316ae0c0eb3d",
+    "stage_sha256": "a7d18f0705f7b3b5150b89ed46fbc53ccf1d9054afdeb7294e11316ae0c0eb3d"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_127.asset.meta",
+    "sha256": "be92138c11ca328c72f7bff27452b4696e2f6811a2d0c1a3d948bc4f92847402",
+    "stage_sha256": "be92138c11ca328c72f7bff27452b4696e2f6811a2d0c1a3d948bc4f92847402"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_128.asset",
+    "sha256": "4f7850bb62aec05041921c0ba678ab66d02eed85138251dc1ae64e93e8edfa82",
+    "stage_sha256": "4f7850bb62aec05041921c0ba678ab66d02eed85138251dc1ae64e93e8edfa82"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_128.asset.meta",
+    "sha256": "041ae988bd6bfa7cdc07f746621c8f6b01e05cf754f3486b77b5feb0be19a490",
+    "stage_sha256": "041ae988bd6bfa7cdc07f746621c8f6b01e05cf754f3486b77b5feb0be19a490"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_129.asset",
+    "sha256": "9d99c30ced93f9f2ca312d6918ba7587992ce25dbb4e0fee8a45b53d91ca8a13",
+    "stage_sha256": "9d99c30ced93f9f2ca312d6918ba7587992ce25dbb4e0fee8a45b53d91ca8a13"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_129.asset.meta",
+    "sha256": "c4449902ea21c8d7137d1f8ad74477f35c2a40b6e4b092a2a51ab3e2102b936e",
+    "stage_sha256": "c4449902ea21c8d7137d1f8ad74477f35c2a40b6e4b092a2a51ab3e2102b936e"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_13.asset",
+    "sha256": "f6e315d4654ed0e50f1744ebc0556378f07efb177f152cd7a5170a45c81f8e87",
+    "stage_sha256": "f6e315d4654ed0e50f1744ebc0556378f07efb177f152cd7a5170a45c81f8e87"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_13.asset.meta",
+    "sha256": "9816e00dc7609e0d2f29e7accb0ceaf9e584f80d9ae36e96dc84433c0d0e7015",
+    "stage_sha256": "9816e00dc7609e0d2f29e7accb0ceaf9e584f80d9ae36e96dc84433c0d0e7015"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_130.asset",
+    "sha256": "3f2b31c665b18a1204dcb00099b6409bafb20bd3eac8b1880f726a85322987cf",
+    "stage_sha256": "3f2b31c665b18a1204dcb00099b6409bafb20bd3eac8b1880f726a85322987cf"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_130.asset.meta",
+    "sha256": "c482b3d8dc5a3781a3f267950008456cf3c0c095489db6d9631809245983b8fb",
+    "stage_sha256": "c482b3d8dc5a3781a3f267950008456cf3c0c095489db6d9631809245983b8fb"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_131.asset",
+    "sha256": "c3d920b1529bc3c2134d1bb657dc14283bf6c0b859db57303de049d76384b497",
+    "stage_sha256": "c3d920b1529bc3c2134d1bb657dc14283bf6c0b859db57303de049d76384b497"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_131.asset.meta",
+    "sha256": "f7755dc74034c2c1266efebaf067cc7fb9cb7ec2554641b9ffa48765ac8b6600",
+    "stage_sha256": "f7755dc74034c2c1266efebaf067cc7fb9cb7ec2554641b9ffa48765ac8b6600"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_132.asset",
+    "sha256": "2f367b9e59074af25257fc430aad37eff8ada3ca1db0fc38bfb9b72d660dbc32",
+    "stage_sha256": "2f367b9e59074af25257fc430aad37eff8ada3ca1db0fc38bfb9b72d660dbc32"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_132.asset.meta",
+    "sha256": "4799fb70fd30b16ca694fd475caae888f4a51ad7fe220e66913f91c8e9b09bbe",
+    "stage_sha256": "4799fb70fd30b16ca694fd475caae888f4a51ad7fe220e66913f91c8e9b09bbe"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_133.asset",
+    "sha256": "1161840b3629a43731774addece0e1e9109ffb16107fe6ee17a6da43966fb666",
+    "stage_sha256": "1161840b3629a43731774addece0e1e9109ffb16107fe6ee17a6da43966fb666"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_133.asset.meta",
+    "sha256": "d7012a1ac190ff78d738a5d134d2a57574bf75dfa166207bf24cf1874ef6139c",
+    "stage_sha256": "d7012a1ac190ff78d738a5d134d2a57574bf75dfa166207bf24cf1874ef6139c"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_134.asset",
+    "sha256": "4af83aaba09d6f52ad780813845b00d0a8c922cbb9143e0a70eddbcbbbb08393",
+    "stage_sha256": "4af83aaba09d6f52ad780813845b00d0a8c922cbb9143e0a70eddbcbbbb08393"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_134.asset.meta",
+    "sha256": "754113945036cc0f193ffcb208a2354578d2dc27b00c7a9fe47883c579425d20",
+    "stage_sha256": "754113945036cc0f193ffcb208a2354578d2dc27b00c7a9fe47883c579425d20"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_14.asset",
+    "sha256": "7b657e4fb6e0a392fee5ed0d1accdca10680113b7328b3e7711bc51decb78357",
+    "stage_sha256": "7b657e4fb6e0a392fee5ed0d1accdca10680113b7328b3e7711bc51decb78357"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_14.asset.meta",
+    "sha256": "d4c1ca9debae20a80e39fb8c7db5becf391265b2d66c3ab2b024f1774b78684a",
+    "stage_sha256": "d4c1ca9debae20a80e39fb8c7db5becf391265b2d66c3ab2b024f1774b78684a"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_15.asset",
+    "sha256": "c467df765948116185535a19d540186792ee33cad39d8f219bed4e35a22609c0",
+    "stage_sha256": "c467df765948116185535a19d540186792ee33cad39d8f219bed4e35a22609c0"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_15.asset.meta",
+    "sha256": "31eb0c2abf13ab25e053f5dd38fd375e9e4a232e6a15947877b07c343861ae44",
+    "stage_sha256": "31eb0c2abf13ab25e053f5dd38fd375e9e4a232e6a15947877b07c343861ae44"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_16.asset",
+    "sha256": "e62efabfa8f003cf3e0b05c1269629fb12da33fa65269e6d68f2d88ace94c76f",
+    "stage_sha256": "e62efabfa8f003cf3e0b05c1269629fb12da33fa65269e6d68f2d88ace94c76f"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_16.asset.meta",
+    "sha256": "c727bc0e30168470da370869824bdd57353620d8d63dbc47ba4ddd23fa063ab4",
+    "stage_sha256": "c727bc0e30168470da370869824bdd57353620d8d63dbc47ba4ddd23fa063ab4"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_17.asset",
+    "sha256": "dc9d9c107505e3b0fd55f761b83ba19c7d5b4282f636ccdf195df3730f9ad5fd",
+    "stage_sha256": "dc9d9c107505e3b0fd55f761b83ba19c7d5b4282f636ccdf195df3730f9ad5fd"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_17.asset.meta",
+    "sha256": "3d1b52a27a7f22b729a4d9581617e0de44a662c53e8e6d1f3339b011956cd76c",
+    "stage_sha256": "3d1b52a27a7f22b729a4d9581617e0de44a662c53e8e6d1f3339b011956cd76c"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_18.asset",
+    "sha256": "045a53cfee53f4fb3a920ab79294950de615f8e9dc485a4e0b2212d161222adc",
+    "stage_sha256": "045a53cfee53f4fb3a920ab79294950de615f8e9dc485a4e0b2212d161222adc"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_18.asset.meta",
+    "sha256": "29fbff2e5035fc9a1ba4603dfdf698b3bdc3fb6524767ff646c98fd9382c9d44",
+    "stage_sha256": "29fbff2e5035fc9a1ba4603dfdf698b3bdc3fb6524767ff646c98fd9382c9d44"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_19.asset",
+    "sha256": "949c65c7699096d20a2e9cbae92af6d6706112e7bad8623d72debca787fba24d",
+    "stage_sha256": "949c65c7699096d20a2e9cbae92af6d6706112e7bad8623d72debca787fba24d"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_19.asset.meta",
+    "sha256": "23dad215bca7c675783b87dcde1c828b8ff2397a77a3516ce8301aa14b6fb88b",
+    "stage_sha256": "23dad215bca7c675783b87dcde1c828b8ff2397a77a3516ce8301aa14b6fb88b"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_2.asset",
+    "sha256": "52f239dff28bebd6627b7ed9d67fda7caeba22179f65826a73e8802e97112e16",
+    "stage_sha256": "52f239dff28bebd6627b7ed9d67fda7caeba22179f65826a73e8802e97112e16"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_2.asset.meta",
+    "sha256": "0a8da7c9ff5cebe85d0ce11a36e718be71f904677503b5e91ebd0ca0ffdf5770",
+    "stage_sha256": "0a8da7c9ff5cebe85d0ce11a36e718be71f904677503b5e91ebd0ca0ffdf5770"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_20.asset",
+    "sha256": "f47d37117385b2bbe67e10509945668be136ccc500aa9d7e8b0df503052e5994",
+    "stage_sha256": "f47d37117385b2bbe67e10509945668be136ccc500aa9d7e8b0df503052e5994"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_20.asset.meta",
+    "sha256": "2de5d53da021c74238a3ee328e760b7b1fce0dc963c0334d5f0fbc0713e0cf2f",
+    "stage_sha256": "2de5d53da021c74238a3ee328e760b7b1fce0dc963c0334d5f0fbc0713e0cf2f"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_21.asset",
+    "sha256": "de514f7e6eb85f3df7ec03de88aaf87a46624f31d9d7ff3ebd8edb9082fd32bd",
+    "stage_sha256": "de514f7e6eb85f3df7ec03de88aaf87a46624f31d9d7ff3ebd8edb9082fd32bd"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_21.asset.meta",
+    "sha256": "09f2614f254905cddde6664feda1693e5df3ffccd2b42a35c7a8a33338a58749",
+    "stage_sha256": "09f2614f254905cddde6664feda1693e5df3ffccd2b42a35c7a8a33338a58749"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_22.asset",
+    "sha256": "64c1df775ff0489df92d673971a69e4ee0da3e8291850c05c2d32ce9f5c1f5f6",
+    "stage_sha256": "64c1df775ff0489df92d673971a69e4ee0da3e8291850c05c2d32ce9f5c1f5f6"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_22.asset.meta",
+    "sha256": "17d31889c3a8cce50c341e25d10172d9e04cd4782075df1d5f360ba3f7301444",
+    "stage_sha256": "17d31889c3a8cce50c341e25d10172d9e04cd4782075df1d5f360ba3f7301444"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_23.asset",
+    "sha256": "12e9c0ab03d92546a265b0a5abc7b356928d189df8d14bdfeaeecf16289acc43",
+    "stage_sha256": "12e9c0ab03d92546a265b0a5abc7b356928d189df8d14bdfeaeecf16289acc43"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_23.asset.meta",
+    "sha256": "43880a5e759ed115fca841a71efab54b6d854ec8055b19e916c7f8eac9398ed4",
+    "stage_sha256": "43880a5e759ed115fca841a71efab54b6d854ec8055b19e916c7f8eac9398ed4"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_24.asset",
+    "sha256": "cc7090b1c5efb3ab6cdeafc3f61365d654c5b63d5e0c1001d1d0224fa097d626",
+    "stage_sha256": "cc7090b1c5efb3ab6cdeafc3f61365d654c5b63d5e0c1001d1d0224fa097d626"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_24.asset.meta",
+    "sha256": "7924d291ee8225f474632c48e106faf8a90819507e0f9ca1e6d6ffb51ef4fbd9",
+    "stage_sha256": "7924d291ee8225f474632c48e106faf8a90819507e0f9ca1e6d6ffb51ef4fbd9"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_25.asset",
+    "sha256": "2756f77652abe2448f158b3ca48e3f6ade9cdc1204793644138c5d087fd7fb19",
+    "stage_sha256": "2756f77652abe2448f158b3ca48e3f6ade9cdc1204793644138c5d087fd7fb19"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_25.asset.meta",
+    "sha256": "82b82ec805cdae9024954a6815ab8dfc37ecac816fba2cfbe0d7bd8aa5c5b7f0",
+    "stage_sha256": "82b82ec805cdae9024954a6815ab8dfc37ecac816fba2cfbe0d7bd8aa5c5b7f0"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_26.asset",
+    "sha256": "56cd3529e05e9f66333219c1383c24a925987474888ab06ddff3aea6d15a5f3f",
+    "stage_sha256": "56cd3529e05e9f66333219c1383c24a925987474888ab06ddff3aea6d15a5f3f"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_26.asset.meta",
+    "sha256": "252b71d01364849bfc751a4adabe74d83a308ec02f71ad3b76f4bef816b55ff6",
+    "stage_sha256": "252b71d01364849bfc751a4adabe74d83a308ec02f71ad3b76f4bef816b55ff6"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_27.asset",
+    "sha256": "b6929f472051e8b6939e429cde8ca30fdd7ea47962f51cc47c58a1e98aafa64a",
+    "stage_sha256": "b6929f472051e8b6939e429cde8ca30fdd7ea47962f51cc47c58a1e98aafa64a"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_27.asset.meta",
+    "sha256": "7cb2d374458a347f94bf37c09870731d72b4b09619fe64a84b0add5bcfeda559",
+    "stage_sha256": "7cb2d374458a347f94bf37c09870731d72b4b09619fe64a84b0add5bcfeda559"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_28.asset",
+    "sha256": "f4c5ff31be54eda0de94c8acfe3e5ccfaf4b677f294eef47849f4a39e86493b9",
+    "stage_sha256": "f4c5ff31be54eda0de94c8acfe3e5ccfaf4b677f294eef47849f4a39e86493b9"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_28.asset.meta",
+    "sha256": "e2682f6ace74b7ebfe292969c26786e57262698b57f4e9e437107291fc2d48cb",
+    "stage_sha256": "e2682f6ace74b7ebfe292969c26786e57262698b57f4e9e437107291fc2d48cb"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_29.asset",
+    "sha256": "caaedda13445d6b76a8c284f95a31fa8cc2efe06febb6740b4fd26c04eb4241b",
+    "stage_sha256": "caaedda13445d6b76a8c284f95a31fa8cc2efe06febb6740b4fd26c04eb4241b"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_29.asset.meta",
+    "sha256": "d7125842bbe5b4ea4cf86ce139bb6eec843d44689976dd8b118e6d7718ada79e",
+    "stage_sha256": "d7125842bbe5b4ea4cf86ce139bb6eec843d44689976dd8b118e6d7718ada79e"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_3.asset",
+    "sha256": "d81d2ac9b059b37cc999b2ac6678ec752eb498b268c7b34346b3634a81743eb0",
+    "stage_sha256": "d81d2ac9b059b37cc999b2ac6678ec752eb498b268c7b34346b3634a81743eb0"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_3.asset.meta",
+    "sha256": "da3984b3a4dcd740392f08a64e5494c8894bd56ab8ebb703d011ee0372c10ad4",
+    "stage_sha256": "da3984b3a4dcd740392f08a64e5494c8894bd56ab8ebb703d011ee0372c10ad4"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_30.asset",
+    "sha256": "bbbc1b35bf8e96cb1cae676594f8ccf4a56908ea664fd385079c20c44cfb2a03",
+    "stage_sha256": "bbbc1b35bf8e96cb1cae676594f8ccf4a56908ea664fd385079c20c44cfb2a03"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_30.asset.meta",
+    "sha256": "e3ee6cfbecd36a7c848181919e00df579c8dd53b7dfb1e2a5810a4d18a6bd341",
+    "stage_sha256": "e3ee6cfbecd36a7c848181919e00df579c8dd53b7dfb1e2a5810a4d18a6bd341"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_31.asset",
+    "sha256": "029146acf1c159e6ff0298d6242342b44fe1694a805e6ff82ebcdbf5dfc4a2ee",
+    "stage_sha256": "029146acf1c159e6ff0298d6242342b44fe1694a805e6ff82ebcdbf5dfc4a2ee"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_31.asset.meta",
+    "sha256": "2d2dde1e34dc92f41d07208ab5e387e182f2f2b688978d21a752df3c86fc0cf1",
+    "stage_sha256": "2d2dde1e34dc92f41d07208ab5e387e182f2f2b688978d21a752df3c86fc0cf1"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_32.asset",
+    "sha256": "980cd6ef8ac89c30b62c28b27e88d53ab251ff03d1bbef04ef9733adefbc3da2",
+    "stage_sha256": "980cd6ef8ac89c30b62c28b27e88d53ab251ff03d1bbef04ef9733adefbc3da2"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_32.asset.meta",
+    "sha256": "babae9d5c3e19db9983a7f648261982d3ca03bffe8b51777f522d80e1c359b02",
+    "stage_sha256": "babae9d5c3e19db9983a7f648261982d3ca03bffe8b51777f522d80e1c359b02"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_33.asset",
+    "sha256": "9d1cb8d027ba46408d14e35c8773017dd7447611f36864e9d52fb55bdaab4362",
+    "stage_sha256": "9d1cb8d027ba46408d14e35c8773017dd7447611f36864e9d52fb55bdaab4362"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_33.asset.meta",
+    "sha256": "8e2cbad47598dc724c9036331d6b9cedc029e90a948f231e46f57f00aa7b0dfe",
+    "stage_sha256": "8e2cbad47598dc724c9036331d6b9cedc029e90a948f231e46f57f00aa7b0dfe"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_34.asset",
+    "sha256": "94493fc283a488d72dd34311f350af22c5b02ff39baa892dd255fc9b5779c8d9",
+    "stage_sha256": "94493fc283a488d72dd34311f350af22c5b02ff39baa892dd255fc9b5779c8d9"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_34.asset.meta",
+    "sha256": "ac2cf394dd8e2bc5b62d0afbfae4a56b376dfd7334a57bf5ac9b8a6100e67c92",
+    "stage_sha256": "ac2cf394dd8e2bc5b62d0afbfae4a56b376dfd7334a57bf5ac9b8a6100e67c92"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_35.asset",
+    "sha256": "0fa3f27266b36dfaefa360346212f89fccc9f11cc8a27de7e56f8a4ef17f3703",
+    "stage_sha256": "0fa3f27266b36dfaefa360346212f89fccc9f11cc8a27de7e56f8a4ef17f3703"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_35.asset.meta",
+    "sha256": "ca734649e70bf4ed2d995d309947ff77109d540ae6ea92855f453645773d7196",
+    "stage_sha256": "ca734649e70bf4ed2d995d309947ff77109d540ae6ea92855f453645773d7196"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_36.asset",
+    "sha256": "97c41a970cd3eb1b0a8363eac3a156d82c980d1e7c2432e4fcdc594f1b3f93be",
+    "stage_sha256": "97c41a970cd3eb1b0a8363eac3a156d82c980d1e7c2432e4fcdc594f1b3f93be"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_36.asset.meta",
+    "sha256": "b84c9835aa4875a452a9afc5d793b7f41f0896ad1fa9e28ac3e50e536ee606e0",
+    "stage_sha256": "b84c9835aa4875a452a9afc5d793b7f41f0896ad1fa9e28ac3e50e536ee606e0"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_37.asset",
+    "sha256": "8ef9765588f16aa8b1610a47292ed1db0c22bc7baed4bfe93ffe05b1199d7318",
+    "stage_sha256": "8ef9765588f16aa8b1610a47292ed1db0c22bc7baed4bfe93ffe05b1199d7318"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_37.asset.meta",
+    "sha256": "98f3aaf3c253ea65d15f44206ae407a50c1f1d10256d10fc4f3f309803d0e549",
+    "stage_sha256": "98f3aaf3c253ea65d15f44206ae407a50c1f1d10256d10fc4f3f309803d0e549"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_38.asset",
+    "sha256": "8286a024b02832fc1fdfbad1cfa50edce050b0665e96a2886dd792504f765586",
+    "stage_sha256": "8286a024b02832fc1fdfbad1cfa50edce050b0665e96a2886dd792504f765586"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_38.asset.meta",
+    "sha256": "d53b1b649a45aadff956204c6b818f0936fb5e8cb982a723fa239be16872aeda",
+    "stage_sha256": "d53b1b649a45aadff956204c6b818f0936fb5e8cb982a723fa239be16872aeda"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_39.asset",
+    "sha256": "fb8500d80a97ac4b08a31769e9ad028dfd7f26d50ce5c7de6241c3606d7b0348",
+    "stage_sha256": "fb8500d80a97ac4b08a31769e9ad028dfd7f26d50ce5c7de6241c3606d7b0348"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_39.asset.meta",
+    "sha256": "520d3e8080639c503f4a194ed2234b3f85786989e8a8b626117f676e52b26092",
+    "stage_sha256": "520d3e8080639c503f4a194ed2234b3f85786989e8a8b626117f676e52b26092"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_4.asset",
+    "sha256": "89b537f98ed1f9072c1640f03941170ab0a645a5bb2d036a761035ee11fc775d",
+    "stage_sha256": "89b537f98ed1f9072c1640f03941170ab0a645a5bb2d036a761035ee11fc775d"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_4.asset.meta",
+    "sha256": "2fa531963b8a84ab53d6b7894caf1d45fb69e9073faad23dac30a43bb65ba31e",
+    "stage_sha256": "2fa531963b8a84ab53d6b7894caf1d45fb69e9073faad23dac30a43bb65ba31e"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_40.asset",
+    "sha256": "419c2c77a771ca29c39a5f090691859a6b749e27dd1f28f3e8c11f52a34e5138",
+    "stage_sha256": "419c2c77a771ca29c39a5f090691859a6b749e27dd1f28f3e8c11f52a34e5138"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_40.asset.meta",
+    "sha256": "a48a9a6457df64f120b2e73026262fa906c3173691a52144bc33d781f4f62012",
+    "stage_sha256": "a48a9a6457df64f120b2e73026262fa906c3173691a52144bc33d781f4f62012"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_41.asset",
+    "sha256": "7f00aa9aeee41246085dbed80fa49c808253c7fec839fea6a5bfca81ba1446f5",
+    "stage_sha256": "7f00aa9aeee41246085dbed80fa49c808253c7fec839fea6a5bfca81ba1446f5"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_41.asset.meta",
+    "sha256": "9705100ba7b8e1a2a856c427b59339f4cc9d4fbf55ae4e66cd656121c14e901f",
+    "stage_sha256": "9705100ba7b8e1a2a856c427b59339f4cc9d4fbf55ae4e66cd656121c14e901f"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_42.asset",
+    "sha256": "86e4942f1e50b4b5c6a21e4a1a23e8644649566ea4538ee02fadeeb9b0bc6c3f",
+    "stage_sha256": "86e4942f1e50b4b5c6a21e4a1a23e8644649566ea4538ee02fadeeb9b0bc6c3f"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_42.asset.meta",
+    "sha256": "dd42d25171bdd17ff4d6fb33c4514975b5cbbc5ba48a2cb678bbff703ffd6e21",
+    "stage_sha256": "dd42d25171bdd17ff4d6fb33c4514975b5cbbc5ba48a2cb678bbff703ffd6e21"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_43.asset",
+    "sha256": "6cec799906a5584554088e4eae02707bba8ea09639a77cbd161a4b10fcd92046",
+    "stage_sha256": "6cec799906a5584554088e4eae02707bba8ea09639a77cbd161a4b10fcd92046"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_43.asset.meta",
+    "sha256": "9c1f94b03300db2ef10e508581627eafa99a313f781e81b490a26d49bc9e1d47",
+    "stage_sha256": "9c1f94b03300db2ef10e508581627eafa99a313f781e81b490a26d49bc9e1d47"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_44.asset",
+    "sha256": "e312ca5fac206c41a2a438e61a4b0d4b436b5c410f79e74665743e9584ca2c05",
+    "stage_sha256": "e312ca5fac206c41a2a438e61a4b0d4b436b5c410f79e74665743e9584ca2c05"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_44.asset.meta",
+    "sha256": "fecff6dd4bfed58b22f48dbac49e3f3f00f197c1eef68b76466e6808ac3eaea1",
+    "stage_sha256": "fecff6dd4bfed58b22f48dbac49e3f3f00f197c1eef68b76466e6808ac3eaea1"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_45.asset",
+    "sha256": "60a998a92c018797508f5bb1a9ff7997e5da6dc65ed11020b5d5372eddd83852",
+    "stage_sha256": "60a998a92c018797508f5bb1a9ff7997e5da6dc65ed11020b5d5372eddd83852"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_45.asset.meta",
+    "sha256": "e731c6a956b0037eca4209310af6c3a0aac4568c20aaa8a55c1e1629ebc3dc3c",
+    "stage_sha256": "e731c6a956b0037eca4209310af6c3a0aac4568c20aaa8a55c1e1629ebc3dc3c"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_46.asset",
+    "sha256": "a4befdfd8d02f55b3ac5fdf5218bd6167426cfc6fbea40e9d7d4c04718234a61",
+    "stage_sha256": "a4befdfd8d02f55b3ac5fdf5218bd6167426cfc6fbea40e9d7d4c04718234a61"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_46.asset.meta",
+    "sha256": "b9088853ebd971c1981ebd43d1123760c182a04ece9cc1ad9f6b308cd0bd251c",
+    "stage_sha256": "b9088853ebd971c1981ebd43d1123760c182a04ece9cc1ad9f6b308cd0bd251c"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_47.asset",
+    "sha256": "87f48f16ba35caffa19ba31ff44a3c914983b9341e7fe528088c4b38d07d1f9d",
+    "stage_sha256": "87f48f16ba35caffa19ba31ff44a3c914983b9341e7fe528088c4b38d07d1f9d"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_47.asset.meta",
+    "sha256": "c75124aa08fa49a67d57e228385074564295a75a64f5473d46112b20340b55ec",
+    "stage_sha256": "c75124aa08fa49a67d57e228385074564295a75a64f5473d46112b20340b55ec"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_48.asset",
+    "sha256": "8688d1417af688568244898657d0a63916007b577bb5ea83e84d4cafd58b722e",
+    "stage_sha256": "8688d1417af688568244898657d0a63916007b577bb5ea83e84d4cafd58b722e"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_48.asset.meta",
+    "sha256": "95c2b5f1a3a13acedb1dd1cfed2d321b38e17b9c7cfa06325d013a23401efb12",
+    "stage_sha256": "95c2b5f1a3a13acedb1dd1cfed2d321b38e17b9c7cfa06325d013a23401efb12"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_49.asset",
+    "sha256": "da92ec83d7ae3fa81af507b209a5ceb3b324f0835c55015e1c487aefe18a2030",
+    "stage_sha256": "da92ec83d7ae3fa81af507b209a5ceb3b324f0835c55015e1c487aefe18a2030"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_49.asset.meta",
+    "sha256": "47aae9ba09c0f66215cf79d2beb71e4bbaaa1636518d3d5d5c1d162b447adefc",
+    "stage_sha256": "47aae9ba09c0f66215cf79d2beb71e4bbaaa1636518d3d5d5c1d162b447adefc"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_5.asset",
+    "sha256": "0f8326026b04d4f845063dbaa03cfaf2a347c703210392f4575aea64460c78e2",
+    "stage_sha256": "0f8326026b04d4f845063dbaa03cfaf2a347c703210392f4575aea64460c78e2"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_5.asset.meta",
+    "sha256": "c9e3590ccc0c52faf06c07300b4801d36d581f69c81790b53e35c3c8af99bbd3",
+    "stage_sha256": "c9e3590ccc0c52faf06c07300b4801d36d581f69c81790b53e35c3c8af99bbd3"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_50.asset",
+    "sha256": "ae448612a4649abb910a4bd0046d23dc6916ec6cdc222f419b9b02e62550f511",
+    "stage_sha256": "ae448612a4649abb910a4bd0046d23dc6916ec6cdc222f419b9b02e62550f511"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_50.asset.meta",
+    "sha256": "a4223e2b4865d7f178b5619aabf825473c560c1d740d12ae18cb5ecb064df9be",
+    "stage_sha256": "a4223e2b4865d7f178b5619aabf825473c560c1d740d12ae18cb5ecb064df9be"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_51.asset",
+    "sha256": "cd7423834eb390a786fd88fbfa5349c4e349d56435f822a451a92da62b73da82",
+    "stage_sha256": "cd7423834eb390a786fd88fbfa5349c4e349d56435f822a451a92da62b73da82"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_51.asset.meta",
+    "sha256": "d9c3fdf0ea6d36346af176f316745b2c4b2a2a8a96567a993efd1cc860da345b",
+    "stage_sha256": "d9c3fdf0ea6d36346af176f316745b2c4b2a2a8a96567a993efd1cc860da345b"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_52.asset",
+    "sha256": "e8c4d4e81d17ce0cf002e72171cd6a6fe6c196b8571b51c35f92d0461332b56c",
+    "stage_sha256": "e8c4d4e81d17ce0cf002e72171cd6a6fe6c196b8571b51c35f92d0461332b56c"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_52.asset.meta",
+    "sha256": "52c4ef59d79f89b1d5cd1a2dd7b4f0fe6a2df8c5f9f23f3c6d2bc6e9533649e2",
+    "stage_sha256": "52c4ef59d79f89b1d5cd1a2dd7b4f0fe6a2df8c5f9f23f3c6d2bc6e9533649e2"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_53.asset",
+    "sha256": "a5f5e6c58e0424db5499a222d9518e8621a9e328802d8f42fb19c70b124bae82",
+    "stage_sha256": "a5f5e6c58e0424db5499a222d9518e8621a9e328802d8f42fb19c70b124bae82"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_53.asset.meta",
+    "sha256": "e51a3cb4cbe29367293f9fd53d57420ffb31fcb5a271c3d9237f658d643777d2",
+    "stage_sha256": "e51a3cb4cbe29367293f9fd53d57420ffb31fcb5a271c3d9237f658d643777d2"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_54.asset",
+    "sha256": "49c9bcc273214acfd878c1382872e55f985046ac3ecfed640d841d4b09a6b8de",
+    "stage_sha256": "49c9bcc273214acfd878c1382872e55f985046ac3ecfed640d841d4b09a6b8de"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_54.asset.meta",
+    "sha256": "72fb97e84bc4f2993a5d041b8f533b7922412357bcbb1f5e91325d92735d26cb",
+    "stage_sha256": "72fb97e84bc4f2993a5d041b8f533b7922412357bcbb1f5e91325d92735d26cb"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_55.asset",
+    "sha256": "0044a0e8e1ba2b46f3f2a6131d698499571fb1c9e021227e91cc0dd0054e1573",
+    "stage_sha256": "0044a0e8e1ba2b46f3f2a6131d698499571fb1c9e021227e91cc0dd0054e1573"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_55.asset.meta",
+    "sha256": "e663f4c2d87ff55fae4436774772ade0a8c644cb61f1ddb3f3d68568dd5337a0",
+    "stage_sha256": "e663f4c2d87ff55fae4436774772ade0a8c644cb61f1ddb3f3d68568dd5337a0"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_56.asset",
+    "sha256": "2f4f77dc268349841755a0b70b240585c0fbe157180c6f9a3538ca03d5163a19",
+    "stage_sha256": "2f4f77dc268349841755a0b70b240585c0fbe157180c6f9a3538ca03d5163a19"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_56.asset.meta",
+    "sha256": "e166671d76cb9f5909d15f2f2cf8994b6ffb78d299c5040bf2f6e0c6eb8dddfb",
+    "stage_sha256": "e166671d76cb9f5909d15f2f2cf8994b6ffb78d299c5040bf2f6e0c6eb8dddfb"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_57.asset",
+    "sha256": "b36c95409853fa64f862bba5d4b87fbf88050ba7c95371255772b1b3ea57fb7a",
+    "stage_sha256": "b36c95409853fa64f862bba5d4b87fbf88050ba7c95371255772b1b3ea57fb7a"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_57.asset.meta",
+    "sha256": "00373e58638571405f5d9738f50a0e11abf53d923658ccb0b62f652887e88688",
+    "stage_sha256": "00373e58638571405f5d9738f50a0e11abf53d923658ccb0b62f652887e88688"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_58.asset",
+    "sha256": "7e0c15fd77994fc779c56d15c2c21347feff68553377ce6f17edb069080e498b",
+    "stage_sha256": "7e0c15fd77994fc779c56d15c2c21347feff68553377ce6f17edb069080e498b"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_58.asset.meta",
+    "sha256": "14040fcb2aaa287a066ae23d8e83ab7732fd51e9cda4390d2064c1fea9d025a4",
+    "stage_sha256": "14040fcb2aaa287a066ae23d8e83ab7732fd51e9cda4390d2064c1fea9d025a4"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_59.asset",
+    "sha256": "af955f043fd7a2703dfe1b60bf077b31daa218ec96e77634c0a56125dd1b2140",
+    "stage_sha256": "af955f043fd7a2703dfe1b60bf077b31daa218ec96e77634c0a56125dd1b2140"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_59.asset.meta",
+    "sha256": "ca0b777067e7f7261fd6137e4948a5c8c183d3d084acd2f60f0c2d98daebd72c",
+    "stage_sha256": "ca0b777067e7f7261fd6137e4948a5c8c183d3d084acd2f60f0c2d98daebd72c"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_6.asset",
+    "sha256": "a5a3f07b3df0df6888b22e11fcc8ddd3d27b2eec16315c34a724f8488a4d86f6",
+    "stage_sha256": "a5a3f07b3df0df6888b22e11fcc8ddd3d27b2eec16315c34a724f8488a4d86f6"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_6.asset.meta",
+    "sha256": "7f72432ca6faaf0ae3ea957a5e016f75c7ab90033dac640a8dbbc6b8eaeade1a",
+    "stage_sha256": "7f72432ca6faaf0ae3ea957a5e016f75c7ab90033dac640a8dbbc6b8eaeade1a"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_60.asset",
+    "sha256": "c96e68f10fb60dd3e611c705ee22eebc68cecb845ab5bc632cc27d2e9ebfe84f",
+    "stage_sha256": "c96e68f10fb60dd3e611c705ee22eebc68cecb845ab5bc632cc27d2e9ebfe84f"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_60.asset.meta",
+    "sha256": "d4e6b13cb3643121b786a7143bbdd8ff982db7f253499c3593ee3289ccb3c88e",
+    "stage_sha256": "d4e6b13cb3643121b786a7143bbdd8ff982db7f253499c3593ee3289ccb3c88e"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_61.asset",
+    "sha256": "d2399745c01f5125d2862091ecd8b213793f9de3fe4470ad612dcd83f0902894",
+    "stage_sha256": "d2399745c01f5125d2862091ecd8b213793f9de3fe4470ad612dcd83f0902894"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_61.asset.meta",
+    "sha256": "a779025c5e16363f606f68259758f3a25d1e0e920f5839dd5d98e092bc3dc63e",
+    "stage_sha256": "a779025c5e16363f606f68259758f3a25d1e0e920f5839dd5d98e092bc3dc63e"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_62.asset",
+    "sha256": "7703c9b6ac9be456e2d9738a3fcf009f5792aaf257c98543161d6d09348e2a0d",
+    "stage_sha256": "7703c9b6ac9be456e2d9738a3fcf009f5792aaf257c98543161d6d09348e2a0d"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_62.asset.meta",
+    "sha256": "5100a9ba57d3b2f72d4f3df98c41b0112b3fc33575a1b6e75f7de47ab6e838a8",
+    "stage_sha256": "5100a9ba57d3b2f72d4f3df98c41b0112b3fc33575a1b6e75f7de47ab6e838a8"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_63.asset",
+    "sha256": "4fc48169c691a87c5fac9ee2323f0b88405f7db7eb13ea9790e5365d0352b73a",
+    "stage_sha256": "4fc48169c691a87c5fac9ee2323f0b88405f7db7eb13ea9790e5365d0352b73a"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_63.asset.meta",
+    "sha256": "ae3599a206ac8bd23583d8f21e494e9f65055bff65a548a6a173a73fe539aa0e",
+    "stage_sha256": "ae3599a206ac8bd23583d8f21e494e9f65055bff65a548a6a173a73fe539aa0e"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_64.asset",
+    "sha256": "219c1c37c658105af750d7f56f26e49d7bdf3c93d330307504c08530a0d6437f",
+    "stage_sha256": "219c1c37c658105af750d7f56f26e49d7bdf3c93d330307504c08530a0d6437f"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_64.asset.meta",
+    "sha256": "a141ce4dff7f24828d427f11c1184bf2743b932cb02b8be40c0a2c8f5b9ae990",
+    "stage_sha256": "a141ce4dff7f24828d427f11c1184bf2743b932cb02b8be40c0a2c8f5b9ae990"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_65.asset",
+    "sha256": "348f3f365a6df1784941827c0b719094536159744b29e0bb8acfe79475cd1f1c",
+    "stage_sha256": "348f3f365a6df1784941827c0b719094536159744b29e0bb8acfe79475cd1f1c"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_65.asset.meta",
+    "sha256": "545ef634d66bcee4bdac6c9c427c997703bfd641c98f8008c9043af904ffc930",
+    "stage_sha256": "545ef634d66bcee4bdac6c9c427c997703bfd641c98f8008c9043af904ffc930"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_66.asset",
+    "sha256": "08cdadec7cba23a7042905383c91d02583db62167d2b87df44994ba076fd3e35",
+    "stage_sha256": "08cdadec7cba23a7042905383c91d02583db62167d2b87df44994ba076fd3e35"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_66.asset.meta",
+    "sha256": "050570569e26dc4441ce1004df41ec21057d2f9b7046f8571da8be12400b57ec",
+    "stage_sha256": "050570569e26dc4441ce1004df41ec21057d2f9b7046f8571da8be12400b57ec"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_67.asset",
+    "sha256": "13618764825ad7e36d4bd1f2cff53d6cde93cb755dfdf4b92d56ec0d51d4dce7",
+    "stage_sha256": "13618764825ad7e36d4bd1f2cff53d6cde93cb755dfdf4b92d56ec0d51d4dce7"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_67.asset.meta",
+    "sha256": "0599140eb7a231c076c46da2cf2f6250a5b49ed891fe85f079c0fbec5eb373e8",
+    "stage_sha256": "0599140eb7a231c076c46da2cf2f6250a5b49ed891fe85f079c0fbec5eb373e8"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_68.asset",
+    "sha256": "d83c85536bd87b1a340aaa1f19928c13c6c50038c726f8f1359fc4e78bff0850",
+    "stage_sha256": "d83c85536bd87b1a340aaa1f19928c13c6c50038c726f8f1359fc4e78bff0850"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_68.asset.meta",
+    "sha256": "50b246d781eb9456a540409efa014339f2e71b33436cb6e27e5556c972cfc9bd",
+    "stage_sha256": "50b246d781eb9456a540409efa014339f2e71b33436cb6e27e5556c972cfc9bd"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_69.asset",
+    "sha256": "de69130c2b09afe4914a24b6ed39dd50816e2be98d4e365d0464ee74bbcbd629",
+    "stage_sha256": "de69130c2b09afe4914a24b6ed39dd50816e2be98d4e365d0464ee74bbcbd629"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_69.asset.meta",
+    "sha256": "3559e17e608896404f4fd4de713145b2d919ebf04920a1b125fed0572b226685",
+    "stage_sha256": "3559e17e608896404f4fd4de713145b2d919ebf04920a1b125fed0572b226685"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_7.asset",
+    "sha256": "493a96286b335f805bc3851b89ef0ca50c9d730409cd5bd2b797291a8bb51a26",
+    "stage_sha256": "493a96286b335f805bc3851b89ef0ca50c9d730409cd5bd2b797291a8bb51a26"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_7.asset.meta",
+    "sha256": "22e214bbb40fe626c1020ecb6ba700947d49cb72a6ccaed5a5fca3929ac1ec1b",
+    "stage_sha256": "22e214bbb40fe626c1020ecb6ba700947d49cb72a6ccaed5a5fca3929ac1ec1b"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_70.asset",
+    "sha256": "02bfd484a4ee0b5a3083bd96c2eb022101335acb8f23d136c908e7f98d0a06a5",
+    "stage_sha256": "02bfd484a4ee0b5a3083bd96c2eb022101335acb8f23d136c908e7f98d0a06a5"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_70.asset.meta",
+    "sha256": "8f22d0339f4ef957372acdad8bd5ee711653cf5233f86f911e7bd77a63703272",
+    "stage_sha256": "8f22d0339f4ef957372acdad8bd5ee711653cf5233f86f911e7bd77a63703272"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_71.asset",
+    "sha256": "79f12caa6029911c4aade2a6fc0931caf836f9ea9c41971919bddbbcf2cea807",
+    "stage_sha256": "79f12caa6029911c4aade2a6fc0931caf836f9ea9c41971919bddbbcf2cea807"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_71.asset.meta",
+    "sha256": "4a555b2f1892e01b6c28de12c4a461252119710abb96ddd8458c85c6a4483fd5",
+    "stage_sha256": "4a555b2f1892e01b6c28de12c4a461252119710abb96ddd8458c85c6a4483fd5"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_72.asset",
+    "sha256": "cdaf67ea27ca85a747670b9685431af93629a9ea73c6fb5fb0a137289b2df144",
+    "stage_sha256": "cdaf67ea27ca85a747670b9685431af93629a9ea73c6fb5fb0a137289b2df144"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_72.asset.meta",
+    "sha256": "a879ce2295b903b571b0f0a8a3e69b981a3efc57c4065d9bdce1d7d80598f8aa",
+    "stage_sha256": "a879ce2295b903b571b0f0a8a3e69b981a3efc57c4065d9bdce1d7d80598f8aa"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_73.asset",
+    "sha256": "eaead51acede73dd3493e7c13b506baac6761c2f0041339158a2855a408809f3",
+    "stage_sha256": "eaead51acede73dd3493e7c13b506baac6761c2f0041339158a2855a408809f3"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_73.asset.meta",
+    "sha256": "62d48a2299c299ecccd752667a048f9ac981cfc3093e4bab9e9a6f7ddf5c988a",
+    "stage_sha256": "62d48a2299c299ecccd752667a048f9ac981cfc3093e4bab9e9a6f7ddf5c988a"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_74.asset",
+    "sha256": "c9a7518a92e5c4f94b41ff782a70a5eeb9d9382d53c45be3a0cb63234e0db7ac",
+    "stage_sha256": "c9a7518a92e5c4f94b41ff782a70a5eeb9d9382d53c45be3a0cb63234e0db7ac"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_74.asset.meta",
+    "sha256": "b88b8a9550e64c06c731f2a684ac360d0a47a294a7cec06657d685e74417f837",
+    "stage_sha256": "b88b8a9550e64c06c731f2a684ac360d0a47a294a7cec06657d685e74417f837"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_75.asset",
+    "sha256": "ea168e69ef6b9e4ce3d2ee6b9fde75e90269dd6b6c994dd0b160fef4da3c0f32",
+    "stage_sha256": "ea168e69ef6b9e4ce3d2ee6b9fde75e90269dd6b6c994dd0b160fef4da3c0f32"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_75.asset.meta",
+    "sha256": "a74e114c1edf815a2c41b6a8a349d413530db33e2ec9f8104ceb241556cc7df7",
+    "stage_sha256": "a74e114c1edf815a2c41b6a8a349d413530db33e2ec9f8104ceb241556cc7df7"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_76.asset",
+    "sha256": "e8c2e9d783420f0bfdc1563915fffeef7810259a8d07f115ccf783b5b52759dd",
+    "stage_sha256": "e8c2e9d783420f0bfdc1563915fffeef7810259a8d07f115ccf783b5b52759dd"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_76.asset.meta",
+    "sha256": "52c32dfbb338a88dd380a6571117dae651ef48fa3e156102f72820b4f0c2c5cc",
+    "stage_sha256": "52c32dfbb338a88dd380a6571117dae651ef48fa3e156102f72820b4f0c2c5cc"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_77.asset",
+    "sha256": "ec0db787a4c5519103b1d4b235473ef1c443f87d34074a1b24995bee06d76579",
+    "stage_sha256": "ec0db787a4c5519103b1d4b235473ef1c443f87d34074a1b24995bee06d76579"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_77.asset.meta",
+    "sha256": "cf709e5b52a33d65c5102ebffc5046f6bf550e8c5339e32bce981cb1474baf36",
+    "stage_sha256": "cf709e5b52a33d65c5102ebffc5046f6bf550e8c5339e32bce981cb1474baf36"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_78.asset",
+    "sha256": "8197597d008dfb94f204bddde141cb58bd0fc83037c4e4e25d9ddc5db7216b38",
+    "stage_sha256": "8197597d008dfb94f204bddde141cb58bd0fc83037c4e4e25d9ddc5db7216b38"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_78.asset.meta",
+    "sha256": "aa868d136ba4dc1e554263568ef2ecdce8d873d79469c3c1863580b5bcee58b9",
+    "stage_sha256": "aa868d136ba4dc1e554263568ef2ecdce8d873d79469c3c1863580b5bcee58b9"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_79.asset",
+    "sha256": "cc8b3f06e4614e3ddfdfc6bfe46717487d491f04429afdb1b4eff07379aa3ae2",
+    "stage_sha256": "cc8b3f06e4614e3ddfdfc6bfe46717487d491f04429afdb1b4eff07379aa3ae2"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_79.asset.meta",
+    "sha256": "8e05df9ba54ed06fd6221fd7867cea4addcd4fed6678eda7c0688a862a986c5f",
+    "stage_sha256": "8e05df9ba54ed06fd6221fd7867cea4addcd4fed6678eda7c0688a862a986c5f"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_8.asset",
+    "sha256": "cdecce7b5cecd6c45e8cdf5a5b97d492e4c5ac84445184a35ed605eb217372bb",
+    "stage_sha256": "cdecce7b5cecd6c45e8cdf5a5b97d492e4c5ac84445184a35ed605eb217372bb"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_8.asset.meta",
+    "sha256": "52c417da965f4f4ec684c36aee160e9ced8c0746476ffe6f4f41bacd04144af9",
+    "stage_sha256": "52c417da965f4f4ec684c36aee160e9ced8c0746476ffe6f4f41bacd04144af9"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_80.asset",
+    "sha256": "e25c6154b5b206bd35daf0ecd185ab5bda1e2ed2dc0807fd47857327d90bf294",
+    "stage_sha256": "e25c6154b5b206bd35daf0ecd185ab5bda1e2ed2dc0807fd47857327d90bf294"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_80.asset.meta",
+    "sha256": "d1f06994f5c4175fa136d7c3570972b12fae6356181a308a61fa7a372e470339",
+    "stage_sha256": "d1f06994f5c4175fa136d7c3570972b12fae6356181a308a61fa7a372e470339"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_81.asset",
+    "sha256": "92ca79a03d264efddc84d4cafcd213e7e8bbac5e9374df1d1cc1b47e73432493",
+    "stage_sha256": "92ca79a03d264efddc84d4cafcd213e7e8bbac5e9374df1d1cc1b47e73432493"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_81.asset.meta",
+    "sha256": "a75e2595cd035cafe2a46e75d3f544694c61311e30933815585d0cf4839ca23b",
+    "stage_sha256": "a75e2595cd035cafe2a46e75d3f544694c61311e30933815585d0cf4839ca23b"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_82.asset",
+    "sha256": "08c33d225e5ac7bd97cfa249edaa82c46f1b52db26e80654207eaab9596a469b",
+    "stage_sha256": "08c33d225e5ac7bd97cfa249edaa82c46f1b52db26e80654207eaab9596a469b"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_82.asset.meta",
+    "sha256": "85adb00e3f590f5dd3ae610bc683046c259cc04a260cf3565c62d42e9f6c04fe",
+    "stage_sha256": "85adb00e3f590f5dd3ae610bc683046c259cc04a260cf3565c62d42e9f6c04fe"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_83.asset",
+    "sha256": "fdcaf4ad738237abcb17df64a9b980f5a41ff209a68371e9d6431657c0357c47",
+    "stage_sha256": "fdcaf4ad738237abcb17df64a9b980f5a41ff209a68371e9d6431657c0357c47"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_83.asset.meta",
+    "sha256": "de8b71fba82083f6c2cc2f49e2c5226ad247cf3c09d778505b166b38590cee1a",
+    "stage_sha256": "de8b71fba82083f6c2cc2f49e2c5226ad247cf3c09d778505b166b38590cee1a"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_84.asset",
+    "sha256": "446564b8302fc5ff7bcca1b66307027a8df7213d98e7a6151eb54f7946471a8a",
+    "stage_sha256": "446564b8302fc5ff7bcca1b66307027a8df7213d98e7a6151eb54f7946471a8a"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_84.asset.meta",
+    "sha256": "3845dd23b64175eee45b9cf6cf7979184f1c0211c2991fd693a6f08ff2f829cf",
+    "stage_sha256": "3845dd23b64175eee45b9cf6cf7979184f1c0211c2991fd693a6f08ff2f829cf"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_85.asset",
+    "sha256": "5c54b3d8133e0fdf5651f853a6dd67dea771976ab7c53321ec4861aa31c9c7dd",
+    "stage_sha256": "5c54b3d8133e0fdf5651f853a6dd67dea771976ab7c53321ec4861aa31c9c7dd"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_85.asset.meta",
+    "sha256": "48aea32c315540879c543138233a6ac2a7c5f739d70662722e5554161728f5ed",
+    "stage_sha256": "48aea32c315540879c543138233a6ac2a7c5f739d70662722e5554161728f5ed"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_86.asset",
+    "sha256": "e22ba32cac79d07f4635d0beba984832d041c8b1df68ff867821ddb1c5a37677",
+    "stage_sha256": "e22ba32cac79d07f4635d0beba984832d041c8b1df68ff867821ddb1c5a37677"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_86.asset.meta",
+    "sha256": "9866c714ed3855a4cffc5934f1c84100c44fe45d322e3681944140105d69fed1",
+    "stage_sha256": "9866c714ed3855a4cffc5934f1c84100c44fe45d322e3681944140105d69fed1"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_87.asset",
+    "sha256": "d84eee015f585af28c5a9b562ed1aa1ebc4970a26bf154f10a24435b9c31d542",
+    "stage_sha256": "d84eee015f585af28c5a9b562ed1aa1ebc4970a26bf154f10a24435b9c31d542"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_87.asset.meta",
+    "sha256": "e99956b546147c055066a25bee3322b410fddab5a377c92dd1905311c0f7edcc",
+    "stage_sha256": "e99956b546147c055066a25bee3322b410fddab5a377c92dd1905311c0f7edcc"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_88.asset",
+    "sha256": "1aafe0cfcb1e8e948292b0ae6c99d5b7605156b0657f169b4e017ebd555e7ace",
+    "stage_sha256": "1aafe0cfcb1e8e948292b0ae6c99d5b7605156b0657f169b4e017ebd555e7ace"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_88.asset.meta",
+    "sha256": "70a8c27c8783519838e9ee8fcfeb7d05662dc81eea1e8a08d1ac1e0c10b5b89b",
+    "stage_sha256": "70a8c27c8783519838e9ee8fcfeb7d05662dc81eea1e8a08d1ac1e0c10b5b89b"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_89.asset",
+    "sha256": "a4bb8de3535f2741ec226c22660151e8dc9a0f11cec42c9209384c59470a1ecb",
+    "stage_sha256": "a4bb8de3535f2741ec226c22660151e8dc9a0f11cec42c9209384c59470a1ecb"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_89.asset.meta",
+    "sha256": "90b68a0cc63779442e02fcf5e94bda6ca2b49347e2bf0c3b803b2dc6e6807e28",
+    "stage_sha256": "90b68a0cc63779442e02fcf5e94bda6ca2b49347e2bf0c3b803b2dc6e6807e28"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_9.asset",
+    "sha256": "8fd776bff240da26e80b67009f49c2b6502814d6503a7e3c513fe74c11c38c9f",
+    "stage_sha256": "8fd776bff240da26e80b67009f49c2b6502814d6503a7e3c513fe74c11c38c9f"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_9.asset.meta",
+    "sha256": "2f54c8f8dea25e4a8c138b58d3d63422fd1913bcc5e70bd4b5d215f0f7f3b595",
+    "stage_sha256": "2f54c8f8dea25e4a8c138b58d3d63422fd1913bcc5e70bd4b5d215f0f7f3b595"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_90.asset",
+    "sha256": "9a624c139a52ab291e41d352b05c45be3cc0dae2b6f04a0c822dcb9c91bf4237",
+    "stage_sha256": "9a624c139a52ab291e41d352b05c45be3cc0dae2b6f04a0c822dcb9c91bf4237"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_90.asset.meta",
+    "sha256": "523c3021dd3aaf5f646b058c3cc0924425f647c03bfb7c81d6be7d4634f816b1",
+    "stage_sha256": "523c3021dd3aaf5f646b058c3cc0924425f647c03bfb7c81d6be7d4634f816b1"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_91.asset",
+    "sha256": "d2b7384f9d889060b9b91c15fd02e14b59bba8bd798859e07e58de63171a4390",
+    "stage_sha256": "d2b7384f9d889060b9b91c15fd02e14b59bba8bd798859e07e58de63171a4390"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_91.asset.meta",
+    "sha256": "4a6152f46ff471d8608dcf30d76aff0173fc864cec99cb75d0f66f2ab5356b22",
+    "stage_sha256": "4a6152f46ff471d8608dcf30d76aff0173fc864cec99cb75d0f66f2ab5356b22"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_92.asset",
+    "sha256": "43d29ae3a868faa1b8e92b88a707c8b747c23cc937cab036c26d5daff0d0b43d",
+    "stage_sha256": "43d29ae3a868faa1b8e92b88a707c8b747c23cc937cab036c26d5daff0d0b43d"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_92.asset.meta",
+    "sha256": "419fab8ae621eca3b377a59d1a8096e752d109539a5376b70c385c236c797105",
+    "stage_sha256": "419fab8ae621eca3b377a59d1a8096e752d109539a5376b70c385c236c797105"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_93.asset",
+    "sha256": "4cde24593e1221590fd2b5330556d236d4940d04a07aaee68095785e7f376ad5",
+    "stage_sha256": "4cde24593e1221590fd2b5330556d236d4940d04a07aaee68095785e7f376ad5"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_93.asset.meta",
+    "sha256": "6eedc0b5f61b018eee660860cc46aa840923ee82b3d2affe4298a48e51a7c14a",
+    "stage_sha256": "6eedc0b5f61b018eee660860cc46aa840923ee82b3d2affe4298a48e51a7c14a"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_94.asset",
+    "sha256": "7c4a8d1a04d70c652d10c773f91aca7b7520253e741bd1e322bf852f9ed94afc",
+    "stage_sha256": "7c4a8d1a04d70c652d10c773f91aca7b7520253e741bd1e322bf852f9ed94afc"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_94.asset.meta",
+    "sha256": "2f3fe3761be66afadd859f4498af3b369173536abd81b36629b1e0012d938058",
+    "stage_sha256": "2f3fe3761be66afadd859f4498af3b369173536abd81b36629b1e0012d938058"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_95.asset",
+    "sha256": "b0ef61e5da0927ccacd3012a0ace53dc4d248e8442a222ed6e977aa66784c8c6",
+    "stage_sha256": "b0ef61e5da0927ccacd3012a0ace53dc4d248e8442a222ed6e977aa66784c8c6"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_95.asset.meta",
+    "sha256": "b5af40fc6e62ec337c430239eaff2917ae7dc99d17d07557503b892d842e1748",
+    "stage_sha256": "b5af40fc6e62ec337c430239eaff2917ae7dc99d17d07557503b892d842e1748"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_96.asset",
+    "sha256": "557c34148c9ce5ec0f74c0404a54fbe7e68aa0915a020b5b944c3daa4ca12d69",
+    "stage_sha256": "557c34148c9ce5ec0f74c0404a54fbe7e68aa0915a020b5b944c3daa4ca12d69"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_96.asset.meta",
+    "sha256": "414e0837430dfc3f40d158507b33eeebbccffd3aa7368d4905918e1905a6dbc4",
+    "stage_sha256": "414e0837430dfc3f40d158507b33eeebbccffd3aa7368d4905918e1905a6dbc4"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_97.asset",
+    "sha256": "d00be7672bfe66dea266b84535f191bee2c70c209128f343a7fac760bccb6f81",
+    "stage_sha256": "d00be7672bfe66dea266b84535f191bee2c70c209128f343a7fac760bccb6f81"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_97.asset.meta",
+    "sha256": "68f73e18e9463d9dd02926e5484a9072b70085596ce4fc9649565283d4b9ef66",
+    "stage_sha256": "68f73e18e9463d9dd02926e5484a9072b70085596ce4fc9649565283d4b9ef66"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_98.asset",
+    "sha256": "b5b309f80ffecfbf7c6e64e808aed82a9eff2dd721b05723759c39a90006463c",
+    "stage_sha256": "b5b309f80ffecfbf7c6e64e808aed82a9eff2dd721b05723759c39a90006463c"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_98.asset.meta",
+    "sha256": "81272bd6622f9d27414a934b115184daec3615feedd71597f69c890fe1347198",
+    "stage_sha256": "81272bd6622f9d27414a934b115184daec3615feedd71597f69c890fe1347198"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_99.asset",
+    "sha256": "b3cab5caf5c3e0e53b534523d8ab2a992d65c15fa68677f37c8ff2d235757b8f",
+    "stage_sha256": "b3cab5caf5c3e0e53b534523d8ab2a992d65c15fa68677f37c8ff2d235757b8f"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneChunk_99.asset.meta",
+    "sha256": "a1841b9668078987da8d51b5f0b229b313dfcbe490d61f94795a546cddc1741b",
+    "stage_sha256": "a1841b9668078987da8d51b5f0b229b313dfcbe490d61f94795a546cddc1741b"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneGrain.asset",
+    "sha256": "cfa5da82f2fa52b90341d5ef31ca9d87e935225a70486ffc4252617a969f8b88",
+    "stage_sha256": "cfa5da82f2fa52b90341d5ef31ca9d87e935225a70486ffc4252617a969f8b88"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneGrain.asset.meta",
+    "sha256": "ea5c98c25b130a9ac13c2254b4d13c9de274fff21a2cc77eb47cc74d6fdf3d96",
+    "stage_sha256": "ea5c98c25b130a9ac13c2254b4d13c9de274fff21a2cc77eb47cc74d6fdf3d96"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Survivor cloth.mat",
+    "sha256": "228b0b2e29160f5f527ed4c6108e4139a7f61580ff3f0448c30260d09b213c33",
+    "stage_sha256": "228b0b2e29160f5f527ed4c6108e4139a7f61580ff3f0448c30260d09b213c33"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Survivor cloth.mat.meta",
+    "sha256": "956332de86a4614120207967f617245cc7806ef13f78375398fbfb657902f571",
+    "stage_sha256": "956332de86a4614120207967f617245cc7806ef13f78375398fbfb657902f571"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Vein_0.asset",
+    "sha256": "bf79d02edb86f5dd18d8f4940b94705f72889a1c3b08831bb0ff1b445f86fd32",
+    "stage_sha256": "bf79d02edb86f5dd18d8f4940b94705f72889a1c3b08831bb0ff1b445f86fd32"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Vein_0.asset.meta",
+    "sha256": "85d6b714d0f9597fa0d1abfe1b5c812c63464eca7dca654f53796b3e1a600108",
+    "stage_sha256": "85d6b714d0f9597fa0d1abfe1b5c812c63464eca7dca654f53796b3e1a600108"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Vein_1.asset",
+    "sha256": "d634499698db8249ce9688cf378d89870e20993a23b6a0623dce2993861d73c6",
+    "stage_sha256": "d634499698db8249ce9688cf378d89870e20993a23b6a0623dce2993861d73c6"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Vein_1.asset.meta",
+    "sha256": "7df071ad21efc675b0e2a2bc44054a4d58ef595e6b1db31249d3431426cb6121",
+    "stage_sha256": "7df071ad21efc675b0e2a2bc44054a4d58ef595e6b1db31249d3431426cb6121"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Vein_10.asset",
+    "sha256": "746137643673cede0a33a7ef1e1a59f0b04a4b9f72ed49f41b00ab19872f07b3",
+    "stage_sha256": "746137643673cede0a33a7ef1e1a59f0b04a4b9f72ed49f41b00ab19872f07b3"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Vein_10.asset.meta",
+    "sha256": "6e8333018873bc430cdb0f7c5eea451801dc783fc9f6f9b73b9c4488578552c9",
+    "stage_sha256": "6e8333018873bc430cdb0f7c5eea451801dc783fc9f6f9b73b9c4488578552c9"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Vein_11.asset",
+    "sha256": "0c3ef014ae7106e398c22f2708478aff0d340c27d1b13361b499243dda77dcfd",
+    "stage_sha256": "0c3ef014ae7106e398c22f2708478aff0d340c27d1b13361b499243dda77dcfd"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Vein_11.asset.meta",
+    "sha256": "5bae874933fd0a76f41d52e76b7872b000bbe3f9846de861fd82405b97c7ebbe",
+    "stage_sha256": "5bae874933fd0a76f41d52e76b7872b000bbe3f9846de861fd82405b97c7ebbe"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Vein_2.asset",
+    "sha256": "1ad0b2ad6cf5caa9ca5a3a27a9c73b3bcf69eb4465633a49b2326c7a504b4cde",
+    "stage_sha256": "1ad0b2ad6cf5caa9ca5a3a27a9c73b3bcf69eb4465633a49b2326c7a504b4cde"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Vein_2.asset.meta",
+    "sha256": "b07f15ed39cbdf23bb3ada0439b675f243d10905253f65b53b96a22f9dc55d7f",
+    "stage_sha256": "b07f15ed39cbdf23bb3ada0439b675f243d10905253f65b53b96a22f9dc55d7f"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Vein_3.asset",
+    "sha256": "f9a8a16eb724f194bf077a3350715b477d626ec9800ed8cc56e60726e0551ab2",
+    "stage_sha256": "f9a8a16eb724f194bf077a3350715b477d626ec9800ed8cc56e60726e0551ab2"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Vein_3.asset.meta",
+    "sha256": "ce75db19414c1606905b8d1747df79919ef80dabaeb54e224d7c63fd52b927d9",
+    "stage_sha256": "ce75db19414c1606905b8d1747df79919ef80dabaeb54e224d7c63fd52b927d9"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Vein_4.asset",
+    "sha256": "bd4f8b2187103c2f9f4821e2822f287c23e65b43489d1d861def865a461ae6d3",
+    "stage_sha256": "bd4f8b2187103c2f9f4821e2822f287c23e65b43489d1d861def865a461ae6d3"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Vein_4.asset.meta",
+    "sha256": "f7df4f6788da9b7810455b13cc6806e7219b4dd2432114affe53bf9b4f806f5f",
+    "stage_sha256": "f7df4f6788da9b7810455b13cc6806e7219b4dd2432114affe53bf9b4f806f5f"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Vein_5.asset",
+    "sha256": "c589b3dd26c1ea711bb865dd5b1ac3e4f63042be3c06a593725c275e9640fe1c",
+    "stage_sha256": "c589b3dd26c1ea711bb865dd5b1ac3e4f63042be3c06a593725c275e9640fe1c"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Vein_5.asset.meta",
+    "sha256": "96195bdcb13724381b43cad4fd70dc944c7e7f435566ca9ef86cdd139b9960fd",
+    "stage_sha256": "96195bdcb13724381b43cad4fd70dc944c7e7f435566ca9ef86cdd139b9960fd"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Vein_6.asset",
+    "sha256": "5ad193c1ae13481f4602576a4bdca5826f11177637b6336dbd994b0d5165fd06",
+    "stage_sha256": "5ad193c1ae13481f4602576a4bdca5826f11177637b6336dbd994b0d5165fd06"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Vein_6.asset.meta",
+    "sha256": "8c00719d1e7e84ec72d50153ad02efe729e8c23e39d8f8b624c1d9792ec190b3",
+    "stage_sha256": "8c00719d1e7e84ec72d50153ad02efe729e8c23e39d8f8b624c1d9792ec190b3"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Vein_7.asset",
+    "sha256": "e3dda2b55fb3318681a4a6185ef3bae74cb4ab611c11c3323221ad75e5355d7c",
+    "stage_sha256": "e3dda2b55fb3318681a4a6185ef3bae74cb4ab611c11c3323221ad75e5355d7c"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Vein_7.asset.meta",
+    "sha256": "f484d23d64774c34340997e2a444430bf2985277d6ed2ad96afd0603e89695ea",
+    "stage_sha256": "f484d23d64774c34340997e2a444430bf2985277d6ed2ad96afd0603e89695ea"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Vein_8.asset",
+    "sha256": "2c82ebd3a60f55b1269a6b60c0330302235fa221cd96e93872510c8c9c46652b",
+    "stage_sha256": "2c82ebd3a60f55b1269a6b60c0330302235fa221cd96e93872510c8c9c46652b"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Vein_8.asset.meta",
+    "sha256": "6d91405ab6dadfea3f2808c13c1f04a45f3feaa4e508a5a304f4e86c112bd06b",
+    "stage_sha256": "6d91405ab6dadfea3f2808c13c1f04a45f3feaa4e508a5a304f4e86c112bd06b"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Vein_9.asset",
+    "sha256": "3393d57575d5efdbe9d2bc0693559883f626253f55b4fd5de877627486ca0697",
+    "stage_sha256": "3393d57575d5efdbe9d2bc0693559883f626253f55b4fd5de877627486ca0697"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Vein_9.asset.meta",
+    "sha256": "2832619eb36d5374c3b3ada2311aeb31d05f942128292b2e38d4d5afb221565a",
+    "stage_sha256": "2832619eb36d5374c3b3ada2311aeb31d05f942128292b2e38d4d5afb221565a"
+  },
+  {
+    "path": "Assets/Crypt/Generated/VeinBranches.mat",
+    "sha256": "4f3cfea411d45524cf03bc6b74115e8da7c3f9c3713354a95c6bef163026d389",
+    "stage_sha256": "4f3cfea411d45524cf03bc6b74115e8da7c3f9c3713354a95c6bef163026d389"
+  },
+  {
+    "path": "Assets/Crypt/Generated/VeinBranches.mat.meta",
+    "sha256": "e93372b039c66eea12f8ecc2d14ef11e72c729e02687bb9190688897fd79e709",
+    "stage_sha256": "e93372b039c66eea12f8ecc2d14ef11e72c729e02687bb9190688897fd79e709"
+  },
+  {
+    "path": "Assets/Crypt/Generated/VeinCrack_0.asset",
+    "sha256": "a4f9cd62d16e87fb44a0c59ccf1d26ff2fa6325c7809d8bdc7532b51269ae112",
+    "stage_sha256": "a4f9cd62d16e87fb44a0c59ccf1d26ff2fa6325c7809d8bdc7532b51269ae112"
+  },
+  {
+    "path": "Assets/Crypt/Generated/VeinCrack_0.asset.meta",
+    "sha256": "b3d1caede5f43ab35152e239fa7715f536a023292e658f9c8d9f08426ca84ab0",
+    "stage_sha256": "b3d1caede5f43ab35152e239fa7715f536a023292e658f9c8d9f08426ca84ab0"
+  },
+  {
+    "path": "Assets/Crypt/Generated/VeinCrack_1.asset",
+    "sha256": "e827f0f2a4eba8dd2ee66edb215a4e7792babd2c4f93200b8a1d6cd8ff77c2a3",
+    "stage_sha256": "e827f0f2a4eba8dd2ee66edb215a4e7792babd2c4f93200b8a1d6cd8ff77c2a3"
+  },
+  {
+    "path": "Assets/Crypt/Generated/VeinCrack_1.asset.meta",
+    "sha256": "74efacc3354c0bbf1762a1405cd5cc3385f987295c038b4d0af5efa117619bce",
+    "stage_sha256": "74efacc3354c0bbf1762a1405cd5cc3385f987295c038b4d0af5efa117619bce"
+  },
+  {
+    "path": "Assets/Crypt/Generated/VeinCrack_10.asset",
+    "sha256": "9642743247188cbb54f6531086111914e23069e1703fb1aa631150dc48141896",
+    "stage_sha256": "9642743247188cbb54f6531086111914e23069e1703fb1aa631150dc48141896"
+  },
+  {
+    "path": "Assets/Crypt/Generated/VeinCrack_10.asset.meta",
+    "sha256": "ff09b52b3ab073eb1e182ff626fd80742b5b126c2c9acc2ad1e3dd1738e78798",
+    "stage_sha256": "ff09b52b3ab073eb1e182ff626fd80742b5b126c2c9acc2ad1e3dd1738e78798"
+  },
+  {
+    "path": "Assets/Crypt/Generated/VeinCrack_11.asset",
+    "sha256": "10feae141169a43cdab906dff2436f6e184349942c5520d39d56ec9ec059a7b1",
+    "stage_sha256": "10feae141169a43cdab906dff2436f6e184349942c5520d39d56ec9ec059a7b1"
+  },
+  {
+    "path": "Assets/Crypt/Generated/VeinCrack_11.asset.meta",
+    "sha256": "fe9a81f9c9e503d1a931a494389cc070d6e293b85a98471a16a5f89ea0f8f539",
+    "stage_sha256": "fe9a81f9c9e503d1a931a494389cc070d6e293b85a98471a16a5f89ea0f8f539"
+  },
+  {
+    "path": "Assets/Crypt/Generated/VeinCrack_2.asset",
+    "sha256": "942c97c49fda3ce66d5f816728bb8353893b55f13c9542a75dc17f73adaeb478",
+    "stage_sha256": "942c97c49fda3ce66d5f816728bb8353893b55f13c9542a75dc17f73adaeb478"
+  },
+  {
+    "path": "Assets/Crypt/Generated/VeinCrack_2.asset.meta",
+    "sha256": "c81379d840b2306610fedbc172450f01dc4ee086d5a4a0f3f0971a7a1f6f6cb2",
+    "stage_sha256": "c81379d840b2306610fedbc172450f01dc4ee086d5a4a0f3f0971a7a1f6f6cb2"
+  },
+  {
+    "path": "Assets/Crypt/Generated/VeinCrack_3.asset",
+    "sha256": "446fc9ac352eb7a6f5d2335b7b8db7d747ecf7a0e84819765d986683eb708189",
+    "stage_sha256": "446fc9ac352eb7a6f5d2335b7b8db7d747ecf7a0e84819765d986683eb708189"
+  },
+  {
+    "path": "Assets/Crypt/Generated/VeinCrack_3.asset.meta",
+    "sha256": "b8dc56887350b49b92cd26529fc74e54edd4f2fc473104a1eb030faee510d752",
+    "stage_sha256": "b8dc56887350b49b92cd26529fc74e54edd4f2fc473104a1eb030faee510d752"
+  },
+  {
+    "path": "Assets/Crypt/Generated/VeinCrack_4.asset",
+    "sha256": "4c482631f2bf77a5a9f118d1658d120c546d2188aea55516b3e3e897b5782298",
+    "stage_sha256": "4c482631f2bf77a5a9f118d1658d120c546d2188aea55516b3e3e897b5782298"
+  },
+  {
+    "path": "Assets/Crypt/Generated/VeinCrack_4.asset.meta",
+    "sha256": "5540d2e430a3bc9171d5b7cc3ef54f8e19501a1ceeadff82d32048f1506fefd5",
+    "stage_sha256": "5540d2e430a3bc9171d5b7cc3ef54f8e19501a1ceeadff82d32048f1506fefd5"
+  },
+  {
+    "path": "Assets/Crypt/Generated/VeinCrack_5.asset",
+    "sha256": "5ae322e2fa69b599310f77a43a89945938aa04768fe6f7489a240c16eee3d072",
+    "stage_sha256": "5ae322e2fa69b599310f77a43a89945938aa04768fe6f7489a240c16eee3d072"
+  },
+  {
+    "path": "Assets/Crypt/Generated/VeinCrack_5.asset.meta",
+    "sha256": "f89f3041665c66819599df6d55aea570a128d9d6eef3cac66c0a4ce120d7409c",
+    "stage_sha256": "f89f3041665c66819599df6d55aea570a128d9d6eef3cac66c0a4ce120d7409c"
+  },
+  {
+    "path": "Assets/Crypt/Generated/VeinCrack_6.asset",
+    "sha256": "4136c32f8b2e88c79766a9c4bcd7c8480a740c54df5065bb94becff335e2e284",
+    "stage_sha256": "4136c32f8b2e88c79766a9c4bcd7c8480a740c54df5065bb94becff335e2e284"
+  },
+  {
+    "path": "Assets/Crypt/Generated/VeinCrack_6.asset.meta",
+    "sha256": "b39dc9b966f2b9ff6f72d8ef2854bd006f59a136df4a73c1910790fd226aa549",
+    "stage_sha256": "b39dc9b966f2b9ff6f72d8ef2854bd006f59a136df4a73c1910790fd226aa549"
+  },
+  {
+    "path": "Assets/Crypt/Generated/VeinCrack_7.asset",
+    "sha256": "7959dc1b16388cb37d77a940893f0ca29e292b9633108a6f6e8f3aa5fe3e654d",
+    "stage_sha256": "7959dc1b16388cb37d77a940893f0ca29e292b9633108a6f6e8f3aa5fe3e654d"
+  },
+  {
+    "path": "Assets/Crypt/Generated/VeinCrack_7.asset.meta",
+    "sha256": "bc106b9df4be866775532a9470111f3f49306de3d41865d3dc8deef6531fdc93",
+    "stage_sha256": "bc106b9df4be866775532a9470111f3f49306de3d41865d3dc8deef6531fdc93"
+  },
+  {
+    "path": "Assets/Crypt/Generated/VeinCrack_8.asset",
+    "sha256": "d4a587a04bdb32e1cc465635ecda64e61a2c8e605bea236f241d762a29db7e44",
+    "stage_sha256": "d4a587a04bdb32e1cc465635ecda64e61a2c8e605bea236f241d762a29db7e44"
+  },
+  {
+    "path": "Assets/Crypt/Generated/VeinCrack_8.asset.meta",
+    "sha256": "7f92be91bcb5daefb14e01e0d0a0f77489ad7fecee07344b1b8786f373a28800",
+    "stage_sha256": "7f92be91bcb5daefb14e01e0d0a0f77489ad7fecee07344b1b8786f373a28800"
+  },
+  {
+    "path": "Assets/Crypt/Generated/VeinCrack_9.asset",
+    "sha256": "52bf97caa98397fd0086589ec2be7e3e0c77462c157a9493c6e180ee1e6af2dd",
+    "stage_sha256": "52bf97caa98397fd0086589ec2be7e3e0c77462c157a9493c6e180ee1e6af2dd"
+  },
+  {
+    "path": "Assets/Crypt/Generated/VeinCrack_9.asset.meta",
+    "sha256": "9e3a1e625a277909d000a309e3079a4691ce4cc6345f01b7bd12ba336e9d46cb",
+    "stage_sha256": "9e3a1e625a277909d000a309e3079a4691ce4cc6345f01b7bd12ba336e9d46cb"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Warden blackened armor.mat",
+    "sha256": "c51ac6f68a3c74b751153da11fa93bf8a23d45310a51dd0784a81010943d428e",
+    "stage_sha256": "c51ac6f68a3c74b751153da11fa93bf8a23d45310a51dd0784a81010943d428e"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Warden blackened armor.mat.meta",
+    "sha256": "5617e9239d658113cc0a883838ff24e207b2fbbe4d733257ada3d4e6223271a0",
+    "stage_sha256": "5617e9239d658113cc0a883838ff24e207b2fbbe4d733257ada3d4e6223271a0"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Warden worn cold steel.mat",
+    "sha256": "7c23ed02a8cfbadaed096bcf50f691f5804652a195247d874a73e9c6d60c43fb",
+    "stage_sha256": "7c23ed02a8cfbadaed096bcf50f691f5804652a195247d874a73e9c6d60c43fb"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Warden worn cold steel.mat.meta",
+    "sha256": "a2980418a7e6df3ab0a0087fce176be2402faa79e10d5d2b77dc3432e732ad11",
+    "stage_sha256": "a2980418a7e6df3ab0a0087fce176be2402faa79e10d5d2b77dc3432e732ad11"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Worn edges.mat",
+    "sha256": "b4288f0e111368754871face8888d467f6e0fa51a622d630d3e93e9fb6254f3b",
+    "stage_sha256": "b4288f0e111368754871face8888d467f6e0fa51a622d630d3e93e9fb6254f3b"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Worn edges.mat.meta",
+    "sha256": "75631395ca13ecdbc3e36bbf0fa7a1d1afe24e21498b1751f82a72b72ec434b6",
+    "stage_sha256": "75631395ca13ecdbc3e36bbf0fa7a1d1afe24e21498b1751f82a72b72ec434b6"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Worn village leather.mat",
+    "sha256": "aaec039625a141c8799b28ea2e5c2dc42fb87507a69603bdf430f2b8c47c4eb5",
+    "stage_sha256": "aaec039625a141c8799b28ea2e5c2dc42fb87507a69603bdf430f2b8c47c4eb5"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Worn village leather.mat.meta",
+    "sha256": "c50858dccaf3c8fe81af66b0bb54be85ab9050d3c555660a1f462dd590e55ec7",
+    "stage_sha256": "c50858dccaf3c8fe81af66b0bb54be85ab9050d3c555660a1f462dd590e55ec7"
+  },
+  {
+    "path": "Assets/Crypt/Generated.meta",
+    "sha256": "942263af29ace98aba06b12ebfcd0d448446bbbea44e6998541e7ffc4a46d6ac",
+    "stage_sha256": "942263af29ace98aba06b12ebfcd0d448446bbbea44e6998541e7ffc4a46d6ac"
+  },
+  {
+    "path": "Assets/Crypt/Runtime/CryptCameraCutaway.cs",
+    "sha256": "b50e8ca7a3910d0038baf76f449bdc4f79f17851812f1d5a9d7cffcba546855a",
+    "stage_sha256": "b50e8ca7a3910d0038baf76f449bdc4f79f17851812f1d5a9d7cffcba546855a"
+  },
+  {
+    "path": "Assets/Crypt/Runtime/CryptCameraCutaway.cs.meta",
+    "sha256": "593982815ed596714979984f81d21cfcab8d32901f009d0324f46627c0c2b56f",
+    "stage_sha256": "593982815ed596714979984f81d21cfcab8d32901f009d0324f46627c0c2b56f"
+  },
+  {
+    "path": "Assets/Crypt/Runtime/CryptCameraFeedback.cs",
+    "sha256": "1ca839fccd60d0f08ce0f8ffa9cf9c1c5f314e4cb5d34634264df811d8f4fa46",
+    "stage_sha256": "1ca839fccd60d0f08ce0f8ffa9cf9c1c5f314e4cb5d34634264df811d8f4fa46"
+  },
+  {
+    "path": "Assets/Crypt/Runtime/CryptCameraFeedback.cs.meta",
+    "sha256": "8b219e47a2a5c5a93e3d3ea654e3fb711ebe09758730b55b1c4fc0cdce16f36f",
+    "stage_sha256": "8b219e47a2a5c5a93e3d3ea654e3fb711ebe09758730b55b1c4fc0cdce16f36f"
+  },
+  {
+    "path": "Assets/Crypt/Runtime/CryptChapter.cs",
+    "sha256": "267ed52a79b8b1282f06b8f60e03784ad2fd24453f5f69c1e4c502df0b8b9f33",
+    "stage_sha256": "267ed52a79b8b1282f06b8f60e03784ad2fd24453f5f69c1e4c502df0b8b9f33"
+  },
+  {
+    "path": "Assets/Crypt/Runtime/CryptChapter.cs.meta",
+    "sha256": "0d400da5d8f9f83a30463b97c978b0ef71d424b18998909487ca51b73c202536",
+    "stage_sha256": "0d400da5d8f9f83a30463b97c978b0ef71d424b18998909487ca51b73c202536"
+  },
+  {
+    "path": "Assets/Crypt/Runtime/CryptChapter.Input.cs",
+    "sha256": "9ed21e24e63fc03bfb6712b992082d5b351eb7c3f8a789574f4013aa187abf3f",
+    "stage_sha256": "9ed21e24e63fc03bfb6712b992082d5b351eb7c3f8a789574f4013aa187abf3f"
+  },
+  {
+    "path": "Assets/Crypt/Runtime/CryptChapter.Input.cs.meta",
+    "sha256": "7f86cc19d33a7d360af1df178ff683e0fddcf72a43ead3311e787c23e5ce6ac7",
+    "stage_sha256": "7f86cc19d33a7d360af1df178ff683e0fddcf72a43ead3311e787c23e5ce6ac7"
+  },
+  {
+    "path": "Assets/Crypt/Runtime/CryptChapter.Skills.cs",
+    "sha256": "753485534563e24ba4b20aa6021f64adadbe95b005850e2cab309f2aefacd66c",
+    "stage_sha256": "753485534563e24ba4b20aa6021f64adadbe95b005850e2cab309f2aefacd66c"
+  },
+  {
+    "path": "Assets/Crypt/Runtime/CryptChapter.Skills.cs.meta",
+    "sha256": "a71165d1b1a7260fb2e320afdf5cdba696116431e88ed5661874ff217912b504",
+    "stage_sha256": "a71165d1b1a7260fb2e320afdf5cdba696116431e88ed5661874ff217912b504"
+  },
+  {
+    "path": "Assets/Crypt/Runtime/CryptCinematics.cs",
+    "sha256": "87578286daff13b3b23a2c5febb1e81d7a242e46d597359be7571da696f420ba",
+    "stage_sha256": "87578286daff13b3b23a2c5febb1e81d7a242e46d597359be7571da696f420ba"
+  },
+  {
+    "path": "Assets/Crypt/Runtime/CryptCinematics.cs.meta",
+    "sha256": "ed27687376284db2c50474f7e2b629e254de1e82c542e30ebf062c6dabd6ec40",
+    "stage_sha256": "ed27687376284db2c50474f7e2b629e254de1e82c542e30ebf062c6dabd6ec40"
+  },
+  {
+    "path": "Assets/Crypt/Runtime/CryptCinematicShowcase.cs",
+    "sha256": "be81c8f935bada755dc284b617d92b8a0f34e23423c3cc4d3ca9c6c656449c4b",
+    "stage_sha256": "be81c8f935bada755dc284b617d92b8a0f34e23423c3cc4d3ca9c6c656449c4b"
+  },
+  {
+    "path": "Assets/Crypt/Runtime/CryptCinematicShowcase.cs.meta",
+    "sha256": "743e640229e8ba5defc769b3b3bc5aa94d3a9ab155a4eff4f1e1557dc9323fdb",
+    "stage_sha256": "743e640229e8ba5defc769b3b3bc5aa94d3a9ab155a4eff4f1e1557dc9323fdb"
+  },
+  {
+    "path": "Assets/Crypt/Runtime/CryptEffects.cs",
+    "sha256": "dbbf203ff0fa7d7b48dec99369797e0c68e37c3fc444c8bbfb1b4a9f286560fd",
+    "stage_sha256": "dbbf203ff0fa7d7b48dec99369797e0c68e37c3fc444c8bbfb1b4a9f286560fd"
+  },
+  {
+    "path": "Assets/Crypt/Runtime/CryptEffects.cs.meta",
+    "sha256": "c3dcff03d6d8407c9d772830883d5d682ecfb627076e4ee5dbd49f927d1b4299",
+    "stage_sha256": "c3dcff03d6d8407c9d772830883d5d682ecfb627076e4ee5dbd49f927d1b4299"
+  },
+  {
+    "path": "Assets/Crypt/Runtime/CryptElite.cs",
+    "sha256": "b0277dd507c40a91e1817ef46a4659ef3898f74abbd70ddbec7fff25cea6c758",
+    "stage_sha256": "b0277dd507c40a91e1817ef46a4659ef3898f74abbd70ddbec7fff25cea6c758"
+  },
+  {
+    "path": "Assets/Crypt/Runtime/CryptElite.cs.meta",
+    "sha256": "a7c2e59b0d932aafa5203783bd0e3ee20bd3cf14a052d383588302bfadf583d5",
+    "stage_sha256": "a7c2e59b0d932aafa5203783bd0e3ee20bd3cf14a052d383588302bfadf583d5"
+  },
+  {
+    "path": "Assets/Crypt/Runtime/CryptGuidance.cs",
+    "sha256": "67582d254e3e285ac6a0c1a38384c9efe4a3a7aa587f8acdbd51c7bba15eb5e1",
+    "stage_sha256": "67582d254e3e285ac6a0c1a38384c9efe4a3a7aa587f8acdbd51c7bba15eb5e1"
+  },
+  {
+    "path": "Assets/Crypt/Runtime/CryptGuidance.cs.meta",
+    "sha256": "83e29ed05227c6af4cb99408ada304e2bf2e7068424d01b67aef6e387b66d3f6",
+    "stage_sha256": "83e29ed05227c6af4cb99408ada304e2bf2e7068424d01b67aef6e387b66d3f6"
+  },
+  {
+    "path": "Assets/Crypt/Runtime/CryptHUDCapture.cs",
+    "sha256": "3054ae830e5b295a3dc661911cf44cfb8d0b509ebb9206d043a9f7ed03eebe88",
+    "stage_sha256": "3054ae830e5b295a3dc661911cf44cfb8d0b509ebb9206d043a9f7ed03eebe88"
+  },
+  {
+    "path": "Assets/Crypt/Runtime/CryptHUDCapture.cs.meta",
+    "sha256": "46ff2e03dbf08ef9f57807c24365ea98dfbbe0697bdd1652845c9daae836ae41",
+    "stage_sha256": "46ff2e03dbf08ef9f57807c24365ea98dfbbe0697bdd1652845c9daae836ae41"
+  },
+  {
+    "path": "Assets/Crypt/Runtime/CryptInfectionPerformance.cs",
+    "sha256": "76a0837ba1513d48d22fd7fd5f6c1de49dd2e7c9eaf668ccf090cc5fff341bbe",
+    "stage_sha256": "76a0837ba1513d48d22fd7fd5f6c1de49dd2e7c9eaf668ccf090cc5fff341bbe"
+  },
+  {
+    "path": "Assets/Crypt/Runtime/CryptInfectionPerformance.cs.meta",
+    "sha256": "428c827ff7aa882d0b8cc74f4d0ac10d433e9498fbe41f39126ffdf4ec12da80",
+    "stage_sha256": "428c827ff7aa882d0b8cc74f4d0ac10d433e9498fbe41f39126ffdf4ec12da80"
+  },
+  {
+    "path": "Assets/Crypt/Runtime/CryptInputFrame.cs",
+    "sha256": "a3407d13e79295b4142f9a856422e0bb2b7000f31dc0807e49ae7b7b3cea1b60",
+    "stage_sha256": "a3407d13e79295b4142f9a856422e0bb2b7000f31dc0807e49ae7b7b3cea1b60"
+  },
+  {
+    "path": "Assets/Crypt/Runtime/CryptInputFrame.cs.meta",
+    "sha256": "759765544ced2eee5b8cd43ca4f97ce01c129002fb1a2f2a3fe90d2b0c2cf108",
+    "stage_sha256": "759765544ced2eee5b8cd43ca4f97ce01c129002fb1a2f2a3fe90d2b0c2cf108"
+  },
+  {
+    "path": "Assets/Crypt/Runtime/CryptInteractable.cs",
+    "sha256": "5323356227164a380974344d5849b3293fbaf8c7d02d41acb058066fd5b5a457",
+    "stage_sha256": "5323356227164a380974344d5849b3293fbaf8c7d02d41acb058066fd5b5a457"
+  },
+  {
+    "path": "Assets/Crypt/Runtime/CryptInteractable.cs.meta",
+    "sha256": "a646d899a4984879acd2756f108159c3cd2b1a67b9141abcd4c8e19881b6ac14",
+    "stage_sha256": "a646d899a4984879acd2756f108159c3cd2b1a67b9141abcd4c8e19881b6ac14"
+  },
+  {
+    "path": "Assets/Crypt/Runtime/CryptPerception.cs",
+    "sha256": "e78db5b7278b6c6cda080d15f17c46aa196435a63c15395f957fe848aec6978e",
+    "stage_sha256": "e78db5b7278b6c6cda080d15f17c46aa196435a63c15395f957fe848aec6978e"
+  },
+  {
+    "path": "Assets/Crypt/Runtime/CryptPerception.cs.meta",
+    "sha256": "173bdd608b43a546b704fbd82e0a6a8d107d07566b478a314b550b3bd1584840",
+    "stage_sha256": "173bdd608b43a546b704fbd82e0a6a8d107d07566b478a314b550b3bd1584840"
+  },
+  {
+    "path": "Assets/Crypt/Runtime/CryptProgress.cs",
+    "sha256": "118ff88c441ee7d3e1b3c60f9f3f4773b30f0ecf209990688326315764b6f04a",
+    "stage_sha256": "118ff88c441ee7d3e1b3c60f9f3f4773b30f0ecf209990688326315764b6f04a"
+  },
+  {
+    "path": "Assets/Crypt/Runtime/CryptProgress.cs.meta",
+    "sha256": "9175c80bafaf481fd0db205e2bc3d5d91e54c0f31d5e1ce02349486278df3107",
+    "stage_sha256": "9175c80bafaf481fd0db205e2bc3d5d91e54c0f31d5e1ce02349486278df3107"
+  },
+  {
+    "path": "Assets/Crypt/Runtime/CryptRitualPulse.cs",
+    "sha256": "0d40761aa2f5a318be3fc55db4568628b2df8ba210b0c9a8eed36d46c9494967",
+    "stage_sha256": "0d40761aa2f5a318be3fc55db4568628b2df8ba210b0c9a8eed36d46c9494967"
+  },
+  {
+    "path": "Assets/Crypt/Runtime/CryptRitualPulse.cs.meta",
+    "sha256": "e387ca82855a74d087decfcbb0e9b01012bfadee7fc482f748fe5220513bbf00",
+    "stage_sha256": "e387ca82855a74d087decfcbb0e9b01012bfadee7fc482f748fe5220513bbf00"
+  },
+  {
+    "path": "Assets/Crypt/Runtime/CryptSoundscape.cs",
+    "sha256": "14e47fe062cd4d304a33d11a58d415cdfd5e6c77c87be18b2246137bf7374f79",
+    "stage_sha256": "14e47fe062cd4d304a33d11a58d415cdfd5e6c77c87be18b2246137bf7374f79"
+  },
+  {
+    "path": "Assets/Crypt/Runtime/CryptSoundscape.cs.meta",
+    "sha256": "daebf3ffef3f7a9e6b0b77c9d2d3783799313fb4fb7d49aac14d32467ce106c2",
+    "stage_sha256": "daebf3ffef3f7a9e6b0b77c9d2d3783799313fb4fb7d49aac14d32467ce106c2"
+  },
+  {
+    "path": "Assets/Crypt/Runtime/CryptSurvivorPose.cs",
+    "sha256": "bb0dc6209678cd6cd05946224ba4d9744404c57bb52ea4d6986dd086f0e38e69",
+    "stage_sha256": "bb0dc6209678cd6cd05946224ba4d9744404c57bb52ea4d6986dd086f0e38e69"
+  },
+  {
+    "path": "Assets/Crypt/Runtime/CryptSurvivorPose.cs.meta",
+    "sha256": "14acbf7ea004c73c5cf75492d8bc47bd73eec10f25ed5ad2d8c99482af9da68b",
+    "stage_sha256": "14acbf7ea004c73c5cf75492d8bc47bd73eec10f25ed5ad2d8c99482af9da68b"
+  },
+  {
+    "path": "Assets/Crypt/Runtime/CryptTargetIndicator.cs",
+    "sha256": "0a7cf0eb2ffc7147ead7bca9ee445d27aa7d6da1af508708f866ad0d4d36701d",
+    "stage_sha256": "0a7cf0eb2ffc7147ead7bca9ee445d27aa7d6da1af508708f866ad0d4d36701d"
+  },
+  {
+    "path": "Assets/Crypt/Runtime/CryptTargetIndicator.cs.meta",
+    "sha256": "91a1d7418f229b8ea280ce7ec3f0fbbbdebf63f744bced25429c16415932f13c",
+    "stage_sha256": "91a1d7418f229b8ea280ce7ec3f0fbbbdebf63f744bced25429c16415932f13c"
+  },
+  {
+    "path": "Assets/Crypt/Runtime.meta",
+    "sha256": "340bbcfc96ea1535f0079f19fc0b5cd6ac8dec296770b4f9fc9c7151f6986b63",
+    "stage_sha256": "340bbcfc96ea1535f0079f19fc0b5cd6ac8dec296770b4f9fc9c7151f6986b63"
+  },
+  {
+    "path": "Assets/Crypt/Shaders/CryptBlood.shader",
+    "sha256": "9bdeeae79e73d55927d9c9854dfea4f9e848354c4296a07e8b5c74ce9b99119c",
+    "stage_sha256": "9bdeeae79e73d55927d9c9854dfea4f9e848354c4296a07e8b5c74ce9b99119c"
+  },
+  {
+    "path": "Assets/Crypt/Shaders/CryptBlood.shader.meta",
+    "sha256": "7636ec1f3dce6fe25a342b0f4fd3409047448891f4dccaacea8146a5a10ed3a6",
+    "stage_sha256": "7636ec1f3dce6fe25a342b0f4fd3409047448891f4dccaacea8146a5a10ed3a6"
+  },
+  {
+    "path": "Assets/Crypt/Shaders/CryptEnergy.shader",
+    "sha256": "622980d14610b31242392c7feb1429ba82f298ba586ab18bd011db9a57a8a1c5",
+    "stage_sha256": "622980d14610b31242392c7feb1429ba82f298ba586ab18bd011db9a57a8a1c5"
+  },
+  {
+    "path": "Assets/Crypt/Shaders/CryptEnergy.shader.meta",
+    "sha256": "a42021fcbff3e9a97a13ba13900a88e6aa6ce58c80d739884ec60568c39ca58c",
+    "stage_sha256": "a42021fcbff3e9a97a13ba13900a88e6aa6ce58c80d739884ec60568c39ca58c"
+  },
+  {
+    "path": "Assets/Crypt/Shaders/CryptMist.shader",
+    "sha256": "a8433c3cac97233a444cbdd67a37f82eb4ae175394f27ad4162181c9b3e93085",
+    "stage_sha256": "a8433c3cac97233a444cbdd67a37f82eb4ae175394f27ad4162181c9b3e93085"
+  },
+  {
+    "path": "Assets/Crypt/Shaders/CryptMist.shader.meta",
+    "sha256": "59d76229a64655a7e1fc0c995d6bf8435db4b26e8441999c58fc6dcee07150f3",
+    "stage_sha256": "59d76229a64655a7e1fc0c995d6bf8435db4b26e8441999c58fc6dcee07150f3"
+  },
+  {
+    "path": "Assets/Crypt/Shaders/CryptVein.shader",
+    "sha256": "99768445648ecf03628f9e9e102a1c204af0cd7f9c9c87bae45f3decd5895829",
+    "stage_sha256": "99768445648ecf03628f9e9e102a1c204af0cd7f9c9c87bae45f3decd5895829"
+  },
+  {
+    "path": "Assets/Crypt/Shaders/CryptVein.shader.meta",
+    "sha256": "ecaf1a74150adbbad27d560b2134971a2776ecde0816332e5923972af9f28bf1",
+    "stage_sha256": "ecaf1a74150adbbad27d560b2134971a2776ecde0816332e5923972af9f28bf1"
+  },
+  {
+    "path": "Assets/Crypt/Shaders.meta",
+    "sha256": "d4a598254e4322746dd23392ef1aa2c066e5f6d5b9a7fa186fb38f787d92d74e",
+    "stage_sha256": "d4a598254e4322746dd23392ef1aa2c066e5f6d5b9a7fa186fb38f787d92d74e"
+  }
+]

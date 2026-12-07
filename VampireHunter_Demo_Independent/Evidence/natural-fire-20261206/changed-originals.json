@@ -1,0 +1,52 @@
+[
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Crypt/Art/Prepared/BL_SoftEmber.mat",
+    "before": "bbb7fb53ed4c10853d76167997aadd8ad956c786facab2d49c77367dcea3aa26",
+    "after": "b4f06fe9b20aab560ab39dea07356abcebcc6de76708a0564c0484f7b32ef489"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Crypt/Art/Prepared/BL_TaperedFlame.mat",
+    "before": "1ddd583dfed6087c93ea94fe40ade494277cff682a70187e18233253bc1413f4",
+    "after": "dd321e233ada753e8474500f793c99f1316e59a0d3d8a6556b8fac8b66e92bbb"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptBrazierLecternPass.cs",
+    "before": "5daab65ab4dfae9301d04c50d9748c39d34319a2b87a948d97eab2a2e3bc6ebc",
+    "after": "71af4fc14264435bb81f3511502eb9ebbeb5a85ac007307d280aac523a8d53cd"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptBrazierLecternVerification.cs",
+    "before": "dd3b9f534a11777b934280a78027a8347982b9a5d134f8f4609d959894ef45c6",
+    "after": "7cb07c9a9708a3200760b44e362ef5a393d182b5c4f02105d56c42f806377125"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Crypt_04_05.unity",
+    "before": "82a3725df994b874ee4910eafb232edb359335c367c315885eb486c39e01525b",
+    "after": "e7faed088e138d773204128c6592f62d1e8414cf1f6a02e63cff10f7d2a4ce5a"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptEffectsBuildVerification.cs",
+    "before": "cc9955f0fd05ebba5c29cd54bd1efbddec86dbae01ba5c5dd5a9d6f56f144ec1",
+    "after": "1b5c09a19a368bc675831ea809b23cce5d1cb6773e1f640bbfa36bd2067c4746"
+  },
+  {
+    "path": "Docs/03_Management/workflow_state.json",
+    "before": "c23564cff4ce76ca07aa0fb44c03728c3d033cf3106fc99828c8684bc23ee890",
+    "after": "696afdd15ce4ca0e17a81a94034cb5a457aca35a64c0b42dc9958892416af033"
+  },
+  {
+    "path": "Docs/03_Management/CHANGE_LOG.md",
+    "before": "9eadaa80c5d37a1dd0fb5f05c300633bc3fccdd04b742b1b3e4dd58dc9b07dad",
+    "after": "177048d102f5a14d7ef9e9a121fe62d96de76ed316c9ee9b5f81e46a436cd04c"
+  },
+  {
+    "path": "README.md",
+    "before": "d80f2c0449ea0daa69d96e0ee7380852f190746e6734e59cc6156a3852e544c2",
+    "after": "f1d72706826edc96711bbc143fa773d80645bdc4eca7bce61ff18ad5a89162a3"
+  },
+  {
+    "path": "Docs/06_Demo_Integration/CRYPT_04_05.md",
+    "before": "3c94a95272497ba123501045f837cd70ef902a69b039bcfaebbdf5ec08b17695",
+    "after": "80175589e019e0c0bde42879deea52110913e4992f68ad8855e6a6d7f1c2dc8c"
+  }
+]

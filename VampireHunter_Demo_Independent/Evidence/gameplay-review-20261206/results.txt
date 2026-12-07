@@ -1,0 +1,9 @@
+Unity 2022.3.62f3 / WindowsEditor
+Review probes; BUG denotes a reproduced defect, not a passing acceptance test. Independent saves; no OS input simulation.
+BUG BOUNDARY_FALL / start=(2.50, 0.02, 1.20) end=(2.50, -26.08, -7.75) HP=100 alive=True
+BUG MENU_CANCEL_RECOVERY / firstDamage=32 committedPhase=0.2544682 menuState=Free immediateNextAttack=True stamina=56
+BUG HIDDEN_F8_MENU / preparation=True inspection=True timeScale=0; Esc ignored while the inspection UI is hidden behind preparation
+BUG E_PROMPT_ESSENCE_PRIORITY / prompt=fragment actualAction=Essence essenceConsumed=True fragment=False player=(0.00, 0.02, 49.00) corpse=(0.00, 0.13, 50.40) fragmentPosition=(0.00, 1.35, 51.60)
+RuntimeErrors=0
+
+ProbeExit=0

@@ -1,0 +1,17 @@
+[
+  {
+    "path": "Builds/CryptVisualFixes_20261123/VampireHunter_Crypt.exe",
+    "bytes": 666624,
+    "sha256": "76a4560e40ec43334f5300f52d45e74f55579709d5ea01eb838f24c7ac9e568b"
+  },
+  {
+    "path": "Builds/CryptVisualFixes_20261123/VampireHunter_Crypt_Data/Managed/Assembly-CSharp.dll",
+    "bytes": 267264,
+    "sha256": "65b85027bd7efd5089a8bea355b539aa0401b5c5f115948f84607d3f308fced7"
+  },
+  {
+    "path": "Builds/CryptVisualFixes_20261123/Play_From04.cmd",
+    "bytes": 112,
+    "sha256": "6745551dd4a01c334d20651efa4d742c984a53e35deaabe66a0b8595b72aef2d"
+  }
+]

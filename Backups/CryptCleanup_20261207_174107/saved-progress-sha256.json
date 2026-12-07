@@ -1,0 +1,22 @@
+[
+  {
+    "source": "C:\\Users\\TX6\\Desktop\\Vampire-Hunter-main\\Vampire-Hunter-main\\VampireHunter_Demo_Independent\\Builds\\CryptAudio_20261207\\PlayFrom04Save\\crypt-v1.json",
+    "backup": "C:\\Users\\TX6\\Desktop\\Vampire-Hunter-main\\Vampire-Hunter-main\\Backups\\CryptCleanup_20261207_174107\\SavedProgress\\CryptAudio_20261207\\PlayFrom04Save\\crypt-v1.json",
+    "sha256": "B3714E5C83CC2E2770A52D5C0317F40D2C2DBCC764F196BF534E01EBB8AC5FE2"
+  },
+  {
+    "source": "C:\\Users\\TX6\\Desktop\\Vampire-Hunter-main\\Vampire-Hunter-main\\VampireHunter_Demo_Independent\\Builds\\CryptAudio_20261207\\PlayFrom04Save\\crypt-v1.json.bak",
+    "backup": "C:\\Users\\TX6\\Desktop\\Vampire-Hunter-main\\Vampire-Hunter-main\\Backups\\CryptCleanup_20261207_174107\\SavedProgress\\CryptAudio_20261207\\PlayFrom04Save\\crypt-v1.json.bak",
+    "sha256": "B3714E5C83CC2E2770A52D5C0317F40D2C2DBCC764F196BF534E01EBB8AC5FE2"
+  },
+  {
+    "source": "C:\\Users\\TX6\\Desktop\\Vampire-Hunter-main\\Vampire-Hunter-main\\VampireHunter_Demo_Independent\\Builds\\CryptAudio_20261207\\PlayFrom04Save\\Presentations\\seen-v1.json",
+    "backup": "C:\\Users\\TX6\\Desktop\\Vampire-Hunter-main\\Vampire-Hunter-main\\Backups\\CryptCleanup_20261207_174107\\SavedProgress\\CryptAudio_20261207\\PlayFrom04Save\\Presentations\\seen-v1.json",
+    "sha256": "857FF1DC188CA97E0610618445E455B74732CDD33CD729813C1D6FD7B12F6033"
+  },
+  {
+    "source": "C:\\Users\\TX6\\Desktop\\Vampire-Hunter-main\\Vampire-Hunter-main\\VampireHunter_Demo_Independent\\Builds\\CryptAudio_20261207\\PlayFrom04Save\\Presentations\\seen-v1.json.bak",
+    "backup": "C:\\Users\\TX6\\Desktop\\Vampire-Hunter-main\\Vampire-Hunter-main\\Backups\\CryptCleanup_20261207_174107\\SavedProgress\\CryptAudio_20261207\\PlayFrom04Save\\Presentations\\seen-v1.json.bak",
+    "sha256": "8B017E60D860B5C18A6DDEF9CBECFB9B948C0B4EDCD6352514B3E04480A9C2E7"
+  }
+]

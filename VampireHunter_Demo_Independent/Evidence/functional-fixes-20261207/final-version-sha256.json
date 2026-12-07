@@ -1,0 +1,14 @@
+{
+  "Assets/Crypt/Runtime/CryptChapter.cs": "577027126ae3810100fa90ef60a2d2fa77a72375c24c1a06c762f641b406fcd1",
+  "Assets/Crypt/Runtime/CryptChapter.Input.cs": "cb76aa50b25d1c6a7001683cd1ddbd5e20f64e8fd50a51f06000615b15f22efb",
+  "Assets/Crypt/Runtime/CryptChapter.Persistence.cs": "a9f201b88d908cd71cb127a53bd296b414773e77fd3e2841ebb958412fc8fc90",
+  "Assets/Crypt/Runtime/CryptCombatDriver.cs": "be1694f0bf1101c646204876458f98b9de7831c1576fcf9a49b4f0faba9177ec",
+  "Assets/Crypt/Runtime/CryptElite.cs": "0877b73617f547217fb0ab09180131fcb8ad192c09fec873917ea3a72c195c67",
+  "Assets/Demo/CombatTest_20261129/CombatArena.cs": "b7d19756f6449007a6b0642c3381b41fc3165d3fe3a33fc5b695fa27d6db8f34",
+  "Assets/Demo/CombatTest_20261129/CombatFighter.cs": "cef14b685fc700f5de9abdd2aba1f0e87fad576f69b7433c868f81e59e52c868",
+  "Assets/Crypt/Editor/CryptFunctionalFixVerification.cs": "390c10280e6123c5e06eec6485f1ecb81f81a9322327c1b303ed955d8379cce0",
+  "Assets/Crypt/Editor/CryptFunctionalFixVerification.cs.meta": "376c32a629925067ea7f65b9cd6aed17d879c696667ac80f68b06d34dd5bb0aa",
+  "Assets/Crypt/Runtime/CryptFunctionalFixReview.cs": "3300a431763791bbf9ebbbf431c3c4702d4d91d91e1eb8a43b35cdbab4d7e83c",
+  "Assets/Crypt/Runtime/CryptFunctionalFixReview.cs.meta": "ce00e7e9bc0a28b99b194cbadc6931b3aec87dc2f0c47f7dbba5814b34f51a95",
+  "Builds/CryptFunctionalFixes_20261207/VampireHunter_Crypt_Data/Managed/Assembly-CSharp.dll": "b0ef45a9130d0559c5437b260f49ce97b0b3ee30ab9e7e79cf4f0b379879edcc"
+}

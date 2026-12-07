@@ -1,0 +1,22 @@
+Real Unity Play Mode; authored natural camera captures exclude IMGUI overlays.
+PASS blood-seal collision follows the low stone mesh instead of an invisible tall capsule
+PASS visible blood-seal center or ring presents an investigation hint / sample=0
+PASS real sampled mouse click approaches and starts infection without calling Interact directly / sample=0
+PASS the click does not pay infection before its original event point / sample=0
+PASS visible blood-seal center or ring presents an investigation hint / sample=1
+PASS real sampled mouse click approaches and starts infection without calling Interact directly / sample=1
+PASS the click does not pay infection before its original event point / sample=1
+PASS visible blood-seal center or ring presents an investigation hint / sample=2
+PASS real sampled mouse click approaches and starts infection without calling Interact directly / sample=2
+PASS the click does not pay infection before its original event point / sample=2
+PASS old-seal stone or visible left ring is labeled as clickable / sample=0
+PASS mouse click walks to and attunes the old seal exactly once without another cost / sample=0
+PASS old-seal stone or visible left ring is labeled as clickable / sample=1
+PASS mouse click walks to and attunes the old seal exactly once without another cost / sample=1
+PASS the already-attuned visible stone explains that its passage is open
+PASS reclicking a completed old seal gives the next destination without repeating its event
+PASS reclicking a used blood seal points an existing completed-04 save toward 05
+PASS an opaque blocker suppresses the interaction hint instead of selecting through geometry
+PASS an occluded click cannot activate the blood seal through a wall
+PASS HUD regions do not expose a world interaction through the new picker
+Exit=0

@@ -1,0 +1,4864 @@
+[
+  {
+    "sha256": "862336d17467b2ddc5ff48941022bea53b9e11e4d65ecc3a56e3d0564be712ca",
+    "bytes": 29478,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/AkiDevCat/MicroAVL/Resources/MicroAVL/AVLogo.png"
+    ]
+  },
+  {
+    "sha256": "0c281538b966211d1306989fdbc7f0f2084c60e0f1d2c742e75ff7b1b6dfa3fe",
+    "bytes": 444128,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/AssetPacks/Pine Forest_LowPoly/Mesh/Pine Forest_LowPoly.fbx"
+    ]
+  },
+  {
+    "sha256": "4e64222cdac6ec8c42a17e9f1abe3a002a44e753ca26d29a584df7d5fcea5a15",
+    "bytes": 33139388,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Demo/Characters/Hunter_Validation_20261029/Hunter_Rigged_Candidate.fbx"
+    ]
+  },
+  {
+    "sha256": "414755b02a8c86bd15641c46e71d39bbb11d19f8df1c3c2002541d0198a54016",
+    "bytes": 2261824,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Demo/Characters/Hunter_Validation_20261029/Mixamo/Idle.fbx"
+    ]
+  },
+  {
+    "sha256": "4171ba254995f058f75eb15fc49263c7a9b9649f92111df8b4ae3e5fc73be57d",
+    "bytes": 1806096,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Demo/Characters/Hunter_Validation_20261029/Mixamo/Running.fbx"
+    ]
+  },
+  {
+    "sha256": "347722bc26aa186692fd35066e55097de13b3d324deebe255a749cf4cf9e95aa",
+    "bytes": 1839568,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Demo/Characters/Hunter_Validation_20261029/Mixamo/Walking.fbx"
+    ]
+  },
+  {
+    "sha256": "1ca17d9d349006756f0d16ca2fd825d3574892c7edbd7dfc8ba83ce38dc42e16",
+    "bytes": 1750032,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Demo/Characters/Hunter_Validation_20261029/Mixamo/X Bot.fbx"
+    ]
+  },
+  {
+    "sha256": "271f7bf8b7ba5908ddcbc148808f6fef4cafce88b086c2491ec7482cdc212158",
+    "bytes": 54617300,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Demo/Characters/MidnightGunslinger/GunslingerMesh.asset"
+    ]
+  },
+  {
+    "sha256": "56e1cc56e78badc23e9e140b34707b9f7a14a5df14dc63c86c1252dcb4bbc877",
+    "bytes": 896232,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Demo/Characters/MidnightGunslinger/Textures/BaseColor.jpg"
+    ]
+  },
+  {
+    "sha256": "04b5456d33b72fad641755fe352a69767e2348150486e0a7f7c98ac231aa49b4",
+    "bytes": 5317640,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Demo/Characters/MidnightGunslinger/Textures/MetallicOcclusionSmoothness.png"
+    ]
+  },
+  {
+    "sha256": "a546370971612285f1c3ca9c2d70c3277a5f34d7615cf89308a7887d08634c06",
+    "bytes": 499152,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Demo/Characters/MidnightGunslinger/Textures/MetallicRoughnessSource.jpg"
+    ]
+  },
+  {
+    "sha256": "df5c5e1c9769d8330b568338133172174a64bf2161c00e913a33f7cfb432c9d5",
+    "bytes": 1315964,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Demo/Characters/MidnightGunslinger/Textures/Normal.jpg"
+    ]
+  },
+  {
+    "sha256": "655c606ae8184e7fa7044261d0aaaba2756c30fabde10e3848e5fa97be3d9eaf",
+    "bytes": 19691364,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Demo/Environment/TerracedVillage/Texture_BODT Conifer  Branches [Albedo] [Alpha].tif",
+      "VampireHunter_Demo_Independent/Assets/Forst/Conifers [BOTD]/Sources/Textures/BODT Conifer  Branches [Albedo] [Alpha].tif"
+    ]
+  },
+  {
+    "sha256": "728a3aa6d9f65b2f77aabce494956bfbb79457189d60c250319b35b6aad1ccb0",
+    "bytes": 12733869,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Demo/Environment/TerracedVillage/Texture_BODT Conifer Trunk [Normal] [AO] [Specular].psd",
+      "VampireHunter_Demo_Independent/Assets/Forst/Conifers [BOTD]/Sources/Textures/BODT Conifer Trunk [Normal] [AO] [Specular].psd"
+    ]
+  },
+  {
+    "sha256": "4b7b3d8056ef9e9d44c841acf12d9938fb31ea94c34ae45cd28f16e231d25fd7",
+    "bytes": 212419520,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Demo/Environment/TerracedVillage/Texture_build_building_01_a.tif",
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Buildings/build_building_01_a.tif"
+    ]
+  },
+  {
+    "sha256": "12f5f447a966e4eaba0db4e9948238a92cc17e1127396729e20208ff479e0407",
+    "bytes": 64227980,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Demo/Environment/TerracedVillage/Texture_build_building_01_n.tif",
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Buildings/build_building_01_n.tif"
+    ]
+  },
+  {
+    "sha256": "49fff80d2f8e47298c0e83db6c25faafe36b2588d0af1b364cf05a73ff4e1c93",
+    "bytes": 2434980,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Demo/Environment/TerracedVillage/Texture_build_building_01_sg.tif",
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Buildings/build_building_01_sg.tif"
+    ]
+  },
+  {
+    "sha256": "844efee056042530266b09cc64507f8a15b98f3d42d85fd286daf556a9849691",
+    "bytes": 81259228,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Demo/Environment/TerracedVillage/Texture_build_building_02_n.tif",
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Buildings/build_building_02_n.tif"
+    ]
+  },
+  {
+    "sha256": "ff6a81d4d7f8d1fafc2a010fc8d13f4899444e823ed6e79306bb234c8707de28",
+    "bytes": 2779276,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Demo/Environment/TerracedVillage/Texture_build_building_02_sg.tif",
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Buildings/build_building_02_sg.tif"
+    ]
+  },
+  {
+    "sha256": "9d2ec12d6612c09495e5e24fae37f8ce6f415c61acbaf1765bfbcf74023667ed",
+    "bytes": 7251052,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Demo/Environment/TerracedVillage/Texture_build_strawroofs_01_a.tif",
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Buildings/build_strawroofs_01_a.tif"
+    ]
+  },
+  {
+    "sha256": "43ebe0c3d2690a1765b1a25d157494bc1b80830a7845693e2128a91925a10496",
+    "bytes": 9819244,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Demo/Environment/TerracedVillage/Texture_build_strawroofs_01_n.tif",
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Buildings/build_strawroofs_01_n.tif"
+    ]
+  },
+  {
+    "sha256": "64b521846033e379d8341ac5d44692c2f0ed756047c4d16935e6f4d70611e911",
+    "bytes": 4670212,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Demo/Environment/TerracedVillage/Texture_Ferns_Albedo_Opacity.tif",
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Book of the Dead/Vegetation/Ferns/Materials/Ferns_Albedo_Opacity.tif"
+    ]
+  },
+  {
+    "sha256": "44ec5fb74d0cdb6e8b5e8b18b9b5a582dcc23113d3867684a34b2a37c3f98802",
+    "bytes": 3387008,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Demo/Environment/TerracedVillage/Texture_Ferns_Normal.tif",
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Book of the Dead/Vegetation/Ferns/Materials/Ferns_Normal.tif"
+    ]
+  },
+  {
+    "sha256": "c3a1709cd693722adea9e9082892a502949fc6b9cadccfff277d916f0014d6a1",
+    "bytes": 10136828,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Demo/Environment/TerracedVillage/Texture_Forest_GreenGround.png",
+      "VampireHunter_Demo_Independent/Assets/Polyeler/EssentialNaturePack/Materials/Textures/Forest_GreenGround.png"
+    ]
+  },
+  {
+    "sha256": "be69b355a4c1960c8f1a023eb401501229f862330ae9b6d6a15f084b4c5f65bf",
+    "bytes": 27298171,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Demo/Environment/TerracedVillage/Texture_Forest_GreenGround_N.png",
+      "VampireHunter_Demo_Independent/Assets/Polyeler/EssentialNaturePack/Materials/Textures/Forest_GreenGround_N.png"
+    ]
+  },
+  {
+    "sha256": "69b99e45a06cd8e25a0533cf834f9fc91fb1e1e1ca5a9cdc137f43b87d3509e2",
+    "bytes": 7204738,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Demo/Environment/TerracedVillage/Texture_Forest_Ground.png",
+      "VampireHunter_Demo_Independent/Assets/Polyeler/EssentialNaturePack/Materials/Textures/Forest_Ground.png"
+    ]
+  },
+  {
+    "sha256": "302339878e592257300867dd6b1f82cd6b33d09ba36c1aa9864d5694c59cf734",
+    "bytes": 22886409,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Demo/Environment/TerracedVillage/Texture_Forest_Ground_N.png",
+      "VampireHunter_Demo_Independent/Assets/Polyeler/EssentialNaturePack/Materials/Textures/Forest_Ground_N.png"
+    ]
+  },
+  {
+    "sha256": "7a0e22448f236bf38007a4d02b89adc01923bb47f014b1a9c59b46bf72ea7051",
+    "bytes": 10453461,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Demo/Environment/TerracedVillage/Texture_Forest_Leaves.png",
+      "VampireHunter_Demo_Independent/Assets/Polyeler/EssentialNaturePack/Materials/Textures/Forest_Leaves.png"
+    ]
+  },
+  {
+    "sha256": "aca281b9790aa9a32083a6eb678abedddfe1163ad695705284822bd83fff6570",
+    "bytes": 23729571,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Demo/Environment/TerracedVillage/Texture_Forest_Leaves_N.png",
+      "VampireHunter_Demo_Independent/Assets/Polyeler/EssentialNaturePack/Materials/Textures/Forest_Leaves_N.png"
+    ]
+  },
+  {
+    "sha256": "886db0baa337ba5ffc26b0e77dae9c5fb1a5b45d079a260b978fe59156883590",
+    "bytes": 10329277,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Demo/Environment/TerracedVillage/Texture_Forest_Road.png",
+      "VampireHunter_Demo_Independent/Assets/Polyeler/EssentialNaturePack/Materials/Textures/Forest_Road.png"
+    ]
+  },
+  {
+    "sha256": "261bede269ee272fc95c6b53b999c06fd10a7d75390164588443a6338863e1da",
+    "bytes": 22716318,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Demo/Environment/TerracedVillage/Texture_Forest_Road_N.png",
+      "VampireHunter_Demo_Independent/Assets/Polyeler/EssentialNaturePack/Materials/Textures/Forest_Road_N.png"
+    ]
+  },
+  {
+    "sha256": "0d98a828652a7faf3262bfcadeceaf09cacd332f40400ba23f8640f986654894",
+    "bytes": 8072876,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Demo/Environment/TerracedVillage/Texture_prop_menhir_01_d.tif",
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Props/prop_menhir_01_d.tif"
+    ]
+  },
+  {
+    "sha256": "75cb45af1a398a1e0d798b443bd169e0f45f402faca5d36b70b6b707ebd8b2a4",
+    "bytes": 9979348,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Demo/Environment/TerracedVillage/Texture_prop_menhir_01_n.tif",
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Props/prop_menhir_01_n.tif"
+    ]
+  },
+  {
+    "sha256": "9dc5753d3d37e7453b6860d4a1741ed5800cf7386f104ab4dbe6e5be25a2189c",
+    "bytes": 3613156,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Demo/Environment/TerracedVillage/Texture_prop_shield_03_n.tif",
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Props/prop_shield_03_n.tif"
+    ]
+  },
+  {
+    "sha256": "1348f053d8362a35fe843b257c00dad7ec1c7401e15e9b35705e6a7ffee47758",
+    "bytes": 7268376,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Demo/Environment/TerracedVillage/Texture_prop_shield_03_sg.tif",
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Props/prop_shield_03_sg.tif"
+    ]
+  },
+  {
+    "sha256": "07029bcd7ce77595fd60d5a0b7e14cff4c9bc08a96f7b11e725aee068ef4372f",
+    "bytes": 6754992,
+    "status": "restored",
+    "origin": "local verified copy",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Demo/Environment/TerracedVillage/Texture_prop_sword_shovel_halberd_01_d.tif"
+    ]
+  },
+  {
+    "sha256": "b1dec99f856295f053d7849457a5174abe1e442ea781adc5db1a00477221078f",
+    "bytes": 7060524,
+    "status": "restored",
+    "origin": "local verified copy",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Demo/Environment/TerracedVillage/Texture_prop_sword_shovel_halberd_01_n.tif"
+    ]
+  },
+  {
+    "sha256": "756272d3352ccc37075ee700848c3202c52776d9ac1a61b14d58f0dc50cb9e02",
+    "bytes": 8301392,
+    "status": "restored",
+    "origin": "local verified copy",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Demo/Environment/TerracedVillage/Texture_prop_sword_shovel_halberd_01_sg.tif"
+    ]
+  },
+  {
+    "sha256": "9feaca5feb7f2a1b100fc88b93e801478d84fe6de435d343b9b8f3b24cbf3b46",
+    "bytes": 9284573,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Demo/Environment/TerracedVillage/Texture_Rock.png",
+      "VampireHunter_Demo_Independent/Assets/Polyeler/EssentialNaturePack/Materials/Textures/Rock.png"
+    ]
+  },
+  {
+    "sha256": "988d636bfaece3302a2138afbaf3fac2d37cfde0fec78ef11e22148db2ce7ca2",
+    "bytes": 19508681,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Demo/Environment/TerracedVillage/Texture_Rock_N.png",
+      "VampireHunter_Demo_Independent/Assets/Polyeler/EssentialNaturePack/Materials/Textures/Rock_N.png"
+    ]
+  },
+  {
+    "sha256": "4d563e97701abd406f619c6d801a8719dcb6b66a8252229b63fee56809fe38f8",
+    "bytes": 19627228,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Demo/Environment/TerracedVillage/Texture_wood_d.tif",
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/wood_d.tif"
+    ]
+  },
+  {
+    "sha256": "fef284db30babeaf9626fa2571b8c3dc0bb0277139a0482c8a750e294cdf524f",
+    "bytes": 132274720,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Demo/Environment/TerracedVillage/Texture_wood_tiled_01_n.tif",
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/wood_tiled_01_n.tif"
+    ]
+  },
+  {
+    "sha256": "4cab8a4144415216867a4bbc563055de1ca636b895028dc78f1bf858556a3732",
+    "bytes": 33942824,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Demo/Environment/TerracedVillage/Texture_wood_tiled_02_a.tif",
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/wood_tiled_02_a.tif"
+    ]
+  },
+  {
+    "sha256": "131aeaa8d5e0e2ac36e35a7be02e184d8abbe8c2ebe95863405de13eba0084f8",
+    "bytes": 27211288,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Demo/Environment/TerracedVillage/Texture_wood_tiled_02_n.tif",
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/wood_tiled_02_n.tif"
+    ]
+  },
+  {
+    "sha256": "00f02d6e379cc1c9f75a658a434f94b6dd2370ff3808e2c0aa339ca1283d22ef",
+    "bytes": 5736924,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Demo/Environment/TerracedVillage/Texture_wood_tiled_02_o.tif",
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/wood_tiled_02_o.tif"
+    ]
+  },
+  {
+    "sha256": "3a089c324efd0bfe575d31c9e0add57ea7710cc4e75b3f435751d86d0d05f0e4",
+    "bytes": 22564448,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Demo/Environment/TerracedVillage/Texture_wood_tiled_03_a.tif",
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/wood_tiled_03_a.tif"
+    ]
+  },
+  {
+    "sha256": "8defb2fcfa00c4073cd47806dec42efa44bba35084282e68e25bd39c9741d668",
+    "bytes": 13614130,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Demo/Scenes/PrologueSettlement.unity"
+    ]
+  },
+  {
+    "sha256": "0c492466bd5dcf218f10d02b0984a13dc3a6ee412dd3d8c9d83b9fdbdee81377",
+    "bytes": 14014067,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Demo/Scenes/PrologueSettlement_Hunter.unity"
+    ]
+  },
+  {
+    "sha256": "dc097e6956ed4ebe2f56f5b2ea47f085294f2d9e218b2bec0bfe8e610a397af2",
+    "bytes": 14369686,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Demo/Scenes/PrologueSettlement_HunterTorch.unity"
+    ]
+  },
+  {
+    "sha256": "d3509b6489429e1f49558639ee5aa732ceb858de77337579c067f0296ef84282",
+    "bytes": 14458210,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Demo/Scenes/PrologueSettlement_HunterTrails.unity"
+    ]
+  },
+  {
+    "sha256": "b0cb51fe847ac7757012ac09c43b7226cf8a918c5c53ee5a9fe2bad4d7857c56",
+    "bytes": 15883358,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Demo/Scenes/PrologueSettlement_TerracedInteriors.unity"
+    ]
+  },
+  {
+    "sha256": "95c001593ac34df13df6465b463f17b18010ebe5daf2f5b2008d126d712bcc15",
+    "bytes": 1656,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Demo/ThirdParty/BloodClues/BloodDecals/textures/decal1_0.png"
+    ]
+  },
+  {
+    "sha256": "1a06d20334e4957ffafe359531c8645524d73cca3b866b311eb67f5b39a8e9ca",
+    "bytes": 2551,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Demo/ThirdParty/BloodClues/BloodDecals/textures/decal2_1.png"
+    ]
+  },
+  {
+    "sha256": "7f8dd805cefd33e4fb6846af25bab7d76e16ea667657b29834632b9a52e6085f",
+    "bytes": 19036,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Demo/ThirdParty/BloodClues/BloodyDragMark/Model/blood decal mark.fbx"
+    ]
+  },
+  {
+    "sha256": "9014cd924cc1acc360cd60e02585ebad6219771276608718d6900345c3193c7c",
+    "bytes": 18600,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Demo/ThirdParty/BloodClues/BloodyDragMark/Model/blood drag mark decal.png"
+    ]
+  },
+  {
+    "sha256": "776aa4df3ba5dc9222f5cc5aa3dd240cf60b4712a77e9b94c944d6ee967d3ad0",
+    "bytes": 37932,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Demo/ThirdParty/BloodClues/BloodyDragMark/source/blood decal mark.zip"
+    ]
+  },
+  {
+    "sha256": "525ce483f00be91c7dcebce53fb5df9d316a8ab1e96d2d8b61651ad5767b4fa3",
+    "bytes": 8945,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Demo/ThirdParty/BloodClues/BloodyDragMark/textures/blood drag mark decal.png"
+    ]
+  },
+  {
+    "sha256": "0451819a6ab97d39b12ae68306c1da472e2a91e2700059a6df26326d317a6e8c",
+    "bytes": 66044,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Demo/ThirdParty/BloodClues/SeveredArm/source/Dead armLP.fbx"
+    ]
+  },
+  {
+    "sha256": "a55a83edf3106b00325707d70f9b31ec8766400467e5d0ef761feacf37ecf7ba",
+    "bytes": 4298713,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Demo/ThirdParty/BloodClues/SeveredArm/textures/Dead_armLP_Choppedarm_BaseColor.png"
+    ]
+  },
+  {
+    "sha256": "41a8c2d58782abca9d4b79dc2b4d59fa460a731b081212ba4723c7b64017b780",
+    "bytes": 4166,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Demo/ThirdParty/BloodClues/SeveredArm/textures/Dead_armLP_Choppedarm_Metallic.png"
+    ]
+  },
+  {
+    "sha256": "a0f4ef49bc56a93f3aa3fb5e4f85bfa2240e9826ce7a3096127d14bc17e85c5d",
+    "bytes": 13062078,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Demo/ThirdParty/BloodClues/SeveredArm/textures/Dead_armLP_Choppedarm_Normal.png"
+    ]
+  },
+  {
+    "sha256": "7128dad79717797cb9fb7a7fc5d40cd7fa33f3a9078a2525667f99012b7d1c28",
+    "bytes": 1251885,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Demo/ThirdParty/BloodClues/SeveredArm/textures/Dead_armLP_Choppedarm_Roughness.png"
+    ]
+  },
+  {
+    "sha256": "03c219c4384206174c44ff6997ffdabd1bd4354709b9569f957bf9aa75e7dafd",
+    "bytes": 38182,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Demo/ThirdParty/Kenney_Particles/smoke_03.png"
+    ]
+  },
+  {
+    "sha256": "74968cd44ba5c72bdaf1ebfc50d6113a401aae0ffded43f785055b4eeb9399df",
+    "bytes": 58581,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Demo/ThirdParty/Kenney_Particles/smoke_06.png"
+    ]
+  },
+  {
+    "sha256": "42f16a4ed61d1e9f5fc7c2526894c5487148ac6ba82b64281ceb7943570f3c37",
+    "bytes": 20623420,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Demo/ThirdParty/QuaterniusHunterAnimations/AnimationLibrary_Unity_Standard.fbx"
+    ]
+  },
+  {
+    "sha256": "99717387e1809a9928a3082fa5499fe0238899f659367e8b5464107ff5026acd",
+    "bytes": 212732,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Demo/ThirdParty/VillageBuildings/FBX/Bell_Tower.fbx"
+    ]
+  },
+  {
+    "sha256": "bee01a36a4cfaef62277e4f87fd6ba22db6a3a75814d93c43c700799c89debd0",
+    "bytes": 169836,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Demo/ThirdParty/VillageBuildings/FBX/Blacksmith.fbx"
+    ]
+  },
+  {
+    "sha256": "437024abc6b756f859b69844b644c4bdbc3178c759af900f40d913f34ffce536",
+    "bytes": 115132,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Demo/ThirdParty/VillageBuildings/FBX/House_1.fbx"
+    ]
+  },
+  {
+    "sha256": "e11cb0d7e14be92e7269973b764fca0e55c064ad15a22994eab719d31fb5c527",
+    "bytes": 143676,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Demo/ThirdParty/VillageBuildings/FBX/House_2.fbx"
+    ]
+  },
+  {
+    "sha256": "42a853231116c948f42ed0106b6599f9ba212e23ba6bd5a989e1a7161dcefaa1",
+    "bytes": 98428,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Demo/ThirdParty/VillageBuildings/FBX/House_3.fbx"
+    ]
+  },
+  {
+    "sha256": "aeb5402bfa482dbf142a049ebc396ffc44824dc1a260a3a289df01875936ab01",
+    "bytes": 66172,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Demo/ThirdParty/VillageBuildings/FBX/House_4.fbx"
+    ]
+  },
+  {
+    "sha256": "2e1d2b3b2cca22b250939aa28bf2b2aba0de6bd7f0cc9f3f4f4fa6e291adaef2",
+    "bytes": 169260,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Demo/ThirdParty/VillageBuildings/FBX/Inn.fbx"
+    ]
+  },
+  {
+    "sha256": "8f2d20be4364fccfa1638ea7ed2c3861c2845fe84942519f06180066a18cc3b7",
+    "bytes": 154620,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Demo/ThirdParty/VillageBuildings/FBX/Mill.fbx"
+    ]
+  },
+  {
+    "sha256": "91f172546c3137c8b9f5ee5e5ec14a33ad54835d0769643fe09927602dc93dfb",
+    "bytes": 96988,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Demo/ThirdParty/VillageBuildings/FBX/Sawmill.fbx"
+    ]
+  },
+  {
+    "sha256": "53b90ec4917952b0191367337209ba2000b9bab2d7615fcfa98f51110afae640",
+    "bytes": 136620,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Demo/ThirdParty/VillageBuildings/FBX/Stable.fbx"
+    ]
+  },
+  {
+    "sha256": "b9a6dc40e63ffed8971ab43598c44f3b3726cb1449eeed7af75a14b310a38f55",
+    "bytes": 26380,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Fantasy Forest Environment Free Sample/Meshes/Source/grass01.FBX"
+    ]
+  },
+  {
+    "sha256": "6117f945161d15aacb8ff70c00b1bad56017b31ba361204501946eae1a6c805e",
+    "bytes": 788060,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Fantasy Forest Environment Free Sample/Meshes/Source/tree_1.fbx"
+    ]
+  },
+  {
+    "sha256": "beba26b0aba16d9399c28f1b780fbd2a9be1138a58848d9d8a893503980689f0",
+    "bytes": 1572908,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Fantasy Forest Environment Free Sample/Textures/bark01_bottom.tga"
+    ]
+  },
+  {
+    "sha256": "e1ac2eb22187bd8718b5b43f9f05a4249dc7d285d21894f73133c928f2b919aa",
+    "bytes": 1048620,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Fantasy Forest Environment Free Sample/Textures/dirt01.tga"
+    ]
+  },
+  {
+    "sha256": "3a0e29a8e8e8504d0e67900c8860f89e7889472a8c34411b2a2ba3fe3c222793",
+    "bytes": 1048620,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Fantasy Forest Environment Free Sample/Textures/grass01.tga"
+    ]
+  },
+  {
+    "sha256": "b094dc9717f04fc8238e6553f78be52acd288105f75806446253759ae4e81dd6",
+    "bytes": 1048620,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Fantasy Forest Environment Free Sample/Textures/grass01_b.tga"
+    ]
+  },
+  {
+    "sha256": "79178922978f04b4263ea68dde7bdac4f8fc74ed0d1c8c8639d591775bf0c6e9",
+    "bytes": 19837,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Fantasy Forest Environment Free Sample/Textures/grassmesh.png"
+    ]
+  },
+  {
+    "sha256": "d8b63afc74c53fae32bf31d1f20d039453b67b052d63601e841cd972cd2b7ac5",
+    "bytes": 1847357,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Fantasy Forest Environment Free Sample/Textures/tree_branches.png"
+    ]
+  },
+  {
+    "sha256": "5cda8c253a8fc68510d920cfbd5f7c8a32b546ba4bfb590176bbd5238b2d724f",
+    "bytes": 103676,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Forst/Conifers [BOTD]/Conifers_BIRP.unitypackage"
+    ]
+  },
+  {
+    "sha256": "36fe06f746ec7e73c927d4c3f8c64b2875c4f009c517b1ee6b85d709a3385f07",
+    "bytes": 18988116,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Forst/Conifers [BOTD]/Conifers_HDRP.unitypackage"
+    ]
+  },
+  {
+    "sha256": "60e0de8ae4f369be9051fbc3aae2a0b8be16c3e50b230fdcd5d09727c76fa79a",
+    "bytes": 2986880,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Forst/Conifers [BOTD]/Conifers_URP.unitypackage"
+    ]
+  },
+  {
+    "sha256": "807de96aed7aef30f2b57506c0601a7c676d95033c5475870f7cc71fa28c4599",
+    "bytes": 2784580,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Forst/Conifers [BOTD]/Render Pipeline Support/URP/Sources/Textures/BODT Conifer Branches NTS.tif"
+    ]
+  },
+  {
+    "sha256": "959a9a2f91208be35a7d09dba43203f0bc6c8afe5a46132e669b023c1fe9ca8b",
+    "bytes": 6451292,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Forst/Conifers [BOTD]/Sources/Textures/BODT Conifer Branches [Trans] [Smoothness].psd"
+    ]
+  },
+  {
+    "sha256": "cf766b24246af30dff67ab2da0108b9d73ca70b75e3d3cb7ff3fa14163dcd984",
+    "bytes": 1732132,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Forst/Conifers [BOTD]/Sources/Textures/BODT Conifer Branches_Normal combined.tif"
+    ]
+  },
+  {
+    "sha256": "157134692a5104f206bf540bd3fcf7b229d50f7013d9df3cd0049849b4e7df84",
+    "bytes": 3783308,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Forst/Conifers [BOTD]/Sources/Textures/BODT Conifer Trunk [Albedo] [Smoothness].tif"
+    ]
+  },
+  {
+    "sha256": "35e8d6879a81bce54f91bf9ef99ba178a6334207ff3205e68f90c0a1760a70dc",
+    "bytes": 4147988,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Forst/Conifers [BOTD]/Sources/Textures/BODT Conifer x Stump [Albedo] [Smoothness].tif"
+    ]
+  },
+  {
+    "sha256": "3357baf397c81e8e0ffd65e1de028ab8eae2be04fb251c26d9d6351dd135b93a",
+    "bytes": 14114584,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Forst/Conifers [BOTD]/Sources/Textures/BODT Conifer x Stump [Normal] [AO] [Specular].tif"
+    ]
+  },
+  {
+    "sha256": "a2449a884bbdc41636d85140ea84f111add461b430d263ac2374bbb295799ff0",
+    "bytes": 208736,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Forst/Conifers [BOTD]/Sources/Textures/Billboards/Billboard Bare/Conifer Bare A.tif"
+    ]
+  },
+  {
+    "sha256": "6e41ea21f6e34423bb3c9a7ecf279519557e2ab11e7dea9a7b87108087b8b200",
+    "bytes": 3257844,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Forst/Conifers [BOTD]/Sources/Textures/Billboards/Billboard Bare/Conifer Bare DA.tif"
+    ]
+  },
+  {
+    "sha256": "ab8a671efd73c2b4a8490eb1d5167134c2f4aed7fd7b8deb2c3fd9baf86d1e0f",
+    "bytes": 3722276,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Forst/Conifers [BOTD]/Sources/Textures/Billboards/Billboard Bare/Conifer Bare DO.tif"
+    ]
+  },
+  {
+    "sha256": "aebee388b2b75fce81ed1038ad9626f57b19cd6d99b56f97e55b0f2b5d84f3e9",
+    "bytes": 404422,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Forst/Conifers [BOTD]/Sources/Textures/Billboards/Billboard Bare/Conifer Bare [Albedo].png"
+    ]
+  },
+  {
+    "sha256": "006ed85b51f20fdd2e14104bc5a401ec24a3ea319cdab090c06474cac54883b1",
+    "bytes": 501707,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Forst/Conifers [BOTD]/Sources/Textures/Billboards/Billboard Bare/Conifer Bare [Normal] [Trans] [Smoothness].png"
+    ]
+  },
+  {
+    "sha256": "f64fd17e2b34bdfe8bf921993b3913572af6bd77b666bc3ae32b135e81ce4b2f",
+    "bytes": 290056,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Forst/Conifers [BOTD]/Sources/Textures/Billboards/Billboard Medium/Conifer Medium A.tif"
+    ]
+  },
+  {
+    "sha256": "927694a71a3d75b11b4a3628baff862cc9812163f029f9d0c771db3aef1c3fa6",
+    "bytes": 3571620,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Forst/Conifers [BOTD]/Sources/Textures/Billboards/Billboard Medium/Conifer Medium DA.tif"
+    ]
+  },
+  {
+    "sha256": "0af1d6ed28a021e7e60be3bac5693e2bf05c05a46663c5b5a7778d4949273878",
+    "bytes": 1225160,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Forst/Conifers [BOTD]/Sources/Textures/Billboards/Billboard Medium/Conifer Medium DO.tif"
+    ]
+  },
+  {
+    "sha256": "7616175ffa6b001e381e439c4807d29e6ab0e2b36ae0ef8559788ab05d9196d2",
+    "bytes": 540679,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Forst/Conifers [BOTD]/Sources/Textures/Billboards/Billboard Medium/Conifer Medium [Albedo].png"
+    ]
+  },
+  {
+    "sha256": "e731c2bbd679359ce94595ae1d1977bba7984935b21b1db1395fa74f74a32d82",
+    "bytes": 690098,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Forst/Conifers [BOTD]/Sources/Textures/Billboards/Billboard Medium/Conifer Medium [Normal] [Trans] [Smoothness].png"
+    ]
+  },
+  {
+    "sha256": "59308faeb7d77838f696286278be2e6830358f1b79b5605ba94efda40a4e14d9",
+    "bytes": 407404,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Forst/Conifers [BOTD]/Sources/Textures/Billboards/Billboard Small/Conifer Small A.tif"
+    ]
+  },
+  {
+    "sha256": "b8b3c1d4d14e38efcc21cdea1380f5be7095986357f58e4f0435f19c782ccd7c",
+    "bytes": 3993328,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Forst/Conifers [BOTD]/Sources/Textures/Billboards/Billboard Small/Conifer Small DA.tif"
+    ]
+  },
+  {
+    "sha256": "a436a2857e7a952755086fd87cee28d8c4036e996fb62c206597a175cd1f0cc8",
+    "bytes": 1440192,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Forst/Conifers [BOTD]/Sources/Textures/Billboards/Billboard Small/Conifer Small DO.tif"
+    ]
+  },
+  {
+    "sha256": "eb37d77235ed0c4dbc1dfb697573c809a238375dd884612c31bf0132fe877b8c",
+    "bytes": 738729,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Forst/Conifers [BOTD]/Sources/Textures/Billboards/Billboard Small/Conifer Small [Albedo].png"
+    ]
+  },
+  {
+    "sha256": "7133951fcba43459ff4ca3fd600284991f613bdf3e7ad8837af51d35d968aa4f",
+    "bytes": 974304,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Forst/Conifers [BOTD]/Sources/Textures/Billboards/Billboard Small/Conifer Small [Normal] [Trans] [Smoothness].png"
+    ]
+  },
+  {
+    "sha256": "c772d8982a8552989762991c015b969a4260e3adea2a154ae7a1fd8ccce07fbd",
+    "bytes": 559907,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Forst/Conifers [BOTD]/Sources/Textures/Billboards/Billboard Tall/Conifer Tall  [Normal] [Trans] [Smoothness].png"
+    ]
+  },
+  {
+    "sha256": "879ebc978a644f5b4ddeddf6f04c70d976f39fd2a994fe0b2038f1470752e65e",
+    "bytes": 232316,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Forst/Conifers [BOTD]/Sources/Textures/Billboards/Billboard Tall/Conifer Tall A.tif"
+    ]
+  },
+  {
+    "sha256": "6d90365e78a0725282655cd1ea656b709d9879984f24b5981eb1dc9a13702c81",
+    "bytes": 3368160,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Forst/Conifers [BOTD]/Sources/Textures/Billboards/Billboard Tall/Conifer Tall DA.tif"
+    ]
+  },
+  {
+    "sha256": "f272c06fb8f9620e0572b9d02a504c2c5b993383cc4b8a48b7e411b9ee0dd1ef",
+    "bytes": 3355652,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Forst/Conifers [BOTD]/Sources/Textures/Billboards/Billboard Tall/Conifer Tall DO.tif"
+    ]
+  },
+  {
+    "sha256": "ecd0fa9bddb42838c4df732d23758f35efc880155310d234cde43a599203f42c",
+    "bytes": 442294,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Forst/Conifers [BOTD]/Sources/Textures/Billboards/Billboard Tall/Conifer Tall [Albedo].png"
+    ]
+  },
+  {
+    "sha256": "3682a90c04f20964cf1de730e21ff0a29a5670d0a9ffe05fca6b2fd5d07c1d8a",
+    "bytes": 21740,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Forst/CTI Runtime Components/CTI Runtime Components URP 14plus/Resources/CTI_Default_NST.psd"
+    ]
+  },
+  {
+    "sha256": "a6349f2c07195041b21b326232fbcdd62fd3fd78669b692661bb2ab461c8f3ad",
+    "bytes": 1990336,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/NewPunch/ShirtlessZombieFree/Models/ShirtlessZombie_BodyParts_FREE.fbx"
+    ]
+  },
+  {
+    "sha256": "af78bdb8b56c3262b2095be09b65900a7a00a7219fb3ddb200db76304e58a6fe",
+    "bytes": 1921904,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/NewPunch/ShirtlessZombieFree/Models/ShirtlessZombie_FREE.fbx"
+    ]
+  },
+  {
+    "sha256": "e7f95f2be624c09f8f13cf24e2f0359038a8be2e4d931168240890c52aaad7e1",
+    "bytes": 17736,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/NewPunch/ShirtlessZombieFree/Scene/ShirtlessZombie_TestMap.unity"
+    ]
+  },
+  {
+    "sha256": "fafa1d3a9dd17b71fb91948a00df993e3d98833da0c561433b25f21d759d2bcb",
+    "bytes": 31878,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/NewPunch/ShirtlessZombieFree/Scene/ShirtlessZombie_TestMap_HDRP.unity"
+    ]
+  },
+  {
+    "sha256": "87e3fdb075603fdeb3827b0c344f21c7a9c7ad42fd74779b4f89436ce1d86ac0",
+    "bytes": 18568,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/NewPunch/ShirtlessZombieFree/Scene/ShirtlessZombie_TestMap_URP.unity"
+    ]
+  },
+  {
+    "sha256": "f591d344a0b596b0c94bfcc842abaa735e8c3c92761e4dd424d60ad228faf96a",
+    "bytes": 20007837,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/NewPunch/ShirtlessZombieFree/Textures/ZombieBB_Body_AlbedoTransparency.png"
+    ]
+  },
+  {
+    "sha256": "76e209168d032d8d98c8639dfb7db74218c458059efd7a9c0158d9a10d7e7a2f",
+    "bytes": 3332171,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/NewPunch/ShirtlessZombieFree/Textures/ZombieBB_Body_AO.png"
+    ]
+  },
+  {
+    "sha256": "f55028d2e128bb52dd7bc1336f3221babcad37e44b21be82a395c0a80b805dd3",
+    "bytes": 283788,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/NewPunch/ShirtlessZombieFree/Textures/ZombieBB_Body_Emission_V3 1.png"
+    ]
+  },
+  {
+    "sha256": "b568f29baadd9d92f0c9361f21fc50bdbff08aedcdd8c8df71352f5769aa224d",
+    "bytes": 16485155,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/NewPunch/ShirtlessZombieFree/Textures/ZombieBB_Body_MetallicSmoothness.png"
+    ]
+  },
+  {
+    "sha256": "b90054cf38d218b6db0ffabd7a2da7d4c25b86d57212e064af44dcebf589b20e",
+    "bytes": 24128448,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/NewPunch/ShirtlessZombieFree/Textures/ZombieBB_Body_Normal.png"
+    ]
+  },
+  {
+    "sha256": "f4665fb17e7dd036de18a264eb14569075fe0c469839821e9901aed5389b79e4",
+    "bytes": 5242041,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/NewPunch/ShirtlessZombieFree/Textures/ZombieBB_Body_V3_HDRP_MaskMap.png"
+    ]
+  },
+  {
+    "sha256": "5fbb4975c6163324953af3ed378aff0d95491b5c5d1713202bd38cbaf639a856",
+    "bytes": 4644548,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/NewPunch/ShirtlessZombieFree/Textures/ZombieBB_Clothes_AlbedoTransparency.png"
+    ]
+  },
+  {
+    "sha256": "e81623ce735db21e33fe4c30b6c3894dabda79c8d1acc69167bfa5ad64183e57",
+    "bytes": 1224326,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/NewPunch/ShirtlessZombieFree/Textures/ZombieBB_Clothes_AO.png"
+    ]
+  },
+  {
+    "sha256": "5feee6c71f743fdd8bb0e25d1ec18c6dec65223d4d79393e86d199da116e3a0c",
+    "bytes": 3104677,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/NewPunch/ShirtlessZombieFree/Textures/ZombieBB_Clothes_MetallicSmoothness.png"
+    ]
+  },
+  {
+    "sha256": "36d7d7f77c47bab0bfff916e969593fdd46dd5dc72c49e42534d70a1f28d0263",
+    "bytes": 8180411,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/NewPunch/ShirtlessZombieFree/Textures/ZombieBB_Clothes_Normal.png"
+    ]
+  },
+  {
+    "sha256": "47298c50577c78c5ab6587fb3a08c85fa7e2a7583ce52f2813c09c32f61f32bc",
+    "bytes": 5099160,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/NewPunch/ShirtlessZombieFree/Textures/ZombieBB_Clothes_V5_HDRP_MaskMap.png"
+    ]
+  },
+  {
+    "sha256": "7c1f6ee3be2d83885f775fc23401d4c288dc138201841f5f350c89c807517ed1",
+    "bytes": 24099716,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Polyeler/EssentialNaturePack/Materials/Textures/BackGround.exr"
+    ]
+  },
+  {
+    "sha256": "01005c37ecfcbcfddaac7edcb2fd8423b21ead92f9d88b2bd9110e92fc634227",
+    "bytes": 363081,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Polyeler/EssentialNaturePack/Materials/Textures/Bamboo_leaves.png"
+    ]
+  },
+  {
+    "sha256": "4723a0a7e6254dc4e42431de071807f1eb04a5a16e162a0087a7b5a35b67e8e2",
+    "bytes": 423222,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Polyeler/EssentialNaturePack/Materials/Textures/Bamboo_LOD.png"
+    ]
+  },
+  {
+    "sha256": "f7a7cc5084c9e4117306dd3b5b5b2bb96ab6680c827473340e3a6b822b73b5c7",
+    "bytes": 1276386,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Polyeler/EssentialNaturePack/Materials/Textures/Bamboo_wood.png"
+    ]
+  },
+  {
+    "sha256": "2891cc5ca1dbb93f8751629e7301ea52eb888b4e26ce01bbd105e96f09fd3606",
+    "bytes": 1828813,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Polyeler/EssentialNaturePack/Materials/Textures/Bamboo_wood_N.png"
+    ]
+  },
+  {
+    "sha256": "858a22a2feea066052c8628f28dd87a86192db7a9e28a43790b0d338fbf9dd5f",
+    "bytes": 792523,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Polyeler/EssentialNaturePack/Materials/Textures/CherryBlossom_leaves.png"
+    ]
+  },
+  {
+    "sha256": "05f74e4811e6f8a9144831476edad5433117b463c7a18d5e455f85a14bd51e24",
+    "bytes": 1081880,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Polyeler/EssentialNaturePack/Materials/Textures/CherryBlossom_LOD.png"
+    ]
+  },
+  {
+    "sha256": "6dec3c04dd1af5583ed8d9aac58ddfaf317b74233c05eadc113b9e7ae92ca2b3",
+    "bytes": 2240255,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Polyeler/EssentialNaturePack/Materials/Textures/CherryBlossom_wood.png"
+    ]
+  },
+  {
+    "sha256": "c0ba8f982e345afec66edcb5419b50f974149656ce5016b1909916aeaafc9fc9",
+    "bytes": 2613504,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Polyeler/EssentialNaturePack/Materials/Textures/CherryBlossom_wood_N.png"
+    ]
+  },
+  {
+    "sha256": "6488648b7a46fecee9c9fcae372b89725d6febc2b7206dcee90489a6b67c661f",
+    "bytes": 887645,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Polyeler/EssentialNaturePack/Materials/Textures/DawnRedwood_leaves.png"
+    ]
+  },
+  {
+    "sha256": "6c3b216f8e2833f63b43e2f07ca2f98bad85652a017efedf24d03b716d2b37a0",
+    "bytes": 697399,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Polyeler/EssentialNaturePack/Materials/Textures/DawnRedwood_LOD.png"
+    ]
+  },
+  {
+    "sha256": "093fcc22ac9a27dbbf80df4443a15cfba53601f26cb6bf2375134f9be705af8e",
+    "bytes": 2666628,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Polyeler/EssentialNaturePack/Materials/Textures/DawnRedwood_wood.png"
+    ]
+  },
+  {
+    "sha256": "ee601c8330e5a0a36a8707dc461e834733d3c37b071d44f59d46a81a5dbc6fba",
+    "bytes": 2281243,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Polyeler/EssentialNaturePack/Materials/Textures/DawnRedwood_wood_N.png"
+    ]
+  },
+  {
+    "sha256": "2a4df8a938423e575c10540fc848cb5003fa983173da04344bce57330be6f99f",
+    "bytes": 2094333,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Polyeler/EssentialNaturePack/Materials/Textures/Decayed_wood.png"
+    ]
+  },
+  {
+    "sha256": "be3d5b58574e830ca08cef114f28aea50b1c842730037485158aa2814acdab03",
+    "bytes": 2862574,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Polyeler/EssentialNaturePack/Materials/Textures/Decayed_wood_N.png"
+    ]
+  },
+  {
+    "sha256": "ceb9ce786ae75f941b7c3fedb6d62125164e82656f9821398849caeb881a88a4",
+    "bytes": 746122,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Polyeler/EssentialNaturePack/Materials/Textures/FallenLeaves.png"
+    ]
+  },
+  {
+    "sha256": "28137499d035ed25249112b15d6c973ab350491e5c661c0003d8b8ca9cd198ef",
+    "bytes": 497210,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Polyeler/EssentialNaturePack/Materials/Textures/Ginkgo_leaves.png"
+    ]
+  },
+  {
+    "sha256": "100e963d6f8920f3fa719d89966fe2df9c800eaa054c28c793b388cfdaf364aa",
+    "bytes": 743276,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Polyeler/EssentialNaturePack/Materials/Textures/Ginkgo_LOD.png"
+    ]
+  },
+  {
+    "sha256": "7fc0ceb8dd3a54239ddb355bc29bfc70f73b650ee8d58852b1d584e9c2117700",
+    "bytes": 2740506,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Polyeler/EssentialNaturePack/Materials/Textures/Ginkgo_wood.png"
+    ]
+  },
+  {
+    "sha256": "f80ec6e8271261a4bf9b13d203fd669a8d6e0ccde7b753017d64007dfcc8b0d2",
+    "bytes": 2163214,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Polyeler/EssentialNaturePack/Materials/Textures/Ginkgo_wood_N.png"
+    ]
+  },
+  {
+    "sha256": "81c3084707ef1cce64445ac71743ddfd86927ad8386ce623800d0a10cc859a12",
+    "bytes": 995774,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Polyeler/EssentialNaturePack/Materials/Textures/JapaneseCedar_leaves.png"
+    ]
+  },
+  {
+    "sha256": "b15f3f916c58913a50dfe97a1ef783dae004a5b8e8c469758d83a39f18b13922",
+    "bytes": 597080,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Polyeler/EssentialNaturePack/Materials/Textures/JapaneseCedar_LOD.png"
+    ]
+  },
+  {
+    "sha256": "30d5e0b3f4ecc8585559097f015ec8eea494af948afa28ab1f080031e819b441",
+    "bytes": 2576896,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Polyeler/EssentialNaturePack/Materials/Textures/JapaneseCedar_wood.png"
+    ]
+  },
+  {
+    "sha256": "81bd9beaa44e9dc80127d4295865fdda45d6a0566caee095f9ad74d70743c9e7",
+    "bytes": 3229059,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Polyeler/EssentialNaturePack/Materials/Textures/JapaneseCedar_wood_N.png"
+    ]
+  },
+  {
+    "sha256": "440f2bdd012b8b2793a752bd8d1d29c8c8a2d8126abe2dd71d0102877936b929",
+    "bytes": 884018,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Polyeler/EssentialNaturePack/Materials/Textures/JapaneseCypress_leaves.png"
+    ]
+  },
+  {
+    "sha256": "4c3bbca7407b19f1f4d3e63680524f18028a8afb6da4b2b64ccbf060ed176284",
+    "bytes": 717581,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Polyeler/EssentialNaturePack/Materials/Textures/JapaneseCypress_LOD.png"
+    ]
+  },
+  {
+    "sha256": "fe9405f6bc99c0eddcfc92407bb7a70533db0659a08fe9a662a23aff9767e21c",
+    "bytes": 2110272,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Polyeler/EssentialNaturePack/Materials/Textures/JapaneseCypress_wood.png"
+    ]
+  },
+  {
+    "sha256": "36dc1cb584f57ecfbad1eb2fafd5bd37e519bd33149711ac5320db7ad1660c7b",
+    "bytes": 3046899,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Polyeler/EssentialNaturePack/Materials/Textures/JapaneseCypress_wood_N.png"
+    ]
+  },
+  {
+    "sha256": "4339f62c5417da2b1eb266d05809ea86fc23b456888887abaf141d623245f53b",
+    "bytes": 614425,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Polyeler/EssentialNaturePack/Materials/Textures/JapaneseEurya.png"
+    ]
+  },
+  {
+    "sha256": "ce882a518aeefc02fc9250dd0ba6817bcbc8ba86cec862d5ec66d326c6bdd40d",
+    "bytes": 641694,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Polyeler/EssentialNaturePack/Materials/Textures/JapaneseLaurel.png"
+    ]
+  },
+  {
+    "sha256": "bc38b3f2391a2ce28f4d541ff8d5462574a42766e0b4be43d7c8fb159a2c1f1a",
+    "bytes": 698901,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Polyeler/EssentialNaturePack/Materials/Textures/Mugwort.png"
+    ]
+  },
+  {
+    "sha256": "95cb5d48d2a3f896d035b4fc5b35f768c24127c4feae5487bd39693fb57b295e",
+    "bytes": 713509,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Polyeler/EssentialNaturePack/Materials/Textures/Pine_leaves.png"
+    ]
+  },
+  {
+    "sha256": "51bc888a33c1a30f9e91663de6ce739610f97f16511e33f1d24f187be9d67e28",
+    "bytes": 467489,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Polyeler/EssentialNaturePack/Materials/Textures/Pine_LOD.png"
+    ]
+  },
+  {
+    "sha256": "a0152719fbf6b7d93b79f9bf8fc8ef162673f08ba712d16ea126ff5cb75374c1",
+    "bytes": 2523166,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Polyeler/EssentialNaturePack/Materials/Textures/Pine_wood.png"
+    ]
+  },
+  {
+    "sha256": "af78d3a3ab720ca426b8966ae2c9a8c8f95e2fc74ec8de7a21f53b07db02612f",
+    "bytes": 3205691,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Polyeler/EssentialNaturePack/Materials/Textures/Pine_wood_N.png"
+    ]
+  },
+  {
+    "sha256": "4e02ba5ba7e003b95d60dea55da6d21f5a0a29f6edc7e0a0040eb925f9e409b4",
+    "bytes": 653560,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Polyeler/EssentialNaturePack/Materials/Textures/PlaneTree_leaves.png"
+    ]
+  },
+  {
+    "sha256": "e08ff3ef9681ac12f2b14f8f1a7204b28977fb291da62b9b27d45389b197e92e",
+    "bytes": 976576,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Polyeler/EssentialNaturePack/Materials/Textures/PlaneTree_LOD.png"
+    ]
+  },
+  {
+    "sha256": "170a07ce41b144f282f045687cc000d16eb0f3abd2b41358d0860068c48c695a",
+    "bytes": 2027660,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Polyeler/EssentialNaturePack/Materials/Textures/PlaneTree_wood.png"
+    ]
+  },
+  {
+    "sha256": "c6e5acfa3a3e638c330272900a634faffec6d5e90e14bec4cd17abfedab7e437",
+    "bytes": 2930218,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Polyeler/EssentialNaturePack/Materials/Textures/PlaneTree_wood_N.png"
+    ]
+  },
+  {
+    "sha256": "1803784a8071619bffac82c5876f7f4b84222cea209db310ad45e3c9cdf71b77",
+    "bytes": 460987,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Polyeler/EssentialNaturePack/Materials/Textures/SawtoothOak_leaves.png"
+    ]
+  },
+  {
+    "sha256": "d140279a9db9b1349554ce6709b396074d1a81ad08fafdd9f51e6b0739386182",
+    "bytes": 941253,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Polyeler/EssentialNaturePack/Materials/Textures/SawtoothOak_LOD.png"
+    ]
+  },
+  {
+    "sha256": "b95eff84d1f8628b2caf0be94f2f010856d0de0ed8e3595ebc86032323d7f85c",
+    "bytes": 2621275,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Polyeler/EssentialNaturePack/Materials/Textures/SawtoothOak_wood.png"
+    ]
+  },
+  {
+    "sha256": "efae01b32e9ac83157253090478c61bde9a6f7b3bf3680ee316d54644b7388ca",
+    "bytes": 2923642,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Polyeler/EssentialNaturePack/Materials/Textures/SawtoothOak_wood_N.png"
+    ]
+  },
+  {
+    "sha256": "465b4dee0cce8c03243c4ba740ddbae93288399f1a120aa53c71f1d9a231d38b",
+    "bytes": 734535,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Polyeler/EssentialNaturePack/Materials/Textures/ViolaGrypoceras.png"
+    ]
+  },
+  {
+    "sha256": "3747b314e986c3f3ed7f5681f5bcdbf72bcb649563b5d51b5f8a8d5a0b8c00e4",
+    "bytes": 65808540,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Polyeler/EssentialNaturePack/Meshes/Nature.fbx"
+    ]
+  },
+  {
+    "sha256": "798bc0029d40a71336bf36fb8f36132dd4f4e8162ccd67de029c231234d25482",
+    "bytes": 18791,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Shared/PlayerMotion/Examples/PlayerMotion_ChapterA.unity"
+    ]
+  },
+  {
+    "sha256": "ba6fbc64952ca90bed77a359949952318bdebd5bf69adace5ee8e0eae6355e25",
+    "bytes": 7252,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Shared/PlayerMotion/Examples/PlayerMotion_ChapterA_NavMesh.asset"
+    ]
+  },
+  {
+    "sha256": "3c8535268f7e31ce688b91d25a4dc825aab461fad6141239da557c46d9ab0f67",
+    "bytes": 18791,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Shared/PlayerMotion/Examples/PlayerMotion_ChapterB.unity"
+    ]
+  },
+  {
+    "sha256": "dbf546f34b85a218efbcaea5f7239975311843cf8b87a51ba734ab0ae0bbce7b",
+    "bytes": 7252,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Shared/PlayerMotion/Examples/PlayerMotion_ChapterB_NavMesh.asset"
+    ]
+  },
+  {
+    "sha256": "5c83969b812d89e926becb5acf4aff2ff9ede2eea007eee496344f7784d5cb1a",
+    "bytes": 8774620,
+    "status": "restored",
+    "origin": "local verified copy",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/SopaDopa/HDRP_Medieval_Fantasy/Base_Char_Mesh/Constructor_2.fbx"
+    ]
+  },
+  {
+    "sha256": "d06962ac832f3fbfda1b8a1a9aca7059626f5641c646352964b189bfabf9e2c2",
+    "bytes": 8778604,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/SopaDopa/HDRP_Medieval_Fantasy/Base_Char_Mesh/Constructor_fem_2.fbx",
+      "VampireHunter_Demo_Independent/Assets/SopaDopa/URP_Medieval_Fantasy/Base_Char_Meshes/Constructor_fem_1.fbx"
+    ]
+  },
+  {
+    "sha256": "e624cac89891471c918bb3acd3c164b5892c768e8b05df913d71425a9c353c7a",
+    "bytes": 5034157,
+    "status": "restored",
+    "origin": "local verified copy",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/SopaDopa/HDRP_Medieval_Fantasy/Cloth/Textures/Cloth_AO.png"
+    ]
+  },
+  {
+    "sha256": "87c00fabc50f83a9ad1b70a4c31e7d5c1f7deaa9d0aa8c078dc75909aafd5f67",
+    "bytes": 20779742,
+    "status": "restored",
+    "origin": "local verified copy",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/SopaDopa/HDRP_Medieval_Fantasy/Cloth/Textures/Cloth_Base.png"
+    ]
+  },
+  {
+    "sha256": "c810009a60f52aff50e7f04542b26586ed95fb953cb80293c28bfcc32baed1ea",
+    "bytes": 29221583,
+    "status": "restored",
+    "origin": "local verified copy",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/SopaDopa/HDRP_Medieval_Fantasy/Cloth/Textures/Cloth_Hight.png"
+    ]
+  },
+  {
+    "sha256": "1c9b489aea701ceaed794825db2fe2c957208b375aac636387fbc3fc900bf58e",
+    "bytes": 13424455,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/SopaDopa/HDRP_Medieval_Fantasy/Cloth/Textures/Cloth_Mask.png"
+    ]
+  },
+  {
+    "sha256": "3d9a6613dd5e92487ba4ed52ce9e051d9925bdb2cc49cfba41ce9ced65b8f9f5",
+    "bytes": 10408817,
+    "status": "restored",
+    "origin": "local verified copy",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/SopaDopa/HDRP_Medieval_Fantasy/Cloth/Textures/Cloth_Metallic_Smoothness.png"
+    ]
+  },
+  {
+    "sha256": "05f123ab4c4407ce3dbed3631c31e77aa885b9cc6e67934a87c59aa93b84412e",
+    "bytes": 58582906,
+    "status": "restored",
+    "origin": "local verified copy",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/SopaDopa/HDRP_Medieval_Fantasy/Cloth/Textures/Cloth_Normal.png"
+    ]
+  },
+  {
+    "sha256": "acadedffa1f905576ef5f8945f667589ad6063f67d9d9c48a5f2c831692a3355",
+    "bytes": 8965037,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/SopaDopa/HDRP_Medieval_Fantasy/Cloth/Textures/Cloth_Roughness.png",
+      "VampireHunter_Demo_Independent/Assets/SopaDopa/URP_Medieval_Fantasy/Cloth/Textures/Cloth_Roughness.png"
+    ]
+  },
+  {
+    "sha256": "1ae0310fbc37102f8067cc044cc8b00252490ded71e9a1c7a8d994940c22f068",
+    "bytes": 20650848,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/SopaDopa/HDRP_Medieval_Fantasy/Cloth/Textures/Free_Color/Cloth_FreeColor.png",
+      "VampireHunter_Demo_Independent/Assets/SopaDopa/URP_Medieval_Fantasy/Cloth/Textures/Free_Color/Cloth_FreeColor.png"
+    ]
+  },
+  {
+    "sha256": "f472effde6bbff9c25d68e17c1730bda8aaeec5b139c7ea2aa83b1ebc414c380",
+    "bytes": 1083741,
+    "status": "restored",
+    "origin": "local verified copy",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/SopaDopa/HDRP_Medieval_Fantasy/Decals/Textures/Decals_Base.png"
+    ]
+  },
+  {
+    "sha256": "360caa11eb0a7ecff2ac11bc9ec61a2c6fafe9652bbe7a60af2c2fbec0c848f8",
+    "bytes": 1190732,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/SopaDopa/HDRP_Medieval_Fantasy/Decals/Textures/Decals_Hight.png",
+      "VampireHunter_Demo_Independent/Assets/SopaDopa/URP_Medieval_Fantasy/Decals/Textures/Decals_Hight.png"
+    ]
+  },
+  {
+    "sha256": "846e4e26027a1eae60fcf4fbd1fd069c7d685b12355d85309344ae63228854e3",
+    "bytes": 1898334,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/SopaDopa/HDRP_Medieval_Fantasy/Decals/Textures/Decals_Mask.png",
+      "VampireHunter_Demo_Independent/Assets/SopaDopa/URP_Medieval_Fantasy/Decals/Textures/Decals_Mask.png"
+    ]
+  },
+  {
+    "sha256": "8e98864b4d7c1895151e4aa62b834a0da668e1c751cfb2785ed3f884152d972b",
+    "bytes": 1882535,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/SopaDopa/HDRP_Medieval_Fantasy/Decals/Textures/Decals_Metallic.png",
+      "VampireHunter_Demo_Independent/Assets/SopaDopa/URP_Medieval_Fantasy/Decals/Textures/Decals_Metallic.png"
+    ]
+  },
+  {
+    "sha256": "04e1fd1dff0baa4b18f4c725cf87530dd645f373f1ed09c12a4c052e2f55d137",
+    "bytes": 4325834,
+    "status": "restored",
+    "origin": "local verified copy",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/SopaDopa/HDRP_Medieval_Fantasy/Decals/Textures/Decals_Normal.png"
+    ]
+  },
+  {
+    "sha256": "3fd3796b01bddba11ead818f946b82ef5bd7fb5819b825034a77fb1ca3246ed5",
+    "bytes": 62316,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/SopaDopa/HDRP_Medieval_Fantasy/Dynamic_parts/Meshes/Back_Pack.fbx",
+      "VampireHunter_Demo_Independent/Assets/SopaDopa/URP_Medieval_Fantasy/Dynamic_parts/Meshes/Back_Pack_U.fbx"
+    ]
+  },
+  {
+    "sha256": "eeef5f13f1d2496b7d084d07a81abb6dc158887f453728d40385a1593105c2d7",
+    "bytes": 32700,
+    "status": "restored",
+    "origin": "local verified copy",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/SopaDopa/HDRP_Medieval_Fantasy/Dynamic_parts/Meshes/Dagger.fbx"
+    ]
+  },
+  {
+    "sha256": "0ca716dfe7e7197113cefe85a59202959d30c91aae49d73e44364ed278dc5eb7",
+    "bytes": 28444,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/SopaDopa/HDRP_Medieval_Fantasy/Dynamic_parts/Meshes/Flask.fbx",
+      "VampireHunter_Demo_Independent/Assets/SopaDopa/URP_Medieval_Fantasy/Dynamic_parts/Meshes/Flask_U.fbx"
+    ]
+  },
+  {
+    "sha256": "d9bb9a07ea2df6499607d1122f12889fc9ed70d1d35e33b1eff2a70417d3cb7d",
+    "bytes": 26844,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/SopaDopa/HDRP_Medieval_Fantasy/Dynamic_parts/Meshes/Little_purse.fbx",
+      "VampireHunter_Demo_Independent/Assets/SopaDopa/URP_Medieval_Fantasy/Dynamic_parts/Meshes/Little_purse_U.fbx"
+    ]
+  },
+  {
+    "sha256": "f4e54494b1545e47c023c448cf1316a7acdd39ef3ccc2e031cb0e4e107aff15e",
+    "bytes": 12838605,
+    "status": "restored",
+    "origin": "local verified copy",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/SopaDopa/HDRP_Medieval_Fantasy/Leather/Textures/Leather_AO.png"
+    ]
+  },
+  {
+    "sha256": "62518a288c184669945a83f1fdcca2876bc27eb7e889860fe8669f9ccd880ed6",
+    "bytes": 44940347,
+    "status": "restored",
+    "origin": "local verified copy",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/SopaDopa/HDRP_Medieval_Fantasy/Leather/Textures/Leather_Base.png"
+    ]
+  },
+  {
+    "sha256": "278c53f626bd641c2a2cb5864e4d8cf195b7cf2a69b798de666c94a3f30f7c61",
+    "bytes": 6512549,
+    "status": "restored",
+    "origin": "local verified copy",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/SopaDopa/HDRP_Medieval_Fantasy/Leather/Textures/Leather_Height.png"
+    ]
+  },
+  {
+    "sha256": "cfbc7668cedc50d652ab803dc8ce93f594690f80cce5b5207881d88b7d4ac006",
+    "bytes": 14891541,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/SopaDopa/HDRP_Medieval_Fantasy/Leather/Textures/Leather_mask.png"
+    ]
+  },
+  {
+    "sha256": "25babeb04f80f4f69a7ece27ae50962e45054ce4f249c9589c83fafc99e43486",
+    "bytes": 14403422,
+    "status": "restored",
+    "origin": "local verified copy",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/SopaDopa/HDRP_Medieval_Fantasy/Leather/Textures/Leather_MetallicSmoothness.png"
+    ]
+  },
+  {
+    "sha256": "601ae83d2ba2d0dbdc93d5bc5d3b16cafcb37d1a9ba46fc2ed6bf08f6249debc",
+    "bytes": 17044216,
+    "status": "restored",
+    "origin": "local verified copy",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/SopaDopa/HDRP_Medieval_Fantasy/Leather/Textures/Leather_Normal.png"
+    ]
+  },
+  {
+    "sha256": "9d7b0c40c3a1a8d0253d2a8233eb1743f5cac200516fd37568f55b413f494245",
+    "bytes": 13020169,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/SopaDopa/HDRP_Medieval_Fantasy/Leather/Textures/Leather_Roughness.png",
+      "VampireHunter_Demo_Independent/Assets/SopaDopa/URP_Medieval_Fantasy/Leather/Textures/Leather_Roughness.png"
+    ]
+  },
+  {
+    "sha256": "e15bcd796bf7d8c79a49361328e06f9e175fa66b177c6ed6c4cf9c419d4cf977",
+    "bytes": 11389492,
+    "status": "restored",
+    "origin": "local verified copy",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/SopaDopa/HDRP_Medieval_Fantasy/Misc_1/Texture/Misc1_AO.png"
+    ]
+  },
+  {
+    "sha256": "5bef639db0ef44c6384c3374b553580c531066cd82173dba8878023b0e39f958",
+    "bytes": 24938639,
+    "status": "restored",
+    "origin": "local verified copy",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/SopaDopa/HDRP_Medieval_Fantasy/Misc_1/Texture/Misc1_Base.png"
+    ]
+  },
+  {
+    "sha256": "b7fb02b408c254819d4a207b58c3d47c26438ef9fc87043414e38aed07ac35fb",
+    "bytes": 12465256,
+    "status": "restored",
+    "origin": "local verified copy",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/SopaDopa/HDRP_Medieval_Fantasy/Misc_1/Texture/Misc1_Hight.png"
+    ]
+  },
+  {
+    "sha256": "e3f2e41d61a6d3af361f07113c63985293391962aa5f7dd27c265b7b2e900e8f",
+    "bytes": 14176406,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/SopaDopa/HDRP_Medieval_Fantasy/Misc_1/Texture/Misc1_Mask.png"
+    ]
+  },
+  {
+    "sha256": "0a6176763172a7485ca1b2eeef4e8f42ed9083768f95b8fbde2d3c87e53fb743",
+    "bytes": 12334465,
+    "status": "restored",
+    "origin": "local verified copy",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/SopaDopa/HDRP_Medieval_Fantasy/Misc_1/Texture/Misc1_MetallicSmoothness.png"
+    ]
+  },
+  {
+    "sha256": "4de7acca20f440b8cd4d51ebad7391d10677749c922a50fe2be974f742b88ee0",
+    "bytes": 34718467,
+    "status": "restored",
+    "origin": "local verified copy",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/SopaDopa/HDRP_Medieval_Fantasy/Misc_1/Texture/Misc1_Normal.png"
+    ]
+  },
+  {
+    "sha256": "6826a3f2db24dc7f3f10526ff3e2859bee58709c7e608c7ea993f216f16f18af",
+    "bytes": 8654650,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/SopaDopa/HDRP_Medieval_Fantasy/Misc_1/Texture/Misc1_Roughness.png",
+      "VampireHunter_Demo_Independent/Assets/SopaDopa/URP_Medieval_Fantasy/Misc_1/Texture/Misc1_Roughness.png"
+    ]
+  },
+  {
+    "sha256": "c31a1ffade20252d865046a388b4c1c47abb43b91e4fbc41d281f8a0c85f6741",
+    "bytes": 10759916,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/SopaDopa/HDRP_Medieval_Fantasy/Misc_1/Texture/Free_Color/Misc1_Free_Base.png",
+      "VampireHunter_Demo_Independent/Assets/SopaDopa/URP_Medieval_Fantasy/Misc_1/Texture/Free_Color/Misc1_Free_Base.png"
+    ]
+  },
+  {
+    "sha256": "31bdfd236e348915a593ceee29dde87ed5494ba611395e1600e70d08e29dfbd1",
+    "bytes": 7895172,
+    "status": "restored",
+    "origin": "local verified copy",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/SopaDopa/HDRP_Medieval_Fantasy/Misc_2/Textures/Misc2_AO.png"
+    ]
+  },
+  {
+    "sha256": "ad5aa96a31f6c154c7d365bf146ae01ebc0bdd9c9bbbfdc993e229835a28f919",
+    "bytes": 13600148,
+    "status": "restored",
+    "origin": "local verified copy",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/SopaDopa/HDRP_Medieval_Fantasy/Misc_2/Textures/Misc2_Base.png"
+    ]
+  },
+  {
+    "sha256": "6274e7bac105c4540bb3e5424018baf681a18f57ec31b65cca3c6424c3306e88",
+    "bytes": 32638678,
+    "status": "restored",
+    "origin": "local verified copy",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/SopaDopa/HDRP_Medieval_Fantasy/Misc_2/Textures/Misc2_Height.png"
+    ]
+  },
+  {
+    "sha256": "12daae76a6bae831da7426504c0247abf022325df3a19ad729bc88d0e0038040",
+    "bytes": 11662798,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/SopaDopa/HDRP_Medieval_Fantasy/Misc_2/Textures/Misc2_Mask.png"
+    ]
+  },
+  {
+    "sha256": "11c735f35a29b5ee9d0ec7818039b2edc8e3d7bdc8fce80dbea6829303c14539",
+    "bytes": 7184474,
+    "status": "restored",
+    "origin": "local verified copy",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/SopaDopa/HDRP_Medieval_Fantasy/Misc_2/Textures/Misc2_MetallicSmoothness.png"
+    ]
+  },
+  {
+    "sha256": "1583339565ff082c04bbe7b2dbbece2daf83ef44706759984be3b25e0ecda09f",
+    "bytes": 36495047,
+    "status": "restored",
+    "origin": "local verified copy",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/SopaDopa/HDRP_Medieval_Fantasy/Misc_2/Textures/Misc2_Normal.png"
+    ]
+  },
+  {
+    "sha256": "3017e50812436cd8a55e7e0e1209c4a25106174f601a1e7cfea4e59d82d821a7",
+    "bytes": 7200000,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/SopaDopa/HDRP_Medieval_Fantasy/Misc_2/Textures/Misc2_Roughness.png",
+      "VampireHunter_Demo_Independent/Assets/SopaDopa/URP_Medieval_Fantasy/Misc_2/Textures/Misc2_Roughness.png"
+    ]
+  },
+  {
+    "sha256": "78e6b9239c51f5130a9e59a41739c1cdfefc247b84000a202537d29ac3eeb81b",
+    "bytes": 36358330,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/SopaDopa/HDRP_Medieval_Fantasy/Misc_2/Textures/Free_Color/Misc2_Free_Base.png",
+      "VampireHunter_Demo_Independent/Assets/SopaDopa/URP_Medieval_Fantasy/Misc_2/Textures/Free_Color/Misc2_Free_Base.png"
+    ]
+  },
+  {
+    "sha256": "ab1ec6c64cad0c7bc635069db076c5a3c82cc9002cf11f2c3238fa34f12572b1",
+    "bytes": 11305637,
+    "status": "restored",
+    "origin": "local verified copy",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/SopaDopa/HDRP_Medieval_Fantasy/Steel/Texture/Steel_AO.png"
+    ]
+  },
+  {
+    "sha256": "885c36060e8fa775fd94600b5903364fc0e9a8137d619e6e858a836c4375d296",
+    "bytes": 45613491,
+    "status": "restored",
+    "origin": "local verified copy",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/SopaDopa/HDRP_Medieval_Fantasy/Steel/Texture/Steel_Base.png"
+    ]
+  },
+  {
+    "sha256": "95d12d55afa41f5fc3fa06826a2adec85b57befe5165dd5c646cd177df6c9dc0",
+    "bytes": 14314039,
+    "status": "restored",
+    "origin": "local verified copy",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/SopaDopa/HDRP_Medieval_Fantasy/Steel/Texture/Steel_For_Texture_Chest_Armor_050_001_MetallicSmoothness.png"
+    ]
+  },
+  {
+    "sha256": "968acde06be8dd1075128e635870b4e3f0b51ff6d2463e0125e63b91ea3cce11",
+    "bytes": 19987688,
+    "status": "restored",
+    "origin": "local verified copy",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/SopaDopa/HDRP_Medieval_Fantasy/Steel/Texture/Steel_Height.png"
+    ]
+  },
+  {
+    "sha256": "b3419f324f779dcf3251df13727a7cdc00878f4e476ae50313c4213c134e217b",
+    "bytes": 19377758,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/SopaDopa/HDRP_Medieval_Fantasy/Steel/Texture/Steel_Mask.png"
+    ]
+  },
+  {
+    "sha256": "81904a1c17291103447d58c2b0fe606520596ae5776f9a97db5cb44785d1a0ba",
+    "bytes": 41224828,
+    "status": "restored",
+    "origin": "local verified copy",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/SopaDopa/HDRP_Medieval_Fantasy/Steel/Texture/Steel_Normal.png"
+    ]
+  },
+  {
+    "sha256": "f5697d0f39fb121ab68412f9d35750eba1ddceec9c04277d702b8774df566023",
+    "bytes": 11285064,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/SopaDopa/HDRP_Medieval_Fantasy/Steel/Texture/Steel_Roughness.png",
+      "VampireHunter_Demo_Independent/Assets/SopaDopa/URP_Medieval_Fantasy/Steel/Texture/Steel_Roughness.png"
+    ]
+  },
+  {
+    "sha256": "1d17a9ff3537859abe2c008603d29d90cf43191ae77aa386167cc65e53ba03d9",
+    "bytes": 24069,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/TutorialInfo/Icons/URP.png"
+    ]
+  },
+  {
+    "sha256": "396cb207296b4be9ba6effaa9e71a248293779b424af239f4e8df7ad3b157adb",
+    "bytes": 39968,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Boat Attack Water System/Meshes/InfiniteSea.fbx"
+    ]
+  },
+  {
+    "sha256": "1b40d0d1232b771edad02737077162ed97eb27b053ac0940842e74e2ec7cd74b",
+    "bytes": 523920,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Boat Attack Water System/Meshes/SeaVertDisp.fbx"
+    ]
+  },
+  {
+    "sha256": "2acee5ba1f400fd0141c7cfc0703d17e4774a18191a45c5185195c077393ab59",
+    "bytes": 151920,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Boat Attack Water System/Meshes/Water.fbx"
+    ]
+  },
+  {
+    "sha256": "b1b58516b473adfb69f27d68a89abc3340fe95de7bc1cab817c271f448597402",
+    "bytes": 22616,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Boat Attack Water System/Textures/DefaultFoamRamp.tif"
+    ]
+  },
+  {
+    "sha256": "efa6a00fcb03dc516cfb251759cc7199ba1552bde5b588f4f494a63e0854fb50",
+    "bytes": 178943,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Boat Attack Water System/Textures/normalNoise.png"
+    ]
+  },
+  {
+    "sha256": "636f6f13305f79e0754a3975948e5110b87db7d71e3221cc4382f7f4fdd40430",
+    "bytes": 17948,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Boat Attack Water System/Textures/PeakMap.tif"
+    ]
+  },
+  {
+    "sha256": "9c5959b764f76c1e2902379fca6fee38ece9099a1db7a9f114bd0335fe5f3d18",
+    "bytes": 8817033,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Boat Attack Water System/Textures/WaterFoam.png"
+    ]
+  },
+  {
+    "sha256": "a039c64f7ef68d13e28fb542e2471bdfdac45a09971b1ddefa043d6d50a7806a",
+    "bytes": 2002736,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Boat Attack Water System/Textures/WaterSurface_atlas.tif"
+    ]
+  },
+  {
+    "sha256": "0dd0126e4a3a9a12c5f6c628382bd55096bf728ec52d5850ca576f735579af9e",
+    "bytes": 655032,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Boat Attack Water System/Textures/WaterSurface_single.tif"
+    ]
+  },
+  {
+    "sha256": "e45c6031b9bf286cb82828cb9f00b19c9d5aac1701b8514a6907d7f9dcdb043a",
+    "bytes": 1093346,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Boat Attack Water System/Textures/SurfaceSequence/water_Final Color Output0001.png"
+    ]
+  },
+  {
+    "sha256": "02febbbb9316bcfd92b49f299373f778ac9645b2d4c536688b69fdd2ceee8acc",
+    "bytes": 1087992,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Boat Attack Water System/Textures/SurfaceSequence/water_Final Color Output0002.png"
+    ]
+  },
+  {
+    "sha256": "11384195b06e6cbb2f6d10025a57e96944d08455702487babc4497d4d9d9c3d1",
+    "bytes": 1088248,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Boat Attack Water System/Textures/SurfaceSequence/water_Final Color Output0003.png"
+    ]
+  },
+  {
+    "sha256": "23b17e180b23dbd9b4855e0310c38ce4e99c49484b1745dda7f9fe5d5d28ec67",
+    "bytes": 1087006,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Boat Attack Water System/Textures/SurfaceSequence/water_Final Color Output0004.png"
+    ]
+  },
+  {
+    "sha256": "26ebb41ca36e6de01a403f4b18af9fc96d74b491715f5cdb90dea9da12af8a78",
+    "bytes": 1087815,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Boat Attack Water System/Textures/SurfaceSequence/water_Final Color Output0005.png"
+    ]
+  },
+  {
+    "sha256": "24ed03a7e295d81c085b54636f7c271941c1815b7d4296c72858d9c1fbe03ceb",
+    "bytes": 1090962,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Boat Attack Water System/Textures/SurfaceSequence/water_Final Color Output0006.png"
+    ]
+  },
+  {
+    "sha256": "d77b9d1d2864cec1ebd618f63205c796cd1a0971c5bad19f8fd036826cc7ce48",
+    "bytes": 1094546,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Boat Attack Water System/Textures/SurfaceSequence/water_Final Color Output0007.png"
+    ]
+  },
+  {
+    "sha256": "f0f92254b83c8ae0365c15bb0373ccee2343f82086e8275baa913832b593db67",
+    "bytes": 1109970,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Boat Attack Water System/Textures/SurfaceSequence/water_Final Color Output0008.png"
+    ]
+  },
+  {
+    "sha256": "8645606c5027be24c80c79018a957d06058f08364a526c3d870a1942b146d79b",
+    "bytes": 1102797,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Boat Attack Water System/Textures/SurfaceSequence/water_Final Color Output0009.png"
+    ]
+  },
+  {
+    "sha256": "995f3915682893a8e8eef6a14a1d7a26ba1d26f64dcdbde2060d77ef84c20334",
+    "bytes": 1100760,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Boat Attack Water System/Textures/SurfaceSequence/water_Final Color Output0010.png"
+    ]
+  },
+  {
+    "sha256": "a8c958d46f04d52b6c41b3791cd0dff99530a08e69173b63afb47d317d583249",
+    "bytes": 1093243,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Boat Attack Water System/Textures/SurfaceSequence/water_Final Color Output0011.png"
+    ]
+  },
+  {
+    "sha256": "f79ba5db4364250fbbc3d03fa52fd6d8e25c5ae0b56d7e9c211363e1ce1bcf24",
+    "bytes": 1096138,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Boat Attack Water System/Textures/SurfaceSequence/water_Final Color Output0012.png"
+    ]
+  },
+  {
+    "sha256": "0cfd59cae2f6a7ee5bad24f450b6b3c28bf96c0e74bbda90b0fcf9013ab388f6",
+    "bytes": 1087010,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Boat Attack Water System/Textures/SurfaceSequence/water_Final Color Output0013.png"
+    ]
+  },
+  {
+    "sha256": "68246dcfe12e80582a677de7c6e4734157941448af608a8ba730268bf478c312",
+    "bytes": 1092036,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Boat Attack Water System/Textures/SurfaceSequence/water_Final Color Output0014.png"
+    ]
+  },
+  {
+    "sha256": "3322e86f209f4a1ef29a545fb8e1e0118553c28164164c8b2c99fac33a2bcea5",
+    "bytes": 1098358,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Boat Attack Water System/Textures/SurfaceSequence/water_Final Color Output0015.png"
+    ]
+  },
+  {
+    "sha256": "aa3d39c7bd78f49fbe426c2858098d20bb80379f8e9a36d27befccc1939df61a",
+    "bytes": 1103558,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Boat Attack Water System/Textures/SurfaceSequence/water_Final Color Output0016.png"
+    ]
+  },
+  {
+    "sha256": "8201d258ba7b72713317695194e68682dc63b27a9289f6e1fd5056b65dc48530",
+    "bytes": 208192,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Book of the Dead/Vegetation/BroadleafShrub_01/Broadleaf_Shrub_01_Var4.FBX"
+    ]
+  },
+  {
+    "sha256": "626c95883b5b8c6f33e8fcb8a598dac5a41deb31ca5ff17eabb4b9fcdf899c4c",
+    "bytes": 272640,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Book of the Dead/Vegetation/BroadleafShrub_01/Materials/Broadleaf_Shrub_01_Albedo_Opacity.tif"
+    ]
+  },
+  {
+    "sha256": "0bf1ba6f97863c6c90a66e9f150738cf3174ecf9b910f6749bd47545d15ad6b5",
+    "bytes": 189884,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Book of the Dead/Vegetation/BroadleafShrub_01/Materials/Broadleaf_Shrub_01_MaskMap.tif"
+    ]
+  },
+  {
+    "sha256": "022771ec7721a772d5a02f40764bc8bab1dd4dfeb0d70d77eaae4932fb01cb52",
+    "bytes": 550076,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Book of the Dead/Vegetation/BroadleafShrub_01/Materials/Broadleaf_Shrub_01_Normal.tif"
+    ]
+  },
+  {
+    "sha256": "9b2a80de32331fa8db2c89ffbb503559af1a73d34227bfe3995fe291470ec40d",
+    "bytes": 131048,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Book of the Dead/Vegetation/BroadleafShrub_01/Materials/Broadleaf_Shrub_01_Thickness.tif"
+    ]
+  },
+  {
+    "sha256": "f0f0463cd405f7cb39a59d218f16d205129cd3fc794b8bcb20e8ade645dff818",
+    "bytes": 195373,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Book of the Dead/Vegetation/Ferns/Fern_var01.FBX"
+    ]
+  },
+  {
+    "sha256": "5d940a89f936776cfcfe256d71973aba75b9598e5310cc460c9d02b94f1b3f1b",
+    "bytes": 239955,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Book of the Dead/Vegetation/Ferns/Fern_var02.FBX"
+    ]
+  },
+  {
+    "sha256": "070a105d9aab7e2b443ffdd82ea4e515937f9cb2932ffe087bc438737912a74b",
+    "bytes": 203268,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Book of the Dead/Vegetation/Ferns/Fern_var03.FBX"
+    ]
+  },
+  {
+    "sha256": "d50f035003e6bbf89c4aff8672780beb495ea30db107963642ce319a21a6adbe",
+    "bytes": 741556,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Book of the Dead/Vegetation/Ferns/Materials/Ferns_MaskMap.tif"
+    ]
+  },
+  {
+    "sha256": "557b4feccb20f43120c7f07a486087266eae4be0ce8758cc7b8cac8e4f5e8b6a",
+    "bytes": 172596,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Book of the Dead/Vegetation/Ferns/Materials/Ferns_Thickness.tif"
+    ]
+  },
+  {
+    "sha256": "c0aa0bb79e8c16e0c2ef9b4e3b7602c8f9b4eff72f79fbd65b0f576a62af9cfd",
+    "bytes": 670352,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Book of the Dead/Vegetation/GreenBush/GreenBush_Var01.FBX"
+    ]
+  },
+  {
+    "sha256": "9678792b074c45122d5a8cb3025e31e840732a1ec1aa59ff0e550168b5aad83e",
+    "bytes": 4647060,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Book of the Dead/Vegetation/GreenBush/Materials/GreenBush_Albedo_Opacity.tif"
+    ]
+  },
+  {
+    "sha256": "80ccecdf587267d775f74dfe57e27eed750fc1d2b38e639ccf9afe38142b5d64",
+    "bytes": 572988,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Book of the Dead/Vegetation/GreenBush/Materials/GreenBush_MaskMap.tif"
+    ]
+  },
+  {
+    "sha256": "5930344721d968260bc1a619e7a76df16135b5e65fd39dfebea780cf2de2134e",
+    "bytes": 4484644,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Book of the Dead/Vegetation/GreenBush/Materials/GreenBush_Normal.tif"
+    ]
+  },
+  {
+    "sha256": "cdbbeccd30ea7ceb70e4a6aec47b481c6315415efeda7b9a634baabc6e144635",
+    "bytes": 2418868,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Book of the Dead/Vegetation/GreenBush/Materials/GreenBush_Thickness.tif"
+    ]
+  },
+  {
+    "sha256": "fdc131aca8d1995413df28a71e26c055fd1676eae5dad0ac1885087c5c9aae53",
+    "bytes": 56256,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Book of the Dead/Vegetation/MeadowGrass_01/Meadow_Grass_01_Var1.FBX"
+    ]
+  },
+  {
+    "sha256": "c20e2014eaa248f214915375a5c6f66816131673ec383183704f1d80466a9124",
+    "bytes": 165472,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Book of the Dead/Vegetation/MeadowGrass_01/Meadow_Grass_01_Var2.FBX"
+    ]
+  },
+  {
+    "sha256": "83c04fa45d84c25e1242722cb01b49cb5a031a3428ec742e36ccfc7556eba448",
+    "bytes": 99856,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Book of the Dead/Vegetation/MeadowGrass_01/Meadow_Grass_01_Var3.FBX"
+    ]
+  },
+  {
+    "sha256": "79660acd226189720b9d1d0a46d336aef7c8f0c80aa2b48df9d5a40c48976da7",
+    "bytes": 505920,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Book of the Dead/Vegetation/MeadowGrass_01/Meadow_Grass_01_Var4.FBX"
+    ]
+  },
+  {
+    "sha256": "5a67dec879da10beba504b94a99cc70574a9176e2b18fd29ba2a580adf83c83e",
+    "bytes": 3032848,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Book of the Dead/Vegetation/MeadowGrass_01/Meadow_Grass_01_Var5.FBX"
+    ]
+  },
+  {
+    "sha256": "89609002bcf86a451e054fc6e38d04fd99b0f97b7a0ce6c3091584ec13f82d71",
+    "bytes": 1490672,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Book of the Dead/Vegetation/MeadowGrass_01/Meadow_Grass_01_Var6.FBX"
+    ]
+  },
+  {
+    "sha256": "961617dd43beac5f18c07355bd12784dbba5cda951351af9a3005db98d52a0b7",
+    "bytes": 1941524,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Book of the Dead/Vegetation/MeadowGrass_01/Materials/Meadow_Grass_01_Albedo_Opacity.tif"
+    ]
+  },
+  {
+    "sha256": "490d92582af20d672ba454380e9f32c1bb19f226a06b2e8b94af8d6e7886341e",
+    "bytes": 1371464,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Book of the Dead/Vegetation/MeadowGrass_01/Materials/Meadow_Grass_01_MaskMap.tif"
+    ]
+  },
+  {
+    "sha256": "d2b17ab70bfe4e82caa5223944eb09b81419f72d7f8e6da05ab1f41d7abad610",
+    "bytes": 1301332,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Book of the Dead/Vegetation/MeadowGrass_01/Materials/Meadow_Grass_01_Normal.tif"
+    ]
+  },
+  {
+    "sha256": "7238e5ffc86e57be8aaf50b69ed7d34693651c63ae3840af596887df0cde3066",
+    "bytes": 600296,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Book of the Dead/Vegetation/MeadowGrass_01/Materials/Meadow_Grass_01_Thickness.tif"
+    ]
+  },
+  {
+    "sha256": "6a96ada7b69af445ba57f499b162524ea2616ccdd9855f90222c4c717a3c91ea",
+    "bytes": 176912,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Book of the Dead/Vegetation/Plant_Perennials/PH_Plant_Perennials_a2_1x1x2.FBX"
+    ]
+  },
+  {
+    "sha256": "1895faa5d1cebadf34eb0c0e6b8cc517a788040e3dcb67803f0339deab385a6d",
+    "bytes": 281200,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Book of the Dead/Vegetation/Plant_Perennials/PH_Plant_Perennials_a4_1x1x0.FBX"
+    ]
+  },
+  {
+    "sha256": "13f6878e10c09a2b7c46d5b432430c105c30c0e3759fc1c13227bdfac79ba953",
+    "bytes": 2528744,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Book of the Dead/Vegetation/Plant_Perennials/Materials/Plant_Perennials_a_qhthU2_Albedo_Opacity.tif"
+    ]
+  },
+  {
+    "sha256": "30a40a33e744fe68bfba0a47cb716d79e58d77a160fd6e4d966cc58914478715",
+    "bytes": 151704,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Book of the Dead/Vegetation/Plant_Perennials/Materials/Plant_Perennials_a_qhthU2_Mask.tif"
+    ]
+  },
+  {
+    "sha256": "c17d0e42948fe83ec1437ed38307f17eb0705cf91d84c56cdb10ae9a56490601",
+    "bytes": 711424,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Book of the Dead/Vegetation/Plant_Perennials/Materials/Plant_Perennials_a_qhthU2_Normal.tif"
+    ]
+  },
+  {
+    "sha256": "9055a1693f9bd1bd110d3157521ec0c1bcf43c862acc84a67fb77e23e4e91f97",
+    "bytes": 190444,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Book of the Dead/Vegetation/Plant_Perennials/Materials/Plant_Perennials_a_qhthU2_Thickness.tif"
+    ]
+  },
+  {
+    "sha256": "06632b67fd8647b2b4f4ee78792661ddb2d53cbe060698d4919251b558cd5743",
+    "bytes": 5523712,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Models/Buildings/build_barracks_01.fbx"
+    ]
+  },
+  {
+    "sha256": "ae015360791885b3c5cb6bc336e81c2e3f744a4409b0eed5fa4ad1aa53a6112b",
+    "bytes": 1164016,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Models/Buildings/build_barracks_01_low.fbx"
+    ]
+  },
+  {
+    "sha256": "3b26cd7f0be1f4c35784ec999addd510244e211339bed682da2d0763f4f1c7f4",
+    "bytes": 4714032,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Models/Buildings/build_barracks_single_01.fbx"
+    ]
+  },
+  {
+    "sha256": "14d6a3a44f7e2023ee8f608f105b62bb320fd42952462e29250e19bd32473e73",
+    "bytes": 768160,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Models/Buildings/build_barracks_single_01_low.fbx"
+    ]
+  },
+  {
+    "sha256": "692a8a6cb4e9efa2980d2cc2e8b6b7002742e5a2003761fc89aa1328d66e5ec0",
+    "bytes": 5329936,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Models/Buildings/build_bighouse_01.fbx"
+    ]
+  },
+  {
+    "sha256": "7c3af7a0e1e13b21f08b6156a04ee4005cc4b7634958d1af69fbd7faad4146f4",
+    "bytes": 1199888,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Models/Buildings/build_bighouse_01_low.fbx"
+    ]
+  },
+  {
+    "sha256": "9e5bfc869767495a9692f53f89abf6644881c5c457e56335fe9453080244bec9",
+    "bytes": 5228592,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Models/Buildings/build_bighouse_02.FBX"
+    ]
+  },
+  {
+    "sha256": "eefca6b8f5a1f6fc1a56e0db1ea5a9dbe4d75c44699605fd2ec8dd36af769138",
+    "bytes": 1057760,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Models/Buildings/build_bighouse_02_low.FBX"
+    ]
+  },
+  {
+    "sha256": "3e592b3c1786b730601e9e5f01187f0b97cfff9aaef80eb291c0b0064a3c7d4a",
+    "bytes": 13496432,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Models/Buildings/build_big_storage_01.fbx"
+    ]
+  },
+  {
+    "sha256": "be2f7b448b8290cad1d147cf0c25213bfc635a1d7c6bbdb2eb3bdd0c8a9a099c",
+    "bytes": 1654576,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Models/Buildings/build_big_storage_01_low.fbx"
+    ]
+  },
+  {
+    "sha256": "1bd3049df49331d2dfbfb66fed9b73411fd2f1bd93548c534cd50a3cb7059597",
+    "bytes": 13109008,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Models/Buildings/build_blacksmith_01.fbx"
+    ]
+  },
+  {
+    "sha256": "f1bf3aba5987f17132ce62e9adae7d1ac7ee3129d7fed7db5374a4879373beaf",
+    "bytes": 2230496,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Models/Buildings/build_blacksmith_01_low.fbx"
+    ]
+  },
+  {
+    "sha256": "53ad7b107cd34c840ea370913b76cf90ad48a4c48bc61391b56e131a441dc9bb",
+    "bytes": 1504192,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Models/Buildings/build_boat_01.FBX"
+    ]
+  },
+  {
+    "sha256": "0002e4c989086b95265486bb1a763276ff3b5e57574bce4b9d554c96cfa06569",
+    "bytes": 1017200,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Models/Buildings/build_boat_01_low.FBX"
+    ]
+  },
+  {
+    "sha256": "f155dcfd2524da8ea83fec8a351986ae6f7d12db185c0f098f139314fc0c1e2e",
+    "bytes": 2333840,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Models/Buildings/build_crane_01.FBX"
+    ]
+  },
+  {
+    "sha256": "c295b54b7252fdb6407ea1831f7a3c9ccb3c0cca9c12eb87c42cb5ae212de493",
+    "bytes": 434944,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Models/Buildings/build_dragonhead_01.fbx"
+    ]
+  },
+  {
+    "sha256": "0cd15901865b1846fe36aab06a0c606bfdd3dcbb916e3fb831927de08ca221d7",
+    "bytes": 285680,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Models/Buildings/build_gate_01.fbx"
+    ]
+  },
+  {
+    "sha256": "1cd89b6e14af8a5ba34b2b06bfa6f1d6f96c0490f3b3aec825e31063fadc035f",
+    "bytes": 2182112,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Models/Buildings/build_small_house_01.FBX"
+    ]
+  },
+  {
+    "sha256": "1596a68cb113fe30399b8648b2c09a6ce3dfa261a2e88d69f1460e37f2f480e7",
+    "bytes": 577072,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Models/Buildings/build_small_house_01_low.FBX"
+    ]
+  },
+  {
+    "sha256": "ba34f2a7c72db0afac9b1adf2eea5fec2e0faffbf18139c86493d77ac718bb36",
+    "bytes": 2477120,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Models/Buildings/build_small_house_straw_roof_01.FBX"
+    ]
+  },
+  {
+    "sha256": "ff7fbabd93d97bb44f8fec930617b069dd7c2ff85ad487bdc84bcf2000b6f76b",
+    "bytes": 735520,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Models/Buildings/build_small_house_straw_roof_01_low.FBX"
+    ]
+  },
+  {
+    "sha256": "2e70986a409b71f37892fff7175e9be0197968905a1273747e6eddbe4f99163d",
+    "bytes": 3784048,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Models/Buildings/build_small_house_tall_roof_01.FBX"
+    ]
+  },
+  {
+    "sha256": "6d02cdb3f0cff2b51b18aa0cabc8d58ec0906d4f60b0f202b9961535e91c0406",
+    "bytes": 761408,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Models/Buildings/build_small_house_tall_roof_01_low.FBX"
+    ]
+  },
+  {
+    "sha256": "a3b124643073377a92cfc2ec0ac930406551650f30d8ce47e1eb2cc04aaff03f",
+    "bytes": 3453968,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Models/Buildings/build_storage_01.fbx"
+    ]
+  },
+  {
+    "sha256": "d606dd9c257ef091bde08cbbd92e8d30860ab348a7fccd0b5a5337ccfc28b13e",
+    "bytes": 550032,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Models/Buildings/build_storage_01_low.fbx"
+    ]
+  },
+  {
+    "sha256": "eb1de2fcd3110b7124a625b77342fc282424a3ac4efc73d476550d4118b75578",
+    "bytes": 1178672,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Models/Buildings/build_tower_01.FBX"
+    ]
+  },
+  {
+    "sha256": "1cf9b4aa8fd2487a76ae8bcd4feaf154b2f228c1e6d3f050c8ccc3640a371e17",
+    "bytes": 436208,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Models/Buildings/build_wall_corner_01.FBX"
+    ]
+  },
+  {
+    "sha256": "9d0f282ea0ae8fac280618aed7461934e0b12157222a206ffbacc35d444ec6d1",
+    "bytes": 123520,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Models/Buildings/build_wall_corner_01_low.FBX"
+    ]
+  },
+  {
+    "sha256": "b87ebc1be191c29cf2b65ea10f63f198c18352a857819f6c8c38b25cfc017530",
+    "bytes": 269440,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Models/Buildings/build_wall_panel_01.FBX"
+    ]
+  },
+  {
+    "sha256": "92668ad5f5c9d15e14b6c729215356cc2c2a198aca29327863cd4a9f66ea0fbe",
+    "bytes": 81152,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Models/Buildings/build_wall_panel_01_low.FBX"
+    ]
+  },
+  {
+    "sha256": "25e0cc099cbf8228f6f9e46002a36bad75a37f8f3dbe9c115ab6989f6c59f5e1",
+    "bytes": 583872,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Models/Props/prop_barrels_01.fbx"
+    ]
+  },
+  {
+    "sha256": "d34199a15a73d8f4641d469d864f969e361251a9a83e09d069ecd31d31f89ec1",
+    "bytes": 490464,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Models/Props/prop_barrels_02.fbx"
+    ]
+  },
+  {
+    "sha256": "c4bcc0d2cd05f7ee97bc4e77a594b7b0682b8562972caef6fa4d3e59277e5266",
+    "bytes": 224080,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Models/Props/prop_barrel_01.fbx"
+    ]
+  },
+  {
+    "sha256": "f02326b6937d29fe97fbe2ff18c14df67e8fee0f9a600b3917077084f7765ccc",
+    "bytes": 4317184,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Models/Props/prop_boardwalk_01.FBX"
+    ]
+  },
+  {
+    "sha256": "786c9c91fdcdcd046d5a30e343a31c2f202f8cf927991a7466cc75a54bfe4144",
+    "bytes": 54496,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Models/Props/prop_boulder_01.fbx"
+    ]
+  },
+  {
+    "sha256": "987b493ac676e96e46e48903f432cda3ea3cb3282c71f0c13d6368fe8c4774a0",
+    "bytes": 24192,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Models/Props/prop_boulder_02.fbx"
+    ]
+  },
+  {
+    "sha256": "0ebeaa355f2cb15e889c02697b15639cdc76c6fe1ab6a0ee354bef02df6c8e7c",
+    "bytes": 166480,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Models/Props/prop_buckets_01.fbx"
+    ]
+  },
+  {
+    "sha256": "a35f08707504921bb75ab0643b1ddf1601f3365bdbaede7ea641ec7a35b5192b",
+    "bytes": 97248,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Models/Props/prop_bucket_01.fbx"
+    ]
+  },
+  {
+    "sha256": "890da127d7612d17bd4d998dc9735d5cd143506ef091e9b88aec37c4948243e1",
+    "bytes": 303168,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Models/Props/prop_fence_01.fbx"
+    ]
+  },
+  {
+    "sha256": "3529482f5a4da8772b75b16b4d0ea6db4cc63edf409a0a95ad3dd94907004e91",
+    "bytes": 257728,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Models/Props/prop_fence_01_double.fbx"
+    ]
+  },
+  {
+    "sha256": "7b49e99b8bb58b810cbc06fb17ff936f1e1638db197dee3bab317c4b6dbcb497",
+    "bytes": 377792,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Models/Props/prop_fence_01_tripple.fbx"
+    ]
+  },
+  {
+    "sha256": "b96781914b632d888e8a75f11f381c012c24f4a2330b7d7b0095f1e40895d0a7",
+    "bytes": 124832,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Models/Props/prop_fence_02.FBX"
+    ]
+  },
+  {
+    "sha256": "bedfbc0cced790dd931dd0c5db25615762f4a2f02b4c8f00d4c0a394a5c77285",
+    "bytes": 108096,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Models/Props/prop_fence_02_double.fbx"
+    ]
+  },
+  {
+    "sha256": "e796643e54e69c21f19c9b6dea49e267f1d0f4187dacae8958816702e961bb8b",
+    "bytes": 193632,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Models/Props/prop_fence_02_quad.fbx"
+    ]
+  },
+  {
+    "sha256": "6557c6896ceecaa79759dcaaee6cdb0dfe3c918ee3afd166f7994b4989788b53",
+    "bytes": 24016,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Models/Props/prop_fish_01.fbx"
+    ]
+  },
+  {
+    "sha256": "174e0137774a8142fc9b87dde584299a62b379c5c2131c55b0a9d4eaad5a2ea1",
+    "bytes": 219264,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Models/Props/prop_halberd_01.fbx"
+    ]
+  },
+  {
+    "sha256": "e851df9f1a37de600a59f98e88e063c39dbbfa9480cf6931ce510d9fe5aa0432",
+    "bytes": 123904,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Models/Props/prop_logpile_01.fbx"
+    ]
+  },
+  {
+    "sha256": "e21e82d7715aa72a0a1a5f73cef8aec49223055c0c0d48a195d8ab3a071a4731",
+    "bytes": 276352,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Models/Props/prop_menhir_01.fbx"
+    ]
+  },
+  {
+    "sha256": "00b30c41038ef62a1ee3c68bf06f0bab72e3316f5f485c50f7d81a52a5f12c96",
+    "bytes": 23200,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Models/Props/prop_pillar_03.fbx"
+    ]
+  },
+  {
+    "sha256": "bb0b14bc2bcdde9ac654108647f9a2a0544925d3559487ad688c72b15c15bef6",
+    "bytes": 23120,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Models/Props/prop_pillar_04.fbx"
+    ]
+  },
+  {
+    "sha256": "9067f532c6f00d52db85cba53249eaff02e39144869341993eb0f65e3c31da37",
+    "bytes": 23904,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Models/Props/prop_pillar_05.fbx"
+    ]
+  },
+  {
+    "sha256": "2cba1ed1c5f4b709ecee72de39246b0443cff5851b7f6be16dbacbea73f863ad",
+    "bytes": 32864,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Models/Props/prop_pillar_06.fbx"
+    ]
+  },
+  {
+    "sha256": "6d3b4d47aa1bd3bfd6add82f4e8e0e89e4cd42fe3773b0773b7d64805a13fac0",
+    "bytes": 979968,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Models/Props/prop_plankpath_01.FBX"
+    ]
+  },
+  {
+    "sha256": "0b28200b5b86a40f950d7a7f993e57423d1850e74e852782e0446c47a4b96ece",
+    "bytes": 64688,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Models/Props/prop_plankpile_01.fbx"
+    ]
+  },
+  {
+    "sha256": "dfcd7d994eefd24b63bc403a39ad0643efbf23ed28a17786b1182888ecdd4c75",
+    "bytes": 36480,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Models/Props/prop_plankpile_02.fbx"
+    ]
+  },
+  {
+    "sha256": "d5172367b49a35ab3dae558ddffeb8355da1fe462028c97d30babeb8103e068b",
+    "bytes": 25024,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Models/Props/prop_plankpile_03.fbx"
+    ]
+  },
+  {
+    "sha256": "792d623332b1861c5eb98a90994240e90c388fb8324185561f900b27a2065c53",
+    "bytes": 25376,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Models/Props/prop_plank_01.fbx"
+    ]
+  },
+  {
+    "sha256": "b8797aa2b457599e0eeac0f3d516612a3fd290889939907af1d1b00f0ad6f967",
+    "bytes": 25344,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Models/Props/prop_plank_02.fbx"
+    ]
+  },
+  {
+    "sha256": "ec62ce73af01a8694a08c197d5edcf32a0da52d713c942bae583972ad5ad7fa0",
+    "bytes": 20096,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Models/Props/prop_plank_03.fbx"
+    ]
+  },
+  {
+    "sha256": "6e7ca88ecb81ce73e442450d5c3f3c8ecc40282184b6921741526454fb8c2355",
+    "bytes": 101072,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Models/Props/prop_rune_01.fbx"
+    ]
+  },
+  {
+    "sha256": "8ca0bdb1b78fe0a15987088059ae760a5cc04e2ff25acbbd11eea3a889f3d179",
+    "bytes": 102432,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Models/Props/prop_scaffold_01.fbx"
+    ]
+  },
+  {
+    "sha256": "60fc4dfa8e4607ecc3ba7ff5b75b9dca68bd1deb8de093023d2139cbf1d03eb6",
+    "bytes": 179568,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Models/Props/prop_shed_01.fbx"
+    ]
+  },
+  {
+    "sha256": "ba8c322d4bf5d63bc68133d3d4ca009f9576159807bb7fe733f5ca772526d3bd",
+    "bytes": 346688,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Models/Props/prop_shed_02.fbx"
+    ]
+  },
+  {
+    "sha256": "dfc77dd5b989c2e5f62e9bd7c83709259550a03c71a5cc47003c41c97139b97c",
+    "bytes": 315616,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Models/Props/prop_shield_01.fbx"
+    ]
+  },
+  {
+    "sha256": "684ca9f980b4c78ba70958e5df192c38a347528e9e5781456edd98cc4c4fb456",
+    "bytes": 170048,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Models/Props/prop_shield_02.fbx"
+    ]
+  },
+  {
+    "sha256": "ef2fcc3bc3aad381fd14f18550ed9173fba90cd2d5eb771fa0a80b323859e798",
+    "bytes": 170000,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Models/Props/prop_shield_03.fbx"
+    ]
+  },
+  {
+    "sha256": "e8f5b2228e56459fee3edc447441b64bae9e5a458428af6845cc12e9f5173eb0",
+    "bytes": 26304,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Models/Props/prop_shovel_01.fbx"
+    ]
+  },
+  {
+    "sha256": "c936c65e7f9476d37e513968283c5a74c25f9e1f765d83c8ee53c5a90863b0f9",
+    "bytes": 2334752,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Models/Props/prop_skull_01.fbx"
+    ]
+  },
+  {
+    "sha256": "ec2211f4499ce8f139fdb80c1a6a72eb9ea87aa1b3948604783c9d6094fb1ce3",
+    "bytes": 113696,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Models/Props/prop_sword_01.fbx"
+    ]
+  },
+  {
+    "sha256": "d262c690bf28842b1cf0500bcb528a135dba2ce1b8e0c6f1a071a09ddfeabb0e",
+    "bytes": 81408,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Models/Props/prop_wall_logs_04.FBX"
+    ]
+  },
+  {
+    "sha256": "38eb582ce4dbdac53cbd64d714b0aab0b39d69763e9bd7aced2cf00729c7fd79",
+    "bytes": 906848,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Models/Terrain/terrain_01.fbx"
+    ]
+  },
+  {
+    "sha256": "6dbd3900dfb9dff9f82620ac07070db4f98716edbfea219939e312e2fd1e0b9b",
+    "bytes": 380160,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Models/Vegetation/veg_clovers_01.fbx"
+    ]
+  },
+  {
+    "sha256": "6be3491907ca06f32d646c9c9ac21fe8586cb4e939c958f60efa9b6a6fb0d9fa",
+    "bytes": 410208,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Models/Vegetation/veg_clovers_purple_01.fbx"
+    ]
+  },
+  {
+    "sha256": "420e84dc6db646a412b4ef3471e5bd57670d84be63eb3e41db5a058a37e54e78",
+    "bytes": 398896,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Models/Vegetation/veg_clovers_white_01.fbx"
+    ]
+  },
+  {
+    "sha256": "d44c33f62ff317e7da1112a558eba01d729080a90cef39c27ca81f6889d524d5",
+    "bytes": 50656,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Models/Vegetation/veg_dandelion_01.fbx"
+    ]
+  },
+  {
+    "sha256": "1469b99a9881094716ff0eef214854edd4aa202d8464d084e968e1e6b0e9794e",
+    "bytes": 37248,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Models/Vegetation/veg_greater_plantain_01.fbx"
+    ]
+  },
+  {
+    "sha256": "42a622d3d0e2ec799529583aa4df84f60420f5a9241b8a0a1ab7cdae7bc032f9",
+    "bytes": 34672,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Models/Vegetation/veg_plant_01.fbx"
+    ]
+  },
+  {
+    "sha256": "9c0830c201df4763da023b158bf03e93e6841793ad4011db74087424e3c8df94",
+    "bytes": 53552,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Models/Vegetation/veg_plant_02.fbx"
+    ]
+  },
+  {
+    "sha256": "e96d86c6a56942570b5823fbcebdc4c5eb89deff20ea2e0e57e9c2204257a40d",
+    "bytes": 9505,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Scenes/The_Viking_Village/Lightmap-0_comp_dir.png"
+    ]
+  },
+  {
+    "sha256": "9e337a8ee95db8b948d5d84a0b5b8dcb63605edbbd1e23b5322719cd3b37856e",
+    "bytes": 25542,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Scenes/The_Viking_Village/Lightmap-0_comp_light.exr"
+    ]
+  },
+  {
+    "sha256": "4be37c6f6a1684ba649eb4a8175e774eb31b17807b44d67c9aaaafcb7e6f20f8",
+    "bytes": 3362795,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Scenes/The_Viking_Village/Lightmap-1_comp_dir.png"
+    ]
+  },
+  {
+    "sha256": "9adec9036f4d9fa946debe27e1e40db1a7821bed52a8c40c244859e67b558f99",
+    "bytes": 9715030,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Scenes/The_Viking_Village/Lightmap-1_comp_light.exr"
+    ]
+  },
+  {
+    "sha256": "ae15b436af858d2172a3c3c05e376cffc78b1e58dbebd4ec8d70e5f9a503f731",
+    "bytes": 1323472,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Scenes/The_Viking_Village/Lightmap-2_comp_dir.png"
+    ]
+  },
+  {
+    "sha256": "6c3358d5f24ba0016b2508a29ff69692f56514210d697d3d188101f73d8da05a",
+    "bytes": 3377349,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Scenes/The_Viking_Village/Lightmap-2_comp_light.exr"
+    ]
+  },
+  {
+    "sha256": "98f7324f503a0cfa9ea4ca25b37da0432557c81b89a691c5aa083d618bb5cd58",
+    "bytes": 2001454,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Scenes/The_Viking_Village/Lightmap-3_comp_dir.png"
+    ]
+  },
+  {
+    "sha256": "4b1c39b0650dcd67fe0df2fa11ee8bfafcc7ec5e007826a8b727d5d63c2ca59f",
+    "bytes": 4878473,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Scenes/The_Viking_Village/Lightmap-3_comp_light.exr"
+    ]
+  },
+  {
+    "sha256": "3f40267720096bd8b112363b313d87c59e0762e15d88eb94989ad95129b2a99a",
+    "bytes": 4859377,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Scenes/The_Viking_Village/Lightmap-4_comp_dir.png"
+    ]
+  },
+  {
+    "sha256": "be83436e5281fe26a520e0fcdef4f4b33737bc5b7495230a44b651a7d2e0de93",
+    "bytes": 12259103,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Scenes/The_Viking_Village/Lightmap-4_comp_light.exr"
+    ]
+  },
+  {
+    "sha256": "eecd0ee8e69eea27c583f892744f0976c0f719720f5c2a153b32ab4b3c1fd924",
+    "bytes": 6398062,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Scenes/The_Viking_Village/Lightmap-5_comp_dir.png"
+    ]
+  },
+  {
+    "sha256": "516c83134fff72d75aa29fe040c4ee3ed7eba053801565fc863ac99047699b61",
+    "bytes": 15517906,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Scenes/The_Viking_Village/Lightmap-5_comp_light.exr"
+    ]
+  },
+  {
+    "sha256": "54de3825db221690014f983336b47b79ee94b38e018a46ddad87c85e10821abc",
+    "bytes": 1047172,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Scenes/The_Viking_Village/Lightmap-6_comp_dir.png"
+    ]
+  },
+  {
+    "sha256": "d169b5b5750402a6f2792e4bb270b8ac7c4e92fa0d099f473bf8b055c523689b",
+    "bytes": 2576999,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Scenes/The_Viking_Village/Lightmap-6_comp_light.exr"
+    ]
+  },
+  {
+    "sha256": "5b28c0210e412b07767512c5bce0a61e261753f0d3660d983c6242d9e2f4f987",
+    "bytes": 4697966,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Scenes/The_Viking_Village/Lightmap-7_comp_dir.png"
+    ]
+  },
+  {
+    "sha256": "30117323743b5f45c90d778e7c70604be8da2ed27aababe981ee6d13cdf7a547",
+    "bytes": 8918454,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Scenes/The_Viking_Village/Lightmap-7_comp_light.exr"
+    ]
+  },
+  {
+    "sha256": "e618219aa5052c7d2de6106072389d8c6a49a5929ae62140762cfb4b2149f12e",
+    "bytes": 1044080,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Scenes/The_Viking_Village/Lightmap-8_comp_dir.png"
+    ]
+  },
+  {
+    "sha256": "10a5fe6ac61b0112708e9a75184e16c35f6a583d5bbca8640e7528f47e29b008",
+    "bytes": 2230964,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Scenes/The_Viking_Village/Lightmap-8_comp_light.exr"
+    ]
+  },
+  {
+    "sha256": "d2260e5560fcba8ade2b5538c7bce28792be181d97625a81af1d46bb8d86499f",
+    "bytes": 1703482,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Scenes/The_Viking_Village/Lightmap-9_comp_dir.png"
+    ]
+  },
+  {
+    "sha256": "8adecd5211205fa47cec235cdb87a24fb00af7c875a67a19f482fa313fb6baa6",
+    "bytes": 3697446,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Scenes/The_Viking_Village/Lightmap-9_comp_light.exr"
+    ]
+  },
+  {
+    "sha256": "ecf81741724e612727264586f10e78066e64a0cd402887c0934693dbb4124ea3",
+    "bytes": 386961,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Scenes/The_Viking_Village/ReflectionProbe-0.exr"
+    ]
+  },
+  {
+    "sha256": "6c9293b2bb58649865d691bfb5ad7871b0bf6dc5223345f436736b065c24d8b6",
+    "bytes": 369476,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Scenes/The_Viking_Village/ReflectionProbe-1.exr"
+    ]
+  },
+  {
+    "sha256": "5d4d7afe6727c9c3f6cb733c1bc7f9906b4f1d1b5ce876d5d616ab165e1fac06",
+    "bytes": 366814,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Scenes/The_Viking_Village/ReflectionProbe-10.exr"
+    ]
+  },
+  {
+    "sha256": "c32c60c60f62be545a65aa5139c70d5ab87d511ebbe7a363e4fb8a2a475f50ce",
+    "bytes": 378237,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Scenes/The_Viking_Village/ReflectionProbe-11.exr"
+    ]
+  },
+  {
+    "sha256": "9f8b694f537221bd3fec95277013cefd97d2e263717dd091a6edfbf0e2e9a9da",
+    "bytes": 392635,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Scenes/The_Viking_Village/ReflectionProbe-12.exr"
+    ]
+  },
+  {
+    "sha256": "7596136e3e3b50ad2c936eede7d8108325f797852783f62bebb43d892c121e9f",
+    "bytes": 383867,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Scenes/The_Viking_Village/ReflectionProbe-13.exr"
+    ]
+  },
+  {
+    "sha256": "4931c57c9bd71d83e811143087bec2642f1c0e272b93f8543cdc2914a8b8d314",
+    "bytes": 379302,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Scenes/The_Viking_Village/ReflectionProbe-14.exr"
+    ]
+  },
+  {
+    "sha256": "3b84793596e84bc8a079b49dcdb94c5d864c52a18e0507b82878418560e86448",
+    "bytes": 347466,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Scenes/The_Viking_Village/ReflectionProbe-15.exr"
+    ]
+  },
+  {
+    "sha256": "1463e2dc8d3e3841593d6edc43c23450563522e8596f6d786b62c677669fdeb9",
+    "bytes": 382830,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Scenes/The_Viking_Village/ReflectionProbe-16.exr"
+    ]
+  },
+  {
+    "sha256": "b8bbe3d53f8a8acd27b8597ea78ec9ead1f39b154a77b1b61bd8e524491d4141",
+    "bytes": 372273,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Scenes/The_Viking_Village/ReflectionProbe-17.exr"
+    ]
+  },
+  {
+    "sha256": "b7d74eaa82399f7fe5727ad5f583940993f57ca66c0ad5e343056165e089164b",
+    "bytes": 390561,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Scenes/The_Viking_Village/ReflectionProbe-18.exr"
+    ]
+  },
+  {
+    "sha256": "156194e4f194cb4103b0205d7b9fad5f4c6311a6b4cf996eab4a6886f96233e9",
+    "bytes": 369416,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Scenes/The_Viking_Village/ReflectionProbe-19.exr"
+    ]
+  },
+  {
+    "sha256": "f26eabbff4d197c553a5b1a192e7ea724c306d647e8ae80f0aeee4b87317b08f",
+    "bytes": 379298,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Scenes/The_Viking_Village/ReflectionProbe-2.exr"
+    ]
+  },
+  {
+    "sha256": "c4a66ea1bd665de9946a2af2faa6e38260ee6a7f5319ad9285882e0112e954ad",
+    "bytes": 386271,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Scenes/The_Viking_Village/ReflectionProbe-20.exr"
+    ]
+  },
+  {
+    "sha256": "2a6cbac41a4ca159082dfdfd901a3a9a29bd57bdaf53ca13564e936e1a4b97d4",
+    "bytes": 399329,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Scenes/The_Viking_Village/ReflectionProbe-21.exr"
+    ]
+  },
+  {
+    "sha256": "327060e697f1a0387c6ff7548165949b591d4f1a8af7cc0b9967a7c250193679",
+    "bytes": 379526,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Scenes/The_Viking_Village/ReflectionProbe-22.exr"
+    ]
+  },
+  {
+    "sha256": "4028be94b0d83684f6bfb2c56a43cf7d08ad8b457fc1c1a074fdad72b5a5ad73",
+    "bytes": 386111,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Scenes/The_Viking_Village/ReflectionProbe-23.exr"
+    ]
+  },
+  {
+    "sha256": "4fcaadc9d84a181f5681539f9d10a864586af9e03379f3a9c47063692b05ba6e",
+    "bytes": 392505,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Scenes/The_Viking_Village/ReflectionProbe-24.exr"
+    ]
+  },
+  {
+    "sha256": "3a8b36ee0022f25de6fcc1f86b4d28ae42dc4fe184287e90262f8ebd0689b2e4",
+    "bytes": 295284,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Scenes/The_Viking_Village/ReflectionProbe-25.exr"
+    ]
+  },
+  {
+    "sha256": "48812b4583182a333b49a1e5438c190609311c2ec665c5f03864db35e4fcc975",
+    "bytes": 359358,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Scenes/The_Viking_Village/ReflectionProbe-3.exr"
+    ]
+  },
+  {
+    "sha256": "923836c237d7ac6d8a6ab74418c4c134bef4b1289590a2e4240c684c0852b28c",
+    "bytes": 391332,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Scenes/The_Viking_Village/ReflectionProbe-4.exr"
+    ]
+  },
+  {
+    "sha256": "1f0de3266e60078f2183d07dc6a0c248b040455679d03469a455cfd86fdb2b78",
+    "bytes": 398862,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Scenes/The_Viking_Village/ReflectionProbe-5.exr"
+    ]
+  },
+  {
+    "sha256": "ba65aa5a7fb7bcee76ef2199e6383e7740f1bbbb75d8e7c209998d405d878cea",
+    "bytes": 372744,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Scenes/The_Viking_Village/ReflectionProbe-6.exr"
+    ]
+  },
+  {
+    "sha256": "ba6d86f839ed785cc2d4044b787178cf8101b5c496c903303ed4fcc88acacd14",
+    "bytes": 369236,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Scenes/The_Viking_Village/ReflectionProbe-7.exr"
+    ]
+  },
+  {
+    "sha256": "7540e26c7f79b5a91315bc5f243677dfbf0d621e1df3c3854600dd21db709408",
+    "bytes": 395828,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Scenes/The_Viking_Village/ReflectionProbe-8.exr"
+    ]
+  },
+  {
+    "sha256": "76761cd6bcd4666393d7afbdf8459556b36cf9a15a8a0938fa9db61cc4f819f1",
+    "bytes": 387950,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Scenes/The_Viking_Village/ReflectionProbe-9.exr"
+    ]
+  },
+  {
+    "sha256": "98d822a85787bf2ba073d8889ef4bf88dc4bd521f6105c357ceeb3aec5e69986",
+    "bytes": 49372,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Standard Assets/Characters/FirstPersonCharacter/Audio/Footstep01.wav"
+    ]
+  },
+  {
+    "sha256": "a1ea7ca04b0753467c3e5563c6ff46540a31d77f81bffad2a2b12c345fd43883",
+    "bytes": 51060,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Standard Assets/Characters/FirstPersonCharacter/Audio/Footstep02.wav"
+    ]
+  },
+  {
+    "sha256": "426179ec94aa76c03b25defa920b8a8967eab61f2862708939f4f1956b72b716",
+    "bytes": 54208,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Standard Assets/Characters/FirstPersonCharacter/Audio/Footstep03.wav"
+    ]
+  },
+  {
+    "sha256": "c2355e96249a131c60e4dbd4a005da3d0e2e5440a7a7d9b48df403dd85ba5618",
+    "bytes": 39646,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Standard Assets/Characters/FirstPersonCharacter/Audio/Footstep04.wav"
+    ]
+  },
+  {
+    "sha256": "f5e03d6c9acebb02811238c7332680a22e8a96fbfe1bb8d2a461be8444548cf6",
+    "bytes": 22370,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Standard Assets/Characters/FirstPersonCharacter/Audio/Jump.wav"
+    ]
+  },
+  {
+    "sha256": "aba3c5dc831f85853d0546a8f6065d63825640ae568b39520c289270cabaed1a",
+    "bytes": 45462,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Standard Assets/Characters/FirstPersonCharacter/Audio/Land.wav"
+    ]
+  },
+  {
+    "sha256": "2d5d1bdcc7d4a73c8b9fc171a14f7970ce74ed4fcc1f71866f69cfb7a185cdf7",
+    "bytes": 19436,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/midgrey.tif"
+    ]
+  },
+  {
+    "sha256": "5b82c91db3a231b4eb407f6d0f9f7fd2998600067740426c7f98afd351a84684",
+    "bytes": 108980,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/SunTemp.tif"
+    ]
+  },
+  {
+    "sha256": "6ade94dcdf72ea03dd4dc1ef544b9ef6d96426e360267c21dca7e96bdb1d5fcf",
+    "bytes": 1883868,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/wood_n.tif",
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/wood_tiled_03_n.tif"
+    ]
+  },
+  {
+    "sha256": "b273fffaf8e186596a2f6a0d01efb9502bee31ba3f901a1da9ea6a4ba66d7358",
+    "bytes": 38340248,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/wood_tiled_01_a.tif"
+    ]
+  },
+  {
+    "sha256": "d5dfccc01641c78789f5a413c0ee64542f7103f0b18793504daf684469202c7f",
+    "bytes": 35488484,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/wood_tiled_02_rotated_a.tif"
+    ]
+  },
+  {
+    "sha256": "070952e9933a9ccc58159b772e1390906bd902f31cf17a0c94e19d35fc79c1a1",
+    "bytes": 29350120,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/wood_tiled_02_rotated_n.tif"
+    ]
+  },
+  {
+    "sha256": "fad91686b3a9a3c27f5def4901aa410a4e2b4919d6d5960aba24fed10384f29a",
+    "bytes": 898656,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/wood_tiled_03_o.tif"
+    ]
+  },
+  {
+    "sha256": "c61a38977b7137ed9fd7658f3ecf326dd473bc09d2d03ee11652aecaed103cdf",
+    "bytes": 9208340,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Buildings/build_boat_01_a.tif"
+    ]
+  },
+  {
+    "sha256": "1bde208ec649ba0134b5634d7727797e1f738f6adf792f995684e34a58021156",
+    "bytes": 1287436,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Buildings/build_boat_01_n.tif"
+    ]
+  },
+  {
+    "sha256": "2786f64d99ecf26fe19b4500b446512137c0c055eabd556694754e8d1483ebf2",
+    "bytes": 703520,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Buildings/build_boat_01_o.tif"
+    ]
+  },
+  {
+    "sha256": "a4be9e28916461e17153cf2fe1291bd42016a5056babac17b72a7a1e09d9bccc",
+    "bytes": 2812028,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Buildings/build_boat_01_sg.tif"
+    ]
+  },
+  {
+    "sha256": "d487f06df07489a7a028c66958d68ee2d7649332f01d0233c994c62a8023277a",
+    "bytes": 207656,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Buildings/build_boat_02_a.tif"
+    ]
+  },
+  {
+    "sha256": "4f125a2b187e8440dfd2fdd6263a9916308c72654bcc37a090039e40843d2fc9",
+    "bytes": 295020,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Buildings/build_boat_02_n.tif"
+    ]
+  },
+  {
+    "sha256": "b94b7a20ae19e467250400ddedf8f97986f490c1e6188e4762622884303198c4",
+    "bytes": 194436,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Buildings/build_boat_02_o.tif"
+    ]
+  },
+  {
+    "sha256": "20b749e9c47a6f3b15558927ad280f47372fef69d7c1093dbdfcd3a3b80dc026",
+    "bytes": 1042328,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Buildings/build_building_01_m.tif"
+    ]
+  },
+  {
+    "sha256": "bd354cf280ea4b8286e8a14c222eb581816ffdded3438ce2253ca747ea2917a4",
+    "bytes": 736540,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Buildings/build_building_01_o.tif"
+    ]
+  },
+  {
+    "sha256": "22be41972fc9d08b16cc1062c7bdbdb1b30c1d97e8edbc6afec8c296f91ed0f6",
+    "bytes": 948452,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Buildings/build_building_02_o.tif"
+    ]
+  },
+  {
+    "sha256": "dc6bbe3bc3cab7835daa50b3ecb09c6932b2a5d3d5f9e74a5f91f3e8d858bdd9",
+    "bytes": 4250736,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Buildings/build_crane_01_a.tif"
+    ]
+  },
+  {
+    "sha256": "c8b38cf2c1b421bcb1026e35462076ffd65551939037e395342a9b23821f87b2",
+    "bytes": 3104216,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Buildings/build_crane_01_n.tif"
+    ]
+  },
+  {
+    "sha256": "15e0abc040038f87dc8ae11bc5064a1e5c7563d5def6a81c7f1a80b8dae02f0f",
+    "bytes": 256884,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Buildings/build_crane_01_o.tif"
+    ]
+  },
+  {
+    "sha256": "9db9c8a924b90099f430ac238c314c468b7ebdfb76dfab6332d98c293458b44e",
+    "bytes": 3522860,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Buildings/build_crane_01_sg.tif"
+    ]
+  },
+  {
+    "sha256": "8dc4d66cdbdc37f53f38577b1cec83980914031ea6cec5e61d6397405fc36649",
+    "bytes": 5922552,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Buildings/build_crane_02_n.tif"
+    ]
+  },
+  {
+    "sha256": "98a3d0db2cec68b3b9b470c7b6d65b77f0b0a00563bb454a857474708936da28",
+    "bytes": 1669060,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Buildings/build_crane_02_o.tif"
+    ]
+  },
+  {
+    "sha256": "f9b0490f5301dae252da356c79d288b2d4ac290b2c63e80584a97591f64b9fa3",
+    "bytes": 2940780,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Buildings/build_crane_02_sg.tif"
+    ]
+  },
+  {
+    "sha256": "0d5b2ac91c8137b83c6e7713e22777ce164738c0204a6d741bfbf0c0be4e5413",
+    "bytes": 2725372,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Buildings/build_dragonhead_01_a.tif"
+    ]
+  },
+  {
+    "sha256": "6fc7f5506aed626af646b5c071bdd2ce5f1f79fdf75cb298e2c297d59901d2ae",
+    "bytes": 1281820,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Buildings/build_dragonhead_01_n.tif"
+    ]
+  },
+  {
+    "sha256": "fc2c6ab4144a5ecc380b06542ca41dc600fb7599776c8e55610557d9736b0cb0",
+    "bytes": 92644,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Buildings/build_dragonhead_01_o.tif"
+    ]
+  },
+  {
+    "sha256": "6fa915dd68be5e852f4956c54448ef062ebb21f36c452a742519fe2528dc0822",
+    "bytes": 153424,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Buildings/build_gate_01_a.tif"
+    ]
+  },
+  {
+    "sha256": "cf657067ee04c757476eba820ce87af9b8ea61c934ef823dc2d06b848085866f",
+    "bytes": 1407900,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Buildings/build_gate_01_n.tif"
+    ]
+  },
+  {
+    "sha256": "a4dae35192b4908da5936744909f584b6fdb89a9764223d125d2cf37f55f4f05",
+    "bytes": 184312,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Buildings/build_gate_01_o.tif"
+    ]
+  },
+  {
+    "sha256": "905d5b53041034d50e56b14e688bbdf2e7f1ff5326c93faea728fb0a1d57e95e",
+    "bytes": 1308624,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Buildings/build_gate_02_a.tif"
+    ]
+  },
+  {
+    "sha256": "0a645b1872230837b3ce83b85a4f3e92cb45fbf65ead39e419e18f8c2db5f474",
+    "bytes": 769668,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Buildings/build_gate_02_n.tif"
+    ]
+  },
+  {
+    "sha256": "3a9876e149b4f66b603b67f421162c5f2a7af6dcf367412a927571e2ae4a7f48",
+    "bytes": 79388,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Buildings/build_gate_02_o.tif"
+    ]
+  },
+  {
+    "sha256": "6f357b129a2efd8e858ab2830346825ac1dfbb0d4b41c30495843ea32afccc4c",
+    "bytes": 2681388,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Buildings/build_gate_02_sg.tif"
+    ]
+  },
+  {
+    "sha256": "1f598cb3436779407f6b02b420c27a85b604b84a7489ff3bc075d24ffb804f2f",
+    "bytes": 277144,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Buildings/build_strawroofs_01_o.tif"
+    ]
+  },
+  {
+    "sha256": "32ee36f4a1d601d5061a5068f3c199bfa9a77ed7fec8930506035d302f40b853",
+    "bytes": 86036,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Buildings/build_strawroofs_02_n.tif"
+    ]
+  },
+  {
+    "sha256": "e524fd298e342971d04488715b1f5776988aca02d8e96c7f944bd5e34878bdde",
+    "bytes": 5264308,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Buildings/build_tower_01_a.tif"
+    ]
+  },
+  {
+    "sha256": "14a061e4301e6514053ed78e740a9a713de190fad609fc96c63ea7c4610335d4",
+    "bytes": 16671940,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Buildings/build_tower_01_n.tif"
+    ]
+  },
+  {
+    "sha256": "6e544e642f2611dfe290905f32aaebb0d49ed945eca1e45f8cb6e15b76a3afd0",
+    "bytes": 4408148,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Buildings/build_tower_01_o.tif"
+    ]
+  },
+  {
+    "sha256": "36b0e7b1f25c1a1580a7413a516f238892d38ddd302a25f9bac770e4395f44d9",
+    "bytes": 2786116,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Buildings/build_tower_01_SG.tif"
+    ]
+  },
+  {
+    "sha256": "55e94eb5e7e91247660806cbb3639bb026403761d281957ec74b356b68f0999c",
+    "bytes": 702564,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Buildings/build_tower_02_a.tif"
+    ]
+  },
+  {
+    "sha256": "7d259c8db4695d253b1715b856494ede0fd8a4cdcc6bd661c4bfe27fbcc20de1",
+    "bytes": 4963516,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Buildings/build_tower_02_n.tif"
+    ]
+  },
+  {
+    "sha256": "d8d67392486e285af44ff4a4a32776fe6a9aa079df76194f32255663e3659e01",
+    "bytes": 144612,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Buildings/build_tower_02_o.tif"
+    ]
+  },
+  {
+    "sha256": "73eb4781238ae0340aaafe5e8982ec8ce149610cde99cf3c71eb2838c856e6f6",
+    "bytes": 1841328,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Buildings/build_tower_03_a.tif"
+    ]
+  },
+  {
+    "sha256": "bbeae45c01ce8eeeb424173f28b6b162a428ccd334fffa933fa508b5f89a20a5",
+    "bytes": 998816,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Buildings/build_tower_03_n.tif"
+    ]
+  },
+  {
+    "sha256": "4d001d8fa04084e0cca85eeae5ef9aa2e722bb5ac35e5842f489c858c037867c",
+    "bytes": 105400,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Buildings/build_tower_03_o.tif"
+    ]
+  },
+  {
+    "sha256": "81a5e7d07ed50a2e95a875a4d9577d9fcbf16ff7ef1ce17e80797c861b287b21",
+    "bytes": 2054568,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Buildings/build_tower_03_sg.tif"
+    ]
+  },
+  {
+    "sha256": "5913bc64be441c529c79128db14ea62cb3b49cbee85d6964ef0dea34d379bc9a",
+    "bytes": 4867720,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Buildings/build_village_fence_01_a.tif"
+    ]
+  },
+  {
+    "sha256": "f0380697262e7f202ee463eb85427f5830d499de46f0ed154925df283d3f64a7",
+    "bytes": 308148,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Buildings/build_village_fence_01_n.tif"
+    ]
+  },
+  {
+    "sha256": "5957e75743e5b8432d944a91bb0a1e6b1dd3c11493bf3178d32087a87bdfbfe7",
+    "bytes": 320488,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Buildings/build_village_fence_01_o.tif"
+    ]
+  },
+  {
+    "sha256": "40d9cf9af086c4874bb393d5680c498f8b83172d42f96e9b5fcf2d973e0aaf4a",
+    "bytes": 1898724,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Buildings/build_village_fence_01_sg.tif"
+    ]
+  },
+  {
+    "sha256": "fe98f10edb048eefe915f81d8d59302d77cdd38c870d914f68007431856f8855",
+    "bytes": 6804372,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Props/prop_barrelbucketboardlogpile_01_d.tif"
+    ]
+  },
+  {
+    "sha256": "15f55b7cc59a76c9564e62cd1b6954b28f66526328edaf772eb570005616b9cf",
+    "bytes": 143460,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Props/prop_barrelbucketboardlogpile_01_m.tif"
+    ]
+  },
+  {
+    "sha256": "7f9f23b9e0c84f2fe8b4f565f336b548cf394924548a2200f182645b91ebe9dc",
+    "bytes": 7495188,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Props/prop_barrelbucketboardlogpile_01_n.tif"
+    ]
+  },
+  {
+    "sha256": "7ef48aede4d0bbcdd6f74dd9f778e83d23d7ba660ac3dd99b18f2245a5a26138",
+    "bytes": 3429796,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Props/prop_barrelbucketboardlogpile_01_o.tif"
+    ]
+  },
+  {
+    "sha256": "e8270f9d011ef5cc0c2f8044732b20c023fd27087dae887b7e4d1096e86e89a6",
+    "bytes": 2750252,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Props/prop_barrelbucketboardlogpile_01_sg.tif"
+    ]
+  },
+  {
+    "sha256": "a0af4a358e6577aec5fc412b61af3a13d43f3723ad219604d8dfdf9802dd78ca",
+    "bytes": 10934840,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Props/prop_barrel_01_a.tif"
+    ]
+  },
+  {
+    "sha256": "9f7b1178cbbd165f13cce248640810c97b7c9709a017de3c111ac5511aa833ea",
+    "bytes": 114044,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Props/prop_barrel_01_m.tif"
+    ]
+  },
+  {
+    "sha256": "4485a488e263935fa19aa6cdc9e1f683b2869359e06804a7a559677f50d8d59d",
+    "bytes": 524216,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Props/prop_barrel_01_n.tif"
+    ]
+  },
+  {
+    "sha256": "cf81cfb107ad2b81761925f7fd0f74744853184843dd573db072cdc90436baa6",
+    "bytes": 140232,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Props/prop_barrel_01_o.tif"
+    ]
+  },
+  {
+    "sha256": "3bddc6cfd516bcccb291b6c22b2d9488a72f3ae06e642f03249419542a95ab09",
+    "bytes": 418076,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Props/prop_barrel_01_sg.tif"
+    ]
+  },
+  {
+    "sha256": "ecbf85bbe8a5038a591bc93db3da1d268ba1c44508d89565f499337a6dea1f60",
+    "bytes": 8248324,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Props/prop_boardwalk_01_d.tif"
+    ]
+  },
+  {
+    "sha256": "6b12fefc90baadb59f2220511c7df860cf4deeb863c35e8ab4e9bc9db6f0f6ff",
+    "bytes": 6120100,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Props/prop_boardwalk_01_n.tif"
+    ]
+  },
+  {
+    "sha256": "fe6122828e2031559b473d0ecdb818d40ea0aa532d1e0f79fd9e82e373b4b200",
+    "bytes": 447096,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Props/prop_boardwalk_01_o.tif"
+    ]
+  },
+  {
+    "sha256": "f0938360d622fcd7dfb054a6c493ac270cd48dbba7c0d419b0b6b774d882447f",
+    "bytes": 981736,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Props/prop_boardwalk_01_sg.tif"
+    ]
+  },
+  {
+    "sha256": "f487239565598e6f472223989be3dec3a3e825cf9cd922243605c153eba2c840",
+    "bytes": 30671388,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Props/prop_boulderrunemenhirskull_01_d.tif"
+    ]
+  },
+  {
+    "sha256": "3677df6f3a03d0d1795a2697978061812a872045c154b9a05589146913db3551",
+    "bytes": 30028376,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Props/prop_boulderrunemenhirskull_01_n.tif"
+    ]
+  },
+  {
+    "sha256": "d559d362f44fe1c95b5791dabc912c08ab8fa0dd2fe3a7e824e577f8a38caf41",
+    "bytes": 10387964,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Props/prop_boulderrunemenhirskull_01_sg.tif"
+    ]
+  },
+  {
+    "sha256": "52614043a0af6be8ee9e5afabdceb7decfdfe2c625303f05ab079f9b63fcb05d",
+    "bytes": 6845312,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Props/prop_boulder_01_d.tif"
+    ]
+  },
+  {
+    "sha256": "e81aab1605c1089a9e48ff0fee252d5720713e19274ebe487062736dc15e9f06",
+    "bytes": 6473516,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Props/prop_boulder_01_n.tif"
+    ]
+  },
+  {
+    "sha256": "600ee66267a1a4238805ce78f1e2c005a7bf9d0b4e50181791ceb68e1ffb7c0a",
+    "bytes": 4575336,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Props/prop_bucket_01_a.tif"
+    ]
+  },
+  {
+    "sha256": "26574332056a41b7c68531f94bbf9eda4e13532876524a2f9003bdaa6e197c46",
+    "bytes": 39180,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Props/prop_bucket_01_m.tif"
+    ]
+  },
+  {
+    "sha256": "d93504954d090a8f76af02b73ca93dd74e214e3f9f2572e47661d1782ecbc410",
+    "bytes": 1886488,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Props/prop_bucket_01_n.tif"
+    ]
+  },
+  {
+    "sha256": "248832b767a26da9e4e01d3e246ad482d1aad874494c1eba7bca918b50ef7578",
+    "bytes": 187488,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Props/prop_bucket_01_o.tif"
+    ]
+  },
+  {
+    "sha256": "be56ea3227cc4c1e937722daae73b480bad4133a47a159b9bd48b0a73355ac13",
+    "bytes": 1005600,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Props/prop_bucket_01_sg.tif"
+    ]
+  },
+  {
+    "sha256": "e05c293f004f9a5d7604b5862b83822fe56f247cfe081fa38951e84fc9128a98",
+    "bytes": 10591688,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Props/prop_fence_02_a.tif"
+    ]
+  },
+  {
+    "sha256": "52f5cb6d49f5f8a8fef63d10ffa978684d13a7ef09b7f436b44ea1fa492e3afe",
+    "bytes": 149768,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Props/prop_fence_02_n.tif"
+    ]
+  },
+  {
+    "sha256": "06f7399e297ff027c7daecd9c10731a8c994a8cfc2f0c9601429753a62e0d61d",
+    "bytes": 59916,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Props/prop_fence_02_o.tif"
+    ]
+  },
+  {
+    "sha256": "48cac779a8bb462661070a03014b508bd3e220710f2ab77de8bafcb02245f2ab",
+    "bytes": 1010468,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Props/prop_fish_01_d.tif"
+    ]
+  },
+  {
+    "sha256": "c644b0efd7a0f5aaa955710cd65e91f8d66bb0c3478cabf8c34b4fc57153401a",
+    "bytes": 351132,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Props/prop_fish_01_n.tif"
+    ]
+  },
+  {
+    "sha256": "04a8ea7e0288597fd92562394220e3e2b5adddc1f721f87e430fd4c656d17707",
+    "bytes": 800696,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Props/prop_fish_01_sg.tif"
+    ]
+  },
+  {
+    "sha256": "d46a41653f9a73e5eaebb01ef0a585c32ae093144c44d54a5aa493a1424ee79e",
+    "bytes": 5867448,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Props/prop_logpile_01_d.tif"
+    ]
+  },
+  {
+    "sha256": "00db4a1a142bd48b10c4fba7114d339d9b45c31c4c6935eaace14fb3d58ad507",
+    "bytes": 15026544,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Props/prop_rune_01_d.tif"
+    ]
+  },
+  {
+    "sha256": "e95ebed20abed5e9cb2f2c49ab76a5ea15b4a8949cbf2a52999c8c1d1f1272fc",
+    "bytes": 8794688,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Props/prop_rune_01_n.tif"
+    ]
+  },
+  {
+    "sha256": "c4517105a54e294e5a17380c384836b399a597c8642850b140fbac7a2b73a97b",
+    "bytes": 6987364,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Props/prop_rune_01_sg.tif"
+    ]
+  },
+  {
+    "sha256": "fae108cfea46037566574297345a76cb982108d14a47af17939c23085d4fc5a9",
+    "bytes": 20488640,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Props/prop_shieldmenhirswordshovelhalberdfish_d.tif"
+    ]
+  },
+  {
+    "sha256": "520d9412640ca1937e99f39bd90085c4ce61ee590d83d0b7d0cb4eb07c79eccc",
+    "bytes": 18380032,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Props/prop_shieldmenhirswordshovelhalberdfish_n.tif"
+    ]
+  },
+  {
+    "sha256": "8913eff5e8ffbc16c2f5f7ac4815ff6fabda451f200bd35d956994cd05aaa3b0",
+    "bytes": 2915900,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Props/prop_shieldmenhirswordshovelhalberdfish_o.tif"
+    ]
+  },
+  {
+    "sha256": "1d43cd5e8c222c1d1695b99e20a433b28334f8f129dfbc5f74c917d970d6afa2",
+    "bytes": 27478596,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Props/prop_shieldmenhirswordshovelhalberdfish_sg.tif"
+    ]
+  },
+  {
+    "sha256": "61aec4d8faf1a581f5af4c5c543994eabde422348011147ed71ae9c6eb02b508",
+    "bytes": 4478356,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Props/prop_shield_01_d.tif"
+    ]
+  },
+  {
+    "sha256": "4465ae148f849333840f5e933e29e860e13bcaeec05902401edc314d48a1c966",
+    "bytes": 3908800,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Props/prop_shield_01_n.tif"
+    ]
+  },
+  {
+    "sha256": "ada38ebb51bc399f1a3a8b53e352b305f977d0a7febd98fadbf9559df75dc93a",
+    "bytes": 5668692,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Props/prop_shield_01_sg.tif"
+    ]
+  },
+  {
+    "sha256": "12950a6018bec059cfa18b25086e0e5ec1513269a9da4fe0ef1a924f4f92d204",
+    "bytes": 4695804,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Props/prop_shield_02_d.tif"
+    ]
+  },
+  {
+    "sha256": "919b6999a9d6d3dcf9c2339f789b37525eff7b5438682383de3e6e2a51031363",
+    "bytes": 223664,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Props/prop_shield_02_o.tif"
+    ]
+  },
+  {
+    "sha256": "2b84d34131a2734fb32d46cf26b771e7f8d60ec9e3eeae1f61bc697d9ced4f0b",
+    "bytes": 1275480,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Props/prop_shield_03_a.tif"
+    ]
+  },
+  {
+    "sha256": "f9ab2e6e91bbc4a5ffbff8f4fcac8296074df8822ee3c94dc7cf13f083034b69",
+    "bytes": 771088,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Props/prop_shield_03_o.tif"
+    ]
+  },
+  {
+    "sha256": "1b92240ec8f357685a98b24e2b8ed69aab67f68acc830c3a104134dd2575f85e",
+    "bytes": 3033788,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Props/prop_skull_01_d.tif"
+    ]
+  },
+  {
+    "sha256": "3c1f781f6a5584b27f4c5e7f0f92bb657918e9ce3c77fccc2befe1de2bc772fb",
+    "bytes": 1287348,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Props/prop_skull_01_n.tif"
+    ]
+  },
+  {
+    "sha256": "51025b3e638295697a61c5dde805a793b02873d89f6b15b91a97623739736a08",
+    "bytes": 255404,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Props/prop_skull_01_o.tif"
+    ]
+  },
+  {
+    "sha256": "35c6c29a4eb6ee144e989c5e82ae5811aed401ee65dca655a1bfe481f5deae76",
+    "bytes": 929352,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Props/prop_skull_01_sg.tif"
+    ]
+  },
+  {
+    "sha256": "ed0a16381a0030847c10501278e42800baf6f917bb29827063bdc79b2c1c5e26",
+    "bytes": 26300,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Props/prop_skull_02_d.tif"
+    ]
+  },
+  {
+    "sha256": "eedd9a07478e882cf9f1f22050931db6c0c03f379c72ed75eefe4132f23697d3",
+    "bytes": 195064,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Skies/Daytime/Cloud_01.tif"
+    ]
+  },
+  {
+    "sha256": "c08097abea3aca9540c0c887f8ec36f60cbe8864a1df16c762711c24bef6a0d7",
+    "bytes": 55918139,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Skies/Daytime/SunsetSkyboxHDR.hdr"
+    ]
+  },
+  {
+    "sha256": "fd1df360fa3991d7dba25674e7ce46ae35e061f599ffe53bfad2c4ba314f16f5",
+    "bytes": 111788,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Terrain/terrain_01_m.tif"
+    ]
+  },
+  {
+    "sha256": "5be9680f1ada0c64b3f64e373874926ae7b276664f004baf09e067c7aabd2fa8",
+    "bytes": 13616124,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Terrain/terrain_01_n.tif"
+    ]
+  },
+  {
+    "sha256": "b2daa0b71083c7a13ef61a44b92405e125ee6eb5270aa4e3e544d431b51c0452",
+    "bytes": 3849196,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Terrain/terrain_01_o.tif"
+    ]
+  },
+  {
+    "sha256": "d3dde7b4a2bd5b8fd2f87e974e167f9e9fad7fc1b6b3767d3a64629e9404c667",
+    "bytes": 2194460,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Terrain/terrain_01_o_highpassed.tif"
+    ]
+  },
+  {
+    "sha256": "c9910e5fb473c48480b2a5ca5ee56ede4e3e14ad063d2ef5826f6f2c8b7decab",
+    "bytes": 45441220,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Terrain/terrain_far_01_a2.tif"
+    ]
+  },
+  {
+    "sha256": "62beb116d64bcdfeac4360d2a43cd97f6e75d30bb95ae8f4e3e742a2e858aab5",
+    "bytes": 3807984,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Terrain/terrain_far_01_sg.tif"
+    ]
+  },
+  {
+    "sha256": "9f3ed1a569e313605b919abbe0028313805faaa202a2133e5fdc2c1c9aa9cf88",
+    "bytes": 11839784,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Terrain/terrain_grass_01_a.tif"
+    ]
+  },
+  {
+    "sha256": "b2ad6f6c2bd38e1f7a0e99b7edb5af3a4145ca9b92285b6c14e0b4454ac563b8",
+    "bytes": 21160444,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Terrain/terrain_grass_01_a_darker.tif"
+    ]
+  },
+  {
+    "sha256": "7e8ac4bc59bfa01f5678a8a7aaf93c486d378ba8a4dd1611e168c5e1dd5ed30f",
+    "bytes": 11528572,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Terrain/terrain_grass_01_n.tif"
+    ]
+  },
+  {
+    "sha256": "beca946f84f99e546ea7752263a60bd517df981af5874b299cf43e3e25df1099",
+    "bytes": 4631220,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Terrain/terrain_grass_01_sg.tif"
+    ]
+  },
+  {
+    "sha256": "bf83388b3550cfb4e8427e95b78f14d46f2dd9daa6081070fa4edcbfbc992c1e",
+    "bytes": 4884712,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Terrain/terrain_mudslide_01_a.tif"
+    ]
+  },
+  {
+    "sha256": "e8513812d0762dad6166abfa1b16c561d4656e98a760c1514e1e36d6afcfee1f",
+    "bytes": 4927104,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Terrain/terrain_mudslide_01_n.tif"
+    ]
+  },
+  {
+    "sha256": "e99a82654c580b907435a28bf94975e3a8464b687cc5167a75e53496189c4748",
+    "bytes": 4609144,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Terrain/terrain_mudslide_01_sg.tif"
+    ]
+  },
+  {
+    "sha256": "b0929a86397986b39736c4d49beb7c231abeb986dd283d9ac299feccad04bf0a",
+    "bytes": 13192300,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Terrain/terrain_wetmud_01_a.tif"
+    ]
+  },
+  {
+    "sha256": "dfb9d3d8e6638af15eff4b4518d59ff5b63aea8d6d7d85ec1cb4c58a54811c8b",
+    "bytes": 9956120,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Terrain/terrain_wetmud_01_n.tif"
+    ]
+  },
+  {
+    "sha256": "edc3991e371c3b212018045cbfdd6d5246b33045c773239f93a64c9bb8179b40",
+    "bytes": 5726176,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Terrain/terrain_wetmud_01_sg.tif"
+    ]
+  },
+  {
+    "sha256": "1e8f6edc809659dc33bff8e6785782be388c751f00a58113460e3e0c89ffc0b1",
+    "bytes": 265608,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Vegetation/veg_foliage_01_d.tif"
+    ]
+  },
+  {
+    "sha256": "503b0a9632a31aa1fdf5a116040b95a9de996d46ce0b314800c2ddc7a90ce7f5",
+    "bytes": 5948816,
+    "status": "restored",
+    "origin": "existing GitHub repository",
+    "paths": [
+      "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Vegetation/veg_grass_01_d.tif"
+    ]
+  }
+]

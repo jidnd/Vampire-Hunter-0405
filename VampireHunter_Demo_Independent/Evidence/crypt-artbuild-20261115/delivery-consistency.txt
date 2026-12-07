@@ -1,0 +1,6 @@
+PASS source/stage byte equality and matching Crypt file sets: 447 files
+PASS five shared runtime scripts unchanged
+PASS post-processing component references saved
+PASS Windows package dependencies exist
+Package manifest: 231 files
+Changed/new files compared with previous package: 8

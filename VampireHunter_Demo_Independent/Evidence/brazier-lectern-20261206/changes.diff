@@ -1,0 +1,166 @@
+--- before/VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptBuilder.cs
++++ after/VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptBuilder.cs
+@@ -20,7 +20,7 @@
+     static System.Random random;
+     static int groundLayer;
+     [MenuItem("Vampire Demo/Crypt/Build 04 and 05")]
+-    public static void BuildMenu(){Build(false);CryptCombatIntegration.Install();CryptFreeAssetPass.ApplyIfAvailable();}
++    public static void BuildMenu(){Build(false);CryptCombatIntegration.Install();CryptFreeAssetPass.ApplyIfAvailable();CryptBrazierLecternPass.ApplyIfAvailable();}
+     public static void BuildBatch(){BuildMenu();EditorApplication.Exit(0);}
+     [MenuItem("Vampire Demo/Crypt/Build Windows Playtest")]
+     public static void BuildPlayerBatch()
+--- before/VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptFreeAssetPass.cs
++++ after/VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptFreeAssetPass.cs
+@@ -68,7 +68,7 @@
+         }
+         return AssetDatabase.LoadAssetAtPath<Texture2D>(path);
+     }
+-    static Material MakeMaterial(MaterialSpec spec,string directory,string name)
++    public static Material MakeMaterial(MaterialSpec spec,string directory,string name)
+     {
+         var m=new Material(Shader.Find("Universal Render Pipeline/Lit")){name=name};
+         var color=spec.color;m.SetColor("_BaseColor",new Color(color[0],color[1],color[2],color[3]));
+--- before/VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptEffectsBuildVerification.cs
++++ after/VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptEffectsBuildVerification.cs
+@@ -76,6 +76,14 @@
+                 Check(art.originals.Where(s=>s.filter && s.filter.sharedMesh!=s.mesh).All(s=>s.renderer.sharedMaterial.GetTexture("_BaseMap") && s.renderer.sharedMaterial.GetTexture("_BumpMap")),"packaged stone floor retains scanned color and normal textures");
+                 Check(art.torches.SelectMany(t=>t.GetComponentsInChildren<ParticleSystem>()).Any(p=>p.isPlaying && p.particleCount>0),"packaged imported torch prefabs emit live fire particles");
+             }
++            var furnishings=FindObjectOfType<CryptBrazierLecternSet>();
++            if(furnishings)
++            {
++                Check(furnishings.braziers.Length==9 && furnishings.lectern,"packaged scene retains nine detailed iron braziers and the open-book lectern");
++                Check(furnishings.GetComponentsInChildren<MeshRenderer>().All(r=>r.sharedMaterial.shader.isSupported && r.sharedMaterial.GetTexture("_BaseMap") && r.sharedMaterial.GetTexture("_BumpMap")),"packaged replacement models retain supported textured URP materials");
++                Check(furnishings.GetComponentsInChildren<ParticleSystem>().All(p=>p.isPlaying && p.particleCount>0 && p.GetComponent<Renderer>().sharedMaterial.GetTexture("_BaseMap")),"packaged braziers emit live alpha-textured flame and embers");
++                Check(furnishings.stoppedEffects.All(e=>!e.activeInHierarchy) && FindObjectsOfType<CryptInteractable>().Any(t=>t.action=="record"),"packaged scene stops the old block fire and preserves the notes investigation target");
++            }
+             yield return new WaitForSeconds(1.8f);
+             Check(!FindObjectsOfType<CryptEffects>().Any(),"all temporary packaged effects expire");
+         }
+--- before/Tools/convert_crypt_cc0_models.cjs
++++ after/Tools/convert_crypt_cc0_models.cjs
+@@ -4,10 +4,10 @@
+ const fs=require('fs'),path=require('path'),zlib=require('zlib');
+ const {pathToFileURL}=require('url');
+ const root=path.resolve(__dirname,'..');
+-const source=path.join(root,'VampireHunter_Demo_Independent/Evidence/free-assets-20261206/source-downloads');
+-const output=path.join(root,'VampireHunter_Demo_Independent/Assets/Crypt/Art/ThirdParty/TevyCC0');
++const source=path.resolve(process.argv[3]||path.join(root,'VampireHunter_Demo_Independent/Evidence/free-assets-20261206/source-downloads'));
++const output=path.resolve(process.argv[4]||path.join(root,'VampireHunter_Demo_Independent/Assets/Crypt/Art/ThirdParty/TevyCC0'));
+ const decoderDir=path.resolve(process.argv[2]);
+-const slugs=['vault-pillar','dungeon-stone-pillar','crypt-altar-with-candles','weathered-round-top-gravestone','weathered-pointed-top-gravestone','weathered-stone-cross-gravestone'];
++const slugs=process.argv[5]?process.argv[5].split(','):['vault-pillar','dungeon-stone-pillar','crypt-altar-with-candles','weathered-round-top-gravestone','weathered-pointed-top-gravestone','weathered-stone-cross-gravestone'];
+ function png(width,height,rgba){
+  const table=Array.from({length:256},(_,n)=>{for(let i=0;i<8;i++)n=(n&1)?0xedb88320^(n>>>1):n>>>1;return n>>>0;});
+  const chunk=(type,data)=>{const bytes=Buffer.concat([Buffer.from(type),data]);let crc=0xffffffff;for(const b of bytes)crc=table[(crc^b)&255]^(crc>>>8);const head=Buffer.alloc(4),tail=Buffer.alloc(4);head.writeUInt32BE(data.length);tail.writeUInt32BE((crc^0xffffffff)>>>0);return Buffer.concat([head,bytes,tail]);};
+@@ -30,6 +30,7 @@
+  const {MeshoptDecoder}=await import(pathToFileURL(path.join(decoderDir,'meshopt_decoder.mjs')).href);await MeshoptDecoder.ready;
+  const Basis=await require(path.join(decoderDir,'basis_transcoder.js'))({wasmBinary:fs.readFileSync(path.join(decoderDir,'basis_transcoder.wasm'))});Basis.initializeBasis();
+  for(const slug of slugs){
++  const info=JSON.parse(fs.readFileSync(path.join(source,slug,'source.json'),'utf8'));
+   const bytes=fs.readFileSync(path.join(source,slug,'source.glb'));if(bytes.toString('ascii',0,4)!=='glTF')throw Error('Not GLB');
+   const len=bytes.readUInt32LE(12),gltf=JSON.parse(bytes.toString('utf8',20,20+len)),bin=bytes.subarray(28+len);
+   const dir=path.join(output,slug);fs.mkdirSync(dir,{recursive:true});
+@@ -57,7 +58,7 @@
+   const parts=[];
+   function visit(id,parent){
+    const node=gltf.nodes[id],world=multiply(parent,local(node));
+-   if(node.mesh!==undefined)for(const [i,primitive] of gltf.meshes[node.mesh].primitives.entries()){
++   if(node.mesh!==undefined&&(!info.nodePrefix||(node.name||'').startsWith(info.nodePrefix)))for(const [i,primitive] of gltf.meshes[node.mesh].primitives.entries()){
+     if((primitive.mode??4)!==4)throw Error('Expected triangle mesh');
+     const a=primitive.attributes,pos=access(a.POSITION),norm=a.NORMAL!==undefined?access(a.NORMAL):[],uv=a.TEXCOORD_0!==undefined?access(a.TEXCOORD_0):pos.map(()=>[0,0]),colors=a.COLOR_0!==undefined?access(a.COLOR_0):pos.map(()=>[1,1,1,1]);
+     const triangles=primitive.indices!==undefined?access(primitive.indices).flat():Array.from({length:pos.length},(_,i)=>i);
+@@ -68,7 +69,7 @@
+   }
+   const scene=gltf.scenes[gltf.scene||0];for(const node of scene.nodes)visit(node,identity());
+   const result={slug,materials,parts};fs.writeFileSync(path.join(dir,'model.json'),JSON.stringify(result));
+-  const info=JSON.parse(fs.readFileSync(path.join(source,slug,'source.json'),'utf8'));fs.writeFileSync(path.join(dir,'SOURCE.txt'),`${info.name}\nhttps://tevy.dev/models/${slug}\nLicense: CC0-1.0\nOriginal SHA-256: ${info.files[0].sha256}\nConverted offline from pinned v1 GLB; no external code or runtime downloads.\n`);
++  fs.writeFileSync(path.join(dir,'SOURCE.txt'),`${info.name}\n${info.sourceUrl||'https://tevy.dev/models/'+slug}\nLicense: CC0-1.0\nOriginal SHA-256: ${info.files[0].sha256}\nSubset: ${info.nodePrefix||'all nodes'}\nConverted offline from archived GLB; no external code or runtime downloads.\n`);
+   console.log(slug,parts.length,'parts',parts.reduce((s,p)=>s+p.triangles.length/3,0),'triangles');
+  }
+ })().catch(error=>{console.error(error);process.exitCode=1;});
+--- before/Docs/03_Management/workflow_state.json
++++ after/Docs/03_Management/workflow_state.json
+@@ -2,7 +2,7 @@
+   "schema_version": 1,
+   "updated_date": "2026-12-06",
+   "phase": "Phase2_S01_Review",
+-  "next_action": "试玩免费素材换模版04/05，确认石柱、祭坛、墓碑、石地面与骷髅/符文/火把的观感及遮挡；131项场景/玩法回归与16项包内检查通过，完整实体键鼠、全角度及长期性能待验，Testing。",
++  "next_action": "试玩火盆与阅读台免费替换版04/05，确认三脚铁火盆、展开书本、URP材质及局部灯光；21项换模、33项场景、29项玩法和20项包内检查通过，完整实体键鼠与长期性能待验，Testing。",
+   "systems": [
+     {
+       "id": "S01",
+@@ -298,8 +298,8 @@
+     "crypt_status": "Testing",
+     "crypt_playmode": "Passed55NewMotionIntegrationChecks_NoRuntimeErrors",
+     "crypt_scene": "Assets/Crypt/Generated/Crypt_04_05.unity",
+-    "crypt_evidence": "VampireHunter_Demo_Independent/Evidence/free-assets-20261206/REPORT.md",
+-    "crypt_scope_evidence": "Docs/03_Management/Review_Evidence/CRYPT_FREE_ASSETS_20261206.md",
++    "crypt_evidence": "VampireHunter_Demo_Independent/Evidence/brazier-lectern-20261206/REPORT.md",
++    "crypt_scope_evidence": "Docs/03_Management/Review_Evidence/CRYPT_BRAZIER_LECTERN_20261206.md",
+     "crypt_experience_version": 2,
+     "crypt_four_fixes_status": "Testing",
+     "crypt_polish_status": "Testing",
+@@ -355,8 +355,12 @@
+     "crypt_free_assets_status": "Testing",
+     "crypt_free_assets_evidence": "VampireHunter_Demo_Independent/Evidence/free-assets-20261206/REPORT.md",
+     "crypt_free_assets_build": "VampireHunter_Demo_Independent/Builds/CryptFreeAssets_20261206/Play_From04.cmd",
+-    "crypt_free_assets_validation": "14 art + 33 scene + 29 gameplay + 55 integration + 16 packaged checks passed; build 0 errors / 10 warnings; native full playthrough and long-term performance pending."
++    "crypt_free_assets_validation": "14 art + 33 scene + 29 gameplay + 55 integration + 16 packaged checks passed; build 0 errors / 10 warnings; native full playthrough and long-term performance pending.",
++    "crypt_furnishings_status": "Testing",
++    "crypt_furnishings_evidence": "VampireHunter_Demo_Independent/Evidence/brazier-lectern-20261206/REPORT.md",
++    "crypt_furnishings_build": "VampireHunter_Demo_Independent/Builds/CryptBrazierLectern_20261206/Play_From04.cmd",
++    "crypt_furnishings_validation": "21 furnishing + 33 scene + 29 gameplay + 20 packaged checks passed; build 0 errors / 10 warnings; native complete playthrough and long-term performance pending."
+   },
+-  "demo_summary": "04/05已接入方案B免费定向换模：20根石柱、雕刻祭坛、6座墓碑、108块地面网格及现有骷髅/符文/火把/木柱装饰；原碰撞、导航与互动保持。131项场景/玩法检查和16项实际包内检查通过，Windows构建0错误/10警告。外观、全角度实体键鼠与长期性能待验，Testing。",
+-  "environment_summary": "Windows Unity 2022.3.62f3 / URP 14.0.12 / D3D11。当前换模版131项Editor/Play Mode检查及16项WindowsPlayer包内检查通过，构建0错误/10警告；实际相机截图已保存，原生完整通关与长期性能待验。"
++  "demo_summary": "04/05原方块火盆9处和阅读台1处已换成免登录CC0模型，完成URP贴图、柔边火焰和灯光适配；原Voss调查、碰撞、导航及前一批场景素材保留。103项检查通过，Windows构建0错误/10警告；完整人工与长期性能待验，Testing。",
++  "environment_summary": "Windows Unity 2022.3.62f3 / URP 14.0.12 / D3D11。本轮83项Editor/Play Mode和20项实际WindowsPlayer检查通过，构建0错误/10警告；实际相机截图已保存，原生完整通关与长期性能待验。"
+ }
+--- before/Docs/03_Management/CHANGE_LOG.md
++++ after/Docs/03_Management/CHANGE_LOG.md
+@@ -1,4 +1,7 @@
+ # 文档变更日志
++
++2026-12-06 · DEMO-CRYPT-BRAZIER-LECTERN：按用户免登录免费替代选择，替换9处旧火盆和1处阅读台，完成URP贴图、柔边火焰、灯光适配。21项换模、33项场景、29项玩法及20项WindowsPlayer检查通过；构建0错误/10警告。原Voss调查、碰撞、导航及既有换模保留。独立Demo Testing，正式0/13与T01–T16不变。[报告](../../VampireHunter_Demo_Independent/Evidence/brazier-lectern-20261206/REPORT.md)；[授权](Review_Evidence/CRYPT_BRAZIER_LECTERN_20261206.md)。
++
+ 
+ 2026-12-06 · DEMO-CRYPT-FREE-ASSETS：按用户明确授权的方案B与同类免费CC0替代选择，在现有04/05场景接入20根石柱、雕刻祭坛、6座墓碑、108块扫描石地面网格和现有骷髅/符文/火把/木柱。原碰撞、导航、互动和玩法数据保留，新增装饰无碰撞及交互，兼容已有cutaway。131项场景/玩法回归和16项WindowsPlayer检查通过，构建0错误/10警告；新独立存档包CryptFreeAssets_20261206，旧包保留，正式0/13与T01–T16不变，独立Demo Testing。[报告](../../VampireHunter_Demo_Independent/Evidence/free-assets-20261206/REPORT.md)；[授权](Review_Evidence/CRYPT_FREE_ASSETS_20261206.md)。
+ 
+--- before/README.md
++++ after/README.md
+@@ -1,4 +1,11 @@
+ # Vampire Hunter — 工程与开发记录
++
++## 04/05 火盆和阅读台替换版（2026-12-06）
++
++免登录CC0模型已替换9处旧火盆和1处阅读台，完成URP材质、柔边火焰及灯光适配。103项检查通过。
++
++[从04开始试玩](VampireHunter_Demo_Independent/Builds/CryptBrazierLectern_20261206/Play_From04.cmd) · [实际截图与报告](VampireHunter_Demo_Independent/Evidence/brazier-lectern-20261206/REPORT.md)。完整人工试玩与长期性能待验，Testing。下方为历史交付。
++
+ 
+ ## 04/05 免费素材换模版（2026-12-06）
+ 
+--- before/Docs/06_Demo_Integration/CRYPT_04_05.md
++++ after/Docs/06_Demo_Integration/CRYPT_04_05.md
+@@ -1,4 +1,7 @@
+ # 04 墓穴入口 / 05 血祭大厅：独立可玩原型
++
++2026-12-06 火盆和阅读台替换：免登录CC0三脚铁火盆9处、带展开书本的阅读台1处，完成URP材质、柔边火焰和灯光调整。103项检查通过，完整人工与长期性能待验，Testing。[最新试玩](../../VampireHunter_Demo_Independent/Builds/CryptBrazierLectern_20261206/Play_From04.cmd) · [截图与报告](../../VampireHunter_Demo_Independent/Evidence/brazier-lectern-20261206/REPORT.md)。下方为历史交付。
++
+ 
+ 2026-12-06 免费素材定向换模：20根石柱、雕刻祭坛、6座风化墓碑和108个石地面网格更新，新增骷髅、符文石、火把与木柱边缘装饰。原碰撞、导航和交互保留。131项场景/玩法回归与16项包内检查通过，构建0错误/10警告。[最新独立存档试玩](../../VampireHunter_Demo_Independent/Builds/CryptFreeAssets_20261206/Play_From04.cmd) · [来源、真实截图与验证](../../VampireHunter_Demo_Independent/Evidence/free-assets-20261206/REPORT.md)。全角度人工试玩和长期性能待验，Testing。下方为历史版本。
+ 
+--- before/VampireHunter_Demo_Independent/Assets/Crypt/Art/ThirdParty/README.md
++++ after/VampireHunter_Demo_Independent/Assets/Crypt/Art/ThirdParty/README.md
+@@ -27,3 +27,10 @@
+ ## 仓库已有素材
+ 
+ 骷髅、符文石、火把和木柱来自现有 `Assets/Viking Village/Prefabs/Props`。保留原模型、纹理和 Prefab；仅在 Crypt/Art/Prepared 中创建章节专用兼容材质。柱体 `pf_pillar_03–06` 实际为木柱，用于少量边缘支撑装饰，不能作为石柱来源记账。既有 Viking Village 的许可不因本次新增 CC0 素材而改变。
++
++## 火盆与阅读台替换
++
++- Fantasy Brazier Kit（三脚型），CC0-1.0：https://3d.freegameui.net/en/models/fantasy-brazier-kit
++- Library Reading Lectern（带展开书本），CC0-1.0：https://tevy.dev/models/library-reading-lectern
++
++公开直链，无登录；原始GLB、来源和SHA-256在 Evidence/brazier-lectern-20261206/source-downloads。离线转换为原生Mesh、URP贴图和Prefab，游戏无需联网。不是此前Sketchfab的A1/B1原款。

@@ -1,0 +1,59 @@
+{
+  "slug": "crypt-altar-with-candles",
+  "name": "Crypt Altar with Candles",
+  "category": "props",
+  "tags": [
+    "crypt",
+    "tomb",
+    "catacomb",
+    "dungeon",
+    "stone",
+    "limestone",
+    "medieval",
+    "fantasy",
+    "halloween",
+    "altar",
+    "candles"
+  ],
+  "description": "A grey limestone altar with a carved front, about 1.9 m wide and 1.2 m high, with melted candle stubs on its top. Worn and stained.",
+  "license": "CC0-1.0",
+  "version": 1,
+  "changes": "First release.",
+  "created": "2026-11-07",
+  "updated": "2026-11-07",
+  "units": "meters",
+  "up": "+Y",
+  "forward": "+Z",
+  "dimensions": {
+    "x": 1.857,
+    "y": 1.232,
+    "z": 1.137
+  },
+  "parts": [],
+  "animations": [],
+  "wind": false,
+  "preview": "/models/crypt-altar-with-candles/v1/preview.webp",
+  "files": [
+    {
+      "lod": 0,
+      "path": "/models/crypt-altar-with-candles/v1/lod0.glb",
+      "bytes": 236812,
+      "sha256": "fdaf088c286158bc2b6e261ae6c855f7de774d64cd66df131858d084dbddbd5a",
+      "triangles": 6720
+    },
+    {
+      "lod": 1,
+      "path": "/models/crypt-altar-with-candles/v1/lod1.glb",
+      "bytes": 90172,
+      "sha256": "ffc9b38227acee18394d325b5687252e4f653897f84b0c074a73070ef449160a",
+      "triangles": 2980
+    },
+    {
+      "lod": 2,
+      "path": "/models/crypt-altar-with-candles/v1/lod2.glb",
+      "bytes": 27032,
+      "sha256": "26c15c836802b95782a405061b5646d06a4a4b966dba3722dea98cbd58b01323",
+      "triangles": 402
+    }
+  ]
+}

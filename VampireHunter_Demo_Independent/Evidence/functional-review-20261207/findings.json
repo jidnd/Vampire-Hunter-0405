@@ -1,0 +1,87 @@
+[
+  {
+    "id": "G01",
+    "priority": "P1",
+    "title": "幸存者交互触发盒能挡住守卫重击",
+    "evidence": "同一站位，交互Trigger启用时守卫实际重击伤害为0；临时禁用该Trigger作为对照时伤害为18。补查中守卫从正常出生点(0,45)自行追到右侧NPC附近，重击再次造成0伤害，射线首先命中Surviving villager且isTrigger=true。",
+    "impact": "可利用没有实体阻挡作用的交互区域规避守卫重击，影响战斗规则和难度。",
+    "steps": "开始05战斗，把守卫引到右侧幸存者附近；走到NPC另一侧，使NPC的互动区域处于守卫与角色之间，站在重击范围内。",
+    "cause": "CryptElite.Update 的重击视线使用默认 Physics.Linecast，会将 Trigger 当成实体遮挡。NPC原人物的碰撞体已禁用，实际挡刀的是交互触发盒。",
+    "proposal": "重击遮挡检测忽略Trigger，并统一使用实体遮挡层；保留真实墙柱的挡刀效果。",
+    "acceptance": "同样站位，开关NPC交互组件不改变重击伤害；实体墙柱依旧能阻挡攻击，翻滚/格挡行为不变。",
+    "source": "../../Assets/Crypt/Runtime/CryptElite.cs",
+    "records": [
+      "npc-linecast-True",
+      "npc-heavy-True",
+      "npc-heavy-False",
+      "npc-trigger-blocks-heavy",
+      "natural-npc-cover"
+    ]
+  },
+  {
+    "id": "G02",
+    "priority": "P1",
+    "title": "斜向移动和冲刺比直行快约41%",
+    "evidence": "步行直线2.300m/s，W+D斜走3.253m/s；加长加速阶段的补查中，直线冲刺4.500m/s，斜向冲刺6.364m/s，比例均为1.414。",
+    "impact": "斜着跑可以更快赶路和躲招，破坏移动速度与走位难度的一致性。",
+    "steps": "在无障碍地面分别持续按W和W+D，再加Shift比较；本轮通过相同控制器的原始输入帧测量水平位移。",
+    "cause": "CryptCombatDriver未限制二维输入长度，(1,1)的长度为sqrt(2)；CombatFighter自由移动直接用输入长度乘速度。原独立动作场景的输入曾有ClampMagnitude，接入章节时缺失。",
+    "proposal": "在章节输入进入运动器前将移动向量限制到长度1；保持转向、步行和冲刺既有速度参数。",
+    "acceptance": "W、A、W+D等方向在稳定步行/冲刺阶段的速度一致，攻击中移动和防御移动仍受原有速度限制。",
+    "source": "../../Assets/Crypt/Runtime/CryptCombatDriver.cs",
+    "records": [
+      "walk-straight",
+      "walk-diagonal",
+      "steady-sprint-(0.00, 1.00)",
+      "steady-sprint-(1.00, 1.00)",
+      "steady-sprint-diagonal"
+    ]
+  },
+  {
+    "id": "G03",
+    "priority": "P1",
+    "title": "未开战的守卫仍可锁定，Q会白扣资源并增加永久污染",
+    "evidence": "没有通过符文石/准备页开战时，中键仍能锁定守卫。实际Q输入使BP从20变0、committedC从25变30；守卫HP仍120，血盾仍在，InCombat仍为false。",
+    "impact": "玩家把显示为有效目标的守卫当成战斗对象，却损失资源；这次污染记在战斗外的永久值中。",
+    "steps": "05准备状态直接接近守卫但不开战，中键锁定，再将Q释放到守卫附近。",
+    "cause": "新控制器的锁定候选只检查存活/距离/视线，没有排除未开战守卫；血爆照常支付费用，但守卫ReceiveBurst因不在战斗而拒绝生效。旧控制路径的未开战提示没有接到新控制器。",
+    "proposal": "统一锁定、攻击与技能目标的开战状态校验；针对未开战守卫拦截无效操作并提示使用符文石，避免误扣资源。",
+    "acceptance": "开战前守卫不会被当成可战斗目标；误操作有明确提示且不误扣资源，正常开战后仍能锁定和破盾。",
+    "source": "../../Assets/Crypt/Runtime/CryptCombatDriver.cs",
+    "records": [
+      "prebattle-target-lock",
+      "prebattle-burst-cost"
+    ]
+  },
+  {
+    "id": "G04",
+    "priority": "P2",
+    "title": "释放鼠标模式下，Space/F/R静默无效",
+    "evidence": "自由鼠标时按Space：动作数0、状态Free、体力100；捕获鼠标后同样按键：进入Roll，体力降到80。自由鼠标时F/R同样没有触发动作。WASD在该模式下仍能移动，HUD仍显示Space Dodge。",
+    "impact": "启动时或按Tab释放鼠标后，玩家能走动却可能无法及时翻滚、防御或出招，容易误以为按键失灵。",
+    "steps": "在启动默认的自由鼠标状态，或用Tab释放鼠标后，按WASD和Space/F/R；再捕获鼠标重复比较。",
+    "cause": "这是当前导入控制模式的限制，不是本轮新改坏；CryptCombatDriver在处理翻滚/连招/拔剑前，遇到!captured会直接返回。模式限制没有在常驻提示中说明。",
+    "proposal": "让键盘动作独立于鼠标捕获处理，鼠标捕获只约束镜头与鼠标输入；同步明确当前模式提示。",
+    "acceptance": "两种鼠标模式均能执行键盘翻滚和装备动作，菜单仍屏蔽动作，输入切换不会产生额外攻击。",
+    "source": "../../Assets/Crypt/Runtime/CryptCombatDriver.cs",
+    "records": [
+      "free-cursor-dodge",
+      "free-cursor-other-keys"
+    ]
+  },
+  {
+    "id": "G05",
+    "priority": "P3",
+    "title": "存档缺少部分剧情状态一致性校验",
+    "evidence": "仅在隔离目录构造故障档：infected=false、cleared=true、fragment=true、survivorHeard=true、phase=Cleared。主档和备份都使用此合法JSON时，Load仍返回true，没有进入损坏存档恢复。",
+    "impact": "若文件出现语法合法但剧情标记矛盾的损坏，可能进入任务目标、守卫和出口状态不一致的世界。本轮未发现正常保存流程会生成这样的状态。",
+    "steps": "这是故障注入用例，不是普通游玩步骤；不需要用户改动自己的存档。测试文件均在独立审查目录。",
+    "cause": "ValidProgress检查了数值范围和部分标记关系，但没有覆盖清房必须已感染、阶段与清房标记一致等约束。",
+    "proposal": "补齐阶段枚举、剧情前置和相关标记的一致性校验；不合法时按现有备份/恢复流程处理。",
+    "acceptance": "矛盾故障档被拒绝或安全迁移；正常历史存档仍能载入，原文件与备份不被静默覆盖。",
+    "source": "../../Assets/Crypt/Runtime/CryptChapter.Persistence.cs",
+    "records": [
+      "invalid-logical-save"
+    ]
+  }
+]

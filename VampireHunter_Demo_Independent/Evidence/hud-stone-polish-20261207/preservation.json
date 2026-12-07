@@ -1,0 +1,15 @@
+{
+  "changed_existing_files": [
+    "Assets/Crypt/Editor/CryptBuilder.cs",
+    "Assets/Crypt/Generated/Crypt_04_05.unity",
+    "Assets/Crypt/Runtime/CryptChapter.cs",
+    "Assets/Crypt/Runtime/CryptChapter.Input.cs",
+    "Assets/Crypt/Runtime/CryptChapter.Interaction.cs",
+    "Assets/Crypt/Runtime/CryptChapter.Skills.cs",
+    "Assets/Crypt/Runtime/CryptCombatDriver.cs"
+  ],
+  "art_files": 627,
+  "preserved_art_files": 627,
+  "packages_projectsettings_preserved": true,
+  "physical_signatures_equal": true
+}

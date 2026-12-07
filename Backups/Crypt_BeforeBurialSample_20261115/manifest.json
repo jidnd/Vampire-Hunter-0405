@@ -1,0 +1,65 @@
+{
+  "created": "2026-11-15T21:50:48.115833+08:00",
+  "files": [
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptBuilder.cs",
+      "sha256": "50bcd10f4314846d76260993a52776cf94b20ee4cea03d539b4c4d686406e49f",
+      "bytes": 27503
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptBuilder.cs.meta",
+      "sha256": "da23d6030084152ed4cc791ef08406823f4f6521a186e0027885648418f17d45",
+      "bytes": 243
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptBuilder.Experience.cs",
+      "sha256": "89620b3c832d4741757ee42245c2c6800c21c85f562c4491f00b6b728cfb7d32",
+      "bytes": 16411
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptBuilder.Experience.cs.meta",
+      "sha256": "e14bec503a45893288999a8cc5a235bad75258dc0e8a5f3d99c1ed6807ff1d92",
+      "bytes": 243
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Crypt_04_05.unity",
+      "sha256": "2946d608807563044338c318e5e768716b578e97244631e07d12dbcf22722a06",
+      "bytes": 1972793
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Crypt_04_05.unity.meta",
+      "sha256": "9f5e7f06bb54178c8bfa589e89073b63b79904cd73c0e9e72411d4e54807627f",
+      "bytes": 155
+    },
+    {
+      "path": "Validation/Crypt/Assets/Crypt/Editor/CryptBuilder.cs",
+      "sha256": "50bcd10f4314846d76260993a52776cf94b20ee4cea03d539b4c4d686406e49f",
+      "bytes": 27503
+    },
+    {
+      "path": "Validation/Crypt/Assets/Crypt/Editor/CryptBuilder.cs.meta",
+      "sha256": "da23d6030084152ed4cc791ef08406823f4f6521a186e0027885648418f17d45",
+      "bytes": 243
+    },
+    {
+      "path": "Validation/Crypt/Assets/Crypt/Editor/CryptBuilder.Experience.cs",
+      "sha256": "89620b3c832d4741757ee42245c2c6800c21c85f562c4491f00b6b728cfb7d32",
+      "bytes": 16411
+    },
+    {
+      "path": "Validation/Crypt/Assets/Crypt/Editor/CryptBuilder.Experience.cs.meta",
+      "sha256": "e14bec503a45893288999a8cc5a235bad75258dc0e8a5f3d99c1ed6807ff1d92",
+      "bytes": 243
+    },
+    {
+      "path": "Validation/Crypt/Assets/Crypt/Generated/Crypt_04_05.unity",
+      "sha256": "2946d608807563044338c318e5e768716b578e97244631e07d12dbcf22722a06",
+      "bytes": 1972793
+    },
+    {
+      "path": "Validation/Crypt/Assets/Crypt/Generated/Crypt_04_05.unity.meta",
+      "sha256": "9f5e7f06bb54178c8bfa589e89073b63b79904cd73c0e9e72411d4e54807627f",
+      "bytes": 155
+    }
+  ]
+}

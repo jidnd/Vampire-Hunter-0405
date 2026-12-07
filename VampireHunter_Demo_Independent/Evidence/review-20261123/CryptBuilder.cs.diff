@@ -1,0 +1,93 @@
+--- Validation\Crypt\Assets\Crypt\Editor\CryptBuilder.cs
++++ VampireHunter_Demo_Independent\Assets\Crypt\Editor\CryptBuilder.cs
+@@ -46,10 +46,13 @@
+             var scene=EditorSceneManager.NewScene(NewSceneSetup.EmptyScene,NewSceneMode.Single);
+             ConfigurePipeline();
+             BuildMasonryMaterials();
+-            iron=Mat("Black iron",new Color(.07f,.075f,.08f),.6f);blood=Mat("Blood runes",new Color(.24f,.018f,.025f),0,new Color(.9f,.025f,.04f)*1.4f);
+-            gold=Mat("Old brass",new Color(.39f,.25f,.085f),.65f);cloth=Mat("Survivor cloth",new Color(.13f,.14f,.12f));
+-            blood.EnableKeyword("_EMISSION");blood.SetColor("_EmissionColor",new Color(2.3f,.025f,.045f));
+-            mist=new Material(Shader.Find("VampireHunter/CryptMist"));mist.color=new Color(.09f,.12f,.16f,.085f);Asset(mist,Root+"Mist.mat");
++            InitStylizedMaterials();
++            iron=Mat("Black iron",new Color(.11f,.12f,.15f),.82f);iron.SetFloat("_Smoothness",.48f);
++            blood=Mat("Blood runes",new Color(.34f,.015f,.035f),0,new Color(2.4f,.06f,.14f));
++            gold=Mat("Old brass",new Color(.52f,.34f,.12f),.88f);gold.SetFloat("_Smoothness",.62f);
++            cloth=Mat("Survivor cloth",new Color(.13f,.14f,.15f));
++            blood.EnableKeyword("_EMISSION");blood.SetColor("_EmissionColor",new Color(2.8f,.06f,.15f));
++            mist=new Material(Shader.Find("VampireHunter/CryptMist"));mist.SetColor("_Color",new Color(.12f,.16f,.30f,.18f));Asset(mist,Root+"Mist.mat");
+             var prefab=AssetDatabase.LoadAssetAtPath<GameObject>("Assets/Shared/PlayerMotion/Prefabs/Hunter_SharedPlayer.prefab");
+             if(!prefab)throw new Exception("Restore the shared hunter prefab dependencies first.");
+             // An inactive staging parent prevents agents registering against an unbuilt surface.
+@@ -141,21 +144,13 @@
+             var cutaway=camera.gameObject.AddComponent<CryptCameraCutaway>();cutaway.target=hunter.transform;cutaway.vaultRibs=decor.GetComponentsInChildren<Renderer>().Where(r=>r.name=="Pointed vault rib").ToArray();
+             cutaway.survivorOccluders=decor.GetComponentsInChildren<Renderer>().Concat(architecture.GetComponentsInChildren<Renderer>()).Where(r=>(r.name=="Pier base" || r.name=="Gothic stone pier" || r.name=="Pier moulding" || r.name=="Iron prison bar") && Vector3.Distance(r.bounds.center,new Vector3(9,1,49))<8).ToArray();
+             movement.viewCamera=camera;hunter.GetComponent<SharedPlayerChapterBinding>().chapterCamera=camera;
+-            var sun=new GameObject("Cold vaulted light").AddComponent<Light>();sun.type=LightType.Directional;sun.color=new Color(.69f,.74f,.83f);sun.intensity=.98f;sun.shadows=LightShadows.Soft;sun.shadowStrength=.72f;sun.transform.rotation=Quaternion.Euler(47,-35,0);
+-            RenderSettings.ambientMode=AmbientMode.Flat;RenderSettings.ambientLight=new Color(.205f,.22f,.245f);
+-            RenderSettings.fog=true;RenderSettings.fogMode=FogMode.Exponential;RenderSettings.fogColor=new Color(.045f,.06f,.08f);RenderSettings.fogDensity=.018f;
++            ConfigureStylizedLighting();
+             for(int z=8;z<56;z+=9)
+             {
+-                var fog=GameObject.CreatePrimitive(PrimitiveType.Quad);fog.name="Low drifting crypt mist";fog.transform.SetParent(decor);fog.transform.position=new Vector3(0,.07f,z);fog.transform.rotation=Quaternion.Euler(90,random.Next(-7,8),0);fog.transform.localScale=new Vector3(z>33?24:17,7,1);UnityEngine.Object.DestroyImmediate(fog.GetComponent<Collider>());fog.GetComponent<Renderer>().sharedMaterial=mist;
+-            }
+-            var volume=new GameObject("Crypt post-processing").AddComponent<Volume>();volume.isGlobal=true;
+-            var profile=ScriptableObject.CreateInstance<VolumeProfile>();var bloom=profile.Add<Bloom>(true);bloom.intensity.Override(.25f);bloom.threshold.Override(1.2f);
+-            var vignette=profile.Add<Vignette>(true);vignette.intensity.Override(.16f);var tone=profile.Add<Tonemapping>(true);tone.mode.Override(TonemappingMode.ACES);
+-            Asset(profile,Root+"CryptVolume.asset");
+-            // VolumeProfile.Add creates transient objects; persist them as sub-assets for scene reloads and player builds.
+-            foreach(var component in profile.components)AssetDatabase.AddObjectToAsset(component,profile);
+-            EditorUtility.SetDirty(profile);
+-            volume.sharedProfile=profile;camera.GetUniversalAdditionalCameraData().renderPostProcessing=true;
++                var fog=GameObject.CreatePrimitive(PrimitiveType.Quad);fog.name="Low drifting crypt mist";fog.transform.SetParent(decor);fog.transform.position=new Vector3(0,.09f,z);fog.transform.rotation=Quaternion.Euler(90,random.Next(-7,8),0);fog.transform.localScale=new Vector3(z>33?24:17,7.5f,1);UnityEngine.Object.DestroyImmediate(fog.GetComponent<Collider>());fog.GetComponent<Renderer>().sharedMaterial=mist;
++            }
++            BuildStylizedAtmosphereAndDressing();
++            ConfigureStylizedCameraAndPostProcess(camera);
+             CombineStoneChunks();
+             EditorSceneManager.SaveScene(scene,ScenePath);
+             CryptBuildProfile.Configure();
+@@ -172,6 +167,7 @@
+         // Release the old active pipeline before replacing its renderer asset.
+         if(useCryptPipeline){QualitySettings.renderPipeline=null;GraphicsSettings.defaultRenderPipeline=null;}
+         var renderer=ScriptableObject.CreateInstance<UniversalRendererData>();renderer.name="CryptRenderer";Asset(renderer,Root+"CryptRenderer.asset");
++        ConfigureCryptRendererFeatures(renderer);
+         var pipeline=UniversalRenderPipelineAsset.Create(renderer);pipeline.name="CryptURP";pipeline.shadowDistance=28;pipeline.renderScale=1;pipeline.msaaSampleCount=2;
+         var pipelineSettings=new SerializedObject(pipeline);
+         pipelineSettings.FindProperty("m_SoftShadowsSupported").boolValue=true;
+@@ -301,10 +297,8 @@
+     }
+     static void Torch(Vector3 p,bool wall)
+     {
+-        Box("Iron torch bracket",p+Vector3.down*.3f,new Vector3(.1f,.65f,.1f),iron,false);
+-        var flame=GameObject.CreatePrimitive(PrimitiveType.Sphere);flame.name="Warm crypt flame";flame.transform.SetParent(decor);flame.transform.position=p;flame.transform.localScale=new Vector3(.12f,.32f,.12f);UnityEngine.Object.DestroyImmediate(flame.GetComponent<Collider>());
+-        flame.GetComponent<Renderer>().sharedMaterial=Mat("Ember",new Color(.9f,.32f,.06f),0,new Color(3,1,.1f));
+-        LightAt(p,new Color(1,.48f,.21f),wall?3:2.5f,7);
++        bool castShadows = !wall && p.z >= 37f && p.z <= 53f && Mathf.Abs(p.z - 45f) < 9f;
++        BuildStylizedTorch(p, wall, castShadows);
+     }
+     static Light LightAt(Vector3 p,Color color,float intensity,float range){var light=new GameObject("Local atmospheric light").AddComponent<Light>();light.transform.SetParent(decor);light.transform.position=p;light.color=color;light.intensity=intensity;light.range=range;return light;}
+     static GameObject Ring(string name,Vector3 p,float radius,Material material,float width)
+@@ -327,10 +321,21 @@
+         var body=go.AddComponent<DemoEnemy>();body.maxHealth=120;
+         var elite=go.AddComponent<CryptElite>();elite.chapter=chapter;elite.animator=go.GetComponentInChildren<Animator>();
+         if(elite.animator)elite.animator.SetLayerWeight(1,0);
+-        var shell=GameObject.CreatePrimitive(PrimitiveType.Sphere);shell.name="Blood shield";shell.transform.SetParent(go.transform,false);shell.transform.localPosition=Vector3.up; shell.transform.localScale=new Vector3(2,2.4f,2);
++        var shell=GameObject.CreatePrimitive(PrimitiveType.Sphere);shell.name="Blood shield";shell.transform.SetParent(go.transform,false);shell.transform.localPosition=Vector3.up*1.05f; shell.transform.localScale=new Vector3(2.05f,2.45f,2.05f);
+         UnityEngine.Object.DestroyImmediate(shell.GetComponent<Collider>());
+-        var material=Mat("Blood shield",new Color(.28f,.015f,.035f,.18f),.1f,new Color(.4f,.01f,.02f));material.SetFloat("_Surface",1);material.SetFloat("_SrcBlend",5);material.SetFloat("_DstBlend",10);material.SetFloat("_ZWrite",0);material.EnableKeyword("_SURFACE_TYPE_TRANSPARENT");material.renderQueue=3000;
+-        shell.GetComponent<Renderer>().sharedMaterial=material;elite.shield=shell;DressGuardian(elite,visual);return elite;
++        var shieldShader=Shader.Find("VampireHunter/CryptShield");
++        var material=new Material(shieldShader);
++        material.SetColor("_RimColor",new Color(2.8f,.08f,.09f,1f));
++        material.SetColor("_CoreColor",new Color(.34f,.015f,.03f,.13f));
++        material.SetFloat("_FresnelPower",2.5f);
++        material.SetFloat("_PulseSpeed",2.8f);
++        material.SetFloat("_IntersectFade",.7f);
++        Asset(material,Root+"Blood shield.mat");
++        var shellRenderer=shell.GetComponent<Renderer>();
++        shellRenderer.sharedMaterial=material;
++        shellRenderer.shadowCastingMode=ShadowCastingMode.Off;
++        shellRenderer.receiveShadows=false;
++        elite.shield=shell;DressGuardian(elite,visual);return elite;
+     }
+     static void BuildSurvivor(Vector3 p)
+     {

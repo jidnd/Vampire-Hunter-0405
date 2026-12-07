@@ -1,0 +1,7 @@
+Vampire Hunter - Crypt 04/05
+2026-11-15 art update
+Includes revised flagstones, guardian materials/lights, mist, blood veins and Blood Burst.
+Bloom/Vignette/Tonemapping are saved with the scene.
+Validation: 274 scoped checks passed; nine scripted AI battles cleared.
+Esc > 05 / Ready for combat; Esc > 04 / Human for the full prototype.
+Keep the entire package directory, including the Data folder and DLLs.

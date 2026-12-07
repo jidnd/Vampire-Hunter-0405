@@ -1,0 +1,17 @@
+[
+  {
+    "package": "CryptMasonry_20261120",
+    "files_verified": 145,
+    "preserve_in_place": [],
+    "assembly_sha256": "F15A6F23AE77E559C6F3383A202434ABC9C6BE37B1ECFF41265B2CF698EE51E0"
+  },
+  {
+    "package": "CryptMasonryPreview_20261120",
+    "files_verified": 231,
+    "preserve_in_place": [
+      "Play_From04.cmd",
+      "Preview_Cinematics.cmd"
+    ],
+    "assembly_sha256": "EE05E5F71FEFDC35FA7EC62F846FDB43A045A015E9B077457BB0E902469BB9B4"
+  }
+]

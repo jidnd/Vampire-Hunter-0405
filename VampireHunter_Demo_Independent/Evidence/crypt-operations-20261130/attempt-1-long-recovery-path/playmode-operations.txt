@@ -1,0 +1,17 @@
+Unity 2022.3.62f3 / WindowsEditor
+API-driven real Play Mode; no synthetic keyboard/mouse.
+PASS first launch without save files remains a playable new game
+PASS first save creates a readable primary
+PASS two unreadable saves stop gameplay and pause instead of silently starting over
+PASS automatic and quit saves cannot overwrite unreadable originals
+PASS save recovery blocks menu, combat and healing input
+PASS a failed recovery retry keeps the original files protected
+PASS repairing a save and retrying restores play without replacing its progress
+PASS backup recovery is reported to the player
+PASS saving recovered progress preserves the last valid backup instead of rotating corrupt bytes over it
+PASS new-game recovery fixture protects both unreadable files
+FAIL System.Exception: explicit new game creates fresh progress only after preserving the old files
+  at CryptVerificationDriver.Check (System.Boolean value, System.String label) [0x00030] in C:\Users\TX6\Desktop\Vampire-Hunter-main\Vampire-Hunter-main\VampireHunter_Demo_Independent\Assets\Crypt\Editor\CryptVerification.cs:65 
+  at CryptVerificationDriver+<OperationChecks>d__13.MoveNext () [0x004b9] in C:\Users\TX6\Desktop\Vampire-Hunter-main\Vampire-Hunter-main\VampireHunter_Demo_Independent\Assets\Crypt\Editor\CryptOperationVerification.cs:41 
+  at CryptVerificationDriver+<Start>d__23.MoveNext () [0x000c5] in C:\Users\TX6\Desktop\Vampire-Hunter-main\Vampire-Hunter-main\VampireHunter_Demo_Independent\Assets\Crypt\Editor\CryptVerification.cs:59 
+Exit=1

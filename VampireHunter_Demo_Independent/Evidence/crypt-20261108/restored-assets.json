@@ -1,0 +1,494 @@
+[
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/AkiDevCat/MicroAVL/Shaders/MicroAVL_OmniLight_Additive.shadergraph",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/AkiDevCat/MicroAVL/ShadersLibrary/MicroAVL.hlsl",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/Hunter/Cape_1_Dark.mat",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/Hunter/Cape_2_Dark.mat",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/Hunter/Cape_3_Black.mat",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/Hunter/Hood_Cloth_1_Black.mat",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/Hunter/Hood_cloth_2_Dark.mat",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/Hunter/Hood_down_Dark.mat",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/Hunter/Hunter_Attack.anim",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/Hunter/Hunter_Cloth_mat_URP.mat",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/Hunter/Hunter_Death.anim",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/Hunter/Hunter_Dodge.anim",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/Hunter/Hunter_Hit.anim",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/Hunter/Hunter_Interaction.anim",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/Hunter/Hunter_Leather_mat_URP.mat",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/Hunter/Hunter_Misc_1_URP.mat",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/Hunter/Hunter_Misc_2_mat_URP.mat",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/Hunter/Hunter_Steel_Mat_Urp.mat",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/Hunter/Idle.anim",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/Hunter/Integration/HunterGameplayAnimator.cs",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/Hunter/Integration/HunterTorchHandIK.cs",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/Hunter/Integration/HunterTorchPose.cs",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/Hunter/LayerSilver 1.mat",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/Hunter/LayerSilver.mat",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/Hunter/Robe_Black.mat",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/Hunter/Run.anim",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/Hunter/Steel_Collar_2_DarkSilver.mat",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/Hunter/Steel_Sholder_plate_1(left)_DarkSilver.mat",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/Hunter/Steel_Sholder_plate_1(right)_DarkSilver.mat",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/Hunter/Steel_boot(left)_DarkSilver.mat",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/Hunter/Steel_boot(right)_DarkSilver.mat",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/Hunter/Steel_bracer_1(left)_DarkSilver.mat",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/Hunter/Steel_bracer_1(right)_DarkSilver.mat",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/Hunter/Steel_cuiras_2_DarkSilver.mat",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/Hunter/Steel_kneecap(left)_DarkSilver.mat",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/Hunter/Steel_kneecap(right)_DarkSilver.mat",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/Hunter/Steel_legs_protection(left)_DarkSilver.mat",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/Hunter/Steel_legs_protection(right)_DarkSilver.mat",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/Hunter/Steel_pauldron_1(left)_DarkSilver.mat",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/Hunter/Steel_pauldron_1(right)_DarkSilver.mat",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/Hunter/Torch/Hunter_Torch.controller",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/Hunter/Torch/LeftArm.mask",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/Hunter/Torch/LeftTorchHold.anim",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/Hunter/Torch/Torch_Default-Particle.mat",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/Hunter/Torch/Torch_mat_fx_smoke_01.mat",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/Hunter/Torch/Torch_mat_sword_shovel_halberd_01.mat",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/Hunter/Torch/Torch_mat_torch_01.mat",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/Hunter/Walk.anim",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/NPC/Villager/Clasp fingers.anim",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/NPC/Villager/Cloth_pants.mat",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/NPC/Villager/Cloth_tunic.mat",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/NPC/Villager/GestureMask0.mask",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/NPC/Villager/GestureMask1.mask",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/NPC/Villager/Left index pointing.anim",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/NPC/Villager/Lether_belt.mat",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/NPC/Villager/Lether_boot(left).mat",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/NPC/Villager/Lether_boot(right).mat",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/NPC/Villager/NPC_Villager_Gesture.prefab",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/NPC/Villager/Villager_Gesture.controller",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Demo/Environment/Materials/HunterCoat.mat",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Demo/Environment/Materials/LanternGlass.mat",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Demo/Environment/Materials/VillageCloth.mat",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Demo/Scripts/DemoCamera.cs",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Demo/Scripts/DemoHealth.cs",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Demo/Scripts/DemoMovement.cs",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Demo/Scripts/SettlementFogLight.cs",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Demo/Scripts/SettlementVegetationFade.cs",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Demo/Scripts/VillagerGesture.cs",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Demo/SettlementAtmosphere/CarriedGlow.mat",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Demo/ThirdParty/SkyshinVolumeFog/Runtime/VolumetricAdditionalLight.cs",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Shared/PlayerMotion/Prefabs/Hunter_SharedPlayer.prefab",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Shared/PlayerMotion/Runtime/SharedPlayerChapterBinding.cs",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/SopaDopa/URP_Medieval_Fantasy/Base_Char_Meshes/Constructor_2_1.fbx",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/SopaDopa/URP_Medieval_Fantasy/Cloth/Materials/Cloth_mat_URP.mat",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/SopaDopa/URP_Medieval_Fantasy/Cloth/Textures/Cloth_AO.png",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/SopaDopa/URP_Medieval_Fantasy/Cloth/Textures/Cloth_Base.png",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/SopaDopa/URP_Medieval_Fantasy/Cloth/Textures/Cloth_Hight.png",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/SopaDopa/URP_Medieval_Fantasy/Cloth/Textures/Cloth_Metallic_Smoothness.png",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/SopaDopa/URP_Medieval_Fantasy/Cloth/Textures/Cloth_Normal.png",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/SopaDopa/URP_Medieval_Fantasy/Decals/Textures/Decal_Mat_URP.mat",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/SopaDopa/URP_Medieval_Fantasy/Decals/Textures/Decals_Base.png",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/SopaDopa/URP_Medieval_Fantasy/Decals/Textures/Decals_Normal.png",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/SopaDopa/URP_Medieval_Fantasy/Dynamic_parts/Meshes/Dagger_U.fbx",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/SopaDopa/URP_Medieval_Fantasy/Leather/Materials/Leather_mat_URP.mat",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/SopaDopa/URP_Medieval_Fantasy/Leather/Textures/Leather_AO.png",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/SopaDopa/URP_Medieval_Fantasy/Leather/Textures/Leather_Base.png",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/SopaDopa/URP_Medieval_Fantasy/Leather/Textures/Leather_Height.png",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/SopaDopa/URP_Medieval_Fantasy/Leather/Textures/Leather_MetallicSmoothness.png",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/SopaDopa/URP_Medieval_Fantasy/Leather/Textures/Leather_Normal.png",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/SopaDopa/URP_Medieval_Fantasy/Misc_1/Material/Misc_1_URP.mat",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/SopaDopa/URP_Medieval_Fantasy/Misc_1/Texture/Misc1_AO.png",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/SopaDopa/URP_Medieval_Fantasy/Misc_1/Texture/Misc1_Base.png",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/SopaDopa/URP_Medieval_Fantasy/Misc_1/Texture/Misc1_Hight.png",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/SopaDopa/URP_Medieval_Fantasy/Misc_1/Texture/Misc1_MetallicSmoothness.png",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/SopaDopa/URP_Medieval_Fantasy/Misc_1/Texture/Misc1_Normal.png",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/SopaDopa/URP_Medieval_Fantasy/Misc_2/Materials/Misc_2_mat_URP.mat",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/SopaDopa/URP_Medieval_Fantasy/Misc_2/Textures/Misc2_AO.png",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/SopaDopa/URP_Medieval_Fantasy/Misc_2/Textures/Misc2_Base.png",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/SopaDopa/URP_Medieval_Fantasy/Misc_2/Textures/Misc2_Height.png",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/SopaDopa/URP_Medieval_Fantasy/Misc_2/Textures/Misc2_MetallicSmoothness.png",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/SopaDopa/URP_Medieval_Fantasy/Misc_2/Textures/Misc2_Normal.png",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/SopaDopa/URP_Medieval_Fantasy/Steel/Materials/Steel_Mat_Urp.mat",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/SopaDopa/URP_Medieval_Fantasy/Steel/Texture/Steel_AO.png",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/SopaDopa/URP_Medieval_Fantasy/Steel/Texture/Steel_Base.png",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/SopaDopa/URP_Medieval_Fantasy/Steel/Texture/Steel_For_Texture_Chest_Armor_050_001_MetallicSmoothness.png",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/SopaDopa/URP_Medieval_Fantasy/Steel/Texture/Steel_Height.png",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/SopaDopa/URP_Medieval_Fantasy/Steel/Texture/Steel_Normal.png",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Viking Village/Materials/Effects/mat_fx_fire_01.mat",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Viking Village/Models/Props/Materials/mat_sword_shovel_halberd_01.mat",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Viking Village/Models/Props/Materials/mat_torch_01.mat",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Viking Village/Models/Props/prop_torch_01.fbx",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Viking Village/Scripts/twinkle.cs",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Viking Village/Shaders/Standard.shadergraph",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Effects/ParticleFlamesSheet.png",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Effects/fx_flame_01_d.tif",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Effects/fx_smoke_01_d.tif",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Props/prop_sword_shovel_halberd_01_d.tif",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Props/prop_sword_shovel_halberd_01_e.tif",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Props/prop_sword_shovel_halberd_01_n.tif",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Props/prop_sword_shovel_halberd_01_o.tif",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Viking Village/Textures/Props/prop_sword_shovel_halberd_01_sg.tif",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Art_Direction/Prologue_Dark_Fog_Concept_20261028.png",
+    "status": "present"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Evidence/zombie-integration-20261107/pursuit-gameplay.png",
+    "status": "present"
+  }
+]

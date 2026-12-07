@@ -1,0 +1,83 @@
+[
+  {
+    "id": "A1",
+    "screenshots": [
+      1
+    ],
+    "object": "积水面",
+    "model": "Puddle Plate",
+    "source": "https://3dassets.dev/assets/izakaya-alley-and-ramen-shop-puddle-plate-467c25c5",
+    "preview": "A1-puddle-plate.webp",
+    "file": "A1-puddle-plate.glb",
+    "plan": "采用不规则水洼轮廓，适配URP透明、反光与边缘渐隐；不保留预览的浅白外观。",
+    "license": "CC0 1.0",
+    "downloadedWithoutAccount": true,
+    "triangles": 216,
+    "sha256": "e3a2ebdcfae27854245f4dcd548d8a6e089aaaa1ef42f498c7e025c963476436"
+  },
+  {
+    "id": "B1",
+    "screenshots": [
+      2,
+      3
+    ],
+    "object": "猎人检查点",
+    "model": "Iron Lantern",
+    "source": "https://mint.gg/free-3d-models/iron-lantern",
+    "preview": "B1-iron-lantern.webp",
+    "file": "B1-iron-lantern.glb",
+    "plan": "提灯搭配矮石座，保留检查点交互，使用低强度暖光。",
+    "license": "CC0 1.0",
+    "downloadedWithoutAccount": true,
+    "triangles": 19028,
+    "sha256": "b968c2c604c7054344bbc86704c7a1f2f10bd6fba6c64e403e79e2aac2b780e0"
+  },
+  {
+    "id": "C1",
+    "screenshots": [
+      4
+    ],
+    "object": "开战触发柱",
+    "model": "Fantasy Rune Stone",
+    "source": "https://mint.gg/free-3d-models/fantasy-rune-stone",
+    "preview": "C1-rune-stone-new.webp",
+    "file": "C1-rune-stone.glb",
+    "plan": "缩至约1米，压暗绿色苔藓，蓝色符文改为低强度暗红；保留开战触发。",
+    "license": "CC0 1.0",
+    "downloadedWithoutAccount": true,
+    "triangles": 19842,
+    "sha256": "c18ffed07a455cb9ceb9f6c95d8d3bbd80e798d49bab60e9205aefd30553169c"
+  },
+  {
+    "id": "D1",
+    "screenshots": [
+      5
+    ],
+    "object": "战前准备台",
+    "model": "Library Reading Lectern",
+    "source": "https://tevy.dev/models/library-reading-lectern",
+    "preview": "D1-reading-lectern.webp",
+    "file": "D1-reading-lectern.glb",
+    "plan": "复用当前阅读区已适配的同款书台，保留准备交互。",
+    "license": "CC0 1.0",
+    "downloadedWithoutAccount": true,
+    "triangles": 1012,
+    "sha256": "eb0d893d204f62b89fc9dbf458e65d8c1845dda1a55a6f30f1bbe48c661e1e2d"
+  },
+  {
+    "id": "E1",
+    "screenshots": [
+      6
+    ],
+    "object": "礼拜堂出口",
+    "model": "Dungeon Oak Door",
+    "source": "https://tevy.dev/models/dungeon-oak-door",
+    "preview": "E1-oak-door.webp",
+    "file": "E1-oak-door.glb",
+    "plan": "同套地牢石墙的铁箍橡木门，适配原出口尺寸；保留出口交互。",
+    "license": "CC0 1.0",
+    "downloadedWithoutAccount": true,
+    "triangles": 1588,
+    "sha256": "80bd6e1ceffd33f366f6c1bd3fa737963b2458d291748e3b29f79cbc0ce1dc5f"
+  }
+]

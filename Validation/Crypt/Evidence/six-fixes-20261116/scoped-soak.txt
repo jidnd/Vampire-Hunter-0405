@@ -1,0 +1,10 @@
+Unity 2022.3.62f3 / WindowsEditor
+GPU=NVIDIA GeForce RTX 5060 Laptop GPU
+CPU=AMD Ryzen 9 9955HX 16-Core Processor 
+Three 45-second real-time samples, rendering the live follow camera once per frame at the stated texture size.
+04 exploration then 05 AI / ritual. Health and BP replenished in the performance harness only; not a difficulty test.
+Editor/offscreen workload; not standalone FPS, native HUD verification or long-duration endurance certification.
+1280x720 duration_s=45.01 frames=41824 mean_ms=1.08 p95_ms=1.36 allocated_before=982848919 allocated_after=983754789 path_failures=0 bursts=0 pulses=0
+1440x900 duration_s=45.00 frames=30527 mean_ms=1.47 p95_ms=1.93 allocated_before=983795941 allocated_after=984015694 path_failures=0 bursts=12 pulses=2
+1920x1080 duration_s=45.00 frames=30645 mean_ms=1.47 p95_ms=1.94 allocated_before=984016318 allocated_after=984066907 path_failures=0 bursts=12 pulses=1
+Exit=0

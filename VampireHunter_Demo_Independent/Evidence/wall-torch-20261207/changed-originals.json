@@ -1,0 +1,42 @@
+[
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptBrazierLecternPass.cs",
+    "before": "71af4fc14264435bb81f3511502eb9ebbeb5a85ac007307d280aac523a8d53cd",
+    "after": "9ed375d951dc7f2f17a03a5b684543bab5ec2df24d9242fd93487a182277e9f4"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptBuilder.cs",
+    "before": "4588743ca63febb72a275d225ecdb331ce8ded7918fbc2644a07deacbb30dbd1",
+    "after": "ae84367c2e31a678dd78de23e3650e46b900edc431ce4c1d9fd1238a71f5147d"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Crypt_04_05.unity",
+    "before": "e7faed088e138d773204128c6592f62d1e8414cf1f6a02e63cff10f7d2a4ce5a",
+    "after": "b29b8d8644cb3caa8a028e474ad2e5dfcea627a56ff91acb3d29d893cbc4a865"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptEffectsBuildVerification.cs",
+    "before": "1b5c09a19a368bc675831ea809b23cce5d1cb6773e1f640bbfa36bd2067c4746",
+    "after": "c6daba84c1d1d872c9be7baafd3702417ce5cabb03dba53c9d9b49dca6d6defa"
+  },
+  {
+    "path": "Docs/03_Management/workflow_state.json",
+    "before": "696afdd15ce4ca0e17a81a94034cb5a457aca35a64c0b42dc9958892416af033",
+    "after": "e51715eac009b388413b3bfb0a1f99cfdc8d8e875e9ea456e9c10bde6f2c5122"
+  },
+  {
+    "path": "Docs/03_Management/CHANGE_LOG.md",
+    "before": "177048d102f5a14d7ef9e9a121fe62d96de76ed316c9ee9b5f81e46a436cd04c",
+    "after": "28c0983c2a4c6e812a82e0e660318ff5cc1da772335aa343e0e604f551690517"
+  },
+  {
+    "path": "Docs/06_Demo_Integration/CRYPT_04_05.md",
+    "before": "80175589e019e0c0bde42879deea52110913e4992f68ad8855e6a6d7f1c2dc8c",
+    "after": "43c9f6f6f373ca241cb1e4ae6887db87317f69bcc8d979c0b09094adefc30c83"
+  },
+  {
+    "path": "README.md",
+    "before": "f1d72706826edc96711bbc143fa773d80645bdc4eca7bce61ff18ad5a89162a3",
+    "after": "3935d11e4df9434ab2d2fd06b4730dff7fdb98a11460a011668836690529523e"
+  }
+]

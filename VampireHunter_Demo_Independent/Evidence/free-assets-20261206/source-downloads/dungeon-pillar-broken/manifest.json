@@ -1,0 +1,47 @@
+{
+ "slug": "dungeon-pillar-broken",
+ "triangles": 1332,
+ "texture_px": 2048,
+ "triangles_light": null,
+ "texture_px_light": null,
+ "files": {
+  "glb": {
+   "name": "dungeon-pillar-broken.glb",
+   "bytes": 381328
+  },
+  "blend": {
+   "name": "dungeon-pillar-broken.blend",
+   "bytes": 284024
+  },
+  "fbx": {
+   "name": "dungeon-pillar-broken.fbx",
+   "bytes": 554796
+  },
+  "obj": {
+   "name": "dungeon-pillar-broken-obj.zip",
+   "bytes": 205790
+  },
+  "usdz": {
+   "name": "dungeon-pillar-broken.usdz",
+   "bytes": 503567
+  }
+ },
+ "extras": {
+  "license": "CC0-1.0",
+  "source": "grab3d.com",
+  "dimensions_m": "2.882 x 1.513 x 2.100",
+  "triangles": 1332,
+  "textures": "PBR 2048px: base color, roughness, metallic, normal (baked)",
+  "generator": "Created by grab3d",
+  "created": "2026-09-26",
+  "real_size": "broken dungeon pillar, square ashlar pier 0.7 x 0.7 m on a 0.9 m plinth, 2.1 m high, with fallen blocks, footprint about 2.2 x 1.4 m",
+  "notes": "square ashlar pier in the dungeon-wall stone (two interlocking blocks per 0.3 m course, lavender and light stone with a little moss), not a round marble column: broken off above 1.8 m with one half block left up to 2.1 m, chipped edges and moss on the break; a fallen shaft block, half of the cap stone and smaller chunks lie around the plinth; the pier axis (grid node) is 0.11 m from the origin towards +X and 0.04 m towards +Y; no text",
+  "set": "Cozy Modular Building Kit"
+ },
+ "origin": {
+  "method": "procedural",
+  "detail": "Built procedurally with Blender scripts. The scripts were written with the help of an AI coding assistant. No generative AI model produced the geometry or textures directly.",
+  "ai_content": false,
+  "ai_assisted_code": true
+ }
+}

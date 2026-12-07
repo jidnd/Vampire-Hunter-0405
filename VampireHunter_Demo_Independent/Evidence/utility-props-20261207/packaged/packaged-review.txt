@@ -1,0 +1,12 @@
+Unity 2022.3.62f3 / WindowsPlayer / NVIDIA GeForce RTX 5060 Laptop GPU
+Actual player camera renders; no HUD; isolated saves.
+PASS all five selected models survive packaging in 04/05
+PASS new visuals add no collision or interaction authority
+PASS all five original chapter targets retain their trigger and interaction components
+PASS nine old block renderers stay hidden in the player
+PASS all new material shaders survive stripping and are supported
+PASS A1 retains transparent soft-shore water in the player
+PASS C1 retains dark moss and crimson rune material controls
+PASS both lantern checkpoints emit the shared natural flame
+PASS all 04/05 screenshots render without runtime errors
+RuntimeErrors=0

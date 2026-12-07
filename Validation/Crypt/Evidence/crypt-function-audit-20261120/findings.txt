@@ -1,0 +1,5 @@
+05 defeated then invoked checkpoint retry: player Z=23.50; preparation Z=35.50; can start here=False; HP=100; north gate attuned=True.
+05 in-combat save reloaded: Z=23.50; resume room=4; in combat=False.
+Essence input true for a single sampled frame, false afterward: consumed=True; frames sampled=6080.
+Empty screen area at design (1094,310) beneath the 1098,115,312,178 objective panel: is HUD point=True; world click blocked=True.
+Save path occupied by a file: exception propagated out of Save (IOException).

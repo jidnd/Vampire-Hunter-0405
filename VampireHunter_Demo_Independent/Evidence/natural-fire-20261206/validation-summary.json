@@ -1,0 +1,18 @@
+{
+  "editor": {
+    "passed": 24,
+    "failed": 0,
+    "result": "after/review.txt"
+  },
+  "player": {
+    "passed": 22,
+    "failed": 0,
+    "result": "packaged/packaged-effects.txt"
+  },
+  "build": {
+    "errors": 0,
+    "warnings": 10
+  },
+  "total": 46,
+  "run_at": "2026-12-06T21:15:33.465852+08:00"
+}

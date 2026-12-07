@@ -1,0 +1,54 @@
+Unity 2022.3.62f3 / WindowsEditor
+API-driven real Play Mode; no synthetic keyboard/mouse.
+PASS Human has no blood system / no Fallen transition
+PASS infection commits exactly once and remains below threshold
+PASS missing equipped Burst prevents combat lock
+PASS zero BP entry supplies exactly one Burst
+PASS repeated start cannot stack blood supply
+PASS successful release records pending battle corruption
+PASS failure retains infection / permanent consumption and discards pending corruption
+PASS battle threshold enters temporary Fallen
+PASS failed battle removes temporary state and excess blood capacity
+PASS victory commits corruption and locks permanent Fallen
+PASS permanent Fallen survives failure
+PASS main fragment can be collected once only
+PASS repeated victory does not award more kill blood
+PASS original hunter Humanoid model is present
+PASS only player owns movement and its camera is bound
+PASS scene has exactly one audio listener
+PASS chapter has a single camera with foreground cutaway
+PASS connected navigation to z=19
+PASS connected navigation to z=28
+PASS connected navigation to z=36
+PASS connected navigation to z=49
+PASS connected navigation to z=58
+PASS shared navigation moves the original hunter through room 04
+PASS live seal interaction completes infection
+PASS repeated live seal interaction has no second infection cost
+PASS live missing-equipment entry leaves arena open
+PASS live zero BP starts battle with minimum supply
+PASS independent elite AI approaches and lands a telegraphed heavy attack
+PASS Burst can target open ground away from the guardian
+PASS missed Burst pays its cost and leaves shield intact
+PASS valid basic hits recover BP after a missed Burst, preventing resource deadlock
+PASS encounter remains retryable after missed skill
+PASS shield blocks body damage while valid basic hit regenerates BP
+PASS real Burst accepts visible in-range target
+PASS Burst windup does not pay before Release
+PASS interrupted windup has no BP / corruption / cooldown cost
+PASS Burst can be retried after interruption
+PASS Burst Release pays once, breaks shield and damages elite
+PASS potion starts through chapter action arbitration
+PASS Dodge cannot cancel an active healing channel
+PASS interrupted potion neither consumes inventory nor heals
+PASS live checkpoint retry restores HP and rolls back battle only
+PASS battle can restart from checkpoint
+PASS elite death clears its room without prologue victory coupling
+PASS fragment pickup is persistent, unique and does not cure infection
+PASS survivor testimony opens modal and blocks world actions
+PASS cleared guardian exposes absorbable essence
+PASS essence absorbs once without corruption and disappears
+PASS JSON reload restores permanent room / story rewards
+PASS corrupt current JSON recovers coherent backup
+PASS original skeletal hand / torch binding remains available
+Exit=0

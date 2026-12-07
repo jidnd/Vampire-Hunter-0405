@@ -1,0 +1,70 @@
+[
+  {
+    "path": "CryptCinematicPreview_20261116\\PreviewSave\\crypt-v1.json",
+    "sha256": "A9819105450E881AFA894C162D06389B8645C4FB038F2F50096C71ABFAD61D0C"
+  },
+  {
+    "path": "CryptCinematicPreview_20261116\\PreviewSave\\crypt-v1.json.bak",
+    "sha256": "A9819105450E881AFA894C162D06389B8645C4FB038F2F50096C71ABFAD61D0C"
+  },
+  {
+    "path": "CryptCinematicPreview_20261116\\PreviewSave\\Development\\crypt-v1.json",
+    "sha256": "80983488726B50C70DC96A4538276F06D477657633E4508C390C6E6D38985432"
+  },
+  {
+    "path": "CryptCinematicPreview_20261116\\PreviewSave\\Development\\crypt-v1.json.bak",
+    "sha256": "80983488726B50C70DC96A4538276F06D477657633E4508C390C6E6D38985432"
+  },
+  {
+    "path": "CryptCinematicPreview_20261116\\PreviewSave\\Development\\Presentations\\seen-v1.json",
+    "sha256": "857FF1DC188CA97E0610618445E455B74732CDD33CD729813C1D6FD7B12F6033"
+  },
+  {
+    "path": "CryptCinematicPreview_20261116\\PreviewSave\\Development\\Presentations\\seen-v1.json.bak",
+    "sha256": "857FF1DC188CA97E0610618445E455B74732CDD33CD729813C1D6FD7B12F6033"
+  },
+  {
+    "path": "CryptInteractionPreview_20261116\\PlayFrom04Save\\crypt-v1.json",
+    "sha256": "1148B2A0D51973923B2ED63407C3286309FE7AC7A111034AE1A625D9E440FA50"
+  },
+  {
+    "path": "CryptInteractionPreview_20261116\\PlayFrom04Save\\crypt-v1.json.bak",
+    "sha256": "1148B2A0D51973923B2ED63407C3286309FE7AC7A111034AE1A625D9E440FA50"
+  },
+  {
+    "path": "CryptInteractionPreview_20261116\\PlayFrom04Save\\Presentations\\seen-v1.json",
+    "sha256": "857FF1DC188CA97E0610618445E455B74732CDD33CD729813C1D6FD7B12F6033"
+  },
+  {
+    "path": "CryptInteractionPreview_20261116\\PlayFrom04Save\\Presentations\\seen-v1.json.bak",
+    "sha256": "8B017E60D860B5C18A6DDEF9CBECFB9B948C0B4EDCD6352514B3E04480A9C2E7"
+  },
+  {
+    "path": "CryptPolish456Preview_20261116\\PreviewSave\\crypt-v1.json",
+    "sha256": "A9819105450E881AFA894C162D06389B8645C4FB038F2F50096C71ABFAD61D0C"
+  },
+  {
+    "path": "CryptPolish456Preview_20261116\\PreviewSave\\Development\\crypt-v1.json",
+    "sha256": "80983488726B50C70DC96A4538276F06D477657633E4508C390C6E6D38985432"
+  },
+  {
+    "path": "CryptPolish456Preview_20261116\\PreviewSave\\Development\\crypt-v1.json.bak",
+    "sha256": "80983488726B50C70DC96A4538276F06D477657633E4508C390C6E6D38985432"
+  },
+  {
+    "path": "CryptPolish456Preview_20261116\\PreviewSave\\Development\\Presentations\\seen-v1.json",
+    "sha256": "857FF1DC188CA97E0610618445E455B74732CDD33CD729813C1D6FD7B12F6033"
+  },
+  {
+    "path": "CryptPolish456Preview_20261116\\PreviewSave\\Development\\Presentations\\seen-v1.json.bak",
+    "sha256": "8B017E60D860B5C18A6DDEF9CBECFB9B948C0B4EDCD6352514B3E04480A9C2E7"
+  },
+  {
+    "path": "CryptPrototype_20261116\\PLAYTEST.txt",
+    "sha256": "5F0E0D235B048E5B3BEB1A46F077ECA3F03C26C6335FF54ACA1E7E2CA5E13D88"
+  },
+  {
+    "path": "CryptPrototype\\ART_UPDATE_20261115.txt",
+    "sha256": "E3D2051B2D71AA203C0E33A830F30F2EB2B3B9674D469EE05D00A243E9D01FA5"
+  }
+]

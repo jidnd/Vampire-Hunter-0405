@@ -1,0 +1,3495 @@
+{
+  "created": "2026-12-06T16:01:11.669677+08:00",
+  "files": [
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor.meta",
+      "bytes": 172,
+      "sha256": "21cd18b7b2897706887d53abb2485e5e767100afd2ec899f7683ec9ed9a92d01"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated.meta",
+      "bytes": 172,
+      "sha256": "942263af29ace98aba06b12ebfcd0d448446bbbea44e6998541e7ffc4a46d6ac"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime.meta",
+      "bytes": 172,
+      "sha256": "340bbcfc96ea1535f0079f19fc0b5cd6ac8dec296770b4f9fc9c7151f6986b63"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Shaders.meta",
+      "bytes": 172,
+      "sha256": "d4a598254e4322746dd23392ef1aa2c066e5f6d5b9a7fa186fb38f787d92d74e"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptBalanceVerification.cs",
+      "bytes": 6542,
+      "sha256": "4f81b726d0224acf5b15c28849435a1eb57b24698f20bfabeb9549de3bb300d4"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptBalanceVerification.cs.meta",
+      "bytes": 243,
+      "sha256": "c2caf3e8527af72c1d8c9039bd9a8d79292bdb6c333a31b367df7df428e0fe8b"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptBuilder.cs",
+      "bytes": 28125,
+      "sha256": "5f7aaf1f1a29ab09e596c9deda4cedb3ea427733a4f2685ffb52bbb8b1f2db5c"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptBuilder.cs.meta",
+      "bytes": 243,
+      "sha256": "da23d6030084152ed4cc791ef08406823f4f6521a186e0027885648418f17d45"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptBuilder.Details.cs",
+      "bytes": 5316,
+      "sha256": "1fc440c87e70143d4cd06fd82475142f0372760bc6cade90e582ccb418656d65"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptBuilder.Details.cs.meta",
+      "bytes": 62,
+      "sha256": "27605013a917da7d48c299afc4c2bdb9d24f85f8a98914a9c87a8bb83118b9ff"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptBuilder.Experience.cs",
+      "bytes": 19243,
+      "sha256": "f15f1732edcc4fd348743496a3f1d62e0af276ce2d3840ee611eb6173b550353"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptBuilder.Experience.cs.meta",
+      "bytes": 243,
+      "sha256": "e14bec503a45893288999a8cc5a235bad75258dc0e8a5f3d99c1ed6807ff1d92"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptBuilder.Masonry.cs",
+      "bytes": 13756,
+      "sha256": "b43af889a519aba0813e6aa413feea3a76cf961b73cf48df546c3b0edb8faf07"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptBuilder.Masonry.cs.meta",
+      "bytes": 243,
+      "sha256": "a9ca44a21edf4b765dc9d70018ddc75cd8a03f8127d0cd1d8f827039acf57e24"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptBuilder.Optimization.cs",
+      "bytes": 3050,
+      "sha256": "d40dd52135c3f9ebe772965aa15c92acd0cb4dc77b94712efe5f30604a093db8"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptBuilder.Optimization.cs.meta",
+      "bytes": 243,
+      "sha256": "1f4b2f409454532437a6a3c875a6952f808609da7ba53c8552eb75eb2e2094de"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptBuilder.SetPieces.cs",
+      "bytes": 4478,
+      "sha256": "937fca5672c9e3422cc23c40ebe4df993c7a3a4bd3f46f931704df47856aa5e5"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptBuilder.SetPieces.cs.meta",
+      "bytes": 62,
+      "sha256": "41ea642be69fd2a7b76099654349a756621692bffcfac5146fc46f2aee2dfd3b"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptBuilder.VisualUpgrade.cs",
+      "bytes": 26399,
+      "sha256": "46c54079072643c074a4e1829667fb5fc7a4ee1c5857b29bf7c57e568b6b8d20"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptBuilder.VisualUpgrade.cs.meta",
+      "bytes": 243,
+      "sha256": "e5d87a6428ea25203f3a78bf4ca8906abbfa90f3a63bd1a343d00dedde396adb"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptBuildProfile.cs",
+      "bytes": 1565,
+      "sha256": "ac3cd57f7056bfe3e15a599174a70049ea091031adefa9adb462ad8ca08c1003"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptBuildProfile.cs.meta",
+      "bytes": 254,
+      "sha256": "27d635590c27ae79bedbec98ad761322ac32ad96881e0924d761116d5370cea1"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptCinematicVerification.cs",
+      "bytes": 13197,
+      "sha256": "223ed6c5d6731d4472271ffc61d841f01802315804201287320b5a585bf27013"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptCinematicVerification.cs.meta",
+      "bytes": 254,
+      "sha256": "dc1cadef2e7650206d0ea524a066632b204c3313a1a31232cb9a7dc3f0f677e4"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptCombatIntegration.cs",
+      "bytes": 6909,
+      "sha256": "16cdb6f0498ed7b6b687638d4bb9fbdf09b5f47a228aa9694516d70cc6ebc8a9"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptCombatIntegration.cs.meta",
+      "bytes": 243,
+      "sha256": "8350cdd42784f5b8949ad7056a39e937cbd2f2baf296daab000a006ac5de325c"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptFeedbackVerification.cs",
+      "bytes": 8667,
+      "sha256": "db114df5bc881ef76b747e8b96beca046ed283d0d2470725284090a7a826034b"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptFeedbackVerification.cs.meta",
+      "bytes": 243,
+      "sha256": "0c8f46cd713848a3985198ce204315444bf4415b70a964e80f0fc454417d4788"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptFlowFixVerification.cs",
+      "bytes": 8133,
+      "sha256": "11977faef745f035d8b257d9a2c1d59a1b523bd4849e317284bb4beba39df659"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptFlowFixVerification.cs.meta",
+      "bytes": 62,
+      "sha256": "bea2cf044d6528f5c01ec613a23b681dacd98b40b1cbe24e2a3bdb6ddfd0e0af"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptFourFixVerification.cs",
+      "bytes": 11792,
+      "sha256": "023c6806e2b0521c757e1a259ff263f257844e305f5d38da44261ed029db7c53"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptFourFixVerification.cs.meta",
+      "bytes": 243,
+      "sha256": "299d06030b2dee880f6ead6db089a60429fe4694e369cd32c10e576a79edd1e3"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptGameplayFixVerification.cs",
+      "bytes": 11264,
+      "sha256": "029b9e28826766ef63786cab5c012301f58385b11f7199719465339094f6de33"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptGameplayFixVerification.cs.meta",
+      "bytes": 243,
+      "sha256": "5bb4537f2a9b4cb879f464b3c49db8d8b715752480a35ace40471d3ce51bd7b6"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptInfrastructureVerification.cs",
+      "bytes": 9323,
+      "sha256": "ab16c863a95fb89db1bf20e6feda055c45855146ea06800bb8bad5d7b0f65e2d"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptInfrastructureVerification.cs.meta",
+      "bytes": 254,
+      "sha256": "bb8f0c761c3440f02505fea481fcbc589ff94b688da7f9c035e421f284d173c6"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptInputVerification.cs",
+      "bytes": 12291,
+      "sha256": "afc331639e808f27db3d64b194a1fa95a2641760a336e22b63c2ae33c692b9ff"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptInputVerification.cs.meta",
+      "bytes": 243,
+      "sha256": "cbc01cf9a81ce490344f57fbcb7fff4cf80dc473cd42252b38a8e0fe5634cd0a"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptInteractionVerification.cs",
+      "bytes": 7618,
+      "sha256": "6ce593795eeccf8d499de1fba767651cee99449ef07b6321ed2df5586adac77b"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptInteractionVerification.cs.meta",
+      "bytes": 62,
+      "sha256": "5e67a624e1e9eaa001c032a2a98fec3bb9604f275e0a1a4ce813ca4dbacbf15f"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptNewMotionVerification.cs",
+      "bytes": 19163,
+      "sha256": "72f59d4488eea20fdf6ed1f9718ada80650b96a0800b7ff1fca6107fb9fdda4a"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptNewMotionVerification.cs.meta",
+      "bytes": 243,
+      "sha256": "48ca0ba4c0aa2afc2e60b3ce2617e4d44a9e6b4f9289536b4422ed76e3633317"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptOperationVerification.cs",
+      "bytes": 13577,
+      "sha256": "3d2b6ca4c77dd6e2380b085ae5e8d2478f596d04db0f3ad17687d0b6b459e8fa"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptOperationVerification.cs.meta",
+      "bytes": 244,
+      "sha256": "071a2c1ed4d8bef1fdefdf2da71f32b192d7ffc7d173ead67650f13828ea2e4a"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptPerformanceVerification.cs",
+      "bytes": 5895,
+      "sha256": "4ec34ec1db4ccf01d219f56691747b0601557a7db93a8e100fbf2d26a7b923f3"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptPerformanceVerification.cs.meta",
+      "bytes": 243,
+      "sha256": "5e430c4c343f1b339302e2836cadf14e1df0acb71bf906758f07d860ecb65ffa"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptPolish456Verification.cs",
+      "bytes": 6810,
+      "sha256": "20eb3d10588342ebee5a36f844368a304978023a4dc786b630cb6854b9fe1e01"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptPolish456Verification.cs.meta",
+      "bytes": 62,
+      "sha256": "9709381d7f27d1001ccd533b28a65ac714334a31c043fc53695d2f553a50eb10"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptPolishVerification.cs",
+      "bytes": 7390,
+      "sha256": "cc12dbcf45003166af0ffc094fce9ab7ab0249b469c332d7134451dbf405679b"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptPolishVerification.cs.meta",
+      "bytes": 243,
+      "sha256": "4edcfa9c36b1a4f5fe8a0106a1b73183c2b0a3d9f297992d168d198bef176ee0"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptSceneFixVerification.cs",
+      "bytes": 11601,
+      "sha256": "b8ef93067c91d0a751b7024612c8243e9f57283776bd9624c6178a48cd5486f9"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptSceneFixVerification.cs.meta",
+      "bytes": 243,
+      "sha256": "c9baf9024bae98dc689b531046cfa481b6555564cfea7b59a90fa100a5a169ca"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptScopedSoak.cs",
+      "bytes": 5554,
+      "sha256": "c47431399075347974f7ddf57aed7268feeff769d9902c101051d4fa60f1bdbf"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptScopedSoak.cs.meta",
+      "bytes": 62,
+      "sha256": "ebb7aed99a1d95baad2a6b8fde40649af40614e9ce57c5526ccab50392b83a99"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptSetPieceVerification.cs",
+      "bytes": 6843,
+      "sha256": "9ff590eadf092c983b2eff058382b35acc639fe7acb9e6a282bae17b0b7c74a3"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptSetPieceVerification.cs.meta",
+      "bytes": 62,
+      "sha256": "27326f8bfc9182efc37e21202cd987007f95f0ed60218bbc5b7a36982ad8f994"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptVerification.cs",
+      "bytes": 23870,
+      "sha256": "1b264d3b98851314f810ec1ccd19a4d0d71cf5ff1aae97b7f855721b7d2c8abf"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptVerification.cs.meta",
+      "bytes": 243,
+      "sha256": "eb8c5797b5d9f0928034cb050b779c0ade41db62f1094ddf3e5c8c4fcf18e134"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptVisualFixVerification.cs",
+      "bytes": 643,
+      "sha256": "75c1bbcd0d56c1a96fae38ad0eb03213b3cb3214dd02c7134417b0ba6000f185"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptVisualFixVerification.cs.meta",
+      "bytes": 243,
+      "sha256": "e810e1684ecab51c058fbee1d31ce0383d308a0051addd311c830b66b9efbc0a"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptVisualReview.cs",
+      "bytes": 7900,
+      "sha256": "4b2679b011adfc9be09baadcc87801c66cf9cdd34fb16711f202e9de9d022d77"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptVisualReview.cs.meta",
+      "bytes": 243,
+      "sha256": "98d88101f2b098730f42bd2fff2b6ad5123df669d88cd2eac6b07a78f9f598e7"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptVisualVerification.cs",
+      "bytes": 4848,
+      "sha256": "32ae2240903fe3a5fc3b2ae495194a3fa8c1d0b9d721b6880343f9bda33d6169"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptVisualVerification.cs.meta",
+      "bytes": 243,
+      "sha256": "8746487579b9da8a3e26fac1707bfdc4eff1ade100a9d6bd9e2d2ec9472c6bbf"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/MasonryTextures.meta",
+      "bytes": 172,
+      "sha256": "6f978a96859699d1f1832d9a222833301e4254fa2d9ff63338ba5611bade1b54"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/MasonryTextures/Limestone.png",
+      "bytes": 2982586,
+      "sha256": "a142438f2cbdc8a7411df494b0099aa99490ba8cc898a7e48b5160bef3e7d57b"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/MasonryTextures/Limestone.png.meta",
+      "bytes": 2591,
+      "sha256": "b7ade66622e205c0d38ec22bf4b72181a18b7790b52fb174ad9a28b59e7ce53e"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/MasonryTextures/Sandstone.png",
+      "bytes": 3270869,
+      "sha256": "cc20c225c33526787e5c031bb22439596bc3fe3a1c9adac0f960ddb69cabc6d7"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/MasonryTextures/Sandstone.png.meta",
+      "bytes": 2591,
+      "sha256": "4a9554e4932c68ecf93bc61ad8090ba193b9739c0abadffe06b0551b4127b9a6"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Aged candle wax.mat",
+      "bytes": 3662,
+      "sha256": "c01b1ffc0cf3ee46ff27076a2450dbf4cb5e24b6ca86800d0007d493be4d75c5"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Aged candle wax.mat.meta",
+      "bytes": 188,
+      "sha256": "df1090ead6c73dde04876e380699d1cb87e9e04d1cc3de4f30d6cc744048a285"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Antidote vial glass.mat",
+      "bytes": 3680,
+      "sha256": "94db8f4414e727675c8b90e9b0a51c622363b8677739f55b363eb76cf477cb86"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Antidote vial glass.mat.meta",
+      "bytes": 188,
+      "sha256": "a1bc363c92510a4746983ce4aaa562c77a7416fd0595dc0ca1f3b8d25a4833c6"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Black iron.mat",
+      "bytes": 3660,
+      "sha256": "f3f76e0e59e8345f3522971fa058997574ac8b1ed810cf3ffc7d7517fc6bda7e"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Black iron.mat.meta",
+      "bytes": 188,
+      "sha256": "4ad48a4fc386f72ad26b366477c17cf7c4d37ffaf6cff2f05180be2e5de4bf6c"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Blood runes.mat",
+      "bytes": 3658,
+      "sha256": "2a8637e2bb4c57da27bf71bff5b028f59ae1ef7e63da6a0ae6c653957e2b54b8"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Blood runes.mat.meta",
+      "bytes": 188,
+      "sha256": "d50e10601ca0922ded16773e2fa9663e8097bd0cd13b1ece798c93f7ca4ee3ef"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Blood shield.mat",
+      "bytes": 911,
+      "sha256": "943445ac4c3a73534867f615fd3a1ae8679dbc0ae9e324638755e042e6f9ed00"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Blood shield.mat.meta",
+      "bytes": 188,
+      "sha256": "54611e052fd457e77bb62c8ae80e9b8180c24e9bdc30b45730d421d0b94659d7"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/BloodCore.mat",
+      "bytes": 837,
+      "sha256": "5aa2c58383992f8066ed2183b65a131921a5c7152448f3c4b44eac46a173fe0f"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/BloodCore.mat.meta",
+      "bytes": 188,
+      "sha256": "0f33cd7998e780cde8d914917c124c1b9193b4900f5a1daf21235ccd0586016e"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/BloodInStoneCracks.mat",
+      "bytes": 846,
+      "sha256": "3ebece34e479861cd3ef4a002f6ffda0faeb669b9aaaefd257e6dd78f005ec28"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/BloodInStoneCracks.mat.meta",
+      "bytes": 188,
+      "sha256": "29bedaaa64abb4068e521c978b7c3e1d6edb1baf16b33e4f997428a902046e15"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Carved altar sandstone.mat",
+      "bytes": 3890,
+      "sha256": "d12d170caec21b96758305a627cc2f61d2fa7cdc88ad93beaae20b474a59cfdb"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Carved altar sandstone.mat.meta",
+      "bytes": 188,
+      "sha256": "f598a73541d8414dc427bfe6872b970113981921994300380ea8e1a2d8250952"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CarvedDetail_0.asset",
+      "bytes": 11614,
+      "sha256": "0b89d233890268b3299afe1922e569ed74d655ea271e590621e07ca4ec7ef29a"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CarvedDetail_0.asset.meta",
+      "bytes": 188,
+      "sha256": "7440380a4ff96a48927ea9166a2d8510540295cef6379fb707e75aaeacb95062"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CarvedDetail_1.asset",
+      "bytes": 11606,
+      "sha256": "060b713fe449e2b69239c2a03ae3c041454cce8f14b84eee432ff4bae192703e"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CarvedDetail_1.asset.meta",
+      "bytes": 188,
+      "sha256": "b9dcedc2b1e5e0da9fc9c48607559d5f6bcdd154fca7330207510b5a2a48defc"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CarvedDetail_10.asset",
+      "bytes": 11831,
+      "sha256": "4fe1857ca0f76c36034e327466dc13f8cf9823b1d9f0c33d31d21884a04c68e1"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CarvedDetail_10.asset.meta",
+      "bytes": 188,
+      "sha256": "ef3660001beb10a6470070aa2a3e53637c294ccff9a36a8b13fa27fb59dafd79"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CarvedDetail_11.asset",
+      "bytes": 5900,
+      "sha256": "286ece050ff60c4adb31b73d1f50145cdd20d9f15818898b3bc7179750671af1"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CarvedDetail_11.asset.meta",
+      "bytes": 188,
+      "sha256": "1609d4f132256a7588baa7a470daaedef296fe4d0041d796985676908cc834c4"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CarvedDetail_12.asset",
+      "bytes": 5896,
+      "sha256": "ea22cb800adfd13acebb63c362a3dda19512055677c98a1169b0cd1885caf3e0"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CarvedDetail_12.asset.meta",
+      "bytes": 188,
+      "sha256": "52aa94c9b73744cf799766426ca855c03d110807fda83d8a429325a05640cebd"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CarvedDetail_13.asset",
+      "bytes": 5896,
+      "sha256": "0e189129a6c15534a5de1a122828fd266b468a9f98b947620cbc9a1211f359d7"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CarvedDetail_13.asset.meta",
+      "bytes": 188,
+      "sha256": "c8b0c7455e471d54043d7fa87b33a68c4040aea0337102b31df0c409c298097f"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CarvedDetail_14.asset",
+      "bytes": 5900,
+      "sha256": "996ea60bc5280c5c58e780ebe3f53ad9e262fb560b6480bf90f8aff026c5312a"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CarvedDetail_14.asset.meta",
+      "bytes": 188,
+      "sha256": "8347b8015e3922528bb2b96e779d27d0f88c9be6cd0ca0675b3cb0aea1cfca0e"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CarvedDetail_15.asset",
+      "bytes": 5900,
+      "sha256": "820b7cd1a4a4ca06663c87934976e7e9a2b8329bf4ddac42da49a16951952a68"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CarvedDetail_15.asset.meta",
+      "bytes": 188,
+      "sha256": "82268791ee4144840982cad834717dc463e75510e6cf411b29bbd55c3bcda394"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CarvedDetail_16.asset",
+      "bytes": 5896,
+      "sha256": "f8e462cdb0ca6ca3dcfd72618fdfa6481a0f0536c786a2c46023bb4decb71306"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CarvedDetail_16.asset.meta",
+      "bytes": 188,
+      "sha256": "a288107a783f3e69de89d3ce206a7a7943642bd34a73a41c4e8393a925f31fac"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CarvedDetail_17.asset",
+      "bytes": 5896,
+      "sha256": "33b1129c5c6581ba08457ae35fd321aaca03cac388a432fbda3d316932411527"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CarvedDetail_17.asset.meta",
+      "bytes": 188,
+      "sha256": "c46d9a4a52fb1cafab610f69ea9fc0b27cda8be390bedebc172698e953f14663"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CarvedDetail_18.asset",
+      "bytes": 5900,
+      "sha256": "880397fcc38f45b0070551f278e00534a96764cc20474c01f4e0bc03e47e0baf"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CarvedDetail_18.asset.meta",
+      "bytes": 188,
+      "sha256": "3a52b3ca0d60b83db82fe7c898534da8c63256fdc022c0cdc41f58e97c73adbc"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CarvedDetail_19.asset",
+      "bytes": 5900,
+      "sha256": "464c0869af4ffb0c28736345f69210499954a8141fcae6ff56d1badd49810d98"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CarvedDetail_19.asset.meta",
+      "bytes": 188,
+      "sha256": "2f88d706dd263ea74dfbd66de1620d75b235939dc78fe99550a26a126eb9339f"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CarvedDetail_2.asset",
+      "bytes": 11613,
+      "sha256": "29a07422a8d632c8b95349d71b57f8d78c6ea03bbb888e4246b7bee892245df1"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CarvedDetail_2.asset.meta",
+      "bytes": 188,
+      "sha256": "e30074f9ab805bd0ede90331eb54d892619ab7a4ff5124e1a158a737748269a8"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CarvedDetail_3.asset",
+      "bytes": 11607,
+      "sha256": "f043aa7a281a84239bc9ba59a7d320f8d0ac1fa83360f1636af18e4a38bbaa5f"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CarvedDetail_3.asset.meta",
+      "bytes": 188,
+      "sha256": "88f334d65a66fbbd3a4d086743a6c16cb9c9510973e0f118d40281881c255c28"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CarvedDetail_4.asset",
+      "bytes": 11613,
+      "sha256": "f70f1c6af60f37598c45210633d8645a963f8019cca9c3a3c54bf278792ffd81"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CarvedDetail_4.asset.meta",
+      "bytes": 188,
+      "sha256": "59c32332a43cf310c3bef6a1dd2a73fcd9f70706797723ebdffd5fd38f0a9cdb"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CarvedDetail_5.asset",
+      "bytes": 11601,
+      "sha256": "41242be173a287cfd99402146255402d0f8609eaf9b8c3e387129a0c92e7a50d"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CarvedDetail_5.asset.meta",
+      "bytes": 188,
+      "sha256": "58ea4195493fce8d6b61f97dff0f4408ea5bf787fa70f94648d8b02f8b5a7367"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CarvedDetail_6.asset",
+      "bytes": 11614,
+      "sha256": "f30fe8a64754aa3630232ac166aab2131ae375aa3f32bd51d5ab69000e460f6e"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CarvedDetail_6.asset.meta",
+      "bytes": 188,
+      "sha256": "45b9b5fd7251abf5035e2ec306a075bc5c76ddf9f33eb7de9019a27c207111bd"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CarvedDetail_7.asset",
+      "bytes": 11606,
+      "sha256": "7ca1a3237fb33016d7a960c1863977b0a30608248c6b59aa3dd22c5ad73916a3"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CarvedDetail_7.asset.meta",
+      "bytes": 188,
+      "sha256": "5c1847ec3e57c15cc58af917a689ba0c8361c35744dffba48249ad8134f9bf18"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CarvedDetail_8.asset",
+      "bytes": 5895,
+      "sha256": "7f4f04f72e1d94997bbffd06839cab5be1819d692caf778badae80815186d871"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CarvedDetail_8.asset.meta",
+      "bytes": 188,
+      "sha256": "b6c70812c6b86a4cd5ce5dda4fb895ef3e19cd5f311c0cca8a94aa5602277d08"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CarvedDetail_9.asset",
+      "bytes": 11606,
+      "sha256": "734232c01812e5d0c28eacb011c76e3620c7dcc75acc1dfc4c1070a5cad99b13"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CarvedDetail_9.asset.meta",
+      "bytes": 188,
+      "sha256": "1199af010cd0de773cc3ecc901fc0d729217a14a883e27715a270049733f2d6e"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Charcoal.mat",
+      "bytes": 3873,
+      "sha256": "0da140c87ebee9ab34bf313a3c33936c279f2b1532d247d03ad1fe6d5b80ac3e"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Charcoal.mat.meta",
+      "bytes": 188,
+      "sha256": "6d9c87fe3ff52473eaae246b3112141c729001519a8261c3a4411eb3f0c4ab1d"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CrimsonHalo.mat",
+      "bytes": 866,
+      "sha256": "372f60c7ee5c794e1e885e0c54526a15e2f451af12d2189b8a9e0bfcd2741418"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CrimsonHalo.mat.meta",
+      "bytes": 188,
+      "sha256": "f48a491542b3f2d3246a1ffabeedea0e97cb4047a31a0678b3aa0a080474636f"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Crypt flagstone.mat",
+      "bytes": 3883,
+      "sha256": "9c47701dc953caf599cad6c0963aa3351390af99c72981f295948845955b647d"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Crypt flagstone.mat.meta",
+      "bytes": 188,
+      "sha256": "6923ec4c2cc2af4e78c4c8864368c57ee87edc4555078c2d6d4d8ca36240e25f"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Crypt mortar.mat",
+      "bytes": 3880,
+      "sha256": "43cad3d43511c6f3b22dbc2bedd3bae131a03a39d280be919aa261bc4bc2de78"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Crypt mortar.mat.meta",
+      "bytes": 188,
+      "sha256": "61e17e50d74cf8aca03c7a554e05e9161563c8a2dcb2d71c7b8ae6c396f6698e"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CryptRenderer.asset",
+      "bytes": 4137,
+      "sha256": "61cbfc7c0eb4ae76aef2965b028b37866b85f2d66955980aa779cbcd0a71ad35"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CryptRenderer.asset.meta",
+      "bytes": 189,
+      "sha256": "e275ef9d360fd78bc99b0e96f1fc5c99a1b536323e40ee605109f5c9d39125dc"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CryptURP.asset",
+      "bytes": 3641,
+      "sha256": "65a3d9b7accd1e36ca6027cfe6febb00831620c0793fe95cc4cb6e4bdc066a67"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CryptURP.asset.meta",
+      "bytes": 189,
+      "sha256": "8b8b4767563e475dbaef8ec0150c75b1d03ddf1b94378914284903b39ab3b1a5"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CryptVolume.asset",
+      "bytes": 5063,
+      "sha256": "8759e83d4d0905d4ade031f86d420ce23cab5278aeae08cf57f4b3a618ed87ef"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/CryptVolume.asset.meta",
+      "bytes": 189,
+      "sha256": "54bdf9cfd96c481b65d90770223375197bea497694bc30def34edccecabf3d0f"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Crypt_04_05.unity",
+      "bytes": 6522792,
+      "sha256": "0367a547979a81880676d5fc26a27c7f17fe88538ae2620b08b1fff8ace0e70f"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Crypt_04_05.unity.meta",
+      "bytes": 155,
+      "sha256": "9f5e7f06bb54178c8bfa589e89073b63b79904cd73c0e9e72411d4e54807627f"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Crypt_NavMesh.asset",
+      "bytes": 24076,
+      "sha256": "42d25339a46d7846c395e0bf9b15f43ef1e90a7137ccbb1b8dbc0d41420e48f5"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Crypt_NavMesh.asset.meta",
+      "bytes": 189,
+      "sha256": "3e7444d4f20f862126afc81e174d7b008f1f9f7d7563c0a61f32a72f08643f65"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Damp wall limestone.mat",
+      "bytes": 3887,
+      "sha256": "39bda14df7fefdc0fc158d89e7eb213334c932c326a90886bcbf38d91f6e3483"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Damp wall limestone.mat.meta",
+      "bytes": 188,
+      "sha256": "cbd47b978f8cf0d593cd2b3ee69cf10b5da13ba6daab7028bb7e85ad615a71ea"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Ember.mat",
+      "bytes": 3650,
+      "sha256": "10e81c23ca1eb062410253f4fa5b6864a91c70e2718018d47705d1b918375b68"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Ember.mat.meta",
+      "bytes": 188,
+      "sha256": "791e214820711385553c058befd4c06efad435a5e99780eafd69b130fdd3dbd8"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Essence glow.mat",
+      "bytes": 3656,
+      "sha256": "874f42a5c9baec17935c6d487678898ec6fa9e3bd4eb647c01ff2faecff99780"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Essence glow.mat.meta",
+      "bytes": 188,
+      "sha256": "1ce9c292b3aab856fd29815356f9215a2d29542bfa1c87410b47ce035667a2cd"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Exposed limestone fracture.mat",
+      "bytes": 3883,
+      "sha256": "6ae8b853449f08a276d757711a709c3ad1d18081f5f16d995ecfdc6957197e40"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Exposed limestone fracture.mat.meta",
+      "bytes": 188,
+      "sha256": "a4605745f2263d888e55be4d34ddf6d046797ef7c16db87e0ee0e1bbcec2b9f0"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Exposed sandstone fracture.mat",
+      "bytes": 3894,
+      "sha256": "da1d308526ff1413b74b2daad963fbbbc6ac36616a8884c35e99044a05b28fd5"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Exposed sandstone fracture.mat.meta",
+      "bytes": 188,
+      "sha256": "2054387f8e725994573f282ee02101d920ffd5af7ea32671335b39c70e58d2b1"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Flagstone color.asset",
+      "bytes": 2797292,
+      "sha256": "dd4377af7a5f26e9f5eab7257446fac7e9a1bd3508d4f36f4e7970fc07886273"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Flagstone color.asset.meta",
+      "bytes": 188,
+      "sha256": "8dd2e5e831929f23974fdf3efaa186db47dd4fca4791770ba7fe529b24cc6ae0"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Flagstone relief.asset",
+      "bytes": 2797293,
+      "sha256": "79dc6491eb7a5850451e7543ef6bdfb30b4a1c998f9fd6231f1c09df8608286b"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Flagstone relief.asset.meta",
+      "bytes": 188,
+      "sha256": "6d14ee2f011f8619e6528438caa3aa0e21128aa482164388f7c97e76aa47b35a"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Hall masonry.mat",
+      "bytes": 3880,
+      "sha256": "a99a3ce8e9e1ddb5084e1253f767e47c2c589bae7254892ae5f70b6eaffe8bce"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Hall masonry.mat.meta",
+      "bytes": 188,
+      "sha256": "0d821efd1767dea6c164bf3d06ca4c1060bcbfd6e02c054b4d4544c64d94eb00"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Hall mortar.mat",
+      "bytes": 3877,
+      "sha256": "6f22be620528e685a453052d6bb1114ad6fe153e9b03829fa92f683d6b2fef7e"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Hall mortar.mat.meta",
+      "bytes": 188,
+      "sha256": "3f2aedd960f4e4ed336cfbb96b05da2c5bba6dd65881563b826eb078eec3db1e"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Hall sandstone edges.mat",
+      "bytes": 3888,
+      "sha256": "b0ce9e56f02ab2fe6d3ea0f66b2c8affcd595f2814d5ce501e03e6715e78ec46"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Hall sandstone edges.mat.meta",
+      "bytes": 188,
+      "sha256": "d2d0c1b0fe4aa9575674e7f526ef6c59c67947e47711cdf0695b504f52665745"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Hall sandstone worn faces.mat",
+      "bytes": 3893,
+      "sha256": "253c8a8b358285b2c74eb89eb516d337829da8a76912e610c0a5167f4df25751"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Hall sandstone worn faces.mat.meta",
+      "bytes": 188,
+      "sha256": "3245dbe173b2f72716ab69f455e049067080846114081fa64a2e4974891e8443"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Hewn coffin limestone.mat",
+      "bytes": 3889,
+      "sha256": "2741b35d2c19c9015d7cda6d1db842e0f4f46ccce7843c8fe83057d1144b1999"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Hewn coffin limestone.mat.meta",
+      "bytes": 188,
+      "sha256": "3acd28525206a97627ad740f457f604dfd9b3a764a112c09ff89905675e4e138"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Limestone color.asset",
+      "bytes": 2797292,
+      "sha256": "b989bbdcf3e2b7fde664a372c350afee7114646c725977c70331004a9273a5a1"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Limestone color.asset.meta",
+      "bytes": 188,
+      "sha256": "01b2fd0a428226e57955d50e02dc215f606719b750e9f3208c490b8f83ad2679"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Limestone relief.asset",
+      "bytes": 2797293,
+      "sha256": "31e40353de8368cc45ed2a583bd392b38bb893a63d5c636fab6b18115051ab88"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Limestone relief.asset.meta",
+      "bytes": 188,
+      "sha256": "debab0103b9a921a45b09b0df710c06056c5072f58c4157e8f8dd064d1d96f07"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Mist.mat",
+      "bytes": 795,
+      "sha256": "98f477624a0a60bff726e345171a1cb6b5d2e2d99b6ad499bb5077e9f4f68da7"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Mist.mat.meta",
+      "bytes": 188,
+      "sha256": "ba082dd9c2b6d921b74258171b5e2106afb6087aed2046d1a52b04940e8499c6"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Old brass.mat",
+      "bytes": 3654,
+      "sha256": "28aaa2edf06756130c81918d0f808694d80675178f2800d312eaa0d66b0f76b5"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Old brass.mat.meta",
+      "bytes": 188,
+      "sha256": "0c367e760f5d790237cf09a124567718c2a75d0d5fedf75bffc10c8367f9dbeb"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Oxidized burial iron.mat",
+      "bytes": 3779,
+      "sha256": "422b26d5212e7e57b8fa577f49b599521fdb081b7010adcb6dca069b8cd57505"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Oxidized burial iron.mat.meta",
+      "bytes": 188,
+      "sha256": "bca51c19142d5dcb0404311a1fd5062864ba3b131b791f02979f56248fd10633"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Pulse.mat",
+      "bytes": 829,
+      "sha256": "5589eff66df9991c0fa8d8c284047fe816bcb7b7f323cfb763d9ae693c1bc4e4"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Pulse.mat.meta",
+      "bytes": 188,
+      "sha256": "8fd3560d69f16394b598f826b3165fbfd4579a6bce18483cfe186c031cdba62f"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/RevealedVeins.mat",
+      "bytes": 841,
+      "sha256": "7063ea729aa3866c770f75d15009b48bf643d9f0e04e45a000c1f41e4a951e67"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/RevealedVeins.mat.meta",
+      "bytes": 188,
+      "sha256": "30f95abb9337003e552cc70ad0042d36e985746b618620401ad29e7b61308168"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/RitualCircleMat.mat",
+      "bytes": 904,
+      "sha256": "89db3024574eec2f6ba854fc01235517e96b5f0f66da94b1f91a9cbc9ee5e7f8"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/RitualCircleMat.mat.meta",
+      "bytes": 188,
+      "sha256": "afb5d88df21b0e07370ed7007fabccc69db510090caf889cb8eebacf0aaa20e9"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/RitualSpire.asset",
+      "bytes": 4267,
+      "sha256": "42b4727e9d543aca7bc12bcd388b0bf9e5e5373a12d6f200b559478b7086c356"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/RitualSpire.asset.meta",
+      "bytes": 188,
+      "sha256": "35230029cf6a96afaae701e7c0664da498fd723511799f8567ea5b2578ed6dd1"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Salt-stained limestone color.asset",
+      "bytes": 2797305,
+      "sha256": "768e7601b27a3c1350dc1aff7470bc2b37d616a2acf6997c111a0fbd73cbe8e6"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Salt-stained limestone color.asset.meta",
+      "bytes": 188,
+      "sha256": "ad0e954d69738554c10e6cdaf4a9485955e21701eabfbed1f617e6bebde8c63f"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Salt-stained limestone relief.asset",
+      "bytes": 2797306,
+      "sha256": "4bdd4a8d2374b80b0d437214e46e5d80151157b7843af0e29069bc20b97a6aeb"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Salt-stained limestone relief.asset.meta",
+      "bytes": 188,
+      "sha256": "75d02cdcacabae45ce400d917317659f6a02b1831e941f1f2febbceeb9a4b94f"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Sandstone color.asset",
+      "bytes": 2797292,
+      "sha256": "b3b4e3bb4f4ce0d7f210b4e7fa3d46bf35fde12d6dbfb356d453e2180ec496b0"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Sandstone color.asset.meta",
+      "bytes": 188,
+      "sha256": "d7a519c165d5e931ecf8d43d52fa0c8714720b8c681559a081c0f9b4a050eef0"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Sandstone relief.asset",
+      "bytes": 2797293,
+      "sha256": "4a03d57c869ff386b32c92112479e9e0aab665601db6e367cc361986b4a36f57"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Sandstone relief.asset.meta",
+      "bytes": 188,
+      "sha256": "24dcd43ec698f94789f2a8c8bbe0be558e3901b19360b59aa0342ace989c5dcd"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/SealCircleMat.mat",
+      "bytes": 903,
+      "sha256": "bf6df2177e1fdadbff3080a459c1eb84191f4ee0b1423e59d59025dccfefb4b1"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/SealCircleMat.mat.meta",
+      "bytes": 188,
+      "sha256": "8c2bb3e75f71b1a3f45525b404a1b7eb7ab852558bbe122270dd8f5e82567e6d"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Soot in altar recesses.mat",
+      "bytes": 3890,
+      "sha256": "a9226a2c7a88edd620ce16c36993c13b7eac98c9b2b11f13c967188d7a440d5a"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Soot in altar recesses.mat.meta",
+      "bytes": 188,
+      "sha256": "43e0d104fdd1d6d4019722da0cde7996ee6756b69d3300068f1010d1153a9e79"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Still water.mat",
+      "bytes": 3659,
+      "sha256": "5d8dfebb68094d97388cbf95907814b661b3d7730b08ae8488ad19febc8ccaa7"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Still water.mat.meta",
+      "bytes": 188,
+      "sha256": "51e17d4a272a192c2c3567105f5d5834fe56ccd88d9b4a67913cd71d565d92d1"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Stone cold.mat",
+      "bytes": 3879,
+      "sha256": "20901f91074d12604219983bc33485adafe34c14f91a860fa1a1ffc4bc07334c"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Stone cold.mat.meta",
+      "bytes": 188,
+      "sha256": "742adf9afc04cb4b00328e749604016befed8d96cce3fe0a50ac51fb8d25efdc"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Stone warm.mat",
+      "bytes": 3876,
+      "sha256": "22b1935c247463cc80594497e26384c5bbdd30b74bb5851b1e4a3f0ca3b261ad"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Stone warm.mat.meta",
+      "bytes": 188,
+      "sha256": "3fbf0879906e86dbbf49f849620008c5b51d76706c925a0a51ee71912ebfbc85"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Stone.mat",
+      "bytes": 3873,
+      "sha256": "8e31e758becc7086505418028f0f54416af9676227d046daa82cb3ba4534273e"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Stone.mat.meta",
+      "bytes": 188,
+      "sha256": "64bd22b279ba05df538da0b2738070126dc9de5852eed1186811ddae48c76cf4"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_0.asset",
+      "bytes": 27847,
+      "sha256": "2920d7f3590009f12a8f16753a7b6c1c3c34dc224d1e7b41f8b1649a12ef9a40"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_0.asset.meta",
+      "bytes": 188,
+      "sha256": "a97cbba98e7829cb36de409c0584546559c83183aab3ae157be3c7c60348aec9"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_1.asset",
+      "bytes": 134554,
+      "sha256": "0baf054bf4c059e1dc72f20985835f91314a361659871fbe153d8c16c28b79da"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_1.asset.meta",
+      "bytes": 188,
+      "sha256": "c7aff7f1eeb87e03353af8ce6b419495a17a06fe991c5f6a5da66e826e9a0e4b"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_10.asset",
+      "bytes": 93507,
+      "sha256": "69d6a7aa7bcf79d88dd1567bb286aea53268315165f49d93352cdcc992467fe5"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_10.asset.meta",
+      "bytes": 188,
+      "sha256": "32b848f99d8a8016d34ea7ac67b4d314a6b2bbf1adf76a07e05eb51b5b930ac9"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_100.asset",
+      "bytes": 19644,
+      "sha256": "a64f37c4d9a1f3d9f4dd3a38d968b74aca1ac8ef930c163d9bbb8a853c6b4515"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_100.asset.meta",
+      "bytes": 188,
+      "sha256": "e24334b14d8f5c5437dfb23d263e246087ec6073ae111171b4f595138309010c"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_101.asset",
+      "bytes": 19638,
+      "sha256": "3a571389ad567757ad9e7ec1c693b51a75ea84e8c610b864f7a1901b91e80385"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_101.asset.meta",
+      "bytes": 188,
+      "sha256": "b945c68b7b106b178ede0a04c72ccf034c0be84a3f3964ddb29e160f2ba13541"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_102.asset",
+      "bytes": 14508,
+      "sha256": "701b19ff4566deedb6e26c3fdf34bf94719088a162cfa4ba1fa58e7ba7c28bd5"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_102.asset.meta",
+      "bytes": 188,
+      "sha256": "1371f4d148a2c057525a780333c7b43482321c8ee5ed75eabda30ddd50e39c37"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_103.asset",
+      "bytes": 14502,
+      "sha256": "aa35c8337c476112f0db60217e16d7d33152a974d59e3e40dcedd28ab2a47e41"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_103.asset.meta",
+      "bytes": 188,
+      "sha256": "a27e9420238cdc094a1daf6cbaf4a1ae803ac080ad1cd423d3b51c88db9b6307"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_104.asset",
+      "bytes": 48503,
+      "sha256": "41fc87ca291b676ca292dda85e8f8dd2c8796bfaf5e22f65118622d11774d876"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_104.asset.meta",
+      "bytes": 188,
+      "sha256": "031c7f030ec79cccd7ceefbd1652724772e4a1d6e6d56a8f6517a14c87270ceb"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_105.asset",
+      "bytes": 54169,
+      "sha256": "779ec4d6d51185369983e4692a967782ecc485f609dbce412f383a8f57305207"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_105.asset.meta",
+      "bytes": 188,
+      "sha256": "5f545eee752b7179914b1609b0b8af25a0fb8020cbcf5ce47038ad1dba3ce4d8"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_106.asset",
+      "bytes": 14506,
+      "sha256": "061d0f9d070a8beef2ddbbd6f76193d8263f371638074ec01e0dc2e693f8ed3c"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_106.asset.meta",
+      "bytes": 188,
+      "sha256": "f2580a6fc8886ff9d6d6ed3000b885ac451d0d4e4f9fe61e8f08ecd28f40552a"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_107.asset",
+      "bytes": 14500,
+      "sha256": "24515473dbcba209a7d64d89bed4f8cb56e86892c40483c86687da3a4823827f"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_107.asset.meta",
+      "bytes": 188,
+      "sha256": "236722ac77919eb8615b1f9a21a7927af942c5b1a6f8910d04ea08b819e92839"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_108.asset",
+      "bytes": 48501,
+      "sha256": "ffc63076b33a101c99206487808966510ecfb96ea3ecad1bef7be9eddabd5349"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_108.asset.meta",
+      "bytes": 188,
+      "sha256": "c27244f6ed8a820b51cbd0245a528f694c40cb27bb805aed4469860fe74d7493"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_109.asset",
+      "bytes": 54167,
+      "sha256": "7321aec2497f1d6a948fee10db1d49258fd5954bfeea3fc5bd78c7c34439956d"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_109.asset.meta",
+      "bytes": 188,
+      "sha256": "2350badc8648531161002a9ae985ae792246a3bb7ff8c5cfef6266ec5e0b29ef"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_11.asset",
+      "bytes": 27844,
+      "sha256": "53a4a75c11a4d300cee4ee659acafed7d769ecc3ef7122cfd587135d6daf080c"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_11.asset.meta",
+      "bytes": 188,
+      "sha256": "48bfcca4aea07f7b04856abf16f861137cc7e98ce9b63c4dc0a8f51f0250abf3"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_110.asset",
+      "bytes": 17358,
+      "sha256": "c2a432dd41960e75c9812f3af6fdf080a177d2c7e0ae2c4f9ae0ff52605c008a"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_110.asset.meta",
+      "bytes": 188,
+      "sha256": "719bd46cdc285526544e8a2977ccc8de57c02766adf074dad73bdb2c813f4532"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_111.asset",
+      "bytes": 14510,
+      "sha256": "46c98d5979e32ccb7fe8f025c51e98a5189e8a6dde697b857cfd5adbdb72a455"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_111.asset.meta",
+      "bytes": 188,
+      "sha256": "a907396d681da73f5981ee4592b018165ce7334bc4c118ff2456a82a55ffe82d"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_112.asset",
+      "bytes": 11686,
+      "sha256": "c939e05c11d0049fbd0306dd17a6431b3856481c78bc0255f3c13a395897dc63"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_112.asset.meta",
+      "bytes": 188,
+      "sha256": "f8d69f20482740e49cbd6bc933f2bed10e657a8e630d9dc3159342b32f60dba2"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_113.asset",
+      "bytes": 65511,
+      "sha256": "d5e2655499a197d43710d87e3365e2d245f41e6706f7b8046cf5617ccfb9f45c"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_113.asset.meta",
+      "bytes": 188,
+      "sha256": "8ab9fded8c9b0fb5f5d9970395a239d464740961843488ffa0b06c6a7a8b28f4"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_114.asset",
+      "bytes": 59835,
+      "sha256": "e84d41a818cf27f271ee45aa32a28a59a9263bcb34f8d477c84f644f36856ff2"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_114.asset.meta",
+      "bytes": 188,
+      "sha256": "e9afdf4b3b2e3a4a4a2aa8d3d4218f726edbb8d233f4f64c29f25976effdeb64"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_115.asset",
+      "bytes": 62681,
+      "sha256": "38367df7c0f3e3bc2a3aca3b13f1b1d602763184ef405b3847acd9fe749a4675"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_115.asset.meta",
+      "bytes": 188,
+      "sha256": "5ef2c7921d1d73c596da164bc559c08bda72553439356153e0712b0d1d703281"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_116.asset",
+      "bytes": 17356,
+      "sha256": "e29503c1db89a1099ecbb7fe27420cfbe421c349eefcdc8afb489ebf244b778b"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_116.asset.meta",
+      "bytes": 188,
+      "sha256": "81070fc3a4f2decd4423048b42f5fb586645f6e96f4c580d8bd1a28299180f72"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_117.asset",
+      "bytes": 14508,
+      "sha256": "ff2677037155ae74d91c7304b04773a2b16ab9d1422d1bd7bbccc67353d9185a"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_117.asset.meta",
+      "bytes": 188,
+      "sha256": "ecba78dbeba34cc8ed48da7824796df1120cdbfdc8a448ca08686f1a9f9657ac"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_118.asset",
+      "bytes": 11684,
+      "sha256": "b9e9ecea7a96e840173e18c7d11b1ef37414f23b76a80fae5751a5fae6f9d443"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_118.asset.meta",
+      "bytes": 188,
+      "sha256": "435c2c9b2a64efe1249c3b81f181852f53d0a44288c851a54d4946c14df5e112"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_119.asset",
+      "bytes": 65501,
+      "sha256": "17ca01bc0ea0ef05a170e78fda5398ac82434290e42531fff4a8b3b9b4c341a4"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_119.asset.meta",
+      "bytes": 188,
+      "sha256": "00355ac6e5d98bab5b2462b51342035d903369fc6be16dcc8f84bd48994203be"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_12.asset",
+      "bytes": 52468,
+      "sha256": "0593b5dc7905fe28aebf918cad648fe7a1c47944e059f2499da07dc643032a09"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_12.asset.meta",
+      "bytes": 188,
+      "sha256": "2b8e1ff5b2ed8f1f4aa6d41749a3e5172ff6fe10546008b7415efa2424685a6a"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_120.asset",
+      "bytes": 59833,
+      "sha256": "f5ffb8fe2d0d7067dfe0039d9c82c9184a7af601d710266f553c5ea033e50189"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_120.asset.meta",
+      "bytes": 188,
+      "sha256": "99812be48c34c50703f516fbbcd1e1cdcc8b3d8232f9dd06e577389030d70f26"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_121.asset",
+      "bytes": 62671,
+      "sha256": "bf2224ccd234fe4fc6c3434ebf7ea640f2d1bc26459196c583894874ae499197"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_121.asset.meta",
+      "bytes": 188,
+      "sha256": "9f6a134d16e4183175f2d2c073ce75bb57c041d10de166eb3d2dd8c1d2db7eed"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_122.asset",
+      "bytes": 8847,
+      "sha256": "434155bf85fc03e7cdd4f595eb58d86662c709df5abecae43290d8e62f77dfa3"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_122.asset.meta",
+      "bytes": 188,
+      "sha256": "263376221923d42ffe08c4355fd9587753bbdbc79d4b5264970c0836a28e4586"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_123.asset",
+      "bytes": 8841,
+      "sha256": "4b20ac7deea8698cc0712e33d351ddc4d46c7b64b601ebe33227b8c2ffe62bb8"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_123.asset.meta",
+      "bytes": 188,
+      "sha256": "7ed334d11bdad3aaecffae0bdb3022dcfbd753c08c1a03a0e45af811d5ea689b"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_124.asset",
+      "bytes": 8835,
+      "sha256": "dbc3b179912b3c35f32e6430b9831dffb17acbd3903c74cf8a08532c4c0f96f1"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_124.asset.meta",
+      "bytes": 188,
+      "sha256": "8d50830980219ebfa703dfde58c8c167fbe8ee992d7553930782c0420e763ff5"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_125.asset",
+      "bytes": 8849,
+      "sha256": "ee3e5f2d6dcd13ad971a767a44acd4b266d0f22bc0a2dc54fb75791ed36b649e"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_125.asset.meta",
+      "bytes": 188,
+      "sha256": "6bfd1df2c9ac0ff6f1896c88988105830721447626914b02061aeb3e23d3c5b0"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_126.asset",
+      "bytes": 14526,
+      "sha256": "b18ebb37dc7c5bb0cf38ffef60272795d1e48c46e16d276e1997eb6c01d390d9"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_126.asset.meta",
+      "bytes": 188,
+      "sha256": "24c40c60e5df375a92f93889471e3d2a9f317bc777732377fbbd33a046666af3"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_127.asset",
+      "bytes": 54185,
+      "sha256": "f8095195dc8e7225d1a2ca04162f6710f2d81dee343e17974c7fa7a55f279b8d"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_127.asset.meta",
+      "bytes": 188,
+      "sha256": "be92138c11ca328c72f7bff27452b4696e2f6811a2d0c1a3d948bc4f92847402"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_128.asset",
+      "bytes": 14516,
+      "sha256": "a93bf007a54d9e4f43b05dc55bd4004c6dcf3102b9386f64e2c9af7284b0b5f8"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_128.asset.meta",
+      "bytes": 188,
+      "sha256": "041ae988bd6bfa7cdc07f746621c8f6b01e05cf754f3486b77b5feb0be19a490"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_129.asset",
+      "bytes": 54175,
+      "sha256": "34c3ec13fcb9348e7c02509d953f0a23f4891a0207fb18b0bee3a4336f9255a1"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_129.asset.meta",
+      "bytes": 188,
+      "sha256": "c4449902ea21c8d7137d1f8ad74477f35c2a40b6e4b092a2a51ab3e2102b936e"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_13.asset",
+      "bytes": 183799,
+      "sha256": "d9e845d5c6740f6bcbc2fbb6470dfada4b2da9f749e15f37b2cd0a5bfac9e2a5"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_13.asset.meta",
+      "bytes": 188,
+      "sha256": "9816e00dc7609e0d2f29e7accb0ceaf9e584f80d9ae36e96dc84433c0d0e7015"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_130.asset",
+      "bytes": 8847,
+      "sha256": "18070273cc38ac1c971d965fdf05936c65a46105261a1cd4f5029209cf76f498"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_130.asset.meta",
+      "bytes": 188,
+      "sha256": "c482b3d8dc5a3781a3f267950008456cf3c0c095489db6d9631809245983b8fb"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_131.asset",
+      "bytes": 31515,
+      "sha256": "e9e9f5011d6ef8574408273febae00af403c52505f9881a49221a84c289d2a26"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_131.asset.meta",
+      "bytes": 188,
+      "sha256": "f7755dc74034c2c1266efebaf067cc7fb9cb7ec2554641b9ffa48765ac8b6600"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_132.asset",
+      "bytes": 8845,
+      "sha256": "a0a507900ccf9440cd14110493c0008dde5894246ef05624aaf6951dda81b19d"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_132.asset.meta",
+      "bytes": 188,
+      "sha256": "4799fb70fd30b16ca694fd475caae888f4a51ad7fe220e66913f91c8e9b09bbe"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_133.asset",
+      "bytes": 31513,
+      "sha256": "e2e31713062452ca5d49aa353944c6099ff862e00dd12e76a3c9ae2d612a136d"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_133.asset.meta",
+      "bytes": 188,
+      "sha256": "d7012a1ac190ff78d738a5d134d2a57574bf75dfa166207bf24cf1874ef6139c"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_134.asset",
+      "bytes": 62669,
+      "sha256": "03ec13a236edb1f6a624e8e14fec66f9c1d28f541b70ece985b5ed3b7ebce09f"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_134.asset.meta",
+      "bytes": 188,
+      "sha256": "754113945036cc0f193ffcb208a2354578d2dc27b00c7a9fe47883c579425d20"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_135.asset",
+      "bytes": 82484,
+      "sha256": "6fa8b229a232b589fd76ee3c674e731fabee6cf30ac648163f55cd31fe880694"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_135.asset.meta",
+      "bytes": 188,
+      "sha256": "ff87fdab94c8ad70875c641ca96a34e94d4bafb5e237214dc9be9286030884c5"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_136.asset",
+      "bytes": 82492,
+      "sha256": "56c1320c9076e53184439dcde2dd4224393d4423b7a2c74bd53636b7c890a95f"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_136.asset.meta",
+      "bytes": 188,
+      "sha256": "2d99bb5eb1483796322eb581a60a81d36430e40b480621ffba054660ade883ed"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_137.asset",
+      "bytes": 82484,
+      "sha256": "c31faf464c047eaa6c8528b977a4c305ae56cd087351c56b8c43501e6ddeee99"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_137.asset.meta",
+      "bytes": 188,
+      "sha256": "d97d0aecb0016d9164eea09f88737e1534aa01c7f8fa9a05871962e3655a31f5"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_138.asset",
+      "bytes": 90984,
+      "sha256": "629c27c79ca99d961432dce18adc86868ab995e4fe7282ea9d5ca844c1934af5"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_138.asset.meta",
+      "bytes": 188,
+      "sha256": "3df6e4640a4be54316fcdb937b69348acaf9da352fbf4d334b6b7257b28eb2ba"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_139.asset",
+      "bytes": 65499,
+      "sha256": "d40559f5e7feccfcc03f56c60747243cc1dd81fd3e2f187f3559fc6127d1bc2c"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_139.asset.meta",
+      "bytes": 188,
+      "sha256": "c0650629dd150b4fd26d889feaa839bc85c66797171eef28d766669ba2416f68"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_14.asset",
+      "bytes": 52464,
+      "sha256": "d8cca8412fbf01584503b5265e06dac9f3c05d97068fbfc8241254a5dbae0fef"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_14.asset.meta",
+      "bytes": 188,
+      "sha256": "d4c1ca9debae20a80e39fb8c7db5becf391265b2d66c3ab2b024f1774b78684a"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_140.asset",
+      "bytes": 82482,
+      "sha256": "ef0d2cbc70b6f8be4c09b91651388ea69e95e2257a4e17be7c25b261084cec44"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_140.asset.meta",
+      "bytes": 188,
+      "sha256": "799b0ed5298d154f40c02c08611b96bc5697b8070ed96d16290d04d84383b511"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_141.asset",
+      "bytes": 82490,
+      "sha256": "298fb6797a2b673abc701ee88b9406fc2ee84e5c86f85a30173bccdcac18ea8b"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_141.asset.meta",
+      "bytes": 188,
+      "sha256": "6720e57167c43f9da533c132d970341a3d9c34764f71126745c13caa9855e7d4"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_142.asset",
+      "bytes": 82482,
+      "sha256": "766a803d00b11a7cf780b5ce2597f7dae94162a92d5577e72f583aaebe4b80e7"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_142.asset.meta",
+      "bytes": 188,
+      "sha256": "a15e8637a6ce9382533368326be68fd50121cdba39e7b975455f554d6a8daf0e"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_143.asset",
+      "bytes": 102310,
+      "sha256": "bbe518d5b601fb0ef35c10eacf218a04768f385f2a7c3dbc583ca45947e20cb7"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_143.asset.meta",
+      "bytes": 188,
+      "sha256": "4a9bdb7018c865dc6443c4602db64bc8dbe406f22de44ee811d7f8077b5f4d7e"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_144.asset",
+      "bytes": 17364,
+      "sha256": "4ca658ca585a5f80f0a41d9ee91952e1c53908fff1c484448b4023d4885e9d94"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_144.asset.meta",
+      "bytes": 188,
+      "sha256": "7176d0f1b7995833cc714474a90f769bbe691901074bfdff854bbf07ddf19328"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_145.asset",
+      "bytes": 14518,
+      "sha256": "4018ecd8070c882d7e810446a9af61f938fe63d1edce56d2aa012f528edb0292"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_145.asset.meta",
+      "bytes": 188,
+      "sha256": "fb2212ba36f92f0a1394612ada1828ad241e35a1a3e751e567be0a00a8b5a1bf"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_146.asset",
+      "bytes": 102312,
+      "sha256": "5951d5a3c3d547b4332f18f06f6f826a54b078b0444c7cfd4e670cde3a1957cb"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_146.asset.meta",
+      "bytes": 188,
+      "sha256": "00d67515ec3e457fa71ea98a93b71afacf1ba92d8351e69bb4ac00bc7ca3df4f"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_147.asset",
+      "bytes": 90982,
+      "sha256": "1978a96be2db115c95a9eb8deda5ead811b604e7a7d1df2a1c9d533e63c34012"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_147.asset.meta",
+      "bytes": 188,
+      "sha256": "ab6d2577b1f274543b9d239da00044b99c274d298c26ba24172edd9360d61f34"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_148.asset",
+      "bytes": 45659,
+      "sha256": "25f3542f6253581d25ddba5965dcfc2cafc31b4dc911f3fc72c488696d6f7fac"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_148.asset.meta",
+      "bytes": 188,
+      "sha256": "f2570d1a0cd11247893b99c29e4f188e29cbb2ad2808b1eab1e129e05480bd66"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_149.asset",
+      "bytes": 51321,
+      "sha256": "aa313113240780001264687b3d78c0766e4d9cf8ba705b94d6dc2409f8224a82"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_149.asset.meta",
+      "bytes": 188,
+      "sha256": "1887f7a22d36716d29b3fa23b6e207889cdef13df315af779933d6d643e42446"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_15.asset",
+      "bytes": 200215,
+      "sha256": "8d5a41f2f976346ad516df2a7343ca5cef2021d45140ddb2757767585cda31c5"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_15.asset.meta",
+      "bytes": 188,
+      "sha256": "31eb0c2abf13ab25e053f5dd38fd375e9e4a232e6a15947877b07c343861ae44"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_16.asset",
+      "bytes": 27846,
+      "sha256": "de908759413959ddf6b6510d3581e67231faba78ef4c323cd677b46160d54814"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_16.asset.meta",
+      "bytes": 188,
+      "sha256": "c727bc0e30168470da370869824bdd57353620d8d63dbc47ba4ddd23fa063ab4"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_17.asset",
+      "bytes": 44258,
+      "sha256": "18c7ed6ade70408f6ae4c2b2d183c175ddbbc4b28b738f92c6ca8d0be73d88c5"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_17.asset.meta",
+      "bytes": 188,
+      "sha256": "3d1b52a27a7f22b729a4d9581617e0de44a662c53e8e6d1f3339b011956cd76c"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_18.asset",
+      "bytes": 36044,
+      "sha256": "3ae8533d9e1f64b83745c2a52fb8b84b86b9096e56a74eeb07dfc0b21a50d5e4"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_18.asset.meta",
+      "bytes": 188,
+      "sha256": "29fbff2e5035fc9a1ba4603dfdf698b3bdc3fb6524767ff646c98fd9382c9d44"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_19.asset",
+      "bytes": 44262,
+      "sha256": "aa9d24f8519cc7f63b3cad9a34452aa946d5b99a168c0b1919cfd019a10d0588"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_19.asset.meta",
+      "bytes": 188,
+      "sha256": "23dad215bca7c675783b87dcde1c828b8ff2397a77a3516ce8301aa14b6fb88b"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_2.asset",
+      "bytes": 52467,
+      "sha256": "ed6134d2ab888f26e66577c4422ffb62661b5bec5262f2599618642e7eaa87d2"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_2.asset.meta",
+      "bytes": 188,
+      "sha256": "0a8da7c9ff5cebe85d0ce11a36e718be71f904677503b5e91ebd0ca0ffdf5770"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_20.asset",
+      "bytes": 77089,
+      "sha256": "dc45a593ccee82ef3662c606a086caa3f09936539eb10149a7308f2c6878f6f3"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_20.asset.meta",
+      "bytes": 188,
+      "sha256": "2de5d53da021c74238a3ee328e760b7b1fce0dc963c0334d5f0fbc0713e0cf2f"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_21.asset",
+      "bytes": 68883,
+      "sha256": "9671c559ecd0047f745850a5e7d5bb8213730789ba55607bd81571023f4ef596"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_21.asset.meta",
+      "bytes": 188,
+      "sha256": "09f2614f254905cddde6664feda1693e5df3ffccd2b42a35c7a8a33338a58749"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_22.asset",
+      "bytes": 19637,
+      "sha256": "4bc897ac00eac53c57379c1ca7fe0a11a4bfd8747160cf79d72ceb8a5a411e56"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_22.asset.meta",
+      "bytes": 188,
+      "sha256": "17d31889c3a8cce50c341e25d10172d9e04cd4782075df1d5f360ba3f7301444"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_23.asset",
+      "bytes": 44254,
+      "sha256": "ecbed3c0eae5d8575bddc8bb6e1963c3678a2c8950d0630df70959b4343b2794"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_23.asset.meta",
+      "bytes": 188,
+      "sha256": "43880a5e759ed115fca841a71efab54b6d854ec8055b19e916c7f8eac9398ed4"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_24.asset",
+      "bytes": 52468,
+      "sha256": "e36fce5a11d0dcf0fbca6829c0fef845e8c15bdfc1d656335c6a4221bb3aa267"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_24.asset.meta",
+      "bytes": 188,
+      "sha256": "7924d291ee8225f474632c48e106faf8a90819507e0f9ca1e6d6ffb51ef4fbd9"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_25.asset",
+      "bytes": 60678,
+      "sha256": "9d0e18843bccd0a1337da92ccb6ebdbb62da1bd3d535258c4b10ef24a2974d1f"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_25.asset.meta",
+      "bytes": 188,
+      "sha256": "82b82ec805cdae9024954a6815ab8dfc37ecac816fba2cfbe0d7bd8aa5c5b7f0"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_26.asset",
+      "bytes": 52470,
+      "sha256": "370d4f686117651ed31835503084f42002522b56b60ea73d70f0401522ee9034"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_26.asset.meta",
+      "bytes": 188,
+      "sha256": "252b71d01364849bfc751a4adabe74d83a308ec02f71ad3b76f4bef816b55ff6"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_27.asset",
+      "bytes": 85301,
+      "sha256": "ccda61104b31615dec38b64f9b43f70b3ef3ec47f45123c5f62af865239f72a8"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_27.asset.meta",
+      "bytes": 188,
+      "sha256": "7cb2d374458a347f94bf37c09870731d72b4b09619fe64a84b0add5bcfeda559"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_28.asset",
+      "bytes": 167381,
+      "sha256": "d3a85bc2df58dbeaae51c282bc7712195da34e610756358d584d707eea85dd20"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_28.asset.meta",
+      "bytes": 188,
+      "sha256": "e2682f6ace74b7ebfe292969c26786e57262698b57f4e9e437107291fc2d48cb"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_29.asset",
+      "bytes": 192007,
+      "sha256": "ddd06fc4676513a1ab074e42dd19c9bceb3dfaf5c135c5cda2a0ff57a864ee0a"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_29.asset.meta",
+      "bytes": 188,
+      "sha256": "d7125842bbe5b4ea4cf86ce139bb6eec843d44689976dd8b118e6d7718ada79e"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_3.asset",
+      "bytes": 93492,
+      "sha256": "d6c9eb76b9ea75168ecb7bf4bea480f6b08683470403cba43eacc998de28b19b"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_3.asset.meta",
+      "bytes": 188,
+      "sha256": "da3984b3a4dcd740392f08a64e5494c8894bd56ab8ebb703d011ee0372c10ad4"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_30.asset",
+      "bytes": 52466,
+      "sha256": "15a4426d01d4a57562c681dcd352d33fb438dd5446333a37bd3777b9eee6d46b"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_30.asset.meta",
+      "bytes": 188,
+      "sha256": "e3ee6cfbecd36a7c848181919e00df579c8dd53b7dfb1e2a5810a4d18a6bd341"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_31.asset",
+      "bytes": 60674,
+      "sha256": "6bd904ca67455f181451cafc2e9794de544659a375e9f8ecef2bddba4669199e"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_31.asset.meta",
+      "bytes": 188,
+      "sha256": "2d2dde1e34dc92f41d07208ab5e387e182f2f2b688978d21a752df3c86fc0cf1"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_32.asset",
+      "bytes": 36034,
+      "sha256": "b38b427164429ddd474aa9b0fee6bb1d311c566caee18c3bf8decdd6d5a9a5a1"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_32.asset.meta",
+      "bytes": 188,
+      "sha256": "babae9d5c3e19db9983a7f648261982d3ca03bffe8b51777f522d80e1c359b02"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_33.asset",
+      "bytes": 52460,
+      "sha256": "e07473e88ed2282c802818c237d74ac0a673b4189e83f55efcc87eb766819560"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_33.asset.meta",
+      "bytes": 188,
+      "sha256": "8e2cbad47598dc724c9036331d6b9cedc029e90a948f231e46f57f00aa7b0dfe"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_34.asset",
+      "bytes": 19635,
+      "sha256": "86895471f8997988d2c793540e16f7f7ba17f7b70bf5cba377bb9ebf15bc3bff"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_34.asset.meta",
+      "bytes": 188,
+      "sha256": "ac2cf394dd8e2bc5b62d0afbfae4a56b376dfd7334a57bf5ac9b8a6100e67c92"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_35.asset",
+      "bytes": 19637,
+      "sha256": "a67ace37869f9a2fc1a7fdf4570d4599fa579dcc48df8dabb91d6c0a98d114bb"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_35.asset.meta",
+      "bytes": 188,
+      "sha256": "ca734649e70bf4ed2d995d309947ff77109d540ae6ea92855f453645773d7196"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_36.asset",
+      "bytes": 36056,
+      "sha256": "34f7764306c394597df1dd356cf745e04cfdd7aad767e94090d58f1caa3fbf4c"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_36.asset.meta",
+      "bytes": 188,
+      "sha256": "b84c9835aa4875a452a9afc5d793b7f41f0896ad1fa9e28ac3e50e536ee606e0"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_37.asset",
+      "bytes": 52472,
+      "sha256": "0e0bf75b7bed2ac2ffd16ac2b0c10a72f7f66f752f43d9b8c5998722af47bdbf"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_37.asset.meta",
+      "bytes": 188,
+      "sha256": "98f3aaf3c253ea65d15f44206ae407a50c1f1d10256d10fc4f3f309803d0e549"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_38.asset",
+      "bytes": 134553,
+      "sha256": "ced65ce8deacd96d049e83964c4e9c8280d1ae5a3eb95ba2bd06aa2ce2ca15fa"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_38.asset.meta",
+      "bytes": 188,
+      "sha256": "d53b1b649a45aadff956204c6b818f0936fb5e8cb982a723fa239be16872aeda"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_39.asset",
+      "bytes": 52470,
+      "sha256": "0122c8a6a4cbe01256206ee610daa2ead3c20df7a026edb6d0d46b4cfef67732"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_39.asset.meta",
+      "bytes": 188,
+      "sha256": "520d3e8080639c503f4a194ed2234b3f85786989e8a8b626117f676e52b26092"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_4.asset",
+      "bytes": 77094,
+      "sha256": "4c34dbbd69c0ba5602009bbdda7a09dc1d3fcb2896ef4fe1938a8f53134b301d"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_4.asset.meta",
+      "bytes": 188,
+      "sha256": "2fa531963b8a84ab53d6b7894caf1d45fb69e9073faad23dac30a43bb65ba31e"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_40.asset",
+      "bytes": 134549,
+      "sha256": "a161271b4d877f67b4e999b06f8a02525e33ac1d3baec0e7cf1521229ae9a76b"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_40.asset.meta",
+      "bytes": 188,
+      "sha256": "a48a9a6457df64f120b2e73026262fa906c3173691a52144bc33d781f4f62012"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_41.asset",
+      "bytes": 44252,
+      "sha256": "44e8fc35cb96c9eb1a52af5a8fea9c8ce158ae52711160d2664f488ba85ccb86"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_41.asset.meta",
+      "bytes": 188,
+      "sha256": "9705100ba7b8e1a2a856c427b59339f4cc9d4fbf55ae4e66cd656121c14e901f"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_42.asset",
+      "bytes": 60674,
+      "sha256": "f3aec30e374e9e0f370444639ab6a0998749ea0faca9f49861915773d2737f96"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_42.asset.meta",
+      "bytes": 188,
+      "sha256": "dd42d25171bdd17ff4d6fb33c4514975b5cbbc5ba48a2cb678bbff703ffd6e21"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_43.asset",
+      "bytes": 27846,
+      "sha256": "6d196eae635f53ecfcdf3089a591211153ef5d95129386809bb3551381fec43d"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_43.asset.meta",
+      "bytes": 188,
+      "sha256": "9c1f94b03300db2ef10e508581627eafa99a313f781e81b490a26d49bc9e1d47"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_44.asset",
+      "bytes": 19639,
+      "sha256": "0db342ebed89f2c064ebb3a455b70e09299bd5de3cd186638c675c7c07c55ffc"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_44.asset.meta",
+      "bytes": 188,
+      "sha256": "fecff6dd4bfed58b22f48dbac49e3f3f00f197c1eef68b76466e6808ac3eaea1"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_45.asset",
+      "bytes": 19637,
+      "sha256": "a9be12457cf0834eaaa0c70b3b13d1b6a07805fa07e6a6aad7535f2d00e07c8e"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_45.asset.meta",
+      "bytes": 188,
+      "sha256": "e731c6a956b0037eca4209310af6c3a0aac4568c20aaa8a55c1e1629ebc3dc3c"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_46.asset",
+      "bytes": 44262,
+      "sha256": "77bd88d85d559c3eeb371d75483385ab8453ad528c6fe2cea44aa4fc0b724980"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_46.asset.meta",
+      "bytes": 188,
+      "sha256": "b9088853ebd971c1981ebd43d1123760c182a04ece9cc1ad9f6b308cd0bd251c"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_47.asset",
+      "bytes": 44254,
+      "sha256": "ab44c8d707fb4fc49558da61f27ea93e4d8ca0894f58824768b68430a4dfc1bf"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_47.asset.meta",
+      "bytes": 188,
+      "sha256": "c75124aa08fa49a67d57e228385074564295a75a64f5473d46112b20340b55ec"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_48.asset",
+      "bytes": 36052,
+      "sha256": "ea5932f0e013d4db728d6353de60eadda4b13e2108f961ee58a4133b059052fc"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_48.asset.meta",
+      "bytes": 188,
+      "sha256": "95c2b5f1a3a13acedb1dd1cfed2d321b38e17b9c7cfa06325d013a23401efb12"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_49.asset",
+      "bytes": 52470,
+      "sha256": "c9b3ef8cb102d17212d64f4733b24594c1a98c0c63d53854465a3da5954bfd0f"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_49.asset.meta",
+      "bytes": 188,
+      "sha256": "47aae9ba09c0f66215cf79d2beb71e4bbaaa1636518d3d5d5c1d162b447adefc"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_5.asset",
+      "bytes": 52465,
+      "sha256": "b55021773b45dd3cbade3b5d385f01a6463a30a55e6d913922224eb85237c252"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_5.asset.meta",
+      "bytes": 188,
+      "sha256": "c9e3590ccc0c52faf06c07300b4801d36d581f69c81790b53e35c3c8af99bbd3"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_50.asset",
+      "bytes": 36052,
+      "sha256": "ec44b02c25f82ebe357f75120e78d66eb2530c8b51d77b7965de0c03eb01c131"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_50.asset.meta",
+      "bytes": 188,
+      "sha256": "a4223e2b4865d7f178b5619aabf825473c560c1d740d12ae18cb5ecb064df9be"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_51.asset",
+      "bytes": 52470,
+      "sha256": "f617443059e37a5a2a31013c058bfd329287b3f3125aa9da3fe65b4a6d8d7cc0"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_51.asset.meta",
+      "bytes": 188,
+      "sha256": "d9c3fdf0ea6d36346af176f316745b2c4b2a2a8a96567a993efd1cc860da345b"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_52.asset",
+      "bytes": 52466,
+      "sha256": "a09f17f7eb9fd1d5440412e9e788f037de8d66a0bb499c51e6ceeb214529c437"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_52.asset.meta",
+      "bytes": 188,
+      "sha256": "52c4ef59d79f89b1d5cd1a2dd7b4f0fe6a2df8c5f9f23f3c6d2bc6e9533649e2"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_53.asset",
+      "bytes": 109921,
+      "sha256": "d7b9a89081b12dfc16adb0bae66a32adcd8698995f3e691c0473f3bfcf178c32"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_53.asset.meta",
+      "bytes": 188,
+      "sha256": "e51a3cb4cbe29367293f9fd53d57420ffb31fcb5a271c3d9237f658d643777d2"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_54.asset",
+      "bytes": 44256,
+      "sha256": "9656b979f15e2d74d24c661afcd081f3a730b8285b83f303a603b51174ae380a"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_54.asset.meta",
+      "bytes": 188,
+      "sha256": "72fb97e84bc4f2993a5d041b8f533b7922412357bcbb1f5e91325d92735d26cb"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_55.asset",
+      "bytes": 109929,
+      "sha256": "766d1d26a50d0957a746678f07cab3a60e52fe0668e837e7317f158a6069e709"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_55.asset.meta",
+      "bytes": 188,
+      "sha256": "e663f4c2d87ff55fae4436774772ade0a8c644cb61f1ddb3f3d68568dd5337a0"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_56.asset",
+      "bytes": 44258,
+      "sha256": "02a1e45983991e9aadb613c2f0ef5294d5f3e048bb0777296651ff20b75a8c54"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_56.asset.meta",
+      "bytes": 188,
+      "sha256": "e166671d76cb9f5909d15f2f2cf8994b6ffb78d299c5040bf2f6e0c6eb8dddfb"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_57.asset",
+      "bytes": 52470,
+      "sha256": "6bd6222b8e262cb5987000e80e743f5095efae7e6e8005acfb2d0edb5fe18c77"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_57.asset.meta",
+      "bytes": 188,
+      "sha256": "00373e58638571405f5d9738f50a0e11abf53d923658ccb0b62f652887e88688"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_58.asset",
+      "bytes": 36052,
+      "sha256": "6e19e624e3b9e83db82480bdad1c3deb5071e4e5aae2256ec5c465a34f0381b7"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_58.asset.meta",
+      "bytes": 188,
+      "sha256": "14040fcb2aaa287a066ae23d8e83ab7732fd51e9cda4390d2064c1fea9d025a4"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_59.asset",
+      "bytes": 44254,
+      "sha256": "0942b188e23a0d7b3d11a80796c2f3292b1ee852ba7e4bfe9a566781ad060ff2"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_59.asset.meta",
+      "bytes": 188,
+      "sha256": "ca0b777067e7f7261fd6137e4948a5c8c183d3d084acd2f60f0c2d98daebd72c"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_6.asset",
+      "bytes": 77092,
+      "sha256": "bf1a01d50ffe7ecb735c34f9950d2083b69fd7fe4cb7f7eeeb4c96ce420c87fa"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_6.asset.meta",
+      "bytes": 188,
+      "sha256": "7f72432ca6faaf0ae3ea957a5e016f75c7ab90033dac640a8dbbc6b8eaeade1a"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_60.asset",
+      "bytes": 118133,
+      "sha256": "aaa678645f03dafc03cb753768b5e6b728e2d05d5d737eff25ab8d55fda40275"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_60.asset.meta",
+      "bytes": 188,
+      "sha256": "d4e6b13cb3643121b786a7143bbdd8ff982db7f253499c3593ee3289ccb3c88e"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_61.asset",
+      "bytes": 101715,
+      "sha256": "28c0e14faf6165a63fbd0d3357c7ad59d382b8537814621b9a592641749e3cb0"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_61.asset.meta",
+      "bytes": 188,
+      "sha256": "a779025c5e16363f606f68259758f3a25d1e0e920f5839dd5d98e092bc3dc63e"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_62.asset",
+      "bytes": 52470,
+      "sha256": "32cb72bd138f89df0c49871486481fc0eb226d7ada06f7db80a87c07053c4472"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_62.asset.meta",
+      "bytes": 188,
+      "sha256": "5100a9ba57d3b2f72d4f3df98c41b0112b3fc33575a1b6e75f7de47ab6e838a8"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_63.asset",
+      "bytes": 257672,
+      "sha256": "1bf78279e3c635fe4e1238b5ccb22ea4ff61b1ec22d357e2211fde8aaed4efa8"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_63.asset.meta",
+      "bytes": 188,
+      "sha256": "ae3599a206ac8bd23583d8f21e494e9f65055bff65a548a6a173a73fe539aa0e"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_64.asset",
+      "bytes": 224840,
+      "sha256": "b16843fd8881e71c20c571aedad6e57c880e131f77fcbfdc8098910a36af5d92"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_64.asset.meta",
+      "bytes": 188,
+      "sha256": "a141ce4dff7f24828d427f11c1184bf2743b932cb02b8be40c0a2c8f5b9ae990"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_65.asset",
+      "bytes": 60678,
+      "sha256": "5de2b1d7f4c8ef0a620c73f9aee1f674cac991d6be70e0a67124ff0f1fc19739"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_65.asset.meta",
+      "bytes": 188,
+      "sha256": "545ef634d66bcee4bdac6c9c427c997703bfd641c98f8008c9043af904ffc930"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_66.asset",
+      "bytes": 134547,
+      "sha256": "059ae4485d522361626f8859f8483650d00e7bf1be77c4d9708f742c438fa703"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_66.asset.meta",
+      "bytes": 188,
+      "sha256": "050570569e26dc4441ce1004df41ec21057d2f9b7046f8571da8be12400b57ec"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_67.asset",
+      "bytes": 68879,
+      "sha256": "c9778b7dba46504fb7a379ea158a4f265f10f6d94f9511fc249face700b8dbf2"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_67.asset.meta",
+      "bytes": 188,
+      "sha256": "0599140eb7a231c076c46da2cf2f6250a5b49ed891fe85f079c0fbec5eb373e8"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_68.asset",
+      "bytes": 44260,
+      "sha256": "e6a4d7d0d71e966240825be173aa20dd6052bfa1605f657b2c5b383731700748"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_68.asset.meta",
+      "bytes": 188,
+      "sha256": "50b246d781eb9456a540409efa014339f2e71b33436cb6e27e5556c972cfc9bd"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_69.asset",
+      "bytes": 77089,
+      "sha256": "d9eb6f06e1122a7e1a2d303f6c58a8d8d29ea1acda108aadda7bc1783e09cfcd"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_69.asset.meta",
+      "bytes": 188,
+      "sha256": "3559e17e608896404f4fd4de713145b2d919ebf04920a1b125fed0572b226685"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_7.asset",
+      "bytes": 134548,
+      "sha256": "28f51d69d582dd3332c9ef28b8a2c1f1361d25ae8a0d9636f817adc53acd51f6"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_7.asset.meta",
+      "bytes": 188,
+      "sha256": "22e214bbb40fe626c1020ecb6ba700947d49cb72a6ccaed5a5fca3929ac1ec1b"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_70.asset",
+      "bytes": 118135,
+      "sha256": "b4f002bc02c76c5003ab51f7c3ccc7a864f59bf04594a7bb74c62f4655b224ed"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_70.asset.meta",
+      "bytes": 188,
+      "sha256": "8f22d0339f4ef957372acdad8bd5ee711653cf5233f86f911e7bd77a63703272"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_71.asset",
+      "bytes": 85303,
+      "sha256": "3a06b6feeb572db8bcd4b06750b0bb13063d60d815b90a9b1492f942bf386086"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_71.asset.meta",
+      "bytes": 188,
+      "sha256": "4a555b2f1892e01b6c28de12c4a461252119710abb96ddd8458c85c6a4483fd5"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_72.asset",
+      "bytes": 77093,
+      "sha256": "48ad6e4dc082926c99596dec5baf9f7832c0819d709bd98f5a0226956c0d96e4"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_72.asset.meta",
+      "bytes": 188,
+      "sha256": "a879ce2295b903b571b0f0a8a3e69b981a3efc57c4065d9bdce1d7d80598f8aa"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_73.asset",
+      "bytes": 216629,
+      "sha256": "c2711196ce52633ca765f6ceb793c351c42c049fd27c90992c0036273fcaad18"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_73.asset.meta",
+      "bytes": 188,
+      "sha256": "62d48a2299c299ecccd752667a048f9ac981cfc3093e4bab9e9a6f7ddf5c988a"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_74.asset",
+      "bytes": 60674,
+      "sha256": "23b61ce8f7503ebd4e7754a8b51f8dc6539ebe65f3188fef7a7a94eb7d6fb0ba"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_74.asset.meta",
+      "bytes": 188,
+      "sha256": "b88b8a9550e64c06c731f2a684ac360d0a47a294a7cec06657d685e74417f837"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_75.asset",
+      "bytes": 265880,
+      "sha256": "bf005d03664cf85e2399dbf3230de273a38b3e50e3436ae9f7aaa9944536daff"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_75.asset.meta",
+      "bytes": 188,
+      "sha256": "a74e114c1edf815a2c41b6a8a349d413530db33e2ec9f8104ceb241556cc7df7"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_76.asset",
+      "bytes": 44262,
+      "sha256": "eaf778335d4a56adc48ccbabdb1031d492f47adfd091869ec86808b36b6e0fe3"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_76.asset.meta",
+      "bytes": 188,
+      "sha256": "52c32dfbb338a88dd380a6571117dae651ef48fa3e156102f72820b4f0c2c5cc"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_77.asset",
+      "bytes": 126341,
+      "sha256": "6b51eabef0bd6049dbd415be204a010197efaed6044d3145b769bd3d5e537cb7"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_77.asset.meta",
+      "bytes": 188,
+      "sha256": "cf709e5b52a33d65c5102ebffc5046f6bf550e8c5339e32bce981cb1474baf36"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_78.asset",
+      "bytes": 68883,
+      "sha256": "ba7ccf0ce7b0eb055870ce99b8821cfa5905c1be38e52d49c7b097505145de09"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_78.asset.meta",
+      "bytes": 188,
+      "sha256": "aa868d136ba4dc1e554263568ef2ecdce8d873d79469c3c1863580b5bcee58b9"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_79.asset",
+      "bytes": 77089,
+      "sha256": "c021ec633963d02aaf14d8e76c2473b7d6af84b0a1d910635b074dd727f90ead"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_79.asset.meta",
+      "bytes": 188,
+      "sha256": "8e05df9ba54ed06fd6221fd7867cea4addcd4fed6678eda7c0688a862a986c5f"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_8.asset",
+      "bytes": 19626,
+      "sha256": "8e1b1467c6bc7003214e589846a77753ac8078ee9cc964bf894079b721addb56"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_8.asset.meta",
+      "bytes": 188,
+      "sha256": "52c417da965f4f4ec684c36aee160e9ced8c0746476ffe6f4f41bacd04144af9"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_80.asset",
+      "bytes": 27844,
+      "sha256": "286ba93c6b5fd2101fa523c806983fd9deebec542b2d2b545c0745f98fb4fe8c"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_80.asset.meta",
+      "bytes": 188,
+      "sha256": "d1f06994f5c4175fa136d7c3570972b12fae6356181a308a61fa7a372e470339"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_81.asset",
+      "bytes": 142759,
+      "sha256": "c6b6b959afc05d5086d6fd5d5c01e240f06987875c20efadd231e08962d77bec"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_81.asset.meta",
+      "bytes": 188,
+      "sha256": "a75e2595cd035cafe2a46e75d3f544694c61311e30933815585d0cf4839ca23b"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_82.asset",
+      "bytes": 93509,
+      "sha256": "60421b598c467f4ed61c609dbe2ddc761c9a7c1457adab6cdaa87a2e4811c4f9"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_82.asset.meta",
+      "bytes": 188,
+      "sha256": "85adb00e3f590f5dd3ae610bc683046c259cc04a260cf3565c62d42e9f6c04fe"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_83.asset",
+      "bytes": 233040,
+      "sha256": "59806743742e9d9fd623f83c5f783dcf38f3698dc7e9ee6a00b0c6b512610b6d"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_83.asset.meta",
+      "bytes": 188,
+      "sha256": "de8b71fba82083f6c2cc2f49e2c5226ad247cf3c09d778505b166b38590cee1a"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_84.asset",
+      "bytes": 68881,
+      "sha256": "586e447cdc7d3b60277fd5c1c2812252e09d19eb655cf76c89694be133f243c0"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_84.asset.meta",
+      "bytes": 188,
+      "sha256": "3845dd23b64175eee45b9cf6cf7979184f1c0211c2991fd693a6f08ff2f829cf"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_85.asset",
+      "bytes": 60676,
+      "sha256": "2843d4400044fdd36ad13d878ffce7ba023043172812936b62c9b92e751e917c"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_85.asset.meta",
+      "bytes": 188,
+      "sha256": "48aea32c315540879c543138233a6ac2a7c5f739d70662722e5554161728f5ed"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_86.asset",
+      "bytes": 249464,
+      "sha256": "254915075db37ad3e41b016fc35e9f67f6e2423cf4c708772c530e2f0ebdbdf0"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_86.asset.meta",
+      "bytes": 188,
+      "sha256": "9866c714ed3855a4cffc5934f1c84100c44fe45d322e3681944140105d69fed1"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_87.asset",
+      "bytes": 109925,
+      "sha256": "325f4b84de301c7bf128e403bfeec141d5a812bfbcc65e117ee639addcef0b38"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_87.asset.meta",
+      "bytes": 188,
+      "sha256": "e99956b546147c055066a25bee3322b410fddab5a377c92dd1905311c0f7edcc"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_88.asset",
+      "bytes": 68881,
+      "sha256": "d18e3afa70acd9badfce4c2e2430ce1dc386bcf398486c008847dd5f309d94aa"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_88.asset.meta",
+      "bytes": 188,
+      "sha256": "70a8c27c8783519838e9ee8fcfeb7d05662dc81eea1e8a08d1ac1e0c10b5b89b"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_89.asset",
+      "bytes": 85299,
+      "sha256": "46715665a5dc7e24ffc6521e9752277894139573b4475add53bdcd14b737e2a7"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_89.asset.meta",
+      "bytes": 188,
+      "sha256": "90b68a0cc63779442e02fcf5e94bda6ca2b49347e2bf0c3b803b2dc6e6807e28"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_9.asset",
+      "bytes": 85300,
+      "sha256": "07e802065d09405081a169aae437b6dd1bc18311de9f4c09e650eb4a58715f5f"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_9.asset.meta",
+      "bytes": 188,
+      "sha256": "2f54c8f8dea25e4a8c138b58d3d63422fd1913bcc5e70bd4b5d215f0f7f3b595"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_90.asset",
+      "bytes": 19641,
+      "sha256": "007d0fd22b4c0efb8576d5e934ff4cc2bed7db1e90cb075b31689a96cea28f29"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_90.asset.meta",
+      "bytes": 188,
+      "sha256": "523c3021dd3aaf5f646b058c3cc0924425f647c03bfb7c81d6be7d4634f816b1"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_91.asset",
+      "bytes": 19637,
+      "sha256": "e4e1dbe2741acd1e8c6d855631402e2e8a705ac62291b2b764c4b9af85adfaf7"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_91.asset.meta",
+      "bytes": 188,
+      "sha256": "4a6152f46ff471d8608dcf30d76aff0173fc864cec99cb75d0f66f2ab5356b22"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_92.asset",
+      "bytes": 134547,
+      "sha256": "028833972cae7e2a63225d07d07c17ed7905b70536b7bbfd61604381b811e40b"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_92.asset.meta",
+      "bytes": 188,
+      "sha256": "419fab8ae621eca3b377a59d1a8096e752d109539a5376b70c385c236c797105"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_93.asset",
+      "bytes": 36054,
+      "sha256": "33b0f16d203acf63987c170a5355eb52914c74155ad97a8610b70d45ee9187b7"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_93.asset.meta",
+      "bytes": 188,
+      "sha256": "6eedc0b5f61b018eee660860cc46aa840923ee82b3d2affe4298a48e51a7c14a"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_94.asset",
+      "bytes": 44256,
+      "sha256": "2c4b81a5e56fcdb6dbb37a4d12bb5268502ace80d5257a5912439e9f5a8e220f"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_94.asset.meta",
+      "bytes": 188,
+      "sha256": "2f3fe3761be66afadd859f4498af3b369173536abd81b36629b1e0012d938058"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_95.asset",
+      "bytes": 109925,
+      "sha256": "d8c8487be859e55f8c891d99b82f48cde1a84d721d6334b1ff0c1e358e04a042"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_95.asset.meta",
+      "bytes": 188,
+      "sha256": "b5af40fc6e62ec337c430239eaff2917ae7dc99d17d07557503b892d842e1748"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_96.asset",
+      "bytes": 19631,
+      "sha256": "1fdfc8110fc3f26781667851fd1b756a0283cdba09728ba637934d0f2eab009f"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_96.asset.meta",
+      "bytes": 188,
+      "sha256": "414e0837430dfc3f40d158507b33eeebbccffd3aa7368d4905918e1905a6dbc4"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_97.asset",
+      "bytes": 19633,
+      "sha256": "af6efc3b4607951e3081b6e772e872cf1b8478324121b0d08a5cdf38fa3f04b5"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_97.asset.meta",
+      "bytes": 188,
+      "sha256": "68f73e18e9463d9dd02926e5484a9072b70085596ce4fc9649565283d4b9ef66"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_98.asset",
+      "bytes": 44260,
+      "sha256": "52b4aef70eda286121b702667ddae3bb0c3184a47ba5052675964061a2813760"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_98.asset.meta",
+      "bytes": 188,
+      "sha256": "81272bd6622f9d27414a934b115184daec3615feedd71597f69c890fe1347198"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_99.asset",
+      "bytes": 19623,
+      "sha256": "739127a151a104e62cba2d635496729b27aa3c178789cf0736be2c45447f41f4"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneChunk_99.asset.meta",
+      "bytes": 188,
+      "sha256": "a1841b9668078987da8d51b5f0b229b313dfcbe490d61f94795a546cddc1741b"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneGrain.asset",
+      "bytes": 99386,
+      "sha256": "cfa5da82f2fa52b90341d5ef31ca9d87e935225a70486ffc4252617a969f8b88"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StoneGrain.asset.meta",
+      "bytes": 188,
+      "sha256": "ea5c98c25b130a9ac13c2254b4d13c9de274fff21a2cc77eb47cc74d6fdf3d96"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StylizedDustParticle.mat",
+      "bytes": 2604,
+      "sha256": "ae40a78d94f32ae62e22474750ed9b49a2865840d90913656bbd230948215139"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StylizedDustParticle.mat.meta",
+      "bytes": 188,
+      "sha256": "68cc7110abda6c3718bfb5f334c974f7a2f62abe1407e9059ce501f7ae59a5ba"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StylizedEmberParticle.mat",
+      "bytes": 2550,
+      "sha256": "93fbb085aeb7aeb6ffd11e7442d07c3fb42a030ac3f9421e18e2a87db0b70ee1"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StylizedEmberParticle.mat.meta",
+      "bytes": 188,
+      "sha256": "dae26dcbd63d7a2b33d0e89d3337cdeda869e7b74c8061d5396e7e9492d70196"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StylizedFireParticle.mat",
+      "bytes": 2604,
+      "sha256": "babace27c180370a3ddb10ce48627e5061f516514155f495af9d93af2c30fc75"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/StylizedFireParticle.mat.meta",
+      "bytes": 188,
+      "sha256": "d6c65440b1ccddb5d844ccb67a53275c80b18b0a09aa6020a9498fdb6624e2f9"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Survivor cloth.mat",
+      "bytes": 3661,
+      "sha256": "8f8dd2a438ebcf45b5e099cf2114a0535d80c0d12cbf1e14cc309e1c305f072c"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Survivor cloth.mat.meta",
+      "bytes": 188,
+      "sha256": "956332de86a4614120207967f617245cc7806ef13f78375398fbfb657902f571"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Telegraph.mat",
+      "bytes": 884,
+      "sha256": "e1ea656e6146c28d0182d7ac09b58c07d3fef50b86200b55d7870a55e4f16d67"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Telegraph.mat.meta",
+      "bytes": 188,
+      "sha256": "03452ecdf4b24ecc88532dd15abcd5dd9c4aea91a416fbbe1754d604387623bb"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/TorchHalo.mat",
+      "bytes": 865,
+      "sha256": "da52fc01a3463ac7351c0cafb699669c139606128a794fd9fd404c5dc4652343"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/TorchHalo.mat.meta",
+      "bytes": 188,
+      "sha256": "5190915a401e9c8ce66ea9b73cb8ce762759dfa7c440f33ed303720fdfb296ee"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/VeinBranches.mat",
+      "bytes": 841,
+      "sha256": "222f298c4f430c937e332e2087663fdc17182566d57bac626d1a281293f2db5c"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/VeinBranches.mat.meta",
+      "bytes": 188,
+      "sha256": "e93372b039c66eea12f8ecc2d14ef11e72c729e02687bb9190688897fd79e709"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/VeinCrack_0.asset",
+      "bytes": 43567,
+      "sha256": "a4f9cd62d16e87fb44a0c59ccf1d26ff2fa6325c7809d8bdc7532b51269ae112"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/VeinCrack_0.asset.meta",
+      "bytes": 188,
+      "sha256": "b3d1caede5f43ab35152e239fa7715f536a023292e658f9c8d9f08426ca84ab0"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/VeinCrack_1.asset",
+      "bytes": 22195,
+      "sha256": "e827f0f2a4eba8dd2ee66edb215a4e7792babd2c4f93200b8a1d6cd8ff77c2a3"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/VeinCrack_1.asset.meta",
+      "bytes": 188,
+      "sha256": "74efacc3354c0bbf1762a1405cd5cc3385f987295c038b4d0af5efa117619bce"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/VeinCrack_10.asset",
+      "bytes": 5803,
+      "sha256": "9642743247188cbb54f6531086111914e23069e1703fb1aa631150dc48141896"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/VeinCrack_10.asset.meta",
+      "bytes": 188,
+      "sha256": "ff09b52b3ab073eb1e182ff626fd80742b5b126c2c9acc2ad1e3dd1738e78798"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/VeinCrack_11.asset",
+      "bytes": 13138,
+      "sha256": "10feae141169a43cdab906dff2436f6e184349942c5520d39d56ec9ec059a7b1"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/VeinCrack_11.asset.meta",
+      "bytes": 188,
+      "sha256": "fe9a81f9c9e503d1a931a494389cc070d6e293b85a98471a16a5f89ea0f8f539"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/VeinCrack_2.asset",
+      "bytes": 28026,
+      "sha256": "942c97c49fda3ce66d5f816728bb8353893b55f13c9542a75dc17f73adaeb478"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/VeinCrack_2.asset.meta",
+      "bytes": 188,
+      "sha256": "c81379d840b2306610fedbc172450f01dc4ee086d5a4a0f3f0971a7a1f6f6cb2"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/VeinCrack_3.asset",
+      "bytes": 8823,
+      "sha256": "446fc9ac352eb7a6f5d2335b7b8db7d747ecf7a0e84819765d986683eb708189"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/VeinCrack_3.asset.meta",
+      "bytes": 188,
+      "sha256": "b8dc56887350b49b92cd26529fc74e54edd4f2fc473104a1eb030faee510d752"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/VeinCrack_4.asset",
+      "bytes": 5794,
+      "sha256": "4c482631f2bf77a5a9f118d1658d120c546d2188aea55516b3e3e897b5782298"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/VeinCrack_4.asset.meta",
+      "bytes": 188,
+      "sha256": "5540d2e430a3bc9171d5b7cc3ef54f8e19501a1ceeadff82d32048f1506fefd5"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/VeinCrack_5.asset",
+      "bytes": 8827,
+      "sha256": "5ae322e2fa69b599310f77a43a89945938aa04768fe6f7489a240c16eee3d072"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/VeinCrack_5.asset.meta",
+      "bytes": 188,
+      "sha256": "f89f3041665c66819599df6d55aea570a128d9d6eef3cac66c0a4ce120d7409c"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/VeinCrack_6.asset",
+      "bytes": 5796,
+      "sha256": "4136c32f8b2e88c79766a9c4bcd7c8480a740c54df5065bb94becff335e2e284"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/VeinCrack_6.asset.meta",
+      "bytes": 188,
+      "sha256": "b39dc9b966f2b9ff6f72d8ef2854bd006f59a136df4a73c1910790fd226aa549"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/VeinCrack_7.asset",
+      "bytes": 8823,
+      "sha256": "7959dc1b16388cb37d77a940893f0ca29e292b9633108a6f6e8f3aa5fe3e654d"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/VeinCrack_7.asset.meta",
+      "bytes": 188,
+      "sha256": "bc106b9df4be866775532a9470111f3f49306de3d41865d3dc8deef6531fdc93"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/VeinCrack_8.asset",
+      "bytes": 5798,
+      "sha256": "d4a587a04bdb32e1cc465635ecda64e61a2c8e605bea236f241d762a29db7e44"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/VeinCrack_8.asset.meta",
+      "bytes": 188,
+      "sha256": "7f92be91bcb5daefb14e01e0d0a0f77489ad7fecee07344b1b8786f373a28800"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/VeinCrack_9.asset",
+      "bytes": 8823,
+      "sha256": "52bf97caa98397fd0086589ec2be7e3e0c77462c157a9493c6e180ee1e6af2dd"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/VeinCrack_9.asset.meta",
+      "bytes": 188,
+      "sha256": "9e3a1e625a277909d000a309e3079a4691ce4cc6345f01b7bd12ba336e9d46cb"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Vein_0.asset",
+      "bytes": 43562,
+      "sha256": "bf79d02edb86f5dd18d8f4940b94705f72889a1c3b08831bb0ff1b445f86fd32"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Vein_0.asset.meta",
+      "bytes": 188,
+      "sha256": "85d6b714d0f9597fa0d1abfe1b5c812c63464eca7dca654f53796b3e1a600108"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Vein_1.asset",
+      "bytes": 22192,
+      "sha256": "d634499698db8249ce9688cf378d89870e20993a23b6a0623dce2993861d73c6"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Vein_1.asset.meta",
+      "bytes": 188,
+      "sha256": "7df071ad21efc675b0e2a2bc44054a4d58ef595e6b1db31249d3431426cb6121"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Vein_10.asset",
+      "bytes": 5794,
+      "sha256": "746137643673cede0a33a7ef1e1a59f0b04a4b9f72ed49f41b00ab19872f07b3"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Vein_10.asset.meta",
+      "bytes": 188,
+      "sha256": "6e8333018873bc430cdb0f7c5eea451801dc783fc9f6f9b73b9c4488578552c9"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Vein_11.asset",
+      "bytes": 13125,
+      "sha256": "0c3ef014ae7106e398c22f2708478aff0d340c27d1b13361b499243dda77dcfd"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Vein_11.asset.meta",
+      "bytes": 188,
+      "sha256": "5bae874933fd0a76f41d52e76b7872b000bbe3f9846de861fd82405b97c7ebbe"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Vein_2.asset",
+      "bytes": 28019,
+      "sha256": "1ad0b2ad6cf5caa9ca5a3a27a9c73b3bcf69eb4465633a49b2326c7a504b4cde"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Vein_2.asset.meta",
+      "bytes": 188,
+      "sha256": "b07f15ed39cbdf23bb3ada0439b675f243d10905253f65b53b96a22f9dc55d7f"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Vein_3.asset",
+      "bytes": 8818,
+      "sha256": "f9a8a16eb724f194bf077a3350715b477d626ec9800ed8cc56e60726e0551ab2"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Vein_3.asset.meta",
+      "bytes": 188,
+      "sha256": "ce75db19414c1606905b8d1747df79919ef80dabaeb54e224d7c63fd52b927d9"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Vein_4.asset",
+      "bytes": 5791,
+      "sha256": "bd4f8b2187103c2f9f4821e2822f287c23e65b43489d1d861def865a461ae6d3"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Vein_4.asset.meta",
+      "bytes": 188,
+      "sha256": "f7df4f6788da9b7810455b13cc6806e7219b4dd2432114affe53bf9b4f806f5f"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Vein_5.asset",
+      "bytes": 8816,
+      "sha256": "c589b3dd26c1ea711bb865dd5b1ac3e4f63042be3c06a593725c275e9640fe1c"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Vein_5.asset.meta",
+      "bytes": 188,
+      "sha256": "96195bdcb13724381b43cad4fd70dc944c7e7f435566ca9ef86cdd139b9960fd"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Vein_6.asset",
+      "bytes": 5793,
+      "sha256": "5ad193c1ae13481f4602576a4bdca5826f11177637b6336dbd994b0d5165fd06"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Vein_6.asset.meta",
+      "bytes": 188,
+      "sha256": "8c00719d1e7e84ec72d50153ad02efe729e8c23e39d8f8b624c1d9792ec190b3"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Vein_7.asset",
+      "bytes": 8818,
+      "sha256": "e3dda2b55fb3318681a4a6185ef3bae74cb4ab611c11c3323221ad75e5355d7c"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Vein_7.asset.meta",
+      "bytes": 188,
+      "sha256": "f484d23d64774c34340997e2a444430bf2985277d6ed2ad96afd0603e89695ea"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Vein_8.asset",
+      "bytes": 5793,
+      "sha256": "2c82ebd3a60f55b1269a6b60c0330302235fa221cd96e93872510c8c9c46652b"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Vein_8.asset.meta",
+      "bytes": 188,
+      "sha256": "6d91405ab6dadfea3f2808c13c1f04a45f3feaa4e508a5a304f4e86c112bd06b"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Vein_9.asset",
+      "bytes": 8818,
+      "sha256": "3393d57575d5efdbe9d2bc0693559883f626253f55b4fd5de877627486ca0697"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Vein_9.asset.meta",
+      "bytes": 188,
+      "sha256": "2832619eb36d5374c3b3ada2311aeb31d05f942128292b2e38d4d5afb221565a"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/VillagerMemory.mat",
+      "bytes": 792,
+      "sha256": "ef2137fbeb977214c8dee40a921c2349ebc2a66d9ce92aefa4f682a75f90403f"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/VillagerMemory.mat.meta",
+      "bytes": 188,
+      "sha256": "e22e0a1956cfce3a6937045c4ff7de51dcbbca3b66c89f4823136e53cbb2364d"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Warden blackened armor.mat",
+      "bytes": 3674,
+      "sha256": "c51ac6f68a3c74b751153da11fa93bf8a23d45310a51dd0784a81010943d428e"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Warden blackened armor.mat.meta",
+      "bytes": 188,
+      "sha256": "5617e9239d658113cc0a883838ff24e207b2fbbe4d733257ada3d4e6223271a0"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Warden worn cold steel.mat",
+      "bytes": 3679,
+      "sha256": "7c23ed02a8cfbadaed096bcf50f691f5804652a195247d874a73e9c6d60c43fb"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Warden worn cold steel.mat.meta",
+      "bytes": 188,
+      "sha256": "a2980418a7e6df3ab0a0087fce176be2402faa79e10d5d2b77dc3432e732ad11"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Weathered coffin limestone.mat",
+      "bytes": 3894,
+      "sha256": "d76b0ab8acac2fda71719559b1d4555c2b5ba4ec87fad7f3eaebd4a854afe26b"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Weathered coffin limestone.mat.meta",
+      "bytes": 188,
+      "sha256": "a34cebcbe687e6872dc87d6fc30d03d64e95d0a5ae7ca17ae9089c8394ce2106"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Worn edges.mat",
+      "bytes": 3863,
+      "sha256": "c5d59d1ff26d00b5f074bee3f35ca64f396e24736cab4e78b93b12edea030525"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Worn edges.mat.meta",
+      "bytes": 188,
+      "sha256": "75631395ca13ecdbc3e36bbf0fa7a1d1afe24e21498b1751f82a72b72ec434b6"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Worn hall sandstone.mat",
+      "bytes": 3886,
+      "sha256": "8add12bda5640169c0a903ae10810f441eb78d656f65aeea5ea90d1ec4c0eae7"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Worn hall sandstone.mat.meta",
+      "bytes": 188,
+      "sha256": "887429bb287be3daa8b6f57c1d67ab41728008c51ad1bf9aed04bd97e8f8853f"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Worn sandstone color.asset",
+      "bytes": 2797297,
+      "sha256": "a721824067150e48b091f6a0bd50cc5fa84391b341f381cae8ff09fd86a62da5"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Worn sandstone color.asset.meta",
+      "bytes": 188,
+      "sha256": "3dc5d2533b923b4ee8d63b5030c858eb3c534f4e70c2544e0f81266017939afb"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Worn sandstone relief.asset",
+      "bytes": 2797298,
+      "sha256": "30e643d9df9bf0c1964f0b8a9fbde9bcbc625e1c75531bfbea2f9b9ed5f609ed"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Worn sandstone relief.asset.meta",
+      "bytes": 188,
+      "sha256": "9f6245434973eb1f7a4547df113a7709a7575ea1a3ca7df1dfcc750c010e60aa"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Worn village leather.mat",
+      "bytes": 3670,
+      "sha256": "aaec039625a141c8799b28ea2e5c2dc42fb87507a69603bdf430f2b8c47c4eb5"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Worn village leather.mat.meta",
+      "bytes": 188,
+      "sha256": "c50858dccaf3c8fe81af66b0bb54be85ab9050d3c555660a1f462dd590e55ec7"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptCameraCutaway.cs",
+      "bytes": 1653,
+      "sha256": "b50e8ca7a3910d0038baf76f449bdc4f79f17851812f1d5a9d7cffcba546855a"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptCameraCutaway.cs.meta",
+      "bytes": 243,
+      "sha256": "593982815ed596714979984f81d21cfcab8d32901f009d0324f46627c0c2b56f"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptCameraFeedback.cs",
+      "bytes": 562,
+      "sha256": "1ca839fccd60d0f08ce0f8ffa9cf9c1c5f314e4cb5d34634264df811d8f4fa46"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptCameraFeedback.cs.meta",
+      "bytes": 243,
+      "sha256": "8b219e47a2a5c5a93e3d3ea654e3fb711ebe09758730b55b1c4fc0cdce16f36f"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptCameraVisibility.cs",
+      "bytes": 3835,
+      "sha256": "afb36edc50fc1ca4c9ee1d05a18ad9b711a523540aa85fe52f1f9d2fa412a097"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptCameraVisibility.cs.meta",
+      "bytes": 243,
+      "sha256": "8ef5037a0af70ed88a9c5bf601f9944e163f8d2f9044cdb48cf16eb7a2bd6510"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptChapter.cs",
+      "bytes": 37333,
+      "sha256": "57267a19dc4a29a34a176c5e45cd74c1c81037fef105711e612240221d34f674"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptChapter.cs.meta",
+      "bytes": 243,
+      "sha256": "0d400da5d8f9f83a30463b97c978b0ef71d424b18998909487ca51b73c202536"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptChapter.Input.cs",
+      "bytes": 5277,
+      "sha256": "fa6bcf22ad6061043ec43ebf8a11b8913d15cf3ccfd4f53abda087225e36d290"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptChapter.Input.cs.meta",
+      "bytes": 243,
+      "sha256": "7f86cc19d33a7d360af1df178ff683e0fddcf72a43ead3311e787c23e5ce6ac7"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptChapter.Interaction.cs",
+      "bytes": 6171,
+      "sha256": "c07ed1e2fb23ecdc92a0eab89f6e0ed0bcfe898f37f7ed851d06d835242ee04a"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptChapter.Interaction.cs.meta",
+      "bytes": 62,
+      "sha256": "ec6064197d5922e4b818a41c9fa9e2a1e7c08092351851b9818b8f492de632be"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptChapter.Persistence.cs",
+      "bytes": 7817,
+      "sha256": "b8de99eda7459c4feeb450620f28bcc04dd767f0f0e029a1b64b1bbbe2ca1525"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptChapter.Persistence.cs.meta",
+      "bytes": 244,
+      "sha256": "59974620443e339d3edba10f4455a6ca3ee55465ccaf31944d563e9995a7c280"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptChapter.Session.cs",
+      "bytes": 4578,
+      "sha256": "f6227337b450e94f378120f228a4cf591da9f8175b6fba4b97c57a225ee0edc8"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptChapter.Session.cs.meta",
+      "bytes": 244,
+      "sha256": "2886ae95231f2118195a42850d3623a4f8be9149eb3f59790256386526a7e8c6"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptChapter.Skills.cs",
+      "bytes": 5753,
+      "sha256": "e69b61ca0e30f829bcfadfdf890b379fea198d1824afc295f7f708ae51f3a492"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptChapter.Skills.cs.meta",
+      "bytes": 243,
+      "sha256": "a71165d1b1a7260fb2e320afdf5cdba696116431e88ed5661874ff217912b504"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptCinematics.cs",
+      "bytes": 21457,
+      "sha256": "6d11869f94d9568805165a8ce633b936b5f8ee4475eaffb18a5d1dd6a13b1860"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptCinematics.cs.meta",
+      "bytes": 254,
+      "sha256": "ed27687376284db2c50474f7e2b629e254de1e82c542e30ebf062c6dabd6ec40"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptCinematicShowcase.cs",
+      "bytes": 2898,
+      "sha256": "be81c8f935bada755dc284b617d92b8a0f34e23423c3cc4d3ca9c6c656449c4b"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptCinematicShowcase.cs.meta",
+      "bytes": 254,
+      "sha256": "743e640229e8ba5defc769b3b3bc5aa94d3a9ab155a4eff4f1e1557dc9323fdb"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptClickTarget.cs",
+      "bytes": 255,
+      "sha256": "c4b29bfab6c08acb15d831ac5ee8b6a175615de1bda31a48000ecd453cb374a0"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptClickTarget.cs.meta",
+      "bytes": 62,
+      "sha256": "b51106868262304fc6304aac4be435db8a5c7e6e6bfe320ce081d743fe9a7f24"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptCombatDriver.cs",
+      "bytes": 13226,
+      "sha256": "cebd3e91a5aff938519e74d7086758fbcdd201f46d4cdd8e674739b3024e7981"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptCombatDriver.cs.meta",
+      "bytes": 243,
+      "sha256": "adfcd69ed14ec9b23303c6a86dbce17e2777aa5524ace815f5cdedbebeb590b3"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptCombatReceiver.cs",
+      "bytes": 1030,
+      "sha256": "56115e4c5012857ce813819164d31e586a3c478189eacb84fb04f4cca10ffe4e"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptCombatReceiver.cs.meta",
+      "bytes": 243,
+      "sha256": "c210a8f75d27d8f2709a8c15e85ad9b38d6e50fb80a292c86fa7e5c5c9d8eff7"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptEffects.cs",
+      "bytes": 23869,
+      "sha256": "72159605794057efa0cc9283f0c4722783f85af6ddb835ffa3a0d73587d14d6e"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptEffects.cs.meta",
+      "bytes": 243,
+      "sha256": "c3dcff03d6d8407c9d772830883d5d682ecfb627076e4ee5dbd49f927d1b4299"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptEffectsBuildVerification.cs",
+      "bytes": 4133,
+      "sha256": "811031fb7bb369d5ed47aa2646fbb8f916f1cd42f3d7cb7df4d08c997e367262"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptEffectsBuildVerification.cs.meta",
+      "bytes": 243,
+      "sha256": "2cab7b10688561255fcdce0bf7fddcf83c14adc98095822b9cd598d581cb96b3"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptElite.cs",
+      "bytes": 7145,
+      "sha256": "77271fc185ecc178593d9f996b912bcfd797bcb610e1ae70419264fc6c3d11ee"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptElite.cs.meta",
+      "bytes": 243,
+      "sha256": "a7c2e59b0d932aafa5203783bd0e3ee20bd3cf14a052d383588302bfadf583d5"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptGuidance.cs",
+      "bytes": 3247,
+      "sha256": "67582d254e3e285ac6a0c1a38384c9efe4a3a7aa587f8acdbd51c7bba15eb5e1"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptGuidance.cs.meta",
+      "bytes": 62,
+      "sha256": "83e29ed05227c6af4cb99408ada304e2bf2e7068424d01b67aef6e387b66d3f6"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptHUDCapture.cs",
+      "bytes": 4020,
+      "sha256": "3054ae830e5b295a3dc661911cf44cfb8d0b509ebb9206d043a9f7ed03eebe88"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptHUDCapture.cs.meta",
+      "bytes": 243,
+      "sha256": "46ff2e03dbf08ef9f57807c24365ea98dfbbe0697bdd1652845c9daae836ae41"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptInfectionPerformance.cs",
+      "bytes": 6591,
+      "sha256": "579235ced55b97448d3c44f4b5d06743ce7b9ac93d48b6effbd2fabfc0d1bf12"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptInfectionPerformance.cs.meta",
+      "bytes": 62,
+      "sha256": "428c827ff7aa882d0b8cc74f4d0ac10d433e9498fbe41f39126ffdf4ec12da80"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptInputFrame.cs",
+      "bytes": 1530,
+      "sha256": "1208d6935ecb46e20c65267a632019b1c4d14d5a3b543a9fb77e1afd252f3ed7"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptInputFrame.cs.meta",
+      "bytes": 243,
+      "sha256": "759765544ced2eee5b8cd43ca4f97ce01c129002fb1a2f2a3fe90d2b0c2cf108"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptInteractable.cs",
+      "bytes": 527,
+      "sha256": "5323356227164a380974344d5849b3293fbaf8c7d02d41acb058066fd5b5a457"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptInteractable.cs.meta",
+      "bytes": 243,
+      "sha256": "a646d899a4984879acd2756f108159c3cd2b1a67b9141abcd4c8e19881b6ac14"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptMemoryFigure.cs",
+      "bytes": 3851,
+      "sha256": "f18113d5827b7a57885da4dedb5f79beb634015025e80fc7829a55dfd288aae3"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptMemoryFigure.cs.meta",
+      "bytes": 62,
+      "sha256": "50019bd4029b2c7f25c276818aa6111970e26a947d421e09cc3b552e34fa2226"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptPerception.cs",
+      "bytes": 2372,
+      "sha256": "e78db5b7278b6c6cda080d15f17c46aa196435a63c15395f957fe848aec6978e"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptPerception.cs.meta",
+      "bytes": 243,
+      "sha256": "173bdd608b43a546b704fbd82e0a6a8d107d07566b478a314b550b3bd1584840"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptProgress.cs",
+      "bytes": 3462,
+      "sha256": "118ff88c441ee7d3e1b3c60f9f3f4773b30f0ecf209990688326315764b6f04a"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptProgress.cs.meta",
+      "bytes": 243,
+      "sha256": "9175c80bafaf481fd0db205e2bc3d5d91e54c0f31d5e1ce02349486278df3107"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptRitualPulse.cs",
+      "bytes": 4094,
+      "sha256": "abd7076c22c529a09cb069908f9998dcdb5084ca8543d8eee8cdd858f5918448"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptRitualPulse.cs.meta",
+      "bytes": 243,
+      "sha256": "e387ca82855a74d087decfcbb0e9b01012bfadee7fc482f748fe5220513bbf00"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptSetPieces.cs",
+      "bytes": 10103,
+      "sha256": "a4e744771c59fb3e9f859f0250016787ff8dd81e810f02fd5a026c591d510713"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptSetPieces.cs.meta",
+      "bytes": 62,
+      "sha256": "55c44a3228c54b801e536cf9dc7bae064a343ffe194a703809eb125e10f198f0"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptSoundscape.cs",
+      "bytes": 4107,
+      "sha256": "6a166b770eab48126c5c8979765e368249a5fde290238750bcd57110d0dc0775"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptSoundscape.cs.meta",
+      "bytes": 243,
+      "sha256": "daebf3ffef3f7a9e6b0b77c9d2d3783799313fb4fb7d49aac14d32467ce106c2"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptSurvivorPose.cs",
+      "bytes": 962,
+      "sha256": "bb0dc6209678cd6cd05946224ba4d9744404c57bb52ea4d6986dd086f0e38e69"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptSurvivorPose.cs.meta",
+      "bytes": 243,
+      "sha256": "14acbf7ea004c73c5cf75492d8bc47bd73eec10f25ed5ad2d8c99482af9da68b"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptTargetIndicator.cs",
+      "bytes": 2787,
+      "sha256": "0a7cf0eb2ffc7147ead7bca9ee445d27aa7d6da1af508708f866ad0d4d36701d"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptTargetIndicator.cs.meta",
+      "bytes": 243,
+      "sha256": "91a1d7418f229b8ea280ce7ec3f0fbbbdebf63f744bced25429c16415932f13c"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptTorchFlicker.cs",
+      "bytes": 1646,
+      "sha256": "de80dbf4827dcfbe494a4e831f8e146e4b1f13c004279ba90a88b271c7a80ee4"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptTorchFlicker.cs.meta",
+      "bytes": 243,
+      "sha256": "4b0d810e4b0509626a10d0f7940b1d2c90c5ee00ddd3af0760bed888cd6858b7"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Shaders/CryptBlood.shader",
+      "bytes": 3073,
+      "sha256": "59c6e547bac4149dd15377acf06d99ad29d6d7187aa440c5374d850b010f64c6"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Shaders/CryptBlood.shader.meta",
+      "bytes": 204,
+      "sha256": "7636ec1f3dce6fe25a342b0f4fd3409047448891f4dccaacea8146a5a10ed3a6"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Shaders/CryptEnergy.shader",
+      "bytes": 2765,
+      "sha256": "b1b461d8a4f34effd41695cf4985e692d91ffe76acf9e4655aab52abdbcd9d6b"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Shaders/CryptEnergy.shader.meta",
+      "bytes": 204,
+      "sha256": "a42021fcbff3e9a97a13ba13900a88e6aa6ce58c80d739884ec60568c39ca58c"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Shaders/CryptLightHalo.shader",
+      "bytes": 3737,
+      "sha256": "9f1be2337ff0c5f6a1d879e8173c6f4a6b6c64908174c67fdeb395f6075d43ff"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Shaders/CryptLightHalo.shader.meta",
+      "bytes": 204,
+      "sha256": "174f2c87a74d195db610e26a0aed09ef0273b3bf54a9d0b6dac95ab1dc2965e3"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Shaders/CryptMemory.shader",
+      "bytes": 1675,
+      "sha256": "4f2a197f4ca66683a5e83c89e02f423d450c065693b0245b057dc086824a26ad"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Shaders/CryptMemory.shader.meta",
+      "bytes": 62,
+      "sha256": "8fab87e6492ea82a8af9748d5defe7a170d9e80bc6465637c2dc28682a5f7e24"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Shaders/CryptMist.shader",
+      "bytes": 3871,
+      "sha256": "460d2328f96180ad2124d468eee60b0d99103da0f02f678527fb6f232fad5023"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Shaders/CryptMist.shader.meta",
+      "bytes": 204,
+      "sha256": "59d76229a64655a7e1fc0c995d6bf8435db4b26e8441999c58fc6dcee07150f3"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Shaders/CryptRitualCircle.shader",
+      "bytes": 4414,
+      "sha256": "c53575194b12367c98c47fb17be6d474ab7c55a4b8aec4b1234cb24aa5c99c86"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Shaders/CryptRitualCircle.shader.meta",
+      "bytes": 204,
+      "sha256": "f694caad55b98bc85d7d123dabacbd6bc8bec99cae43cf167afc1c8584951d96"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Shaders/CryptShield.shader",
+      "bytes": 5375,
+      "sha256": "b892bd38ee3b37d31fb385b9097dd94ade9b47980b8f9e35d3e6b3f947b1362b"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Shaders/CryptShield.shader.meta",
+      "bytes": 204,
+      "sha256": "27f07ef4529848afcdc701f5824ac7a3fc4eef34bc0b5cfc9dd18fad21633f1b"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Shaders/CryptTelegraph.shader",
+      "bytes": 3635,
+      "sha256": "d5cc6549a179314482da9402d088102bbc6f46103f46d1495785940489e7f26e"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Shaders/CryptTelegraph.shader.meta",
+      "bytes": 204,
+      "sha256": "91f53eb7b40c5c2f99c4d14fd51c67107d27ba676d467ccca69acf864ac11c52"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Shaders/CryptVein.shader",
+      "bytes": 2220,
+      "sha256": "52587c2fc04f8489fdc20557c473ba01cf5b8b080176efdba2b53d90a3b651f6"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Shaders/CryptVein.shader.meta",
+      "bytes": 204,
+      "sha256": "ecaf1a74150adbbad27d560b2134971a2776ecde0816332e5923972af9f28bf1"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/ProjectSettings/AudioManager.asset",
+      "bytes": 463,
+      "sha256": "a3089f0bdeb508ecede2f54e1a5a043e9dbb52b9c0dc0c9f2d54cceee9028795"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/ProjectSettings/BurstAotSettings_StandaloneWindows.json",
+      "bytes": 426,
+      "sha256": "dcc7abbabdab9a3184657bce36fcbadbe1890daab4226335811167d125806efb"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/ProjectSettings/ClusterInputManager.asset",
+      "bytes": 120,
+      "sha256": "06a192320121e445dcff1ae8ddad2a948ff671ca134603c043d9f4e920427ea9"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/ProjectSettings/CommonBurstAotSettings.json",
+      "bytes": 74,
+      "sha256": "daa868ab0ca828b0f90bea58a6258e3d32aa637fa9baa5fcad12701bc9c4e333"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/ProjectSettings/DynamicsManager.asset",
+      "bytes": 1330,
+      "sha256": "9cb71b9429adb9e975f97cbc6ca5110e794900ce1e4afe8263118b1689765a78"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/ProjectSettings/EditorBuildSettings.asset",
+      "bytes": 277,
+      "sha256": "d48555273e5d444df99baab6483e891c04ce67599c1af3e8fcdaa4ebfb0d2eb4"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/ProjectSettings/EditorSettings.asset",
+      "bytes": 1257,
+      "sha256": "d4984884ca3b4906c41da350bf69e26dfc3eb9c8f26e007e3d3a2c018b363046"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/ProjectSettings/GraphicsSettings.asset",
+      "bytes": 2795,
+      "sha256": "7be99a11b5fd3539b0b21269806df36e61af9143553d55ebe476986afab90855"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/ProjectSettings/InputManager.asset",
+      "bytes": 10874,
+      "sha256": "867cf8d7b7c8757a6ca91874c9165f04ad7996391bde90d9f03eae8d18bfef4a"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/ProjectSettings/MemorySettings.asset",
+      "bytes": 1192,
+      "sha256": "1e8379a461b10ae09f3f696911088c16875d63e87ed5f2d95df9e1892703f9fd"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/ProjectSettings/NavMeshAreas.asset",
+      "bytes": 1456,
+      "sha256": "4b53a084b76d7570a36d2c9b7cb4e0ecd4b5effa9f3230c93ec22420f46efa7e"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/ProjectSettings/PackageManagerSettings.asset",
+      "bytes": 1003,
+      "sha256": "a7dabba589abe7fc2b45bd3d3fba3fe9be97043492703f716da2d9131c13a807"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/ProjectSettings/Physics2DSettings.asset",
+      "bytes": 2084,
+      "sha256": "55c413545c21b069f87ea2b47378fb227f66f9169e38fe244fe76d5058e74907"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/ProjectSettings/PresetManager.asset",
+      "bytes": 153,
+      "sha256": "6ba879310e2be2e5ba18702578cda93b26b030ecd88e883fef22ab456a9f9697"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/ProjectSettings/ProjectSettings.asset",
+      "bytes": 24121,
+      "sha256": "8a9c827e05ac68db456d48e2e5f2da2c0f06da9c2ec2f07bf1cdacda19dcfaf7"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/ProjectSettings/ProjectVersion.txt",
+      "bytes": 85,
+      "sha256": "b51164d22c4d2716ba8aee7f0b59d6b7dd0efa8552fd1db2a8c3b123fae3a1ec"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/ProjectSettings/ProjectVersion.txt.meta",
+      "bytes": 60,
+      "sha256": "6ff03b869ae9a3c2596a76b952ce232e018b745dbefbb4dd735ded87c1b78c38"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/ProjectSettings/QualitySettings.asset",
+      "bytes": 9009,
+      "sha256": "9b23bf4067d04cadb2fcc3032edd397b7f20a7f288f9c427b68cc7e88f0e722f"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/ProjectSettings/SceneTemplateSettings.json",
+      "bytes": 5157,
+      "sha256": "d983786fb35276642847feb98f87259be23343f2c3eccc001baa1b787f944615"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/ProjectSettings/ShaderGraphSettings.asset",
+      "bytes": 490,
+      "sha256": "91b34076dbdb68e7ef980d06b89a53ee5e2afb72d3b60f5bd4041e6206395ed4"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/ProjectSettings/TagManager.asset",
+      "bytes": 513,
+      "sha256": "c1a1054322a448c0e242a2f616171c1f02988aba51d058e2a7cc98c0b788b444"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/ProjectSettings/TimeManager.asset",
+      "bytes": 211,
+      "sha256": "6c320ee59ae1e55aa74558f012437f63cb9de59d69fda62fc321c4f1971c52cb"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/ProjectSettings/UnityConnectSettings.asset",
+      "bytes": 943,
+      "sha256": "d6034acbef6c9e3179866486c31eab81fcbe5e7ed350ce71e0fa2b1449b77109"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/ProjectSettings/URPProjectSettings.asset",
+      "bytes": 410,
+      "sha256": "3e9d9f824875297ef6b9315fa7a3ac7ec1b047042395404a23c368fc971a8f3e"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/ProjectSettings/VersionControlSettings.asset",
+      "bytes": 196,
+      "sha256": "b693342eb84fb0378d21cd2a4557d900777709ad00c2ff5041c2d8451b6da246"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/ProjectSettings/VFXManager.asset",
+      "bytes": 367,
+      "sha256": "53bbf61d7bfee9ab6e93a3fcb267c7fc4de842e5cf495a0de6a568fc86756e67"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/ProjectSettings/XRSettings.asset",
+      "bytes": 158,
+      "sha256": "edd2beb4a2e388312b4b7da241aa51070434005d82c59363f1237dd2e567585f"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5984,
+      "sha256": "3875778635bb4c5d2893c6ff211ae9cda5e89f50f6f3bb7f54cead0bae67d60c"
+    },
+    {
+      "path": "Docs/06_Demo_Integration/CRYPT_04_05.md",
+      "bytes": 24771,
+      "sha256": "22273f1d3c39dbdda58934c50bf47e9901f076e8a9ce664245378eb971ee8f33"
+    },
+    {
+      "path": "Docs/03_Management/workflow_state.json",
+      "bytes": 15972,
+      "sha256": "3507321b33a58252e71a5cfb59b6b0b8bbb5a78139cad8968a80eff4de4b5461"
+    },
+    {
+      "path": "Docs/03_Management/CHANGE_LOG.md",
+      "bytes": 43755,
+      "sha256": "1de5599ffd8c23e21486e141d7a5f9f39f17f80b3b52e04dda8698380ae48707"
+    }
+  ]
+}

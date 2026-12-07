@@ -1,0 +1,5 @@
+Collapsed pier=1 (three fracture masses)
+Coffins=4 (three body courses and two separated lid pieces each)
+Rubble objects=60
+Shared irregular rubble variants=12
+No new colliders; original navigation, triggers, ranges and action routing unchanged.

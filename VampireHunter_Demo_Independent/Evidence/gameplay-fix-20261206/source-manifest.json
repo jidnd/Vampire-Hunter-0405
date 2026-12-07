@@ -1,0 +1,35 @@
+{
+  "origin_commit": "03741ed73c16193057a36b09813604dc133231d5",
+  "files": [
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptCombatIntegration.cs",
+      "bytes": 6909,
+      "sha256": "16cdb6f0498ed7b6b687638d4bb9fbdf09b5f47a228aa9694516d70cc6ebc8a9"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptChapter.cs",
+      "bytes": 36930,
+      "sha256": "6c058fa08136f40168a1edc8073f3445be47fd3d18d30ec579b4d0bb3c8d3430"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptCombatDriver.cs",
+      "bytes": 13133,
+      "sha256": "408c3b24d403c7ed81fefa7a3440c65187488b1d88c6f5e8377a8e8b4994b84e"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptGameplayFixVerification.cs",
+      "bytes": 11051,
+      "sha256": "a74926ec84d2a66486cedf0bc97a1a25c2ab2d42e7428c8b65f809a8d9887f44"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptGameplayFixVerification.cs.meta",
+      "bytes": 243,
+      "sha256": "5bb4537f2a9b4cb879f464b3c49db8d8b715752480a35ace40471d3ce51bd7b6"
+    }
+  ],
+  "scene": {
+    "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Crypt_04_05.unity",
+    "bytes": 6522792,
+    "sha256": "0367a547979a81880676d5fc26a27c7f17fe88538ae2620b08b1fff8ace0e70f"
+  }
+}

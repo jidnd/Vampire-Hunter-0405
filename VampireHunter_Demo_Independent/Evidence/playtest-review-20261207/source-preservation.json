@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-07T08:22:25.548873+08:00",
+  "scope": [
+    "Assets/Crypt",
+    "Packages",
+    "ProjectSettings"
+  ],
+  "baseline_files": 1362,
+  "current_files": 1362,
+  "changed": [],
+  "missing": [],
+  "added": [],
+  "temporary_editor_script_removed": true,
+  "scene_saved": false,
+  "game_fixes_applied": false,
+  "build_recreated": false,
+  "preserved": true
+}

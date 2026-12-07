@@ -1,0 +1,32 @@
+{
+  "art": {
+    "passed": 14,
+    "failed": 0,
+    "exit": 0
+  },
+  "scene": {
+    "passed": 33,
+    "failed": 0,
+    "exit": 0
+  },
+  "gameplay": {
+    "passed": 29,
+    "failed": 0,
+    "exit": 0
+  },
+  "integration": {
+    "passed": 55,
+    "failed": 0,
+    "exit": 0
+  },
+  "editor_total": 131,
+  "packaged": {
+    "passed": 16,
+    "failed": 0,
+    "exit": 0
+  },
+  "total": 147,
+  "build_errors": 0,
+  "build_warnings": 10,
+  "run_at": "2026-12-06T16:24:34.557868+08:00"
+}

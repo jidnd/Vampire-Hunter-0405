@@ -1,0 +1,148 @@
+--- before/VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptBuilder.Experience.cs
++++ after/VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptBuilder.Experience.cs
+@@ -19,6 +19,12 @@
+         spire=SpireMesh();Asset(spire,Root+"RitualSpire.asset");
+         var seal=GameObject.Find("Ancient seal — investigate");if(seal)seal.GetComponent<Renderer>().enabled=false;
+         var plinth=GameObject.CreatePrimitive(PrimitiveType.Cylinder);plinth.name="Carved circular blood-seal plinth";plinth.transform.SetParent(architecture);plinth.transform.position=new Vector3(0,.18f,21);plinth.transform.localScale=new Vector3(2.3f,.18f,2.3f);plinth.GetComponent<Renderer>().sharedMaterial=stone;
++        // A scaled primitive CapsuleCollider stays tall even when its visible cylinder is flat.
++        // Use the real stone geometry for collision and forward clicks on the stone to its seal.
++        UnityEngine.Object.DestroyImmediate(plinth.GetComponent<Collider>());
++        plinth.AddComponent<MeshCollider>().sharedMesh=plinth.GetComponent<MeshFilter>().sharedMesh;
++        var sealTarget=seal.GetComponent<DemoInteractable>();plinth.AddComponent<CryptClickTarget>().target=sealTarget;
++        SealClickSurface("Ancient blood seal click surface",new Vector3(0,.37f,21),2.6f,sealTarget,decor);
+         Ring("Seal inlaid brass",new Vector3(0,.37f,21),1.02f,gold,.035f);
+         // Fallen stones bend the route without introducing a maze or an unreachable clue.
+         var collapsed=Box("Collapsed burial pier",new Vector3(0,.45f,9),new Vector3(3.1f,.9f,1.7f),dark,true);collapsed.transform.rotation=Quaternion.Euler(0,-12,0);
+@@ -55,6 +61,7 @@
+         var stem=Box("Old seal silver cross",new Vector3(-2.4f,.238f,10),new Vector3(.055f,.012f,.6f),gold,false);stem.transform.rotation=Quaternion.Euler(0,-14,0);stem.transform.SetParent(sight.transform,true);
+         var sigilCrossbar=Box("Old seal silver crossbar",new Vector3(-2.425f,.24f,10.1f),new Vector3(.38f,.012f,.055f),gold,false);sigilCrossbar.transform.rotation=Quaternion.Euler(0,-14,0);sigilCrossbar.transform.SetParent(sight.transform,true);
+         var echoRing=Ring("Awakened old seal",new Vector3(-2.4f,.16f,10),.9f,veins,.07f);echoRing.transform.SetParent(sight.transform,true);
++        SealClickSurface("Old hunter seal click surface",new Vector3(-2.4f,.2f,10),.95f,echo.GetComponent<DemoInteractable>(),decor);
+         var perception=chapter.gameObject.AddComponent<CryptPerception>();perception.chapter=chapter;perception.bloodSight=sight;perception.echoInteractable=echo;perception.sealLight=sealLight;chapter.perception=perception;
+         var guidance=chapter.gameObject.AddComponent<CryptGuidance>();guidance.chapter=chapter;guidance.route=points;guidance.pulseMaterial=veins;guidance.destination=echo.transform;
+         chapter.gameObject.AddComponent<CryptInfectionPerformance>();
+@@ -72,6 +79,13 @@
+         // Recognizable village belongings carry the investigation into the ritual chamber.
+         for(int i=0;i<5;i++){var belongings=Box("Discarded villagers' belongings",new Vector3(7.1f+i*.27f,.18f,50+i*.35f),new Vector3(.3f,.2f,.22f),i%2==0?cloth:iron,false);belongings.transform.rotation=Quaternion.Euler(0,i*37,10);}
+         PolishAltarAndBelongings(chapter);
++    }
++    static void SealClickSurface(string name,Vector3 point,float radius,DemoInteractable target,Transform parent)
++    {
++        var surface=GameObject.CreatePrimitive(PrimitiveType.Cylinder);surface.name=name;surface.layer=2;surface.transform.SetParent(parent);surface.transform.position=point;surface.transform.localScale=new Vector3(radius*2,.08f,radius*2);
++        UnityEngine.Object.DestroyImmediate(surface.GetComponent<Collider>());surface.GetComponent<Renderer>().enabled=false;
++        var collider=surface.AddComponent<MeshCollider>();collider.sharedMesh=surface.GetComponent<MeshFilter>().sharedMesh;collider.convex=true;collider.isTrigger=true;
++        surface.AddComponent<CryptClickTarget>().target=target;
+     }
+     static void Vein(string name,Transform parent,Vector3[] points,float width,bool branch=false)
+     {
+--- before/VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptCinematicVerification.cs
++++ after/VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptCinematicVerification.cs
+@@ -11,7 +11,7 @@
+ [InitializeOnLoad]
+ public static class CryptCinematicVerification
+ {
+-    public const string Evidence="Evidence/crypt-polish456-20261116";
++    public const string Evidence="Evidence/crypt-interaction-20261116";
+     static CryptCinematicVerification(){EditorApplication.playModeStateChanged+=Changed;}
+     public static void Run()
+     {
+@@ -19,6 +19,7 @@
+         SessionState.SetBool("Crypt.Cinematics.Verify",true);EditorApplication.isPlaying=true;
+     }
+     public static void RunFinal(){SessionState.SetBool("Crypt.Cinematics.FinalPipeline",true);Run();}
++    public static void RunInteractions(){SessionState.SetBool("Crypt.Cinematics.InteractionsOnly",true);Run();}
+     static void Changed(PlayModeStateChange state)
+     {
+         if(state==PlayModeStateChange.EnteredEditMode && SessionState.GetBool("Crypt.Cinematics.FinalPipeline",false))
+@@ -30,13 +31,14 @@
+ public sealed partial class CryptCinematicVerificationDriver:MonoBehaviour
+ {
+     readonly List<string> results=new List<string>();
+-    CryptChapter chapter;CryptCinematics sequence;DemoPresentation presentation;string root;
++    CryptChapter chapter;CryptCinematics sequence;DemoPresentation presentation;string root;bool interactionsOnly;
+     IEnumerator Start()
+     {
+         yield return null;chapter=FindObjectOfType<CryptChapter>();sequence=Camera.main.GetComponent<CryptCinematics>();presentation=Camera.main.GetComponent<DemoPresentation>();
+         root=Path.GetFullPath(CryptCinematicVerification.Evidence);Directory.CreateDirectory(root);
+         chapter.saveDirectoryOverride=Path.Combine(root,"test-saves",DateTime.UtcNow.Ticks.ToString());
+-        var checks=Checks();
++        interactionsOnly=SessionState.GetBool("Crypt.Cinematics.InteractionsOnly",false);SessionState.SetBool("Crypt.Cinematics.InteractionsOnly",false);
++        var checks=interactionsOnly?InteractionChecks():Checks();
+         while(true)
+         {
+             object next;
+@@ -135,6 +137,7 @@
+         // leaving a failed Unity nested coroutine running in batch mode.
+         var flow=FlowFixChecks();while(flow.MoveNext())yield return flow.Current;
+         var polish=Polish456Checks();while(polish.MoveNext())yield return polish.Current;
++        var interactions=InteractionChecks();while(interactions.MoveNext())yield return interactions.Current;
+     }
+     static void Shot(string path)
+     {
+@@ -149,7 +152,7 @@
+     }
+     void Finish(int code)
+     {
+-        File.WriteAllText(Path.Combine(root,"cinematic-checks.txt"),"Real Unity Play Mode; authored natural camera captures exclude IMGUI overlays.\n"+string.Join("\n",results)+"\nExit="+code);
++        File.WriteAllText(Path.Combine(root,interactionsOnly?"interaction-only-checks.txt":"cinematic-checks.txt"),"Real Unity Play Mode; authored natural camera captures exclude IMGUI overlays.\n"+string.Join("\n",results)+"\nExit="+code);
+         if(code==0 && SessionState.GetBool("Crypt.Cinematics.FinalPipeline",false))EditorApplication.isPlaying=false;
+         else EditorApplication.Exit(code);
+     }
+--- before/VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptVerification.cs
++++ after/VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptVerification.cs
+@@ -12,7 +12,7 @@
+ public static class CryptVerification
+ {
+     const string Key="CryptVerification.Running";
+-    public const string Evidence="Evidence/crypt-polish456-20261116";
++    public const string Evidence="Evidence/crypt-interaction-20261116";
+     static CryptVerification(){EditorApplication.playModeStateChanged+=Changed;}
+     public static void Run()
+     {
+--- before/VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptChapter.cs
++++ after/VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptChapter.cs
+@@ -89,6 +89,7 @@
+             health.RestoreChapterHealth(progress.savedHP);
+             ApplyWorld();
+             if (autoLoad) RestoreSavedLocation();
++            Notice=ProgressNotice();
+         }
+         void OnNavigationFailed(string reason){navigationNotice=reason+" Try another approach or investigate the sealed passage.";navigationNoticeUntil=Time.unscaledTime+4;}
+         public bool BlocksWorldClick(Vector2 point)
+@@ -202,13 +203,14 @@
+             switch (id)
+             {
+                 case "seal":
+-                    if (progress.infected) { Notice = "The seal is silent. The infection remains."; return; }
++                    if (progress.infected) { Notice = ProgressNotice(); return; }
+                     BeginAction("Infection", 3, 4.8f); if(!movement.viewCamera.GetComponent<CryptCinematics>())CryptEffects.Burst(transform.position,new Color(.6f,.04f,.07f)); GetComponent<CryptSoundscape>()?.Cue("infection");
+                     PlayExistingInfection();break;
+                 case "cloth": progress.foundCloth=true;Save();OpenModal("A HUNTER'S TORN CLOTH", "A strip of familiar black fabric caught beneath the fallen stones.\n\nSomeone passed this way recently. The old seals were disturbed from within.");break;
+                 case "chains": progress.foundChains=true;Save();OpenModal("CHAINS WITHOUT PRISONERS", "The iron is worn bright where hands pulled against it. Small belongings lie among the links.\n\nThe missing villagers were brought down alive.");break;
+                 case "echo":
+-                    if(!progress.infected || progress.echoAttuned)break;
++                    if(!progress.infected)break;
++                    if(progress.echoAttuned){Notice=ProgressNotice();break;}
+                     progress.echoAttuned=true;ApplyWorld();Save();GetComponent<CryptSoundscape>()?.Cue("attune");
+                     Notice="The old seal answers. The northern crypt passage opens.";CryptEffects.Burst(transform.position,new Color(.6f,.08f,.12f),1.5f);break;
+                 case "checkpoint":
+@@ -463,7 +465,7 @@
+                 GUI.Label(new Rect(350,325,740,235),modalText,textStyle);
+                 if(GUI.Button(new Rect(350,610,740,44),"Close / Esc"))CloseModal();
+             }
+-            GUI.matrix=Matrix4x4.identity; GUI.color=Color.white;
++            DrawInteractionHint();GUI.matrix=Matrix4x4.identity; GUI.color=Color.white;
+         }
+         void DrawPreparation()
+         {
+--- before/VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptChapter.Input.cs
++++ after/VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptChapter.Input.cs
+@@ -44,7 +44,7 @@
+                 if(TryCancelBasicAttack()){movement.TakeManualControl();GetComponent<HunterGameplayAnimator>()?.SetState("Run");}
+                 return;
+             }
+-            if(inputFrame.Click)movement.TryWorldClick(inputFrame.Pointer,inputFrame.PointerOverUI);
++            if(inputFrame.Click && !TryCryptInteractionClick(inputFrame.Pointer,inputFrame.PointerOverUI))movement.TryWorldClick(inputFrame.Pointer,inputFrame.PointerOverUI);
+         }
+         bool TryPointerBurst()
+         {

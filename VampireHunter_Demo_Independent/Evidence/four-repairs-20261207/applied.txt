@@ -1,0 +1,5 @@
+Version=20261207-four-repairs-v1
+Body colliders=5
+Carving obstacles=4
+Exit anchor=(0,1,60.1), range=1.5, existing selection tolerance=.3
+Original activation components, triggers and completion conditions retained.

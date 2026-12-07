@@ -1,0 +1,4 @@
+Unity 2022.3.62f3 / WindowsPlayer
+Resolution=1440x900
+Five native framebuffer captures including IMGUI; isolated capture-saves; no OS keyboard or mouse automation.
+Exit=0

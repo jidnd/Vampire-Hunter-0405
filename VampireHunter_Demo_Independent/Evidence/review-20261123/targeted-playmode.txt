@@ -1,0 +1,29 @@
+Unity 2022.3.62f3 / NVIDIA GeForce RTX 5060 Laptop GPU
+PASS Human starts without infection or revealed veins
+FAIL Runtime telegraph shader is included by the playable scene: Assets/Crypt/Shaders/CryptTelegraph.shader
+PASS Shader imports without errors: VampireHunter/CryptBlood
+PASS Shader imports without errors: VampireHunter/CryptEnergy
+PASS Shader imports without errors: VampireHunter/CryptLightHalo
+PASS Shader imports without errors: VampireHunter/CryptMemory
+PASS Shader imports without errors: VampireHunter/CryptMist
+PASS Shader imports without errors: VampireHunter/CryptRitualCircle
+PASS Shader imports without errors: VampireHunter/CryptShield
+PASS Shader imports without errors: VampireHunter/CryptTelegraph
+PASS Shader imports without errors: VampireHunter/CryptVein
+PASS Camera requests depth for shield and halo shaders
+PASS Unlocked 04 to 05 remains navigable
+PASS Battle starts from 05 preparation area
+PASS Blood Burst accepts live target
+PASS Blood Burst does not charge during windup
+RUNTIME_ERROR Setting the duration while system is still playing is not supported. Please wait until the system has stopped and all particles have expired or call Stop with ParticleSystemStopBehavior.StopEmittingAndClear to completely stop the system.
+RUNTIME_ERROR Setting the duration while system is still playing is not supported. Please wait until the system has stopped and all particles have expired or call Stop with ParticleSystemStopBehavior.StopEmittingAndClear to completely stop the system.
+RUNTIME_ERROR Setting the duration while system is still playing is not supported. Please wait until the system has stopped and all particles have expired or call Stop with ParticleSystemStopBehavior.StopEmittingAndClear to completely stop the system.
+RUNTIME_ERROR Setting the duration while system is still playing is not supported. Please wait until the system has stopped and all particles have expired or call Stop with ParticleSystemStopBehavior.StopEmittingAndClear to completely stop the system.
+PASS Burst charges once and breaks shield
+FAIL Burst and shield particles initialize without runtime errors
+FAIL Existing visual regression: released Burst has no continuous perimeter ring
+PASS Burst and aim effects expire
+PASS Retry returns to safe 05 preparation area
+PASS Filled strike telegraph aligns with real damage direction
+FAIL Targeted run contains no runtime errors
+Runtime errors=4

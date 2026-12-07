@@ -1,0 +1,211 @@
+--- before/VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptCombatDriver.cs
++++ after/VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptCombatDriver.cs
+@@ -17,6 +17,10 @@
+         bool captured,inspecting;
+         bool uiReleased,captureBeforeUI;
+         float lookAfter;
++        float absorbHeld;
++        bool absorbRequiresRelease,hasSafePoint;
++        Vector3 safePoint;
++        GameObject entranceBoundary;
+         public bool Inspecting=>inspecting;
+         public bool Automated;
+         public bool ChapterActionReady => Fighter && Fighter.Alive && !Fighter.GuardHeld &&
+@@ -27,6 +31,10 @@
+             // NavMeshAgent.updatePosition is runtime state, not a persisted scene option.
+             anchor.updatePosition=false;anchor.updateRotation=false;
+             GetComponent<DemoMovement>().enabled=false;
++            // The old navigation motor supplied this edge constraint; the new body needs a collider.
++            entranceBoundary=new GameObject("Crypt entrance safety boundary");entranceBoundary.layer=8;
++            entranceBoundary.transform.position=new Vector3(0,2,-.25f);
++            entranceBoundary.AddComponent<BoxCollider>().size=new Vector3(8.8f,4,.5f);
+             var indicator=GetComponent<CryptTargetIndicator>();if(indicator)indicator.enabled=false;
+             var fill=new GameObject("New combat camera soft fill").AddComponent<Light>();
+             fill.transform.SetParent(Arena.view.transform,false);fill.transform.localPosition=Vector3.forward*1.6f;
+@@ -55,6 +63,7 @@
+         }
+         void LateUpdate()
+         {
++            CheckTraversalSafety();
+             if(inspecting && !Chapter.SessionBlocked){Fighter.EvaluateVisual(Time.unscaledDeltaTime);return;}
+             if(DemoPresentation.Active)
+             {
+@@ -66,10 +75,17 @@
+         public void ProcessInput(CryptInputFrame input)
+         {
+             if(health.IsDead)return;
+-            if(input.Inspect){inspecting=!inspecting;Fighter.CancelForChapter();Chapter.SetMotionInspection(inspecting);}
++            if(!input.Absorb){absorbHeld=0;absorbRequiresRelease=false;}
++            if(inspecting && (input.Escape || input.Inspect)){CloseInspection();return;}
+             if(inspecting)return;
+             if(input.Escape){if(Chapter.ModalOpen)Chapter.CloseModal();else Chapter.TogglePreparation();return;}
+-            if(Chapter.BlocksActions)return;
++            if(Chapter.BlocksActions){absorbHeld=0;return;}
++            if(input.Inspect)
++            {
++                if(Fighter.State==CombatState.Free && !Fighter.GuardHeld && !DemoPresentation.Active)
++                {inspecting=true;absorbHeld=0;Chapter.SetMotionInspection(true);}
++                return;
++            }
+             if(input.Tab)Capture(!captured);
+             if(input.Recenter)Arena.yaw=transform.eulerAngles.y;
+             bool pointerUI=!captured && (input.PointerOverUI || Chapter.IsHudPoint(input.Pointer));
+@@ -80,13 +96,19 @@
+             Fighter.moveInput=Quaternion.Euler(0,Arena.CameraYaw,0)*new Vector3(input.Move.x,0,input.Move.y);
+             Fighter.sprint=input.Sprint;
+             Fighter.SetGuardHeld(captured && !pointerUI && input.Guard);
+-            if(input.Interact && ChapterActionReady)
+-            {
+-                if(Chapter.TryAbsorb())return;
+-                var interaction=NearestInteraction();
+-                if(interaction){interaction.GetComponent<DemoInteractable>().Activate();return;}
+-            }
+-            if(input.Absorb && ChapterActionReady && Chapter.TryAbsorb())return;
++            var interaction=NearestInteraction();
++            if(input.Interact && ChapterActionReady && interaction)
++            {
++                absorbHeld=0;absorbRequiresRelease=true;
++                interaction.GetComponent<DemoInteractable>().Activate();return;
++            }
++            // Share the HUD target. A tap investigates; only a deliberate hold starts essence.
++            if(input.Absorb && !absorbRequiresRelease && !interaction && ChapterActionReady && EssenceNearby)
++            {
++                absorbHeld+=Time.deltaTime;
++                if(absorbHeld>=.35f && Chapter.TryAbsorb()){absorbHeld=0;absorbRequiresRelease=true;return;}
++            }
++            else absorbHeld=0;
+             if(input.Burst && ChapterActionReady && !pointerUI)
+             {
+                 Vector2 aim=captured?new Vector2(Screen.width*.5f,Screen.height*.5f):input.Pointer;
+@@ -103,10 +125,45 @@
+         }
+         public CryptInteractable NearestInteraction()
+         {
+-            return FindObjectsOfType<CryptInteractable>().Where(x=>x.isActiveAndEnabled && x.GetComponent<DemoInteractable>().isActiveAndEnabled
++            var nearby=FindObjectsOfType<CryptInteractable>().Where(x=>x.isActiveAndEnabled && x.GetComponent<DemoInteractable>().isActiveAndEnabled
+                 && Vector3.Distance(transform.position,x.transform.position)<=x.GetComponent<DemoInteractable>().range+.3f
+                 && !Physics.Linecast(transform.position+Vector3.up,x.transform.position+Vector3.up*.1f,1<<8,QueryTriggerInteraction.Ignore))
+                 .OrderBy(x=>(x.transform.position-transform.position).sqrMagnitude).FirstOrDefault();
++            // Let essence itself win when closer, so a permanent nearby lectern/NPC cannot mask it.
++            if(EssenceNearby && (!nearby || (Chapter.essencePoint.position-transform.position).sqrMagnitude<
++                (nearby.transform.position-transform.position).sqrMagnitude))return null;
++            return nearby;
++        }
++        public bool EssenceNearby => Chapter.progress.infected && Chapter.progress.cleared && !Chapter.progress.essenceConsumed &&
++            !Chapter.progress.essenceExpired && Chapter.essencePoint && Vector3.Distance(transform.position,Chapter.essencePoint.position)<2.5f;
++        public string InteractionHint
++        {
++            get
++            {
++                var nearby=NearestInteraction();
++                return nearby?"E / "+nearby.GetComponent<DemoInteractable>().evidenceText:EssenceNearby?"Hold E / Absorb guardian essence":null;
++            }
++        }
++        public void CloseInspection()
++        {
++            if(!inspecting)return;
++            inspecting=false;Fighter.CancelForChapter();Chapter.SetMotionInspection(false);
++        }
++        void CheckTraversalSafety()
++        {
++            if(!health || health.IsDead || Chapter.BlocksActions || inspecting || !Fighter.body.enabled)return;
++            if(transform.position.y < -2)
++            {
++                var fallback=Chapter.progress.infected?(Chapter.progress.resumeRoom==5?Chapter.preparationSpawn:Chapter.postInfectionSpawn):Chapter.preInfectionSpawn;
++                Fighter.CancelForChapter();Teleport(hasSafePoint?safePoint:fallback.position);
++                Fighter.Tell("Returned to safe ground.");return;
++            }
++            if(Fighter.body.isGrounded)RememberSafePoint(transform.position);
++        }
++        void RememberSafePoint(Vector3 point)
++        {
++            if(NavMesh.SamplePosition(point,out var sample,.6f,NavMesh.AllAreas) && Mathf.Abs(sample.position.y-point.y)<.3f)
++            {safePoint=sample.position;hasSafePoint=true;}
+         }
+         public bool HandleDamage(int amount,bool unblockable)
+         {
+@@ -127,6 +184,7 @@
+         public void Teleport(Vector3 point)
+         {
+             bool enabled=Fighter.body.enabled;Fighter.body.enabled=false;transform.position=point;Fighter.body.enabled=enabled;
++            RememberSafePoint(point);
+             Arena.CameraRig.Reset();
+             Physics.SyncTransforms();
+         }
+@@ -145,8 +203,8 @@
+             GUI.Box(new Rect(24,610,430,90),"");
+             var style=new GUIStyle(GUI.skin.label){fontSize=14,wordWrap=true};
+             GUI.Label(new Rect(36,619,410,72),"STAMINA "+Mathf.CeilToInt(Fighter.stamina)+" / 100\nLMB Attack / R Combo / Hold RMB Guard\nWASD Move / Shift Run / Space Roll / F Sword\nE Investigate / Tab Cursor / MMB Lock / F8 Motions",style);
+-            var nearby=NearestInteraction();
+-            if(nearby)GUI.Label(new Rect(455,710,640,32),"E / "+nearby.GetComponent<DemoInteractable>().evidenceText,style);
++            var hint=InteractionHint;
++            if(hint!=null)GUI.Label(new Rect(455,710,640,32),hint,style);
+             if(Arena.TryGetLockMarker(out var point)){GUI.color=Color.white;GUI.DrawTexture(new Rect(point.x*1440-4,(1-point.y)*900-4,8,8),Texture2D.whiteTexture);}
+             if(inspecting)
+             {
+@@ -156,6 +214,6 @@
+             }
+             GUI.matrix=matrix;
+         }
+-        void OnDestroy(){Capture(false);}
++        void OnDestroy(){Capture(false);if(entranceBoundary)Destroy(entranceBoundary);}
+     }
+ }
+--- before/VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptChapter.cs
++++ after/VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptChapter.cs
+@@ -410,14 +410,25 @@
+         public void OpenModal(string title,string text)
+         {
+             CompletionOpen=false;
+-            modalTitle=title; modalText=text; movement.TakeManualControl();GetComponent<HunterGameplayAnimator>()?.SetState("Idle");
++            GetComponent<CryptCombatDriver>()?.CloseInspection();
++            modalTitle=title; modalText=text; movement.TakeManualControl();
++            if(!GetComponent<CryptCombatDriver>())GetComponent<HunterGameplayAnimator>()?.SetState("Idle");
+             if(backdrop) Destroy(backdrop);
+             // Batch validation has no presented screen buffer to capture.
+             backdrop=Application.isBatchMode?null:ScreenCapture.CaptureScreenshotAsTexture();
+             ApplyPause();
+         }
+         public void CloseModal() { CompletionOpen=false;modalTitle=null; modalText=null; if(backdrop) Destroy(backdrop); backdrop=null;ApplyPause(); }
+-        void SetMenu(bool value){if(value && (SessionBlocked || health.IsDead))return;menu=value;movement.TakeManualControl();GetComponent<HunterGameplayAnimator>()?.SetState("Idle");ApplyPause();}
++        void SetMenu(bool value)
++        {
++            if(value && (SessionBlocked || health.IsDead))return;
++            var combat=GetComponent<CryptCombatDriver>();
++            if(value)combat?.CloseInspection();
++            menu=value;movement.TakeManualControl();
++            // Pausing must preserve committed strikes, hit de-duplication and their remaining motion.
++            if(!combat)GetComponent<HunterGameplayAnimator>()?.SetState("Idle");
++            ApplyPause();
++        }
+         public bool TogglePreparation()
+         {
+             if(SessionBlocked || health.IsDead || DemoGameplayGate.InputBlocked || ModalOpen || EvidenceInspection.IsOpen)return false;
+--- before/VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptCombatIntegration.cs
++++ after/VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptCombatIntegration.cs
+@@ -13,7 +13,14 @@
+ 
+ public static class CryptCombatIntegration
+ {
+-    public const string Evidence="Evidence/crypt-new-motion-20261206";
++    public static string Evidence
++    {
++        get
++        {
++            var args=Environment.GetCommandLineArgs();int index=Array.IndexOf(args,"-crypt-evidence");
++            return index>=0 && index+1<args.Length?args[index+1]:"Evidence/crypt-new-motion-20261206";
++        }
++    }
+     [MenuItem("Vampire Demo/Crypt/Install New Combat Module")]
+     public static void Install()
+     {
+@@ -65,7 +72,8 @@
+             CryptBuildProfile.Validate();
+             PlayerSettings.productName="Vampire Hunter - Crypt Prototype";PlayerSettings.fullScreenMode=FullScreenMode.Windowed;
+             PlayerSettings.defaultScreenWidth=1440;PlayerSettings.defaultScreenHeight=900;
+-            string output=Path.GetFullPath("Builds/CryptNewMotion_20261206/VampireHunter_Crypt.exe");Directory.CreateDirectory(Path.GetDirectoryName(output));
++            var args=Environment.GetCommandLineArgs();int index=Array.IndexOf(args,"-crypt-player-output");
++            string output=Path.GetFullPath(index>=0 && index+1<args.Length?args[index+1]:"Builds/CryptNewMotion_20261206/VampireHunter_Crypt.exe");Directory.CreateDirectory(Path.GetDirectoryName(output));
+             var report=BuildPipeline.BuildPlayer(new BuildPlayerOptions{scenes=new[]{CryptBuilder.ScenePath},locationPathName=output,target=BuildTarget.StandaloneWindows64,options=BuildOptions.Development});
+             Directory.CreateDirectory(Evidence);File.WriteAllText(Evidence+"/build-player.txt",report.summary.result+"\nErrors="+report.summary.totalErrors+"\nWarnings="+report.summary.totalWarnings+"\nOutput="+output);
+             EditorApplication.Exit(report.summary.result==BuildResult.Succeeded?0:1);

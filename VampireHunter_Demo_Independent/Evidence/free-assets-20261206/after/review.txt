@@ -1,0 +1,19 @@
+Unity 2022.3.62f3 / WindowsEditor
+Actual character, chapter, orbit camera and NavMesh; camera captures exclude native HUD.
+PASS CC0 stone columns replace original hall pillars
+PASS carved altar and three types of weathered gravestones are present
+PASS all requested existing prop categories are included
+PASS decorative imports introduce no new collision or navigation obstacles
+PASS decorative props do not take E interactions from existing targets
+PASS new props have supported URP materials and no missing shaders
+PASS editor audit preserves original collider and interaction serialization exactly
+PASS stone floor chunks use scanned albedo and normal maps at world scale
+PASS navigation route retained (0.00, 0.00, 3.00) to (0.00, 0.00, 20.00)
+PASS navigation route retained (0.00, 0.00, 23.50) to (0.00, 0.00, 31.00)
+PASS navigation route retained (0.00, 0.00, 35.50) to (0.00, 0.00, 50.40)
+PASS navigation route retained (0.00, 0.00, 50.40) to (8.10, 0.00, 49.00)
+PASS existing investigation target remains available near the altar
+PASS no runtime errors while visiting both rooms with the actual character and orbit camera
+RuntimeErrors=0
+
+Exit=0

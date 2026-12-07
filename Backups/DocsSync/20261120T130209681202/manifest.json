@@ -1,0 +1,20 @@
+{
+  "date": "20261120T130209681202",
+  "files": [
+    {
+      "path": "Docs/03_Management/CHANGE_LOG.md",
+      "sha256": "cd98a46a97da4baa2ecf1bff634a813d4bbfbf2faba26d846b505f746af1e106",
+      "bytes": 37055
+    },
+    {
+      "path": "Docs/06_Demo_Integration/CRYPT_04_05.md",
+      "sha256": "1ea0afb442606d51ee242a6d2500a1f70228194821549603f8b4ce0d17a23b1d",
+      "bytes": 21100
+    },
+    {
+      "path": "README.md",
+      "sha256": "220ba06db60ccba07d7482cfa05ef4fbe7a363480f7f7c0cb66364523ee17cd9",
+      "bytes": 4018
+    }
+  ]
+}

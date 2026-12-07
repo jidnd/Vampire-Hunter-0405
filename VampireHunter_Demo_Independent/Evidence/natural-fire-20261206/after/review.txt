@@ -1,0 +1,29 @@
+Unity 2022.3.62f3 / WindowsEditor / NVIDIA GeForce RTX 5060 Laptop GPU
+Actual chapter orbit-camera captures exclude native HUD.
+PASS idempotent pass retains exactly nine braziers and one inventory
+PASS three 04 and six 05 original torch positions are replaced
+PASS imported open-book lectern retains the downloaded 1012-triangle geometry
+PASS braziers contain all five original tripod components and exclude the other kit variants
+PASS old torch blocks, halo, sphere, reading cube and flat book are hidden
+PASS nine old torch fire and square-ember systems are stopped
+PASS imported visuals introduce no colliders or competing investigation targets
+PASS original collider and interaction serialization is unchanged
+PASS all model surfaces use supported URP Lit materials
+PASS model color, normal, metal-smoothness and ambient-occlusion textures are present
+PASS new fire and sparse ember particle counts are bounded
+PASS new flame and ember systems emit live particles
+PASS flame and embers use alpha-textured supported URP particle materials
+PASS all nine flames use the existing authored 32-frame fire atlas
+PASS flame tongues stay long and anchored with restrained color gain
+PASS warm torch light and flicker are retuned to avoid blown-out model surfaces
+PASS existing stone columns, altar and gravestones remain present
+PASS the original notes target remains selectable beside the new lectern
+PASS actual E input opens the Voss field-notes dialogue
+PASS new flame and embers make a measurable visible contribution to the real camera image
+PASS animated flame contours change over time in the actual chapter camera
+PASS chapter route remains traversable (0.00, 0.00, 3.00) to (0.00, 0.00, 20.00)
+PASS chapter route remains traversable (0.00, 0.00, 35.50) to (0.00, 0.00, 50.40)
+PASS both rooms render with the real character and camera without runtime errors
+RuntimeErrors=0
+
+Exit=0

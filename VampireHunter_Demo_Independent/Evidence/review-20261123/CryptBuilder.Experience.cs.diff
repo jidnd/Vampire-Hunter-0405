@@ -1,0 +1,26 @@
+--- Validation\Crypt\Assets\Crypt\Editor\CryptBuilder.Experience.cs
++++ VampireHunter_Demo_Independent\Assets\Crypt\Editor\CryptBuilder.Experience.cs
+@@ -12,10 +12,10 @@
+     static void BuildExperienceWorld(CryptChapter chapter,Light sealLight)
+     {
+         veinIndex=0;
+-        veins=new Material(Shader.Find("VampireHunter/CryptVein"));veins.color=new Color(.72f,.008f,.02f,.92f);Asset(veins,Root+"RevealedVeins.mat");
+-        veinBranches=new Material(veins);veinBranches.color=new Color(.34f,.004f,.009f,.62f);Asset(veinBranches,Root+"VeinBranches.mat");
+-        veinCrack=new Material(Shader.Find("VampireHunter/CryptBlood"));veinCrack.color=new Color(.09f,.014f,.02f,.72f);Asset(veinCrack,Root+"BloodInStoneCracks.mat");
+-        wet=Mat("Still water",new Color(.045f,.06f,.075f),.35f);wet.SetFloat("_Smoothness",.92f);
++        veins=new Material(Shader.Find("VampireHunter/CryptVein"));veins.SetColor("_BaseColor",new Color(2.2f,.05f,.06f,.95f));veins.SetColor("_PulseColor",new Color(3.5f,.42f,.14f,1f));Asset(veins,Root+"RevealedVeins.mat");
++        veinBranches=new Material(veins);veinBranches.SetColor("_BaseColor",new Color(1.35f,.03f,.04f,.78f));veinBranches.SetColor("_PulseColor",new Color(2.4f,.18f,.08f,1f));Asset(veinBranches,Root+"VeinBranches.mat");
++        veinCrack=new Material(Shader.Find("VampireHunter/CryptBlood"));veinCrack.SetColor("_BaseColor",new Color(.18f,.015f,.035f,.82f));Asset(veinCrack,Root+"BloodInStoneCracks.mat");
++        wet=Mat("Still water",new Color(.03f,.045f,.09f),.48f);wet.SetFloat("_Smoothness",.96f);
+         spire=SpireMesh();Asset(spire,Root+"RitualSpire.asset");
+         var seal=GameObject.Find("Ancient seal — investigate");if(seal)seal.GetComponent<Renderer>().enabled=false;
+         var plinth=GameObject.CreatePrimitive(PrimitiveType.Cylinder);plinth.name="Carved circular blood-seal plinth";plinth.transform.SetParent(architecture);plinth.transform.position=new Vector3(0,.18f,21);plinth.transform.localScale=new Vector3(2.3f,.18f,2.3f);plinth.GetComponent<Renderer>().sharedMaterial=stone;
+@@ -80,7 +80,7 @@
+         Spike("Blood conduit shard",source.transform,new Vector3(.28f,.1f,-.06f),new Vector3(.16f,.4f,.16f),veins).transform.rotation=Quaternion.Euler(6,-18,12);
+         var supplyRing=Ring("Ritual supply well",new Vector3(0,.16f,48.8f),.8f,veins,.06f);supplyRing.transform.SetParent(source.transform,true);
+         Vein("Guardian power line",source.transform,new[]{new Vector3(0,.15f,48.8f),new Vector3(-1,.15f,47.7f),new Vector3(0,.15f,46),new Vector3(0,.15f,45)},.05f);
+-        LightAt(new Vector3(0,1.7f,48.8f),new Color(.7f,.025f,.06f),2.2f,7).transform.SetParent(source.transform,true);
++        LightAt(new Vector3(0,1.7f,48.8f),new Color(1f,.07f,.18f),3.8f,8.5f).transform.SetParent(source.transform,true);
+         var ritual=source.AddComponent<CryptRitualPulse>();ritual.chapter=chapter;chapter.ritual=ritual;
+         BuildSetPieces(chapter, gateBars, points);
+         // Recognizable village belongings carry the investigation into the ritual chamber.

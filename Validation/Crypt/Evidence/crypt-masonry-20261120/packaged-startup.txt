@@ -1,0 +1,1 @@
+PASS Windows development player remained active through Unity graphics and input startup using the isolated review-session argument. No startup exception, shader error, load error or navigation initialization failure logged.

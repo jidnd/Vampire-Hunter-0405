@@ -1,0 +1,40 @@
+{
+  "mode": "Native Windows development review with isolated workspace save root",
+  "observed": [
+    "04 click navigation",
+    "preparation menu",
+    "05 Ready entry",
+    "restore normal Human progress",
+    "05 battle started",
+    "standing damage and defeat",
+    "R checkpoint retry",
+    "normal progress restored again"
+  ],
+  "normal_save": {
+    "infected": false,
+    "savedHP": 100,
+    "bp": 0,
+    "committedC": 10,
+    "resumeRoom": 4,
+    "phase": "Explore"
+  },
+  "development_save": {
+    "infected": true,
+    "savedHP": 100,
+    "bp": 20,
+    "committedC": 25,
+    "resumeRoom": 4,
+    "phase": "Explore"
+  },
+  "navmesh_startup_failures": 0,
+  "exceptions": 0,
+  "not_verified": [
+    "complete continuous OS-input route",
+    "native infection pause/hold-to-skip",
+    "successful native paid Burst in this window pass",
+    "first-player comprehension",
+    "native HUD at all resolutions",
+    "long-duration performance"
+  ],
+  "notes": "GUI screenshots were displayed by the computer-use tool; no native screenshot file was saved. The normal save here is a workspace QA profile, not the user normal save."
+}

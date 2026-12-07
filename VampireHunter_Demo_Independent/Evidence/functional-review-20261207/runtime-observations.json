@@ -1,0 +1,141 @@
+{
+    "unity": "2022.3.62f3",
+    "platform": "WindowsEditor",
+    "method": "Current scene and production controller, input path, physics, guardian AI and save APIs. Scripted inputs and explicit fixtures; isolated saves; no scene/material saves; not an OS keyboard full playthrough.",
+    "observations": [
+        {
+            "id": "walk-straight",
+            "detail": "Raw input=(0.00, 1.00), sprint=False, measured horizontal speed=2.300 m/s",
+            "issue": false,
+            "a": 2.3000004291534426,
+            "b": 0.0
+        },
+        {
+            "id": "walk-diagonal",
+            "detail": "Raw input=(1.00, 1.00), sprint=False, measured horizontal speed=3.253 m/s",
+            "issue": false,
+            "a": 3.252692461013794,
+            "b": 0.0
+        },
+        {
+            "id": "sprint-straight",
+            "detail": "Raw input=(0.00, 1.00), sprint=True, measured horizontal speed=4.397 m/s",
+            "issue": false,
+            "a": 4.39716100692749,
+            "b": 0.0
+        },
+        {
+            "id": "sprint-diagonal",
+            "detail": "Raw input=(1.00, 1.00), sprint=True, measured horizontal speed=5.479 m/s",
+            "issue": false,
+            "a": 5.478860855102539,
+            "b": 0.0
+        },
+        {
+            "id": "diagonal-speed",
+            "detail": "Walk ratio=1.414, sprint ratio=1.246",
+            "issue": true,
+            "a": 1.4142138957977296,
+            "b": 1.2459995746612549
+        },
+        {
+            "id": "free-cursor-dodge",
+            "detail": "Uncaptured: actions=0, state=Free, stamina=100; captured: actions=1, state=Roll, stamina=80",
+            "issue": true,
+            "a": 100.0,
+            "b": 80.0
+        },
+        {
+            "id": "free-cursor-other-keys",
+            "detail": "F/R from uncaptured mode: actions=0, state=Free",
+            "issue": false,
+            "a": 0.0,
+            "b": 0.0
+        },
+        {
+            "id": "prebattle-target-lock",
+            "detail": "InCombat=False, locked=Ritual guardian — armored prototype, shielded=True",
+            "issue": true,
+            "a": 0.0,
+            "b": 0.0
+        },
+        {
+            "id": "prebattle-burst-cost",
+            "detail": "Before BP/C/enemyHP=20/25/120; after=0/30/120; InCombat=False, shielded=True, notice=Blood Burst released: -20 BP / +5 Corruption.",
+            "issue": true,
+            "a": 20.0,
+            "b": 5.0
+        },
+        {
+            "id": "npc-linecast-True",
+            "detail": "First linecast collider=Surviving villager, trigger=True",
+            "issue": false,
+            "a": 0.0,
+            "b": 0.0
+        },
+        {
+            "id": "npc-heavy-True",
+            "detail": "Actual guardian AI damage=0, state=Recovery, player=(10.00, 0.02, 49.00), guardian=(7.95, 0.02, 49.00)",
+            "issue": false,
+            "a": 0.0,
+            "b": 0.0
+        },
+        {
+            "id": "npc-linecast-False",
+            "detail": "First linecast collider=Hunter — Crypt chapter, trigger=False",
+            "issue": false,
+            "a": 0.0,
+            "b": 0.0
+        },
+        {
+            "id": "npc-heavy-False",
+            "detail": "Actual guardian AI damage=18, state=Recovery, player=(10.00, 0.02, 49.00), guardian=(7.95, 0.02, 49.00)",
+            "issue": false,
+            "a": 18.0,
+            "b": 0.0
+        },
+        {
+            "id": "npc-trigger-blocks-heavy",
+            "detail": "Same positions, survivor trigger enabled damage=0, disabled damage=18",
+            "issue": true,
+            "a": 0.0,
+            "b": 18.0
+        },
+        {
+            "id": "pause-cooldown",
+            "detail": "Menu=True, game-time delta=0, Q cooldown=2.447802 -> 2.447802",
+            "issue": false,
+            "a": 0.0,
+            "b": 0.0
+        },
+        {
+            "id": "death-retry",
+            "detail": "HP=100, FighterHP=100, stamina=100, body=True, combat=False, pendingC=0, committedC=25, potions=2, position=(0.00, 0.02, 35.50)",
+            "issue": false,
+            "a": 0.0,
+            "b": 0.0
+        },
+        {
+            "id": "combat-save-load",
+            "detail": "Loaded=True, combat=False, pendingC=0, committedC=25, potions=1, resumeRoom=5",
+            "issue": false,
+            "a": 0.0,
+            "b": 0.0
+        },
+        {
+            "id": "corrupt-primary-fallback",
+            "detail": "Loaded=True, foundCloth=True, recoveryBlocked=False, backupNotice=SAVE RECOVERED\nYour progress was recovered from its backup.",
+            "issue": false,
+            "a": 0.0,
+            "b": 0.0
+        },
+        {
+            "id": "invalid-logical-save",
+            "detail": "Loaded=True, recoveryBlocked=False, infected=False, cleared=True",
+            "issue": true,
+            "a": 0.0,
+            "b": 0.0
+        }
+    ],
+    "errors": []
+}

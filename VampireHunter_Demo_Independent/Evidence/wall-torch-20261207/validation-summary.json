@@ -1,0 +1,28 @@
+{
+  "art": {
+    "passed": 31,
+    "failed": 0,
+    "source": "after/review.txt"
+  },
+  "scene": {
+    "passed": 33,
+    "failed": 0,
+    "source": "regression/scene/targeted.txt"
+  },
+  "gameplay": {
+    "passed": 29,
+    "failed": 0,
+    "source": "regression/gameplay/targeted.txt"
+  },
+  "player": {
+    "passed": 28,
+    "failed": 0,
+    "source": "packaged/packaged-effects.txt"
+  },
+  "build": {
+    "errors": 0,
+    "warnings": 10
+  },
+  "total": 121,
+  "run_at": "2026-12-07T00:45:38.276421+08:00"
+}

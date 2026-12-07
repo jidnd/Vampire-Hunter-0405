@@ -1,0 +1,74 @@
+[
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Crypt/Art/ThirdParty/PolyHaven_MonasteryFloor/monastery_stone_floor_diff_2k.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/monastery_stone_floor/monastery_stone_floor_diff_2k.jpg",
+    "bytes": 3021140,
+    "sha256": "aa12137fff1728bbbfe98b30480e33a34cba3b5c096575702c1d66939214e14a"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Crypt/Art/ThirdParty/PolyHaven_MonasteryFloor/monastery_stone_floor_nor_gl_2k.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/monastery_stone_floor/monastery_stone_floor_nor_gl_2k.jpg",
+    "bytes": 4248820,
+    "sha256": "8f3e131a9d6d9c3a95c872173393830f7c1de389cd60d4878b2211058d706d2c"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Crypt/Art/ThirdParty/PolyHaven_MonasteryFloor/monastery_stone_floor_rough_2k.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/monastery_stone_floor/monastery_stone_floor_rough_2k.jpg",
+    "bytes": 1744682,
+    "sha256": "61f87f8049b21153b6db25fdcd184c4297642ada2e31c07db03f6810c9f952c3"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Evidence/free-assets-20261206/source-downloads/weathered-round-top-gravestone/source.glb",
+    "url": "https://tevy.dev/models/weathered-round-top-gravestone/v1/lod0.glb",
+    "bytes": 155496,
+    "sha256": "28bef40859f73c270d55a2911344db450ef3b12407451fa29c3d278bca7c1e38"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Evidence/free-assets-20261206/source-downloads/weathered-pointed-top-gravestone/source.glb",
+    "url": "https://tevy.dev/models/weathered-pointed-top-gravestone/v1/lod0.glb",
+    "bytes": 182904,
+    "sha256": "7e596830e522a981a2454c06a1dfbbc6ef6918144952b7a877465128aed18a00"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Evidence/free-assets-20261206/source-downloads/weathered-stone-cross-gravestone/source.glb",
+    "url": "https://tevy.dev/models/weathered-stone-cross-gravestone/v1/lod0.glb",
+    "bytes": 370104,
+    "sha256": "74c98be73035affa586a8f50f403fda20aaeb8c7aa761bd1e7b55d584a04fb8d"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Evidence/free-assets-20261206/source-downloads/ancient-altar/ancient-altar.glb",
+    "url": "https://grab3d.com/dl/ancient-altar/ancient-altar.glb",
+    "bytes": 1196340,
+    "sha256": "bc1c605c5aa339e8ccf0584af721a49276160240c9fe931c002b4f87e21e379a"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Evidence/free-assets-20261206/source-downloads/ancient-altar/manifest.json",
+    "url": "https://grab3d.com/dl/ancient-altar/manifest.json",
+    "bytes": 2018,
+    "sha256": "6783c594d3803a867f62d592a5bf68dbbdba501a36facd0ec69d6016a7e20c8c"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Evidence/free-assets-20261206/source-downloads/ancient-altar/LICENSE.txt",
+    "url": "https://grab3d.com/dl/ancient-altar/LICENSE.txt",
+    "bytes": 760,
+    "sha256": "01908a56d6cada52704b20c5094c2aa16c9d8be6f124349c986764067abfd921"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Evidence/free-assets-20261206/source-downloads/dungeon-pillar-broken/dungeon-pillar-broken.glb",
+    "url": "https://grab3d.com/dl/dungeon-pillar-broken/dungeon-pillar-broken.glb",
+    "bytes": 381328,
+    "sha256": "720117f098cab055519597e24dd245031b30605adeaf8efba1c184162c340bb1"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Evidence/free-assets-20261206/source-downloads/dungeon-pillar-broken/manifest.json",
+    "url": "https://grab3d.com/dl/dungeon-pillar-broken/manifest.json",
+    "bytes": 1770,
+    "sha256": "b93996ade42569f3ff236bf5f28f3149ab19254b5386c0ede9653b36599b8c63"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Evidence/free-assets-20261206/source-downloads/dungeon-pillar-broken/LICENSE.txt",
+    "url": "https://grab3d.com/dl/dungeon-pillar-broken/LICENSE.txt",
+    "bytes": 760,
+    "sha256": "01908a56d6cada52704b20c5094c2aa16c9d8be6f124349c986764067abfd921"
+  }
+]

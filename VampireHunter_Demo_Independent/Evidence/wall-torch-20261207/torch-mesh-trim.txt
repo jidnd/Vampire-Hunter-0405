@@ -1,0 +1,3 @@
+Original triangles=19336
+Retained triangles=12084
+Remove pale rear wall faces by original texture color and cap rear depth at Unity-local Z=0.405. Preserve the dark iron backplate, bracket, original UVs and normals. Rear cut mounts against the stone wall.

@@ -1,0 +1,327 @@
+--- before/VampireHunter_Demo_Independent/Assets/Crypt/Art/Prepared/BL_SoftEmber.mat
++++ after/VampireHunter_Demo_Independent/Assets/Crypt/Art/Prepared/BL_SoftEmber.mat
+@@ -71,10 +71,10 @@
+     - _Surface: 1
+     - _ZWrite: 0
+     m_Colors:
+-    - _BaseColor: {r: 3, g: 1.8, b: 0.85, a: 1}
++    - _BaseColor: {r: 1.7, g: 0.5, b: 0.12, a: 1}
+     - _BaseColorAddSubDiff: {r: 0, g: 0, b: 0, a: 0}
+     - _CameraFadeParams: {r: 0, g: Infinity, b: 0, a: 0}
+-    - _Color: {r: 3.0000002, g: 1.8, b: 0.85, a: 1}
++    - _Color: {r: 1.7, g: 0.5, b: 0.11999995, a: 1}
+     - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
+     - _SoftParticleFadeParams: {r: 0, g: 0, b: 0, a: 0}
+   m_BuildTextureStacks: []
+--- before/VampireHunter_Demo_Independent/Assets/Crypt/Art/Prepared/BL_TaperedFlame.mat
++++ after/VampireHunter_Demo_Independent/Assets/Crypt/Art/Prepared/BL_TaperedFlame.mat
+@@ -25,10 +25,10 @@
+   m_Parent: {fileID: 0}
+   m_ModifiedSerializedProperties: 0
+   m_ValidKeywords:
++  - _FLIPBOOKBLENDING_ON
+   - _SURFACE_TYPE_TRANSPARENT
+   m_InvalidKeywords:
+   - _BLENDMODE_ADD
+-  - _FLIPBOOKBLENDING_OFF
+   m_LightmapFlags: 4
+   m_EnableInstancingVariants: 0
+   m_DoubleSidedGI: 1
+@@ -43,7 +43,7 @@
+     serializedVersion: 3
+     m_TexEnvs:
+     - _BaseMap:
+-        m_Texture: {fileID: 2800000, guid: db93653ba37dea34dafeac4ab158ce5d, type: 3}
++        m_Texture: {fileID: 2800000, guid: 0152e34d879bd824db6f38da8f357687, type: 3}
+         m_Scale: {x: 1, y: 1}
+         m_Offset: {x: 0, y: 0}
+     - _BumpMap:
+@@ -72,7 +72,7 @@
+     - _DistortionStrengthScaled: 0.1
+     - _DstBlend: 1
+     - _DstBlendAlpha: 1
+-    - _FlipbookBlending: 0
++    - _FlipbookBlending: 1
+     - _FlipbookMode: 0
+     - _Mode: 0
+     - _QueueOffset: 0
+@@ -84,10 +84,10 @@
+     - _Surface: 1
+     - _ZWrite: 0
+     m_Colors:
+-    - _BaseColor: {r: 3, g: 1.8, b: 0.85, a: 1}
++    - _BaseColor: {r: 1.15, g: 1.15, b: 1.15, a: 1}
+     - _BaseColorAddSubDiff: {r: 0, g: 0, b: 0, a: 0}
+     - _CameraFadeParams: {r: 0, g: Infinity, b: 0, a: 0}
+-    - _Color: {r: 3.0000002, g: 1.8, b: 0.85, a: 1}
++    - _Color: {r: 1.15, g: 1.15, b: 1.15, a: 1}
+     - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
+     - _SoftParticleFadeParams: {r: 0, g: 0, b: 0, a: 0}
+   m_BuildTextureStacks: []
+--- before/VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptBrazierLecternPass.cs
++++ after/VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptBrazierLecternPass.cs
+@@ -11,7 +11,14 @@
+ 
+ public static class CryptBrazierLecternPass
+ {
+-    public const string Evidence = "Evidence/brazier-lectern-20261206";
++    public static string Evidence
++    {
++        get
++        {
++            var args = Environment.GetCommandLineArgs(); int index = Array.IndexOf(args, "-crypt-evidence");
++            return index >= 0 && index + 1 < args.Length ? args[index + 1] : "Evidence/brazier-lectern-20261206";
++        }
++    }
+     public const string Source = "Assets/Crypt/Art/ThirdParty/BrazierLecternCC0/";
+     const string Prepared = CryptFreeAssetPass.Prepared;
+     const string Prefix = "BL_";
+@@ -71,26 +78,39 @@
+     static Material ParticleMaterial(bool ember)
+     {
+         string path = Prepared + Prefix + (ember ? "SoftEmber" : "TaperedFlame");
+-        var texture = new Texture2D(64, 128, TextureFormat.RGBA32, false);
+-        for (int y = 0; y < texture.height; y++) for (int x = 0; x < texture.width; x++)
+-        {
+-            float u = (x + .5f) / texture.width * 2 - 1, v = (y + .5f) / texture.height;
+-            float radius = ember ? .75f : Mathf.Lerp(.85f, .08f, v);
+-            float distance = Mathf.Sqrt(u * u / (radius * radius) + Mathf.Pow((v - .38f) / (ember ? .35f : .6f), 2));
+-            float alpha = Mathf.Pow(Mathf.Clamp01(1 - distance), ember ? 1.2f : 1.6f);
+-            alpha *= Mathf.SmoothStep(0, 1, Mathf.InverseLerp(0, .09f, v)) * (1 - Mathf.SmoothStep(0, 1, Mathf.InverseLerp(.82f, 1, v)));
+-            texture.SetPixel(x, y, new Color(1, 1, 1, alpha));
+-        }
+-        texture.Apply(); File.WriteAllBytes(path + ".png", texture.EncodeToPNG()); Object.DestroyImmediate(texture);
+-        AssetDatabase.ImportAsset(path + ".png");
+-        var importer = (TextureImporter)AssetImporter.GetAtPath(path + ".png");
+-        importer.alphaIsTransparency = true; importer.wrapMode = TextureWrapMode.Clamp; importer.mipmapEnabled = true; importer.SaveAndReimport();
++        Texture2D image;
++        if(!ember)
++        {
++            // Reuse the authored 8x4 flame sequence without modifying the shared source texture.
++            image = AssetDatabase.LoadAssetAtPath<Texture2D>("Assets/Viking Village/Textures/Effects/ParticleFlamesSheet.png");
++            if(!image) throw new Exception("The existing 32-frame flame atlas is missing");
++        }
++        else
++        {
++            var texture = new Texture2D(64, 128, TextureFormat.RGBA32, false);
++            for (int y = 0; y < texture.height; y++) for (int x = 0; x < texture.width; x++)
++            {
++                float u = (x + .5f) / texture.width * 2 - 1, v = (y + .5f) / texture.height;
++                float distance = Mathf.Sqrt(u * u / (.75f * .75f) + Mathf.Pow((v - .38f) / .35f, 2));
++                float alpha = Mathf.Pow(Mathf.Clamp01(1 - distance), 1.2f);
++                alpha *= Mathf.SmoothStep(0, 1, Mathf.InverseLerp(0, .09f, v)) * (1 - Mathf.SmoothStep(0, 1, Mathf.InverseLerp(.82f, 1, v)));
++                texture.SetPixel(x, y, new Color(1, 1, 1, alpha));
++            }
++            texture.Apply(); File.WriteAllBytes(path + ".png", texture.EncodeToPNG()); Object.DestroyImmediate(texture);
++            AssetDatabase.ImportAsset(path + ".png");
++            var importer = (TextureImporter)AssetImporter.GetAtPath(path + ".png");
++            importer.alphaIsTransparency = true; importer.wrapMode = TextureWrapMode.Clamp; importer.mipmapEnabled = true; importer.SaveAndReimport();
++            image = AssetDatabase.LoadAssetAtPath<Texture2D>(path + ".png");
++        }
+         var material = new Material(Shader.Find("Universal Render Pipeline/Particles/Unlit")) { name = Path.GetFileName(path) };
+-        material.SetTexture("_BaseMap", AssetDatabase.LoadAssetAtPath<Texture2D>(path + ".png"));
+-        material.SetColor("_BaseColor", new Color(3, 1.8f, .85f, 1));
++        material.SetTexture("_BaseMap", image);
++        // The atlas already contains the orange/red temperature variation. Strong yellow tint
++        // and excessive additive gain would erase its internal flame detail.
++        material.SetColor("_BaseColor", ember ? new Color(1.7f,.5f,.12f,1) : new Color(1.15f,1.15f,1.15f,1));
+         material.SetFloat("_Surface", 1); material.SetFloat("_Blend", 2); material.SetFloat("_SrcBlend", (float)BlendMode.SrcAlpha);
+         material.SetFloat("_DstBlend", (float)BlendMode.One); material.SetFloat("_ZWrite", 0); material.SetFloat("_Cull", 0);
+         material.EnableKeyword("_SURFACE_TYPE_TRANSPARENT"); material.EnableKeyword("_BLENDMODE_ADD");
++        if(!ember) { material.SetFloat("_FlipbookBlending",1); material.EnableKeyword("_FLIPBOOKBLENDING_ON"); }
+         material.SetOverrideTag("RenderType", "Transparent"); material.renderQueue = 3100;
+         return Save(material, path + ".mat");
+     }
+@@ -144,8 +164,8 @@
+             var light = Object.FindObjectsOfType<Light>().Single(l => Vector3.Distance(l.transform.position, point + Vector3.up * .18f) < .08f);
+             var flicker = light.GetComponent<CryptTorchFlicker>();
+             lights.Add(new CryptBrazierLecternSet.LightState { light = light, position = light.transform.position, intensity = light.intensity, range = light.range, flickerBase = flicker.baseIntensity, flickerAmplitude = flicker.amplitude });
+-            light.transform.position = firePoint + Vector3.up * .18f;
+-            light.intensity = point.z >= 33 ? 2.4f : 1.7f; light.range = point.z >= 33 ? 6.2f : 5.2f;
++            light.transform.position = firePoint + Vector3.up * .18f + Vector3.right * (point.x < 0 ? .25f : -.25f);
++            light.intensity = point.z >= 33 ? 1.4f : 1.1f; light.range = point.z >= 33 ? 6.2f : 5.2f;
+             flicker.baseIntensity = light.intensity; flicker.amplitude = .3f;
+         }
+         foreach (var renderer in renderers.Where(r => r.name == "Reading plinth" || r.name == "Voss field notes")) hide(renderer);
+@@ -163,20 +183,29 @@
+     }
+     static void CreateFire(Transform parent, Vector3 position, bool ember)
+     {
+-        var go = new GameObject(ember ? "Brazier soft embers" : "Brazier tapered flame"); go.transform.SetParent(parent, true); go.transform.position = position;
++        var go = new GameObject(ember ? "Brazier soft embers" : "Brazier tapered flame"); go.transform.SetParent(parent, true); go.transform.position = position + (ember ? Vector3.zero : Vector3.up * .11f);
+         var particles = go.AddComponent<ParticleSystem>(); particles.Stop(true, ParticleSystemStopBehavior.StopEmittingAndClear);
+         var main = particles.main; main.loop = true; main.prewarm = true; main.simulationSpace = ParticleSystemSimulationSpace.World;
+-        main.startLifetime = new ParticleSystem.MinMaxCurve(ember ? .65f : .35f, ember ? 1.1f : .7f);
+-        main.startSpeed = new ParticleSystem.MinMaxCurve(ember ? .5f : .25f, ember ? .95f : .6f);
+-        main.startSize = new ParticleSystem.MinMaxCurve(ember ? .015f : .22f, ember ? .03f : .38f);
+-        main.startColor = new Color(1, 1, 1, .85f); main.maxParticles = ember ? 10 : 32;
+-        var emission = particles.emission; emission.rateOverTime = ember ? 3 : 28;
+-        var shape = particles.shape; shape.shapeType = ParticleSystemShapeType.Cone; shape.angle = ember ? 16 : 6; shape.radius = ember ? .13f : .15f; shape.rotation = new Vector3(-90, 0, 0);
++        main.startLifetime = new ParticleSystem.MinMaxCurve(ember ? .7f : 1.1f, ember ? 1.2f : 1.5f);
++        main.startSpeed = new ParticleSystem.MinMaxCurve(ember ? .45f : .025f, ember ? .85f : .055f);
++        main.startSize = new ParticleSystem.MinMaxCurve(.006f, .012f);
++        main.startColor = new Color(1, 1, 1, .7f); main.maxParticles = ember ? 10 : 12;
++        if(!ember)
++        {
++            main.startSize3D = true; main.startSizeX = new ParticleSystem.MinMaxCurve(.65f,.85f);
++            main.startSizeY = new ParticleSystem.MinMaxCurve(.72f,1.0f); main.startSizeZ = 1;
++            var sheet = particles.textureSheetAnimation; sheet.enabled = true; sheet.numTilesX = 8; sheet.numTilesY = 4;
++            sheet.animation = ParticleSystemAnimationType.WholeSheet; sheet.cycleCount = 1;
++            sheet.frameOverTime = new ParticleSystem.MinMaxCurve(1,AnimationCurve.Linear(0,0,1,1));
++        }
++        var emission = particles.emission; emission.rateOverTime = ember ? 3 : 5;
++        var shape = particles.shape; shape.shapeType = ParticleSystemShapeType.Cone; shape.angle = ember ? 16 : 2; shape.radius = ember ? .13f : .10f; shape.rotation = new Vector3(-90, 0, 0);
+         var color = particles.colorOverLifetime; color.enabled = true;
+-        var gradient = new Gradient(); gradient.SetKeys(new[] { new GradientColorKey(new Color(1, .9f, .4f), 0), new GradientColorKey(new Color(1, .3f, .02f), .55f), new GradientColorKey(new Color(.6f, .04f, .01f), 1) }, new[] { new GradientAlphaKey(0, 0), new GradientAlphaKey(.9f, .15f), new GradientAlphaKey(0, 1) }); color.color = gradient;
+-        var size = particles.sizeOverLifetime; size.enabled = true; size.size = new ParticleSystem.MinMaxCurve(1, new AnimationCurve(new Keyframe(0, .65f), new Keyframe(.3f, 1), new Keyframe(1, .05f)));
++        var gradient = new Gradient(); gradient.SetKeys(ember ? new[] { new GradientColorKey(new Color(1,.65f,.18f),0),new GradientColorKey(new Color(.65f,.14f,.025f),1) } : new[] { new GradientColorKey(Color.white,0),new GradientColorKey(new Color(1,.9f,.8f),1) }, new[] { new GradientAlphaKey(0,0),new GradientAlphaKey(.8f,.15f),new GradientAlphaKey(.7f,.65f),new GradientAlphaKey(0,1) }); color.color = gradient;
++        var size = particles.sizeOverLifetime; size.enabled = true; size.size = new ParticleSystem.MinMaxCurve(1, new AnimationCurve(new Keyframe(0, ember ? 1 : .85f), new Keyframe(.3f,1),new Keyframe(1,ember ? .1f : .8f)));
+         var renderer = particles.GetComponent<ParticleSystemRenderer>(); renderer.sharedMaterial = AssetDatabase.LoadAssetAtPath<Material>(Prepared + Prefix + (ember ? "SoftEmber" : "TaperedFlame") + ".mat");
+         renderer.renderMode = ember ? ParticleSystemRenderMode.Billboard : ParticleSystemRenderMode.VerticalBillboard;
++        if(!ember) renderer.SetActiveVertexStreams(new List<ParticleSystemVertexStream>{ParticleSystemVertexStream.Position,ParticleSystemVertexStream.Normal,ParticleSystemVertexStream.Color,ParticleSystemVertexStream.UV,ParticleSystemVertexStream.UV2,ParticleSystemVertexStream.AnimBlend});
+         renderer.shadowCastingMode = ShadowCastingMode.Off; renderer.receiveShadows = false;
+     }
+ }
+--- before/VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptBrazierLecternVerification.cs
++++ after/VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptBrazierLecternVerification.cs
+@@ -74,7 +74,10 @@
+                 return p.name + " origin=" + p.transform.position.ToString("F3") + " bounds=" + renderer.bounds + " enabled=" + renderer.enabled + " visible=" + renderer.isVisible + " simulation=" + p.main.simulationSpace + " positions=" + string.Join(";", live.Take(Math.Min(3,count)).Select(x => x.position.ToString("F3") + " size=" + x.GetCurrentSize(p) + " color=" + x.GetCurrentColor(p)));
+             })));
+             Check(particles.All(p => p.GetComponent<Renderer>().sharedMaterial.GetTexture("_BaseMap") && p.GetComponent<Renderer>().sharedMaterial.shader.isSupported), "flame and embers use alpha-textured supported URP particle materials");
+-            Check(art.lights.Length == 9 && art.lights.All(s => s.light.range <= 6.2f && s.light.GetComponent<CryptTorchFlicker>().baseIntensity <= 3.4f), "warm torch light and flicker are retuned to avoid blown-out model surfaces");
++            var flames = particles.Where(p=>p.name=="Brazier tapered flame").ToArray();
++            Check(flames.Length==9 && flames.All(p=>p.textureSheetAnimation.enabled && p.textureSheetAnimation.numTilesX==8 && p.textureSheetAnimation.numTilesY==4 && p.GetComponent<Renderer>().sharedMaterial.GetTexture("_BaseMap").name=="ParticleFlamesSheet"),"all nine flames use the existing authored 32-frame fire atlas");
++            Check(flames.All(p=>p.main.startSize3D && p.main.startSizeY.constantMin>p.main.startSizeX.constantMin && p.main.startSpeed.constantMax<.06f && p.GetComponent<Renderer>().sharedMaterial.GetColor("_BaseColor").maxColorComponent<=1.2f),"flame tongues stay long and anchored with restrained color gain");
++            Check(art.lights.Length == 9 && art.lights.All(s => s.light.range <= 6.2f && s.light.GetComponent<CryptTorchFlicker>().baseIntensity <= 1.4f), "warm torch light and flicker are retuned to avoid blown-out model surfaces");
+             var previousArt = FindObjectOfType<CryptFreeAssetSet>(); Check(previousArt.stoneColumns.Length == 20 && previousArt.gravestones.Length == 6 && previousArt.altar, "existing stone columns, altar and gravestones remain present");
+             chapter.Warp(new Vector3(-3.1f, 0, 17)); yield return null;
+             Check(driver.NearestInteraction() && driver.NearestInteraction().action == "record", "the original notes target remains selectable beside the new lectern");
+@@ -86,6 +89,14 @@
+         chapter.Warp(new Vector3(-4.1f, 0, 17.9f)); yield return View(300, 20, 3.8f); Capture("04-reading-area.png");
+         chapter.SetPreset(1); chapter.elite.enabled = false; chapter.Warp(new Vector3(-6.3f, 0, 38)); yield return View(315, 20, 3.6f); Capture("05-iron-brazier.png");
+         if(Phase == "after") CheckFireVisible();
++        if(Phase == "after")
++        {
++            var earlier=FlameContribution(out int unused); yield return new WaitForSeconds(.45f);
++            var later=FlameContribution(out unused);
++            int moving=earlier.Zip(later,(a,b)=>Math.Abs(a.r-b.r)+Math.Abs(a.g-b.g)+Math.Abs(a.b-b.b)).Count(delta=>delta>8);
++            File.WriteAllText(CryptBrazierLecternPass.Evidence+"/flame-animation-check.txt","Particle-only render contributions compared after 0.45 seconds; changed pixels="+moving+"\n");
++            Check(moving>=20,"animated flame contours change over time in the actual chapter camera"); Capture("05-iron-brazier-later.png");
++        }
+         chapter.Warp(new Vector3(0, 0, 43)); yield return View(0, 30, 9); Capture("05-hall.png");
+         foreach (var route in new[] { new[] { new Vector3(0, 0, 3), new Vector3(0, 0, 20) }, new[] { new Vector3(0, 0, 35.5f), new Vector3(0, 0, 50.4f) } })
+         {
+@@ -108,6 +119,12 @@
+     }
+     void CheckFireVisible()
+     {
++        FlameContribution(out int changed);
++        File.WriteAllText(CryptBrazierLecternPass.Evidence+"/flame-pixel-check.txt", "Same-frame camera renders with and without new particle renderers; changed RGB pixels (>6 total channel delta)="+changed+"\n");
++        Check(changed>=20,"new flame and embers make a measurable visible contribution to the real camera image");
++    }
++    Color32[] FlameContribution(out int changed)
++    {
+         var flames = FindObjectOfType<CryptBrazierLecternSet>().GetComponentsInChildren<ParticleSystemRenderer>();
+         var camera = driver.Arena.view; var rt = new RenderTexture(640, 400, 24); var previous = camera.targetTexture; var active = RenderTexture.active;
+         var image = new Texture2D(640,400,TextureFormat.RGB24,false); camera.targetTexture = rt;
+@@ -115,10 +132,10 @@
+         foreach(var flame in flames) flame.enabled = false;
+         camera.Render(); RenderTexture.active = rt; image.ReadPixels(new Rect(0,0,640,400),0,0); image.Apply(); var off = image.GetPixels32();
+         foreach(var flame in flames) flame.enabled = true;
+-        int changed = on.Zip(off,(a,b)=>Math.Abs(a.r-b.r)+Math.Abs(a.g-b.g)+Math.Abs(a.b-b.b)).Count(delta=>delta>6);
+-        File.WriteAllText(CryptBrazierLecternPass.Evidence+"/flame-pixel-check.txt", "Same-frame camera renders with and without new particle renderers; changed RGB pixels (>6 total channel delta)="+changed+"\n");
++        changed = on.Zip(off,(a,b)=>Math.Abs(a.r-b.r)+Math.Abs(a.g-b.g)+Math.Abs(a.b-b.b)).Count(delta=>delta>6);
++        var contribution=on.Zip(off,(a,b)=>new Color32((byte)Math.Abs(a.r-b.r),(byte)Math.Abs(a.g-b.g),(byte)Math.Abs(a.b-b.b),255)).ToArray();
+         camera.targetTexture = previous; RenderTexture.active = active; Destroy(image); rt.Release(); Destroy(rt);
+-        Check(changed>=20,"new flame and embers make a measurable visible contribution to the real camera image");
++        return contribution;
+     }
+     void Finish(int code)
+     {
+--- before/VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptEffectsBuildVerification.cs
++++ after/VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptEffectsBuildVerification.cs
+@@ -82,10 +82,14 @@
+                 Check(furnishings.braziers.Length==9 && furnishings.lectern,"packaged scene retains nine detailed iron braziers and the open-book lectern");
+                 Check(furnishings.GetComponentsInChildren<MeshRenderer>().All(r=>r.sharedMaterial.shader.isSupported && r.sharedMaterial.GetTexture("_BaseMap") && r.sharedMaterial.GetTexture("_BumpMap")),"packaged replacement models retain supported textured URP materials");
+                 Check(furnishings.GetComponentsInChildren<ParticleSystem>().All(p=>p.isPlaying && p.particleCount>0 && p.GetComponent<Renderer>().sharedMaterial.GetTexture("_BaseMap")),"packaged braziers emit live alpha-textured flame and embers");
++                var flames=furnishings.GetComponentsInChildren<ParticleSystem>().Where(p=>p.name=="Brazier tapered flame").ToArray();
++                Check(flames.Length==9 && flames.All(p=>p.textureSheetAnimation.enabled && p.textureSheetAnimation.numTilesX==8 && p.textureSheetAnimation.numTilesY==4),"packaged braziers retain the 32-frame fire animation");
++                Check(flames.All(p=>p.GetComponent<Renderer>().sharedMaterial.IsKeywordEnabled("_FLIPBOOKBLENDING_ON") && p.GetComponent<Renderer>().sharedMaterial.GetColor("_BaseColor").maxColorComponent<=1.2f),"packaged fire keeps flipbook interpolation and restrained brightness");
+                 Check(furnishings.stoppedEffects.All(e=>!e.activeInHierarchy) && FindObjectsOfType<CryptInteractable>().Any(t=>t.action=="record"),"packaged scene stops the old block fire and preserves the notes investigation target");
+             }
+             yield return new WaitForSeconds(1.8f);
+             Check(!FindObjectsOfType<CryptEffects>().Any(),"all temporary packaged effects expire");
++            if(Environment.GetCommandLineArgs().Contains("--crypt-fire-review")) yield return CryptFireBuildReview.Capture(chapter,Path.Combine(output,"images"));
+         }
+     }
+ }
+--- before/Docs/03_Management/workflow_state.json
++++ after/Docs/03_Management/workflow_state.json
+@@ -2,7 +2,7 @@
+   "schema_version": 1,
+   "updated_date": "2026-12-06",
+   "phase": "Phase2_S01_Review",
+-  "next_action": "试玩火盆与阅读台免费替换版04/05，确认三脚铁火盆、展开书本、URP材质及局部灯光；21项换模、33项场景、29项玩法和20项包内检查通过，完整实体键鼠与长期性能待验，Testing。",
++  "next_action": "试玩04/05火焰调整版，确认32帧橙红火舌、较小火星及较低的石柱反光；24项专项与22项实际包内检查通过，外观人工验收与长期性能待验，Testing。",
+   "systems": [
+     {
+       "id": "S01",
+@@ -298,8 +298,8 @@
+     "crypt_status": "Testing",
+     "crypt_playmode": "Passed55NewMotionIntegrationChecks_NoRuntimeErrors",
+     "crypt_scene": "Assets/Crypt/Generated/Crypt_04_05.unity",
+-    "crypt_evidence": "VampireHunter_Demo_Independent/Evidence/brazier-lectern-20261206/REPORT.md",
+-    "crypt_scope_evidence": "Docs/03_Management/Review_Evidence/CRYPT_BRAZIER_LECTERN_20261206.md",
++    "crypt_evidence": "VampireHunter_Demo_Independent/Evidence/natural-fire-20261206/REPORT.md",
++    "crypt_scope_evidence": "Docs/03_Management/Review_Evidence/CRYPT_NATURAL_FIRE_20261206.md",
+     "crypt_experience_version": 2,
+     "crypt_four_fixes_status": "Testing",
+     "crypt_polish_status": "Testing",
+@@ -359,8 +359,12 @@
+     "crypt_furnishings_status": "Testing",
+     "crypt_furnishings_evidence": "VampireHunter_Demo_Independent/Evidence/brazier-lectern-20261206/REPORT.md",
+     "crypt_furnishings_build": "VampireHunter_Demo_Independent/Builds/CryptBrazierLectern_20261206/Play_From04.cmd",
+-    "crypt_furnishings_validation": "21 furnishing + 33 scene + 29 gameplay + 20 packaged checks passed; build 0 errors / 10 warnings; native complete playthrough and long-term performance pending."
++    "crypt_furnishings_validation": "21 furnishing + 33 scene + 29 gameplay + 20 packaged checks passed; build 0 errors / 10 warnings; native complete playthrough and long-term performance pending.",
++    "crypt_natural_fire_status": "Testing",
++    "crypt_natural_fire_evidence": "VampireHunter_Demo_Independent/Evidence/natural-fire-20261206/REPORT.md",
++    "crypt_natural_fire_build": "VampireHunter_Demo_Independent/Builds/CryptNaturalFire_20261206/Play_From04.cmd",
++    "crypt_natural_fire_validation": "24 targeted Editor/Play Mode + 22 real WindowsPlayer checks passed; player camera images saved; build 0 errors / 10 warnings; appearance acceptance and long-term performance pending."
+   },
+-  "demo_summary": "04/05原方块火盆9处和阅读台1处已换成免登录CC0模型，完成URP贴图、柔边火焰和灯光适配；原Voss调查、碰撞、导航及前一批场景素材保留。103项检查通过，Windows构建0错误/10警告；完整人工与长期性能待验，Testing。",
+-  "environment_summary": "Windows Unity 2022.3.62f3 / URP 14.0.12 / D3D11。本轮83项Editor/Play Mode和20项实际WindowsPlayer检查通过，构建0错误/10警告；实际相机截图已保存，原生完整通关与长期性能待验。"
++  "demo_summary": "04/05九处火盆已改用现有32帧火焰动画，降低黄色叠加、上升速度、火星尺寸及局部过曝；保留模型、E阅读、碰撞和导航。46项检查通过，Windows构建0错误/10警告，已提供实际WindowsPlayer相机截图。外观与长期性能待验，Testing。",
++  "environment_summary": "Windows Unity 2022.3.62f3 / URP 14.0.12 / D3D11。本轮24项Editor/Play Mode与22项真实WindowsPlayer检查通过，构建0错误/10警告；新包实际相机截图，不含HUD。未做完整实体键鼠通关或长期性能验收。"
+ }
+--- before/Docs/03_Management/CHANGE_LOG.md
++++ after/Docs/03_Management/CHANGE_LOG.md
+@@ -1,4 +1,7 @@
+ # 文档变更日志
++
++2026-12-06 · DEMO-CRYPT-NATURAL-FIRE：按用户对黄色光团的反馈，九处火盆复用Viking现有32帧火焰图集、URP帧间插值，降低叠加、上升速度、火星大小和局部过曝。24项专项与22项WindowsPlayer检查通过；构建0错误/10警告，保存新包实际相机截图。模型、互动、碰撞、导航和规则保留。独立Demo Testing，正式0/13与T01–T16不变。[报告](../../VampireHunter_Demo_Independent/Evidence/natural-fire-20261206/REPORT.md)；[授权](Review_Evidence/CRYPT_NATURAL_FIRE_20261206.md)。
++
+ 
+ 2026-12-06 · DEMO-CRYPT-BRAZIER-LECTERN：按用户免登录免费替代选择，替换9处旧火盆和1处阅读台，完成URP贴图、柔边火焰、灯光适配。21项换模、33项场景、29项玩法及20项WindowsPlayer检查通过；构建0错误/10警告。原Voss调查、碰撞、导航及既有换模保留。独立Demo Testing，正式0/13与T01–T16不变。[报告](../../VampireHunter_Demo_Independent/Evidence/brazier-lectern-20261206/REPORT.md)；[授权](Review_Evidence/CRYPT_BRAZIER_LECTERN_20261206.md)。
+ 
+--- before/README.md
++++ after/README.md
+@@ -1,4 +1,9 @@
+ # Vampire Hunter — 工程与开发记录
++
++## 04/05 火焰调整版（2026-12-06）
++
++九处火盆改为32帧细节火焰，降低黄色叠加和石柱过曝，减小火星。24项专项及22项真实包内检查通过。[从04开始试玩](VampireHunter_Demo_Independent/Builds/CryptNaturalFire_20261206/Play_From04.cmd) · [游戏包截图与报告](VampireHunter_Demo_Independent/Evidence/natural-fire-20261206/REPORT.md)。外观与长期性能待验，Testing。下方为历史交付。
++
+ 
+ ## 04/05 火盆和阅读台替换版（2026-12-06）
+ 
+--- before/Docs/06_Demo_Integration/CRYPT_04_05.md
++++ after/Docs/06_Demo_Integration/CRYPT_04_05.md
+@@ -1,4 +1,7 @@
+ # 04 墓穴入口 / 05 血祭大厅：独立可玩原型
++
++2026-12-06 火焰调整：九处火盆使用32帧橙红火舌，降低亮度叠加、火星尺寸和石柱反光；模型、E阅读与原碰撞/路径保留。46项检查通过。[最新试玩](../../VampireHunter_Demo_Independent/Builds/CryptNaturalFire_20261206/Play_From04.cmd) · [新包实际画面与报告](../../VampireHunter_Demo_Independent/Evidence/natural-fire-20261206/REPORT.md)。外观人工与长期性能待验，Testing。下方为历史交付。
++
+ 
+ 2026-12-06 火盆和阅读台替换：免登录CC0三脚铁火盆9处、带展开书本的阅读台1处，完成URP材质、柔边火焰和灯光调整。103项检查通过，完整人工与长期性能待验，Testing。[最新试玩](../../VampireHunter_Demo_Independent/Builds/CryptBrazierLectern_20261206/Play_From04.cmd) · [截图与报告](../../VampireHunter_Demo_Independent/Evidence/brazier-lectern-20261206/REPORT.md)。下方为历史交付。
+ 

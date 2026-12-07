@@ -1,0 +1,99 @@
+using System;
+using System.Collections;
+using System.Collections.Generic;
+using System.IO;
+using System.Linq;
+using UnityEditor;
+using UnityEditor.SceneManagement;
+using UnityEngine;
+using UnityEngine.AI;
+using VampireHunter.Crypt;
+
+[InitializeOnLoad]
+public static class CodexReviewProbe
+{
+    public const string Output = "Evidence/review-20261123";
+    static CodexReviewProbe() { EditorApplication.playModeStateChanged += Changed; }
+    public static void Run()
+    {
+        Directory.CreateDirectory(Output);
+        EditorSceneManager.OpenScene(CryptBuilder.ScenePath);
+        var chapter = UnityEngine.Object.FindObjectOfType<CryptChapter>();
+        chapter.autoLoad = false;
+        chapter.saveDirectoryOverride = Path.GetFullPath(Output + "/test-saves");
+        Camera.main.GetComponent<CryptCinematics>().enabled = false;
+        SessionState.SetBool("Codex.Review", true);
+        EditorApplication.isPlaying = true;
+    }
+    static void Changed(PlayModeStateChange state)
+    {
+        if (state != PlayModeStateChange.EnteredPlayMode || !SessionState.GetBool("Codex.Review", false)) return;
+        SessionState.SetBool("Codex.Review", false);
+        new GameObject("Temporary review probe").AddComponent<CodexReviewDriver>();
+    }
+}
+
+public sealed class CodexReviewDriver : MonoBehaviour
+{
+    readonly List<string> results = new List<string>();
+    int errors;
+    void Record(bool pass, string message) { results.Add((pass ? "PASS " : "FAIL ") + message); Debug.Log(results.Last()); }
+    void OnEnable() { Application.logMessageReceived += Logged; }
+    void OnDisable() { Application.logMessageReceived -= Logged; }
+    void Logged(string text, string stack, LogType type) { if (type == LogType.Error || type == LogType.Exception || type == LogType.Assert) { errors++; results.Add("RUNTIME_ERROR " + text); } }
+    IEnumerator Start()
+    {
+        yield return null; yield return null;
+        var checks = Checks();
+        while (true)
+        {
+            object next;
+            try { if (!checks.MoveNext()) break; next = checks.Current; }
+            catch (Exception e) { results.Add("EXCEPTION " + e); break; }
+            yield return next;
+        }
+        File.WriteAllText(CodexReviewProbe.Output + "/targeted-playmode.txt", "Unity " + Application.unityVersion + " / " + SystemInfo.graphicsDeviceName + "\n" + string.Join("\n", results) + "\nRuntime errors=" + errors);
+        EditorApplication.Exit(0);
+    }
+    IEnumerator Checks()
+    {
+        var chapter = FindObjectOfType<CryptChapter>();
+        chapter.SetPreset(0); yield return null;
+        Record(!chapter.progress.infected && !chapter.perception.BloodSightVisible, "Human starts without infection or revealed veins");
+        var dependencies = AssetDatabase.GetDependencies(CryptBuilder.ScenePath, true);
+        var shaderPath = AssetDatabase.GetAssetPath(Shader.Find("VampireHunter/CryptTelegraph"));
+        Record(dependencies.Contains(shaderPath), "Runtime telegraph shader is included by the playable scene: " + shaderPath);
+        foreach (var path in AssetDatabase.FindAssets("t:Shader", new[] { "Assets/Crypt/Shaders" }).Select(AssetDatabase.GUIDToAssetPath))
+        {
+            var shader = AssetDatabase.LoadAssetAtPath<Shader>(path);
+            Record(shader.isSupported && !ShaderUtil.ShaderHasError(shader), "Shader imports without errors: " + shader.name);
+        }
+        Record(Camera.main.GetComponent<UnityEngine.Rendering.Universal.UniversalAdditionalCameraData>().requiresDepthTexture, "Camera requests depth for shield and halo shaders");
+        chapter.SetPreset(1); yield return null; yield return null;
+        var agent = chapter.GetComponent<NavMeshAgent>();
+        var pathToHall = new NavMeshPath();
+        Record(agent.isOnNavMesh && agent.CalculatePath(chapter.preparationSpawn.position, pathToHall) && pathToHall.status == NavMeshPathStatus.PathComplete, "Unlocked 04 to 05 remains navigable");
+        chapter.Warp(chapter.preparationSpawn.position); yield return null;
+        Record(chapter.BeginBattle(), "Battle starts from 05 preparation area");
+        chapter.elite.enabled = false;
+        chapter.Warp(new Vector3(0, 0, 42.6f)); yield return null;
+        int bp = chapter.progress.bp;
+        Record(chapter.TryBurst(chapter.elite.transform.position), "Blood Burst accepts live target");
+        Record(chapter.progress.bp == bp, "Blood Burst does not charge during windup");
+        yield return new WaitForSeconds(.7f);
+        Record(chapter.progress.bp == bp - 20 && !chapter.elite.Shielded, "Burst charges once and breaks shield");
+        Record(errors == 0, "Burst and shield particles initialize without runtime errors");
+        var core = GameObject.Find("Dark blood burst core");
+        Record(core && !core.transform.parent.GetComponent<LineRenderer>().enabled, "Existing visual regression: released Burst has no continuous perimeter ring");
+        yield return new WaitForSeconds(1f);
+        Record(!GameObject.Find("Dark blood burst core") && !GameObject.Find("Blood Burst aim marks"), "Burst and aim effects expire");
+        chapter.Retry(); yield return null;
+        Record(chapter.InBattlePreparationArea && !chapter.progress.InCombat, "Retry returns to safe 05 preparation area");
+        var fan = CryptEffects.FanTelegraph(new Vector3(0, 0, 40), Vector3.forward, 2.4f, 60f, 2f);
+        var fill = fan.transform.Find("Stylized telegraph fill");
+        Vector3 fillForward = fill.TransformDirection(Vector3.up);
+        Record(Vector3.Dot(fillForward.normalized, Vector3.forward) > .99f, "Filled strike telegraph aligns with real damage direction");
+        Destroy(fan);
+        Record(errors == 0, "Targeted run contains no runtime errors");
+    }
+}

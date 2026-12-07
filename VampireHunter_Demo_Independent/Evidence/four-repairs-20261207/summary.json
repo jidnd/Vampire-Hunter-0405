@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-07",
+  "scope": "Four approved 04/05 repairs only",
+  "unity": "2022.3.62f3",
+  "urp": "14.0.12",
+  "graphics": "D3D11 / RTX 5060 Laptop",
+  "validation": {
+    "editor": {
+      "passed": 54,
+      "failed": 0,
+      "runtime_errors": 0,
+      "exit": 0
+    },
+    "packaged": {
+      "passed": 54,
+      "failed": 0,
+      "runtime_errors": 0,
+      "exit": 0
+    }
+  },
+  "build": [
+    "Succeeded",
+    "Errors=0",
+    "Warnings=6",
+    "Output=C:\\Users\\TX6\\Desktop\\Vampire-Hunter-main\\Vampire-Hunter-main\\VampireHunter_Demo_Independent\\Builds\\CryptFourRepairs_20261207\\VampireHunter_Crypt.exe"
+  ],
+  "art_files_unchanged": 627,
+  "other_chapters_fully_regressed": false,
+  "formal_approvals": "0/13 unchanged",
+  "T01-T16": "unchanged",
+  "status": "Testing"
+}

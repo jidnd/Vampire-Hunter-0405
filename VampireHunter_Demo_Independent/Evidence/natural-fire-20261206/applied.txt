@@ -1,0 +1,4 @@
+Braziers=9
+Lectern=1
+Legacy fire systems disabled=9
+Core data unchanged; idempotent application.

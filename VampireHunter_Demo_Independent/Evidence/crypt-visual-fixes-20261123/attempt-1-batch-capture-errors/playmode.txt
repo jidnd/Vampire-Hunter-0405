@@ -1,0 +1,376 @@
+Unity 2022.3.62f3 / WindowsEditor
+API-driven real Play Mode; no synthetic keyboard/mouse.
+PASS Human has no blood system / no Fallen transition
+PASS infection commits exactly once and remains below threshold
+PASS missing equipped Burst prevents combat lock
+PASS zero BP entry supplies exactly one Burst
+PASS repeated start cannot stack blood supply
+PASS successful release records pending battle corruption
+PASS failure retains infection / permanent consumption and discards pending corruption
+PASS battle threshold enters temporary Fallen
+PASS failed battle removes temporary state and excess blood capacity
+PASS victory commits corruption and locks permanent Fallen
+PASS permanent Fallen survives failure
+PASS main fragment can be collected once only
+PASS repeated victory does not award more kill blood
+PASS original hunter Humanoid model is present
+PASS only player owns movement and its camera is bound
+PASS scene has exactly one audio listener
+PASS chapter has a single camera with foreground cutaway
+PASS saved crypt post-processing keeps all six components persistently inside the profile asset
+PASS serialized post-processing component references survive scene reload without null entries
+PASS reloaded profile retains the upgraded Bloom, vignette and ACES tone mapping
+PASS reloaded profile retains upgraded exposure, split toning and grain
+PASS danger telegraph shader is explicitly included in scene build dependencies
+PASS blood effects use an explicitly referenced supported energy shader
+PASS guardian attachment has sane world dimensions: Warden shoulder thorn
+PASS guardian attachment has sane world dimensions: Warden shoulder thorn
+PASS guardian attachment has sane world dimensions: Warden shoulder thorn
+PASS guardian attachment has sane world dimensions: Ritual cleaver
+PASS guardian attachment has sane world dimensions: Ritual cleaver worn edge
+PASS guardian attachment has sane world dimensions: Warden shoulder thorn
+PASS guardian attachment has sane world dimensions: Warden shoulder thorn
+PASS guardian attachment has sane world dimensions: Warden shoulder thorn
+PASS guardian attachment has sane world dimensions: Warden crown
+PASS guardian attachment has sane world dimensions: Warden crown
+PASS guardian attachment has sane world dimensions: Warden crown
+PASS guardian attachment has sane world dimensions: Warden exposed blood core
+PASS guardian attachment has sane world dimensions: Blood shield
+PASS Human sees no blood veins and the northern passage is sealed
+PASS sealed passage cannot be bypassed by navigation
+PASS connected navigation to z=19
+PASS connected navigation to z=10
+PASS connected navigation to z=16.2
+PASS hunter cloth provides a persistent clue and pauses the world
+PASS empty chains establish the villagers' route
+PASS closing narrative restores the previous time scale
+PASS shared navigation moves the original hunter through room 04
+PASS live seal interaction completes infection
+PASS infection objective directs the player back to the old seal
+PASS infection reveals veins while keeping the return-loop objective active
+PASS repeated live seal interaction has no second infection cost
+PASS shared click-interaction walks back to the old seal and opens the passage
+PASS open gate objective guides the player into 05 before explaining combat
+PASS attuning the revealed seal has no extra mandatory blood cost
+PASS awakened passage reconnects navigation to z=28
+PASS awakened passage reconnects navigation to z=36
+PASS awakened passage reconnects navigation to z=49
+PASS awakened passage reconnects navigation to z=58
+PASS live missing-equipment entry leaves arena open
+PASS the safe preparation area explains how to equip the required skill
+PASS the exit identifies the guardian when combat has not been cleared
+PASS live zero BP starts battle with minimum supply
+PASS independent elite AI approaches and lands a telegraphed heavy attack
+PASS ritual pulse exposes a timed warning at the player's position
+PASS the first pulse already teaches the optional conduit interrupt
+PASS narrative pause freezes ritual warning and damage timers
+PASS standing in warned ground takes exactly one ritual hit
+PASS ritual pulse does not repeat damage over subsequent frames
+PASS leaving the marked area avoids the ritual pulse
+PASS Dodge remains available during the ritual warning
+PASS Dodge protection avoids pulse contact without mandatory blood use
+PASS Blood Burst can target the ritual supply source
+PASS one paid Burst interrupts the source without a second resource charge
+PASS interrupted ritual warning never resolves damage
+PASS checkpoint retry clears every transient ritual state
+PASS infection return-loop unlock survives checkpoint retry
+PASS battle retry returns directly to the safe preparation area and permits another challenge
+PASS Burst can target open ground away from the guardian
+PASS missed Burst pays its cost and leaves shield intact
+PASS valid basic hits recover BP after a missed Burst, preventing resource deadlock
+PASS encounter remains retryable from the preparation area after missed skill
+PASS shield blocks body damage while valid basic hit regenerates BP
+PASS real Burst accepts visible in-range target
+PASS Burst windup does not pay before Release
+PASS interrupted windup has no BP / corruption / cooldown cost
+PASS Burst can be retried after interruption
+PASS Burst Release pays once, breaks shield and damages elite
+PASS potion starts through chapter action arbitration
+PASS Dodge cannot cancel an active healing channel
+PASS interrupted potion neither consumes inventory nor heals
+PASS live checkpoint retry restores HP and rolls back battle only
+PASS lethal damage and retry record room 05 and allow immediate re-entry without walking back
+PASS elite death clears its room without prologue victory coupling
+PASS the exit identifies the missing fragment after combat
+PASS fragment pickup is persistent, unique and does not cure infection
+PASS the exit identifies the missing testimony after the fragment is saved
+PASS survivor testimony opens modal and blocks world actions
+PASS the exit opens the paused completion summary after both rewards
+PASS continue exploring resumes gameplay and preserves both saved rewards
+PASS clearing the room stops ritual hazards and extinguishes the supply source
+PASS cleared guardian exposes absorbable essence
+PASS essence absorbs once without corruption and disappears
+PASS JSON reload restores permanent room / story rewards
+PASS completed version-one saves migrate without losing their unlocked passage
+PASS corrupt current JSON recovers coherent backup
+PASS original skeletal hand / torch binding remains available
+PASS preparation menu owns pause before attempting battle
+PASS missing Burst keeps the preparation menu visible without locking the arena
+PASS failed preparation request preserves a coherent paused clock
+PASS equipping Burst then retrying the same menu request starts battle and resumes time
+PASS repeated start during combat cannot strand the clock in pause
+PASS start Dodge for reverse action-exclusion checks
+PASS Dodge rejects Blood Burst without replacing its movement
+PASS Dodge rejects potion, regeneration and essence channels
+PASS rejected requests preserve Dodge, resources and action state
+PASS potion can start after Dodge finishes
+PASS active potion rejects Dodge, Burst and a second healing channel
+PASS effective hit interrupts healing and rejects new actions during stagger
+PASS interrupted pre-release potion consumes nothing and heals nothing
+PASS start Burst for reciprocal action-exclusion checks
+PASS Burst rejects Dodge and both heal types until recovery completes
+PASS basic attack windup starts without immediate damage or BP gain
+PASS swing animation starts before the basic hit commits
+PASS basic hit commits damage and on-hit BP at its release point
+PASS Dodge replaces basic recovery without overlapping the next skill
+PASS basic recovery neither repeats damage nor leaves a stale action lock
+PASS timed chapter animation does not replay an extra swing from the legacy attack clock
+PASS an explicit skill request replaces auto-attack windup instead of being starved by continuous attacks
+PASS cancelled auto-attack cannot commit during the replacement skill windup
+PASS replacement Burst alone commits its single damage and resource transaction
+PASS pause-menu request can stop continuous auto-attack without being starved
+PASS paused cancelled attack cannot commit damage
+PASS closing preparation after cancelling melee resumes time without a stale hit
+PASS effective damage cancels an unreleased basic hit and its BP reward
+PASS target leaving melee range during windup avoids damage and on-hit reward
+PASS guardian begins a real heavy-strike windup
+PASS heavy strike includes its front and excludes its rear
+PASS heavy strike rejects positions beyond fan angle or range
+PASS every telegraph boundary vertex uses the same heavy-strike shape
+PASS moving behind the guardian during windup avoids the actual heavy hit
+PASS guardian can repeat the encounter after resetting its fan state
+PASS remaining in the shown fan takes the existing 18 damage once
+PASS heavy recovery does not produce repeated hit callbacks
+PASS actual timed player attacks can clear an encounter with both guardian AI and ritual active
+PASS integrated victory commits blood costs and clears the live ritual consistently
+PASS legacy shared player without timed hooks retains its existing attack behavior
+PASS legacy regression restores the real chapter camera before later captures and profiling
+PASS locked passage produces visible HUD navigation feedback without a stale path
+PASS navigation feedback uses a separate HUD channel from story notices
+PASS paid Burst starts the ritual interruption feedback check
+PASS ritual interrupt survives the ordinary release notice and suppresses the source
+PASS interrupted source extinguishes its own light without changing shared vein materials
+PASS blood burst includes a supported alpha-blended dark core distinct from additive danger rings
+PASS interrupt banner and source feedback outlast the short Burst effect
+PASS next warning restores the source for a new readable hazard cycle
+PASS retry clears interrupt HUD and source suppression
+PASS pulse tracks navigable edge or passage position (-9.30, 0.00, 40.00)
+PASS standing at arena edge does not permanently bypass the pulse (-9.30, 0.00, 40.00)
+PASS pulse tracks navigable edge or passage position (9.30, 0.00, 41.00)
+PASS standing at arena edge does not permanently bypass the pulse (9.30, 0.00, 41.00)
+PASS pulse tracks navigable edge or passage position (0.00, 0.00, 34.50)
+PASS standing at arena edge does not permanently bypass the pulse (0.00, 0.00, 34.50)
+PASS pulse tracks navigable edge or passage position (-9.30, 0.00, 52.00)
+PASS standing at arena edge does not permanently bypass the pulse (-9.30, 0.00, 52.00)
+PASS pulse tracks navigable edge or passage position (9.30, 0.00, 52.00)
+PASS standing at arena edge does not permanently bypass the pulse (9.30, 0.00, 52.00)
+PASS pulse tracks navigable edge or passage position (0.00, 0.00, 58.00)
+PASS standing at arena edge does not permanently bypass the pulse (0.00, 0.00, 58.00)
+PASS leaving an edge warning still avoids damage with no extra blood cost
+PASS guardian essence spawns at the actual off-center death position
+PASS essence visual and absorption anchor remain aligned
+PASS off-center essence save reloads
+PASS unconsumed essence retains its death position after reload
+PASS clicking essence approaches its current drop without auto-absorbing
+PASS off-center essence can be absorbed through the normal hold action
+PASS consumed off-center essence stays absent after reload
+PASS version-two saves migrate to the positional essence schema
+PASS legacy unconsumed essence keeps its original anchor without inventing a new reward
+PASS blood-sight route uses slender primary veins and darker decorative branches
+PASS guardian has a local cool silhouette light without an additional shadow map
+PASS decorative stone is combined in spatial chunks while active renderer count stays bounded
+PASS blood sight has physical crack ribbons and an explicitly referenced vein shader
+PASS surface veins use supported shaders without changing navigation collisions
+PASS stone seam ribbons have finite geometry and distance-based pulse coordinates
+PASS new physical blood cracks remain hidden before infection
+PASS visual windup starts through the normal paid Blood Burst action
+PASS player aim uses five broken dark-red arcs rather than a closed danger ring
+PASS Blood Burst release retains its shaded blood core
+PASS released Burst emits live streaks and mist with its configured duration
+PASS visual changes preserve one release cost and a legitimately missed guardian
+PASS temporary aim and dark burst resources expire after their configured lifetimes
+PASS guardian uses a controlled lift-and-hold pose during its unchanged heavy windup
+PASS guardian hand pose visibly progresses from lift into the held strike
+PASS breaking the shield replaces the heavy pose with a stagger
+PASS interrupted heavy strike immediately clears its obsolete danger telegraph
+PASS shield break actually plays the guardian hit reaction
+PASS stagger settles into a readable recovery pose before the next action
+PASS all visual captures and performance routes follow the actual chapter hunter
+PASS mouse retreat starts during a real windup with a visible world pointer
+PASS sampled mouse click cancels melee and establishes a retreat path before the next auto attack
+PASS mouse retreat actually moves the motor and cancels the unreleased hit and BP reward
+PASS mouse recovery check begins after a committed basic hit
+PASS mouse retreat in recovery preserves committed damage without creating a second swing
+PASS sampled enemy click replaces the selected target during melee windup
+PASS target switch cannot release an old-target hit or reset the basic interval
+PASS auto attack subsequently resumes against only the newly selected enemy
+PASS simultaneous direction plus Q starts Burst through the production Update input route
+PASS accepted moving cast stops locomotion and waits for release without an old melee hit
+PASS moving Q commits only its intended single Burst transaction
+PASS direction alone still cancels melee and moves through the shared motor
+PASS direction plus Space cancels melee into a directional Dodge without blood cost
+PASS same-frame Q and Space follow one action priority and never overlap cast with Dodge
+PASS HUD aiming guard covers logical UI region (26.67, 458.67)
+PASS Q and click over HUD cannot cast, consume blood or select hidden world targets
+PASS HUD aiming guard covers logical UI region (320.00, 37.33)
+PASS Q and click over HUD cannot cast, consume blood or select hidden world targets
+PASS HUD aiming guard covers logical UI region (524.44, 378.67)
+PASS Q and click over HUD cannot cast, consume blood or select hidden world targets
+PASS HUD aiming guard covers logical UI region (248.89, 448.00)
+PASS Q and click over HUD cannot cast, consume blood or select hidden world targets
+PASS HUD aiming guard covers logical UI region (555.56, 456.53)
+PASS Q and click over HUD cannot cast, consume blood or select hidden world targets
+PASS EventSystem UI also blocks an otherwise valid in-world aim point
+PASS a valid world aim works immediately after blocked HUD requests
+PASS release clears only the windup marker while committing normal damage and cost
+PASS clearing the aim marker preserves the already released Burst particles
+PASS unpainted areas around the objective, top controls and status panels accept world input
+PASS a sampled click in the former objective dead zone establishes a movement path
+PASS Q also aims at valid ground in the former objective dead zone
+PASS effective pre-release hit immediately hides the cancelled aim with zero cost or cooldown
+PASS a fresh cast after interruption owns exactly one marker
+PASS checkpoint retry immediately removes an active windup marker
+PASS death removes the windup marker without releasing or charging the skill
+PASS loading a development preset clears a previous active aim
+PASS cancelled old cast cannot resolve after resetting the chapter
+PASS sampled potion input still starts its protected channel
+PASS new pointer and keyboard routing cannot cancel a protected healing channel
+PASS protected healing completes once with its existing resource rules
+PASS sampled Escape still opens preparation and pauses time
+PASS preparation modal rejects all sampled world commands
+PASS sampled Escape closes preparation and resumes time
+PASS Human keeps blood skills locked while its ordinary potion remains available
+PASS not-equipped HUD state and real Burst request agree
+PASS HUD distinguishes each blood ability's missing resource requirement
+PASS resource-disabled HUD skills also reject their actual requests without charge
+PASS all three skill cards become ready when their real conditions are met
+PASS Burst shows casting without starting cooldown before release
+PASS successful release starts the visible cooldown during recovery
+PASS cooldown countdown and actual re-cast denial use the same state
+PASS preparation pauses the displayed cooldown together with the game clock
+PASS regeneration shows its real channel state
+PASS regeneration retains its healing and cost while exposing the six-second cooldown
+PASS retry resets both cooldown cards consistently with gameplay
+PASS healing cards explain full health instead of appearing unresponsive
+PASS empty potion inventory is reflected in the card and actual use check
+PASS Fallen HUD reflects prohibited potions and the current zero additional blood corruption rule
+PASS Fallen cast still starts through its actual status gate
+PASS released Fallen cost message agrees with the zero-corruption skill card
+PASS selected enemy gets gold brackets and a live attacking state
+PASS target marker follows the enemy feet and never intercepts clicks
+PASS opening preparation hides target brackets
+PASS closing preparation restores the still-selected enemy marker
+PASS target brackets move to a newly selected enemy
+PASS inactive or removed enemies cannot retain a target marker
+PASS a world retreat click clears the selected-target presentation
+PASS player death hides selection and disables skill cards
+PASS checkpoint retry leaves no stale enemy selection
+PASS balance stand round 1 uses real blood releases with no forced damage, healing or potion support
+PASS balance stand round 1 commits corruption exactly for its successful releases
+PASS balance stand round 2 uses real blood releases with no forced damage, healing or potion support
+PASS balance stand round 2 commits corruption exactly for its successful releases
+PASS balance stand round 3 uses real blood releases with no forced damage, healing or potion support
+PASS balance stand round 3 commits corruption exactly for its successful releases
+PASS balance dodge round 1 uses real blood releases with no forced damage, healing or potion support
+PASS balance dodge round 1 clears alive through actual Dodge and attack inputs
+PASS balance dodge round 1 commits corruption exactly for its successful releases
+PASS balance dodge round 2 uses real blood releases with no forced damage, healing or potion support
+PASS balance dodge round 2 clears alive through actual Dodge and attack inputs
+PASS balance dodge round 2 commits corruption exactly for its successful releases
+PASS balance dodge round 3 uses real blood releases with no forced damage, healing or potion support
+PASS balance dodge round 3 clears alive through actual Dodge and attack inputs
+PASS balance dodge round 3 commits corruption exactly for its successful releases
+PASS balance miss_then_recover round 1 uses real blood releases with no forced damage, healing or potion support
+PASS balance miss_then_recover round 1 clears alive through actual Dodge and attack inputs
+PASS balance recovery round 1 pays for a genuine miss then earns BP for another Burst
+PASS balance miss_then_recover round 1 commits corruption exactly for its successful releases
+PASS balance miss_then_recover round 2 uses real blood releases with no forced damage, healing or potion support
+PASS balance miss_then_recover round 2 clears alive through actual Dodge and attack inputs
+PASS balance recovery round 2 pays for a genuine miss then earns BP for another Burst
+PASS balance miss_then_recover round 2 commits corruption exactly for its successful releases
+PASS balance miss_then_recover round 3 uses real blood releases with no forced damage, healing or potion support
+PASS balance miss_then_recover round 3 clears alive through actual Dodge and attack inputs
+PASS balance recovery round 3 pays for a genuine miss then earns BP for another Burst
+PASS balance miss_then_recover round 3 commits corruption exactly for its successful releases
+PASS three scripted Dodge runs take less average damage than three stationary runs
+PASS both the default build profile and explicit build target the current 04 / 05 scene
+PASS player agent registers after the baked surface becomes available
+PASS guardian agent registers after the baked surface becomes available
+PASS unlocked 04 to 05 passage has a complete real navigation path
+PASS safe 05 arrival persists across JSON reload
+PASS continuing an exploratory 05 save uses its safe preparation entry
+PASS 05 to 04 return path stays physically navigable outside combat
+PASS walking back into 04 preserves the same player's resources and records its room
+PASS an infected 04 retry still uses the 04 checkpoint even with the north gate unlocked
+PASS combat save fixture starts from the actual 05 preparation position
+PASS older encounter save with a stale 04 room marker loads
+PASS combat reload restores the 05 preparation area, clears transient combat and retains used supplies
+PASS loading a development preset does not overwrite the normal save
+PASS development progress is saved to its isolated slot
+PASS normal progress and health can be restored after a destructive test preset
+PASS presentation can take control without a second camera
+PASS presentation owns follow camera and freezes gameplay time
+PASS damage, skills and dodging are blocked during a presentation
+PASS AI movement and ritual deadlines do not advance while control is withheld
+PASS pausing also suspends the unscaled presentation clock
+PASS skip commits exactly once and persists the watched marker
+PASS skip restores camera ownership, FOV and the original gameplay clock
+PASS the frame returning control drains presentation input
+PASS an already watched presentation is not replayed on the same save
+PASS input becomes usable after the release frames
+PASS a new presentation can be started after the previous one ends
+PASS disabling a presenter restores the world without committing an unfinished event
+PASS natural completion uses the same event path as skipping
+PASS natural completion persists exactly one event and releases control
+PASS existing infection uses the common presentation controls without adding an opening scene
+PASS skipping the real infection commits its original resources and clears the action
+PASS reinvestigating an infected seal cannot repeat its event or cost
+FAIL Runtime errors: CaptureScreenshotAsTexture() failed to generate texture! Was method called before the 'end of frame' state was reached?
+UnityEngine.ScreenCapture:CaptureScreenshotAsTexture ()
+VampireHunter.Crypt.CryptChapter:OpenModal (string,string) (at Assets/Crypt/Runtime/CryptChapter.cs:441)
+VampireHunter.Crypt.CryptChapter:Interact (string) (at Assets/Crypt/Runtime/CryptChapter.cs:226)
+CryptVerificationDriver/<Checks>d__23:MoveNext () (at Assets/Crypt/Editor/CryptVerification.cs:100)
+CryptVerificationDriver/<Start>d__21:MoveNext () (at Assets/Crypt/Editor/CryptVerification.cs:56)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+CaptureScreenshotAsTexture() failed to generate texture! Was method called before the 'end of frame' state was reached?
+UnityEngine.ScreenCapture:CaptureScreenshotAsTexture ()
+VampireHunter.Crypt.CryptChapter:OpenModal (string,string) (at Assets/Crypt/Runtime/CryptChapter.cs:441)
+VampireHunter.Crypt.CryptChapter:Interact (string) (at Assets/Crypt/Runtime/CryptChapter.cs:227)
+CryptVerificationDriver/<Checks>d__23:MoveNext () (at Assets/Crypt/Editor/CryptVerification.cs:101)
+CryptVerificationDriver/<Start>d__21:MoveNext () (at Assets/Crypt/Editor/CryptVerification.cs:56)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+CaptureScreenshotAsTexture() failed to generate texture! Was method called before the 'end of frame' state was reached?
+UnityEngine.ScreenCapture:CaptureScreenshotAsTexture ()
+VampireHunter.Crypt.CryptChapter:OpenModal (string,string) (at Assets/Crypt/Runtime/CryptChapter.cs:441)
+VampireHunter.Crypt.CryptChapter:Interact (string) (at Assets/Crypt/Runtime/CryptChapter.cs:252)
+CryptVerificationDriver/<Checks>d__23:MoveNext () (at Assets/Crypt/Editor/CryptVerification.cs:131)
+CryptVerificationDriver/<Start>d__21:MoveNext () (at Assets/Crypt/Editor/CryptVerification.cs:56)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+CaptureScreenshotAsTexture() failed to generate texture! Was method called before the 'end of frame' state was reached?
+UnityEngine.ScreenCapture:CaptureScreenshotAsTexture ()
+VampireHunter.Crypt.CryptChapter:OpenModal (string,string) (at Assets/Crypt/Runtime/CryptChapter.cs:441)
+VampireHunter.Crypt.CryptChapter:Interact (string) (at Assets/Crypt/Runtime/CryptChapter.cs:246)
+CryptVerificationDriver/<Checks>d__23:MoveNext () (at Assets/Crypt/Editor/CryptVerification.cs:177)
+CryptVerificationDriver/<Start>d__21:MoveNext () (at Assets/Crypt/Editor/CryptVerification.cs:56)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+CaptureScreenshotAsTexture() failed to generate texture! Was method called before the 'end of frame' state was reached?
+UnityEngine.ScreenCapture:CaptureScreenshotAsTexture ()
+VampireHunter.Crypt.CryptChapter:OpenModal (string,string) (at Assets/Crypt/Runtime/CryptChapter.cs:441)
+VampireHunter.Crypt.CryptChapter:Interact (string) (at Assets/Crypt/Runtime/CryptChapter.cs:251)
+CryptVerificationDriver/<Checks>d__23:MoveNext () (at Assets/Crypt/Editor/CryptVerification.cs:181)
+CryptVerificationDriver/<Start>d__21:MoveNext () (at Assets/Crypt/Editor/CryptVerification.cs:56)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+CaptureScreenshotAsTexture() failed to generate texture! Was method called before the 'end of frame' state was reached?
+UnityEngine.ScreenCapture:CaptureScreenshotAsTexture ()
+VampireHunter.Crypt.CryptChapter:OpenModal (string,string) (at Assets/Crypt/Runtime/CryptChapter.cs:441)
+VampireHunter.Crypt.CryptChapter:Interact (string) (at Assets/Crypt/Runtime/CryptChapter.cs:259)
+CryptVerificationDriver/<Checks>d__23:MoveNext () (at Assets/Crypt/Editor/CryptVerification.cs:182)
+CryptVerificationDriver/<Start>d__21:MoveNext () (at Assets/Crypt/Editor/CryptVerification.cs:56)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+Exit=1

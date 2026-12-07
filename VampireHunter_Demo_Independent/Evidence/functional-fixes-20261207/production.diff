@@ -1,0 +1,224 @@
+--- before/Assets/Crypt/Runtime/CryptChapter.cs
++++ after/Assets/Crypt/Runtime/CryptChapter.cs
+@@ -149,6 +149,7 @@
+         }
+         public bool TryBurst(Vector3 point)
+         {
++            if(RejectPreparationBurst(point))return false;
+             var status=GetSkillStatus(CryptSkill.BloodBurst);
+             if(!status.Available){Notice=status.Reason;return false;}
+             Vector3 delta = point - transform.position; delta.y = 0;
+@@ -188,6 +189,7 @@
+                     ApplyWorld(); break;
+                 case "Blood Burst":
+                     ClearBurstAim();
++                    if(RejectPreparationBurst(Aim))break;
+                     int beforeCorruption=progress.EffectiveC;
+                     if (!progress.PayBlood(CryptProgress.BurstCost,CryptProgress.BurstCorruption)) break;
+                     int paidCorruption=progress.EffectiveC-beforeCorruption;
+--- before/Assets/Crypt/Runtime/CryptChapter.Input.cs
++++ after/Assets/Crypt/Runtime/CryptChapter.Input.cs
+@@ -72,12 +72,25 @@
+             if(!Physics.Raycast(movement.viewCamera.ScreenPointToRay(pointer),out var hit,200))return false;
+             return RejectUnstartedGuardian(hit.collider.GetComponentInParent<DemoEnemy>());
+         }
+-        bool RejectUnstartedGuardian(DemoEnemy target)
++        public bool RejectUnstartedGuardian(DemoEnemy target)
+         {
+-            if(!target || !elite || target.gameObject!=elite.gameObject || progress.InCombat)return false;
++            if(!target || !elite || target.gameObject!=elite.gameObject || progress.InCombat || progress.cleared || !elite.gameObject.activeInHierarchy)return false;
+             TryCancelBasicAttack();movement.SelectEnemy(null);movement.TakeManualControl();
+             Notice="The ritual has not begun. Equip Blood Burst, then begin the fight from Preparation (Esc) or the Rune Stone.";
+             return true;
++        }
++        public bool TryPreparationGuardianAttack()
++        {
++            if(!elite || progress.InCombat || progress.cleared || !elite.gameObject.activeInHierarchy)return false;
++            Vector3 delta=elite.transform.position-transform.position;delta.y=0;
++            if(delta.magnitude>2.7f || Vector3.Dot(transform.forward,delta.normalized)<.72f ||
++                Physics.Linecast(transform.position+Vector3.up,elite.transform.position+Vector3.up,1<<8,QueryTriggerInteraction.Ignore))return false;
++            return RejectUnstartedGuardian(elite.GetComponent<DemoEnemy>());
++        }
++        bool RejectPreparationBurst(Vector3 point)
++        {
++            return elite && !progress.InCombat && !progress.cleared && elite.gameObject.activeInHierarchy &&
++                Vector3.Distance(point,elite.transform.position)<=3.2f && RejectUnstartedGuardian(elite.GetComponent<DemoEnemy>());
+         }
+         bool TryPointerBurst()
+         {
+--- before/Assets/Crypt/Runtime/CryptChapter.Persistence.cs
++++ after/Assets/Crypt/Runtime/CryptChapter.Persistence.cs
+@@ -18,8 +18,17 @@
+         static bool ValidProgress(CryptProgress value)
+         {
+             if(value==null || value.schemaVersion<1 || value.schemaVersion>3 || value.committedC<0 || value.committedC>100
+-                || value.pendingC<0 || value.pendingC>100 || value.potions<0 || value.bp<0 || value.savedHP>100
+-                || value.fragment && !value.cleared || value.infected && value.committedC<CryptProgress.FallenThreshold && value.permanentFallen)return false;
++                || value.pendingC<0 || value.pendingC>100 || value.committedC+value.pendingC>100
++                || value.potions<0 || value.bp<0 || value.savedHP>100)return false;
++            if(value.phase!="Explore" && value.phase!="Combat" && value.phase!="Cleared")return false;
++            if(value.cleared!=(value.phase=="Cleared") || value.cleared && !value.infected)return false;
++            // Schema one predates the echo gate; completed/combat saves migrate that gate below.
++            bool echo=value.echoAttuned || value.schemaVersion==1 && (value.cleared || value.InCombat);
++            if((value.InCombat || value.cleared) && (!value.infected || !echo))return false;
++            if(!value.InCombat && value.pendingC!=0)return false;
++            if((value.fragment || value.survivorHeard || value.essenceConsumed || value.essenceExpired || value.killRewardClaimed || value.hasEssencePosition) && !value.cleared)return false;
++            if(value.permanentFallen && (!value.infected || value.committedC<CryptProgress.FallenThreshold))return false;
++            if(!value.infected && (value.bp>0 || value.burstEquipped || value.echoAttuned || value.afterCheckpointUsed))return false;
+             return !value.hasEssencePosition || !(float.IsNaN(value.essenceX) || float.IsInfinity(value.essenceX)
+                 || float.IsNaN(value.essenceY) || float.IsInfinity(value.essenceY) || float.IsNaN(value.essenceZ) || float.IsInfinity(value.essenceZ));
+         }
+@@ -73,7 +82,7 @@
+                     catch(DirectoryNotFoundException){continue;}
+                     var restored=JsonUtility.FromJson<CryptProgress>(File.ReadAllText(path));
+                     if(!ValidProgress(restored))continue;
+-                    if(restored.schemaVersion==1 && restored.cleared)restored.echoAttuned=true;
++                    if(restored.schemaVersion==1 && (restored.cleared || restored.InCombat))restored.echoAttuned=true;
+                     restored.schemaVersion=3;
+                     if(restored.resumeRoom!=4 && restored.resumeRoom!=5)restored.resumeRoom=4;
+                     if(!restored.echoAttuned)restored.resumeRoom=4;
+--- before/Assets/Crypt/Runtime/CryptCombatDriver.cs
++++ after/Assets/Crypt/Runtime/CryptCombatDriver.cs
+@@ -47,6 +47,7 @@
+             obstruction=Arena.view.GetComponent<CryptCameraObstruction>();
+             if(!obstruction)obstruction=Arena.view.gameObject.AddComponent<CryptCameraObstruction>();
+             obstruction.Driver=this;Arena.CameraRig.ResolvePosition=obstruction.Resolve;
++            Arena.TargetEligible=target=>target.gameObject!=Chapter.elite.gameObject || Chapter.progress.InCombat;
+             var fill=new GameObject("New combat camera soft fill").AddComponent<Light>();
+             fill.transform.SetParent(Arena.view.transform,false);fill.transform.localPosition=Vector3.forward*1.6f;
+             fill.type=LightType.Point;fill.color=new Color(.55f,.65f,.85f);fill.intensity=12;fill.range=8;fill.shadows=LightShadows.None;
+@@ -100,11 +101,16 @@
+             if(input.Tab)Capture(!captured);
+             if(input.Recenter)Arena.yaw=transform.eulerAngles.y;
+             bool pointerUI=!captured && (input.PointerOverUI || Chapter.IsHudPoint(input.Pointer));
+-            if(input.Lock && !pointerUI){Arena.ToggleTargetLock();Capture(true);}
++            if(input.Lock && !pointerUI)
++            {
++                Arena.ToggleTargetLock();Capture(true);
++                if(!Arena.Locked && Chapter.elite && Vector3.Distance(transform.position,Chapter.elite.transform.position)<=12)
++                    Chapter.RejectUnstartedGuardian(Chapter.elite.GetComponent<DemoEnemy>());
++            }
+             if(Mathf.Abs(input.Wheel)>.01f)Arena.ScrollTargets(input.Wheel);
+             if(captured && Time.unscaledTime>=lookAfter)Arena.ApplyLook(input.Look);
+             Fighter.target=Arena.Locked;
+-            Fighter.moveInput=Quaternion.Euler(0,Arena.CameraYaw,0)*new Vector3(input.Move.x,0,input.Move.y);
++            Fighter.moveInput=Quaternion.Euler(0,Arena.CameraYaw,0)*Vector3.ClampMagnitude(new Vector3(input.Move.x,0,input.Move.y),1);
+             Fighter.sprint=input.Sprint;
+             Fighter.SetGuardHeld(captured && !pointerUI && input.Guard);
+             var interaction=NearestInteraction();
+@@ -128,9 +134,11 @@
+             if((input.Potion || Input.GetKeyDown(KeyCode.H)) && ChapterActionReady && Chapter.TryHeal(false))return;
+             if(input.Regenerate && ChapterActionReady && Chapter.TryHeal(true))return;
+             if(input.Click && !captured && !pointerUI){Capture(true);return;}
+-            if(!captured || pointerUI)return;
+-            if(input.Click)Fighter.Request(CombatCommand.Light);
+-            if(input.Combo)Fighter.Request(CombatCommand.Special);
++            if(input.Click && captured && !pointerUI)
++            {
++                if(!Chapter.TryPreparationGuardianAttack())Fighter.Request(CombatCommand.Light);
++            }
++            if(input.Combo && !Chapter.TryPreparationGuardianAttack())Fighter.Request(CombatCommand.Special);
+             if(input.Dodge)Fighter.Request(CombatCommand.Roll);
+             if(input.Equip)Fighter.Request(CombatCommand.Equip);
+         }
+@@ -222,6 +230,6 @@
+             }
+             GUI.matrix=matrix;
+         }
+-        void OnDestroy(){Capture(false);if(Arena)Arena.CameraRig.ResolvePosition=null;if(entranceBoundary)Destroy(entranceBoundary);}
++        void OnDestroy(){Capture(false);if(Arena){Arena.CameraRig.ResolvePosition=null;Arena.TargetEligible=null;}if(entranceBoundary)Destroy(entranceBoundary);}
+     }
+ }
+--- before/Assets/Crypt/Runtime/CryptElite.cs
++++ after/Assets/Crypt/Runtime/CryptElite.cs
+@@ -48,7 +48,7 @@
+                 {
+                     if(ContainsHeavyStrike(player.transform.position))
+                     {
+-                        bool blocked=Physics.Linecast(HeavyOrigin+Vector3.up,player.transform.position+Vector3.up,out var hit);
++                        bool blocked=Physics.Linecast(HeavyOrigin+Vector3.up,player.transform.position+Vector3.up,out var hit,Physics.DefaultRaycastLayers,QueryTriggerInteraction.Ignore);
+                         if(!blocked || hit.collider.GetComponent<DemoHealth>())player.TakeDamage(18);
+                         if(AttackState=="Parried")return;
+                     }
+--- before/Assets/Demo/CombatTest_20261129/CombatArena.cs
++++ after/Assets/Demo/CombatTest_20261129/CombatArena.cs
+@@ -14,6 +14,9 @@
+         public bool Paused { get; private set; }
+         public bool automated;
+         public bool chapterDriven;
++        // Optional chapter encounter policy; standalone combat keeps its usual live-target rules.
++        public System.Func<CombatFighter,bool> TargetEligible;
++        public bool CanTarget(CombatFighter target)=>target && target.gameObject.activeInHierarchy && target.Alive && (TargetEligible==null || TargetEligible(target));
+         public void ChapterPause(bool paused){Paused=paused;}
+         public void ClearChapterLock(){SetLocked(null);}
+         public void TickChapterCamera(float dt)
+@@ -159,7 +162,7 @@
+         void ValidateLock(float dt)
+         {
+             if(!locked)return;
+-            if(!hero.Alive || !locked.Alive || !locked.gameObject.activeInHierarchy || Vector3.Distance(hero.transform.position,locked.transform.position)>14)
++            if(!hero.Alive || !CanTarget(locked) || Vector3.Distance(hero.transform.position,locked.transform.position)>14)
+             {SetLocked(null);return;}
+             lockOccluded=Visible(hero,locked)?0:lockOccluded+dt;
+             if(lockOccluded>1)SetLocked(null);
+@@ -191,12 +194,12 @@
+         public CombatFighter Assist(CombatFighter source)
+         {
+             if(!source.player) return hero;
+-            return enemies.Where(e=>e.Alive && Vector3.Distance(source.transform.position,e.transform.position)<2.7f &&
++            return enemies.Where(e=>CanTarget(e) && Vector3.Distance(source.transform.position,e.transform.position)<2.7f &&
+                 Vector3.Dot(source.transform.forward,(e.transform.position-source.transform.position).normalized)>.72f && Visible(source,e))
+                 .OrderBy(e=>(e.transform.position-source.transform.position).sqrMagnitude).FirstOrDefault();
+         }
+         IEnumerable<CombatFighter> LockCandidates()
+-        {return enemies.Where(e=>e && e.gameObject.activeInHierarchy && e.Alive && (hero.transform.position-e.transform.position).sqrMagnitude<=144 && Visible(hero,e));}
++        {return enemies.Where(e=>CanTarget(e) && (hero.transform.position-e.transform.position).sqrMagnitude<=144 && Visible(hero,e));}
+         CombatFighter FindLock()
+         {
+             return LockCandidates().OrderBy(e=>(hero.transform.position-e.transform.position).sqrMagnitude)
+@@ -216,13 +219,13 @@
+             Vector3 a=from.transform.position+Vector3.up*.95f,b=to.transform.position+Vector3.up*.95f;
+             return !Physics.Linecast(a,b,1<<8,QueryTriggerInteraction.Ignore);
+         }
+-        public bool HasThreat(float range) => enemies.Any(e=>e.gameObject.activeInHierarchy && e.Alive && Vector3.Distance(hero.transform.position,e.transform.position)<range);
+-        public bool OtherAttacking(CombatFighter except) => enemies.Any(e=>e!=except && e.Alive && e.State==CombatState.Attack);
++        public bool HasThreat(float range) => enemies.Any(e=>CanTarget(e) && Vector3.Distance(hero.transform.position,e.transform.position)<range);
++        public bool OtherAttacking(CombatFighter except) => enemies.Any(e=>e!=except && CanTarget(e) && e.State==CombatState.Attack);
+         public bool TryAttackTurn(CombatFighter candidate)
+         {
+             if(Time.time<nextAttackAt || OtherAttacking(candidate)) return false;
+             // Nearer visible enemies get the opportunity; avoids distant actors reserving the turn.
+-            var nearest=enemies.Where(e=>e.Alive && e.State==CombatState.Free && Visible(e,hero))
++            var nearest=enemies.Where(e=>CanTarget(e) && e.State==CombatState.Free && Visible(e,hero))
+                 .OrderBy(e=>(e.transform.position-hero.transform.position).sqrMagnitude).FirstOrDefault();
+             if(nearest!=candidate && Time.time-lastTurn<2.2f) return false;
+             nextAttackAt=Time.time+.65f;lastTurn=Time.time;return true;
+--- before/Assets/Demo/CombatTest_20261129/CombatFighter.cs
++++ after/Assets/Demo/CombatTest_20261129/CombatFighter.cs
+@@ -235,7 +235,7 @@
+ 
+         void FaceTarget()
+         {
+-            var focus = target && target.Alive ? target : arena ? arena.Assist(this) : null;
++            var focus = target && target.Alive && (!arena || !player || arena.CanTarget(target)) ? target : arena ? arena.Assist(this) : null;
+             Vector3 direction = focus ? focus.transform.position - transform.position : transform.forward;
+             direction.y = 0;
+             desiredFacing = direction.sqrMagnitude > .01f ? direction.normalized : transform.forward;
+@@ -305,7 +305,7 @@
+             var goal = Vector3.ClampMagnitude(moveInput, 1) * GuardMoveSpeed;
+             guardMoveVelocity = Vector3.MoveTowards(guardMoveVelocity, goal, 12 * Time.deltaTime);
+             Move(guardMoveVelocity);
+-            var direction = target && target.Alive ? target.transform.position-transform.position : arena.ComboAimDirection;
++            var direction = target && target.Alive && (!player || arena.CanTarget(target)) ? target.transform.position-transform.position : arena.ComboAimDirection;
+             Turn(direction, 480);
+             motion.GuardLocomotion(guardMoveVelocity.magnitude, Vector3.Dot(guardMoveVelocity, transform.forward), Time.deltaTime);
+             if (!motion.Finished) return;
+@@ -524,7 +524,7 @@
+             foreach (var collider in Physics.OverlapCapsule(start,end,player ? .17f : .24f,1 << 9,QueryTriggerInteraction.Ignore))
+             {
+                 var other = collider.GetComponentInParent<CombatFighter>();
+-                if (!other || other == this || !other.Alive || other.player == player || struck.Contains(other)) continue;
++                if (!other || other == this || !other.Alive || other.player == player || player && !arena.CanTarget(other) || struck.Contains(other)) continue;
+                 if (Mathf.Abs(other.transform.position.y-transform.position.y) > 1.1f || !arena.Visible(this,other)) continue;
+                 struck.Add(other);
+                 bool damaged = other.Receive(this, definition.damage, definition.heavy, definition.unblockable);

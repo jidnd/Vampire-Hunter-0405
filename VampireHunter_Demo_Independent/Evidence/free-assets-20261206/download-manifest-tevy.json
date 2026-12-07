@@ -1,0 +1,20 @@
+[
+  {
+    "path": "VampireHunter_Demo_Independent/Evidence/free-assets-20261206/source-downloads/vault-pillar/source.glb",
+    "url": "https://tevy.dev/models/vault-pillar/v1/lod0.glb",
+    "sha256": "22ba65b632b40ed8f41860baf995e0132aff4a2a54f5220d97e50b9f75134b88",
+    "bytes": 870920
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Evidence/free-assets-20261206/source-downloads/dungeon-stone-pillar/source.glb",
+    "url": "https://tevy.dev/models/dungeon-stone-pillar/v1/lod0.glb",
+    "sha256": "19e413edb98d1f243580073e8f2f52f6949c462c1563e1fdd77938315f975756",
+    "bytes": 194016
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Evidence/free-assets-20261206/source-downloads/crypt-altar-with-candles/source.glb",
+    "url": "https://tevy.dev/models/crypt-altar-with-candles/v1/lod0.glb",
+    "sha256": "fdaf088c286158bc2b6e261ae6c855f7de774d64cd66df131858d084dbddbd5a",
+    "bytes": 236812
+  }
+]

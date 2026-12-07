@@ -1,0 +1,52 @@
+[
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptChapter.cs",
+    "sha256": "ACC96B0881D77D6CB8CE7D7ED2BC3712FEDD8BE8B9FB4A0CAC98769D0D3BF41F",
+    "bytes": 36736
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptChapter.Input.cs",
+    "sha256": "6497C52D5824CE1C50BA7F6E755E67792480EAC96CD635E67D54F8DD8A57AAB9",
+    "bytes": 4075
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptChapter.Skills.cs",
+    "sha256": "753485534563E24BA4B20AA6021F64ADADBE95B005850E2CAB309F2AEFACD66C",
+    "bytes": 5545
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptInputFrame.cs",
+    "sha256": "A3407D13E79295B4142F9A856422E0BB2B7000F31DC0807E49AE7B7B3CEA1B60",
+    "bytes": 910
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptVerification.cs",
+    "sha256": "741B2874F6BBF128558C1ABD2CE1D340A8219BC774010C133486DAD0083AB5A2",
+    "bytes": 23308
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/ProjectSettings/ProjectSettings.asset",
+    "sha256": "8A9C827E05AC68DB456D48E2E5F2DA2C0F06DA9C2EC2F07BF1CDACDA19DCFAF7",
+    "bytes": 24121
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/ProjectSettings/EditorBuildSettings.asset",
+    "sha256": "D48555273E5D444DF99BAAB6483E891C04CE67599C1AF3E8FCDAA4EBFB0D2EB4",
+    "bytes": 277
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Demo/Scripts/DemoPresentation.cs",
+    "sha256": "820FB29B9A98152E00DFE838746CEFF4DE0678DE047557F2FDEC80C83D815B91",
+    "bytes": 6696
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptElite.cs",
+    "sha256": "129E52D60811BA9D99E939492AD73ED9D53CD858AD085DFFA74BDE10815C9588",
+    "bytes": 6714
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptRitualPulse.cs",
+    "sha256": "0D40761AA2F5A318BE3FC55DB4568628B2DF8BA210B0C9A8EED36D46C9494967",
+    "bytes": 3944
+  }
+]

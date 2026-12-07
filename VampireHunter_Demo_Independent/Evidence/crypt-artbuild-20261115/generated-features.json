@@ -1,0 +1,16 @@
+{
+  "scene_sha256": "2946d608807563044338c318e5e768716b578e97244631e07d12dbcf22722a06",
+  "profile_sha256": "1cf87e0f9b77e861c69cc4b765dede308518bc371111de61489b75d69c54c3b2",
+  "scene_features": {
+    "Warden warm fill": 1,
+    "Low drifting crypt mist": 6,
+    "fx_smoke": 0,
+    "Static stone chunk": 135,
+    "Blood conduit shard": 2
+  },
+  "profile_component_references": [
+    "- {fileID: 1184738268038067977}",
+    "  - {fileID: -2473613664247824293}",
+    "  - {fileID: 7416910507140672411}"
+  ]
+}

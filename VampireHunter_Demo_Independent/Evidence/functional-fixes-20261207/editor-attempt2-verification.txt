@@ -1,0 +1,33 @@
+Unity=2022.3.62f3
+Platform=WindowsEditor
+GPU=NVIDIA GeForce RTX 5060 Laptop GPU
+Production chapter/controller, injected input frames, real physics and guardian AI, isolated save fault injection; not a full OS input playthrough.
+MEASURE movement=(0.00, 1.00), sprint=False, speed=2.300
+MEASURE movement=(1.00, 1.00), sprint=False, speed=2.300
+PASS walking cardinal/diagonal both capped at 2.3 m/s: 2.300001 / 2.3
+MEASURE movement=(0.00, 0.50), sprint=False, speed=1.150
+PASS half magnitude movement remains proportional
+MEASURE movement=(0.00, 1.00), sprint=True, speed=4.500
+MEASURE movement=(1.00, 1.00), sprint=True, speed=4.500
+PASS steady sprint cardinal/diagonal both capped at 4.5 m/s: 4.500002 / 4.500001
+PASS Space roll independent of capture=False, pointerUI=False
+PASS Space roll independent of capture=False, pointerUI=True
+PASS Space roll independent of capture=True, pointerUI=False
+PASS Space roll independent of capture=True, pointerUI=True
+PASS R sheathe accepted with free cursor over HUD
+PASS F special accepted with free cursor over HUD
+PASS first free-cursor mouse click captures without an accidental attack
+PASS preparation menu still blocks keyboard actions
+PASS unstarted guardian excluded from lock/threat and gives preparation guidance
+PASS unstarted guardian excluded from melee aim assist
+PASS aimed melee on unstarted guardian gives guidance without action
+PASS real Q against unstarted guardian costs no BP/C and retains shield/health
+PASS direct Q API also rejects unstarted guardian
+FAIL ordinary exploration Q remains available
+FAIL System.Exception: ordinary exploration Q remains available
+  at VampireHunter.Crypt.CryptFunctionalFixReview.Check (System.Boolean pass, System.String text) [0x0003a] in C:\Users\TX6\Desktop\Vampire-Hunter-main\Vampire-Hunter-main\VampireHunter_Demo_Independent\Assets\Crypt\Runtime\CryptFunctionalFixReview.cs:29 
+  at VampireHunter.Crypt.CryptFunctionalFixReview+<Cases>d__22.MoveNext () [0x00c3f] in C:\Users\TX6\Desktop\Vampire-Hunter-main\Vampire-Hunter-main\VampireHunter_Demo_Independent\Assets\Crypt\Runtime\CryptFunctionalFixReview.cs:117 
+  at VampireHunter.Crypt.CryptFunctionalFixReview+<Start>d__13.MoveNext () [0x000fe] in C:\Users\TX6\Desktop\Vampire-Hunter-main\Vampire-Hunter-main\VampireHunter_Demo_Independent\Assets\Crypt\Runtime\CryptFunctionalFixReview.cs:35 
+RuntimeErrors=0
+
+Exit=1

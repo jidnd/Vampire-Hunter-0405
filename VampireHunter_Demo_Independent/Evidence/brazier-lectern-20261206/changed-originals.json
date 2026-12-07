@@ -1,0 +1,52 @@
+[
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptBuilder.cs",
+    "before": "a90af3c4475fab6ae25baa0bb8638d88f38c5da924fd2d621a419ce80442ca30",
+    "after": "4588743ca63febb72a275d225ecdb331ce8ded7918fbc2644a07deacbb30dbd1"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptFreeAssetPass.cs",
+    "before": "bb274cd54f358cf49c9672b04463c47e5c2d082b6403d212eab04cf693124471",
+    "after": "5aec9d7b88261256cb986912d0c677fb92124b18e10f3c404c8a34ef65504db5"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptEffectsBuildVerification.cs",
+    "before": "adf972ac48641ade97616580e38572ecf0c42916acbeef33af5e524b3918a307",
+    "after": "cc9955f0fd05ebba5c29cd54bd1efbddec86dbae01ba5c5dd5a9d6f56f144ec1"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Crypt_04_05.unity",
+    "before": "cb23839d8a6d0ac633df0793fa0266666335490126d011a1d4799411bc9f5cfc",
+    "after": "82a3725df994b874ee4910eafb232edb359335c367c315885eb486c39e01525b"
+  },
+  {
+    "path": "Tools/convert_crypt_cc0_models.cjs",
+    "before": "59403ffc9893bf6332319d3ebdb7e57bacb1cc88a5a15f7130c595fccdfb1272",
+    "after": "517f63ff9ad55e87ff869f42f6485c8162ee3d6842f77eec408c1ed0e8d8e114"
+  },
+  {
+    "path": "Docs/03_Management/workflow_state.json",
+    "before": "80c7c83ed8b1e3eaafde52d70fe1dc4fc26e9f9763d0f47acf57da41623fbfbf",
+    "after": "c23564cff4ce76ca07aa0fb44c03728c3d033cf3106fc99828c8684bc23ee890"
+  },
+  {
+    "path": "Docs/03_Management/CHANGE_LOG.md",
+    "before": "b1c3e1c22eefa951852691c9e56638a0a00a40bb4d7f7ed4870409d6e0652434",
+    "after": "9eadaa80c5d37a1dd0fb5f05c300633bc3fccdd04b742b1b3e4dd58dc9b07dad"
+  },
+  {
+    "path": "README.md",
+    "before": "3b63ccaf231e695e9c028de921f2d3b1c20953dde48822b928be805903836a56",
+    "after": "d80f2c0449ea0daa69d96e0ee7380852f190746e6734e59cc6156a3852e544c2"
+  },
+  {
+    "path": "Docs/06_Demo_Integration/CRYPT_04_05.md",
+    "before": "f44405d1ce4572eb7f834d61bd6e42aa5e92aad054b626db8f04c229c35c1d9c",
+    "after": "3c94a95272497ba123501045f837cd70ef902a69b039bcfaebbdf5ec08b17695"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Crypt/Art/ThirdParty/README.md",
+    "before": "efae386c0b47373a2d9485626bea00210e6633c98cce9550f8b81bc66cd06d9e",
+    "after": "83e0b3a3e719dbe4e0eb41cac270dde51f10a7895e2cd4bcdd2f4539f87ba71c"
+  }
+]

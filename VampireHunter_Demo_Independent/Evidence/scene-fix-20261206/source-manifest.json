@@ -1,0 +1,45 @@
+{
+  "origin_commit": "03741ed73c16193057a36b09813604dc133231d5",
+  "files": [
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptChapter.cs",
+      "bytes": 37333,
+      "sha256": "57267a19dc4a29a34a176c5e45cd74c1c81037fef105711e612240221d34f674"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptCombatDriver.cs",
+      "bytes": 13226,
+      "sha256": "cebd3e91a5aff938519e74d7086758fbcdd201f46d4cdd8e674739b3024e7981"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptGameplayFixVerification.cs",
+      "bytes": 11264,
+      "sha256": "029b9e28826766ef63786cab5c012301f58385b11f7199719465339094f6de33"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptCameraVisibility.cs",
+      "bytes": 3835,
+      "sha256": "afb36edc50fc1ca4c9ee1d05a18ad9b711a523540aa85fe52f1f9d2fa412a097"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptSceneFixVerification.cs",
+      "bytes": 11601,
+      "sha256": "b8ef93067c91d0a751b7024612c8243e9f57283776bd9624c6178a48cd5486f9"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptCameraVisibility.cs.meta",
+      "bytes": 243,
+      "sha256": "8ef5037a0af70ed88a9c5bf601f9944e163f8d2f9044cdb48cf16eb7a2bd6510"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptSceneFixVerification.cs.meta",
+      "bytes": 243,
+      "sha256": "c9baf9024bae98dc689b531046cfa481b6555564cfea7b59a90fa100a5a169ca"
+    }
+  ],
+  "scene": {
+    "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Crypt_04_05.unity",
+    "bytes": 6522792,
+    "sha256": "0367a547979a81880676d5fc26a27c7f17fe88538ae2620b08b1fff8ace0e70f"
+  }
+}

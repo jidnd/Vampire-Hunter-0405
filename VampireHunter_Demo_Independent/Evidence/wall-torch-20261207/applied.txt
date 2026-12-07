@@ -1,0 +1,7 @@
+Wall segments=19
+Wall panels=80
+Wall torches=6 (04: two replacements; 05: four perimeter mounts)
+Original renderer/mesh states=67
+Legacy wall triangles removed=8328
+Shared clipped mesh variants=26
+Existing colliders, door openings, NavMesh and interactions retained.

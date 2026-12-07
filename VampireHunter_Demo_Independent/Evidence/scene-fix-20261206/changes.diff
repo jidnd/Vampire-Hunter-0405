@@ -1,0 +1,66 @@
+--- before/VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptCombatDriver.cs
++++ after/VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptCombatDriver.cs
+@@ -36,6 +36,9 @@
+             entranceBoundary.transform.position=new Vector3(0,2,-.25f);
+             entranceBoundary.AddComponent<BoxCollider>().size=new Vector3(8.8f,4,.5f);
+             var indicator=GetComponent<CryptTargetIndicator>();if(indicator)indicator.enabled=false;
++            var visibility=Arena.view.GetComponent<CryptCameraVisibility>();
++            if(!visibility)visibility=Arena.view.gameObject.AddComponent<CryptCameraVisibility>();
++            visibility.Chapter=Chapter;
+             var fill=new GameObject("New combat camera soft fill").AddComponent<Light>();
+             fill.transform.SetParent(Arena.view.transform,false);fill.transform.localPosition=Vector3.forward*1.6f;
+             fill.type=LightType.Point;fill.color=new Color(.55f,.65f,.85f);fill.intensity=12;fill.range=8;fill.shadows=LightShadows.None;
+@@ -134,14 +137,14 @@
+                 (nearby.transform.position-transform.position).sqrMagnitude))return null;
+             return nearby;
+         }
+-        public bool EssenceNearby => Chapter.progress.infected && Chapter.progress.cleared && !Chapter.progress.essenceConsumed &&
+-            !Chapter.progress.essenceExpired && Chapter.essencePoint && Vector3.Distance(transform.position,Chapter.essencePoint.position)<2.5f;
++        public bool EssenceNearby => Chapter.EssenceVisible;
+         public string InteractionHint
+         {
+             get
+             {
+                 var nearby=NearestInteraction();
+-                return nearby?"E / "+nearby.GetComponent<DemoInteractable>().evidenceText:EssenceNearby?"Hold E / Absorb guardian essence":null;
++                return nearby?"E / "+nearby.GetComponent<DemoInteractable>().evidenceText:EssenceNearby?"Hold E / Absorb guardian essence":
++                    Chapter.EssenceInRange?"Essence blocked / Move around the obstacle":null;
+             }
+         }
+         public void CloseInspection()
+--- before/VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptChapter.cs
++++ after/VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptChapter.cs
+@@ -164,9 +164,14 @@
+             if(!status.Available){Notice=status.Reason;return false;}
+             TryCancelBasicAttack();BeginAction(blood ? "Regeneration" : "Potion", 1.2f, 1.35f); return true;
+         }
++        public bool EssenceInRange => progress.infected && progress.cleared && !progress.essenceConsumed && !progress.essenceExpired &&
++            essencePoint && Vector3.Distance(transform.position,essencePoint.position)<2.5f;
++        public bool EssenceVisible => EssenceInRange && !Physics.Linecast(transform.position+Vector3.up,
++            essencePoint.position+Vector3.up*.6f,1<<8,QueryTriggerInteraction.Ignore);
+         public bool TryAbsorb()
+         {
+-            if(!CanRequestAction || !progress.infected || !progress.cleared || progress.essenceConsumed || progress.essenceExpired || Vector3.Distance(transform.position,essencePoint.position)>=2.5f)return false;
++            if(!CanRequestAction || !EssenceInRange)return false;
++            if(!EssenceVisible){Notice="The essence is behind an obstacle. Move around it before absorbing.";return false;}
+             TryCancelBasicAttack();
+             BeginAction("Essence",1.4f,1.5f);return true;
+         }
+--- before/VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptGameplayFixVerification.cs
++++ after/VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptGameplayFixVerification.cs
+@@ -12,7 +12,14 @@
+ [InitializeOnLoad]
+ public static class CryptGameplayFixVerification
+ {
+-    public const string Evidence="Evidence/gameplay-fix-20261206";
++    public static string Evidence
++    {
++        get
++        {
++            var args=Environment.GetCommandLineArgs();int index=Array.IndexOf(args,"-crypt-evidence");
++            return index>=0 && index+1<args.Length?args[index+1]:"Evidence/gameplay-fix-20261206";
++        }
++    }
+     const string Key="CryptGameplayFix.Verify";
+     static CryptGameplayFixVerification(){EditorApplication.playModeStateChanged+=Changed;}
+     public static void Run()

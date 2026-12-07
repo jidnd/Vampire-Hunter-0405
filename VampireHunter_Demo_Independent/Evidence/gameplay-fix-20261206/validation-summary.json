@@ -1,0 +1,14 @@
+{
+  "targeted.txt": {
+    "pass": 29,
+    "fail": 0
+  },
+  "integration/playmode.txt": {
+    "pass": 55,
+    "fail": 0
+  },
+  "packaged/packaged-effects.txt": {
+    "pass": 12,
+    "fail": 0
+  }
+}

@@ -1,0 +1,17 @@
+Vampire Hunter - Crypt 04 / 05 - 2026-11-16
+
+Run VampireHunter_Crypt.exe and keep the complete folder together.
+This standard build continues normal progress and hides developer presets.
+
+Left click: move / select enemy / investigate
+WASD: move; Space: Dodge
+Q: Blood Burst after infection (aim at visible ground)
+1: Potion; 2: Regeneration; hold E near essence: absorb
+Esc: Preparation; R after defeat: checkpoint retry
+During the existing infection presentation: tap Esc to pause/resume;
+hold Esc for about one second to skip. Infection still commits once.
+
+Scope: rooms 04 and 05. No new chapter opening content or other rooms.
+302 scoped checks passed; Windows build: 0 errors, 0 warnings.
+Full manual route, first-player comprehension and long-duration
+performance remain separate acceptance checks.

@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-07",
+  "scope": [
+    "unified HUD and Rune Stone wording/state",
+    "fractured foreground stone silhouettes"
+  ],
+  "unity": "2022.3.62f3",
+  "urp": "14.0.12",
+  "platform": "Windows / D3D11 / RTX5060 Laptop",
+  "checks": {
+    "editor": {
+      "passed": 34,
+      "failed": 0,
+      "runtime_errors": 0,
+      "exit": 0
+    },
+    "packaged": {
+      "passed": 34,
+      "failed": 0,
+      "runtime_errors": 0,
+      "exit": 0
+    },
+    "four-repairs-regression": {
+      "passed": 54,
+      "failed": 0,
+      "runtime_errors": 0,
+      "exit": 0
+    }
+  },
+  "build_errors": 0,
+  "build_warnings": 10,
+  "player_framebuffer_images": 7,
+  "coffins": 4,
+  "rubble_objects": 60,
+  "rubble_variants": 12,
+  "art_files_preserved": 627,
+  "physical_interaction_parameters_preserved": true,
+  "status": "Testing",
+  "full_native_input_playthrough": false
+}

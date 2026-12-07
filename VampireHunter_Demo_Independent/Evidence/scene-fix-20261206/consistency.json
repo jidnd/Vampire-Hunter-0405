@@ -1,0 +1,13 @@
+{
+  "previous_source_files_checked": 201,
+  "changed_existing": [
+    "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptChapter.cs",
+    "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptCombatDriver.cs",
+    "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptGameplayFixVerification.cs"
+  ],
+  "generated_world_assets_checked": 260,
+  "generated_world_changes": [],
+  "scene_unchanged": true,
+  "previous_package_files_checked": 256,
+  "previous_package_changes": []
+}

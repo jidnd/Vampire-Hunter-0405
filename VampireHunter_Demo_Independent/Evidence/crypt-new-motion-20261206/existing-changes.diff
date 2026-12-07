@@ -1,0 +1,2868 @@
+--- before/VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptChapter.cs
++++ after/VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptChapter.cs
+@@ -45,9 +45,12 @@
+         public string NavigationNotice => Time.unscaledTime<navigationNoticeUntil?navigationNotice:null;
+         public string InterruptNotice => Time.time < interruptNoticeUntil
+             ? (doubleBreak ? "SHIELD SHATTERED / RITUAL INTERRUPTED" : "RITUAL INTERRUPTED — source silenced") : null;
+-        public bool CanBeginAction => !DemoGameplayGate.InputBlocked && health && !health.IsDead && !BlocksActions && movement && !movement.IsDodging;
+-        bool CanRequestAction => !SessionBlocked && !DemoGameplayGate.InputBlocked && health && !health.IsDead && !menu && !ModalOpen && !EvidenceInspection.IsOpen && movement && !movement.IsDodging && (string.IsNullOrEmpty(Action) || Action=="Basic Attack");
++        public bool CanBeginAction => CombatActionReady && !DemoGameplayGate.InputBlocked && health && !health.IsDead && !BlocksActions && movement && !movement.IsDodging;
++        bool CanRequestAction => CombatActionReady && !SessionBlocked && !DemoGameplayGate.InputBlocked && health && !health.IsDead && !menu && !ModalOpen && !EvidenceInspection.IsOpen && movement && !movement.IsDodging && (string.IsNullOrEmpty(Action) || Action=="Basic Attack");
+         public bool BasicAttackPending => Action=="Basic Attack" && !released;
++        public bool CombatActionReady => !GetComponent<CryptCombatDriver>() || GetComponent<CryptCombatDriver>().ChapterActionReady;
++        public bool InspectingMotion {get;private set;}
++        public void SetMotionInspection(bool value){InspectingMotion=value;ApplyPause();}
+         float presentationProgress=-1;
+         public float ActionProgress => string.IsNullOrEmpty(Action)?0:Action=="Infection" && presentationProgress>=0?presentationProgress:Mathf.Clamp01((Time.time-actionStarted)/Mathf.Max(.01f,actionDuration));
+         public bool BlocksActions => SessionBlocked || DemoGameplayGate.WorldBlocked || !string.IsNullOrEmpty(Action) || ModalOpen || menu || EvidenceInspection.IsOpen;
+@@ -122,6 +125,7 @@
+         }
+         void BeginAction(string name, float release, float duration)
+         {
++            GetComponent<CryptCombatDriver>()?.SuspendForChapter();
+             ClearBurstAim();
+             if(name=="Basic Attack" || name=="Hit") {if(agent.isOnNavMesh && agent.hasPath)agent.ResetPath();}
+             else movement.TakeManualControl();
+@@ -210,12 +214,13 @@
+         }
+         public void OnPlayerDamaged()
+         {
+-            if (health.IsDead) { if(setPieces)setPieces.ResetTransient();ClearBurstAim();Action = null;basicTarget=null; menu = false; CloseModal(); Notice = "Defeated. Press R to return to the checkpoint.";return; }
++            if (health.IsDead) { if(setPieces)setPieces.ResetTransient();ClearBurstAim();Action = null;basicTarget=null; menu = false; CloseModal(); Notice = GetComponent<CryptCombatDriver>()?"Defeated. Press Enter to return to the checkpoint.":"Defeated. Press R to return to the checkpoint.";return; }
+             if(Action=="Infection")return;
++            if(GetComponent<CryptCombatDriver>()){ClearBurstAim();Action=null;basicTarget=null;return;}
+             if(!released && !string.IsNullOrEmpty(Action))Notice="Interrupted before release. No resource cost.";
+             basicTarget=null;BeginAction("Hit",.18f,.18f);
+         }
+-        public void TickHealthInput() { if (!SessionBlocked && !DemoGameplayGate.InputBlocked && health.IsDead && Input.GetKeyDown(KeyCode.R)) Retry(); }
++        public void TickHealthInput() { if (!SessionBlocked && !DemoGameplayGate.InputBlocked && health.IsDead && Input.GetKeyDown(GetComponent<CryptCombatDriver>()?KeyCode.Return:KeyCode.R)) Retry(); }
+         public void Interact(string id)
+         {
+             if (!CanBeginAction) return;
+@@ -358,6 +363,7 @@
+             if (setPieces) setPieces.ResetTransient(true);
+             SyncPresentationStore();
+             health.RestoreChapterHealth(progress.savedHP);movement.ResetAfterFailure();
++            GetComponent<CryptCombatDriver>()?.HealthRestored(health.Health,true);
+             burstReadyAt=regenerationReadyAt=0;navigationNoticeUntil=interruptNoticeUntil=0;
+             ApplyWorld();RestoreSavedLocation();
+             Notice=SaveRecoveryRequired?"Your normal save could not be read.":"Normal play save restored.";
+@@ -365,7 +371,7 @@
+         }
+         public void Warp(Vector3 point)
+         {
+-            if (NavMesh.SamplePosition(point,out var sample,3,NavMesh.AllAreas)) agent.Warp(sample.position);
++            if (NavMesh.SamplePosition(point,out var sample,3,NavMesh.AllAreas)){agent.Warp(sample.position);GetComponent<CryptCombatDriver>()?.Teleport(sample.position);}
+         }
+         public void RestoreSavedLocation()
+         {
+@@ -421,7 +427,8 @@
+         }
+         void ApplyPause()
+         {
+-            bool paused=menu || ModalOpen || SessionBlocked;
++            bool paused=menu || ModalOpen || SessionBlocked || InspectingMotion;
++            if(paused)GetComponent<CryptCombatDriver>()?.PauseImmediately();
+             if(paused && !ownsPause && !DemoPresentation.Active){previousTimeScale=Time.timeScale;ownsPause=true;Time.timeScale=0;}
+             else if(!paused && ownsPause){ownsPause=false;Time.timeScale=previousTimeScale;}
+         }
+@@ -490,7 +497,7 @@
+             if(ritual && ritual.Warning){GUI.color=new Color(1,.38f,.28f);GUI.Label(new Rect(490,113,580,45),"RITUAL PULSE — leave the marked ground",textStyle);GUI.color=Color.white;}
+             if(Action=="Infection"){GUI.color=new Color(.18f,.015f,.025f,Mathf.Sin(ActionProgress*Mathf.PI)*.25f);GUI.DrawTexture(new Rect(0,0,1440,900),Texture2D.whiteTexture);GUI.color=Color.white;}
+             if(menu) DrawPreparation();
+-            if(health.IsDead) { Panel(new Rect(410,320,620,165)); GUI.Label(new Rect(450,350,550,50),"THE CRYPT CLAIMED YOU",titleStyle); if(GUI.Button(new Rect(450,420,530,42),"Return to checkpoint / R"))Retry(); }
++            if(health.IsDead) { Panel(new Rect(410,320,620,165)); GUI.Label(new Rect(450,350,550,50),"THE CRYPT CLAIMED YOU",titleStyle); if(GUI.Button(new Rect(450,420,530,42),GetComponent<CryptCombatDriver>()?"Return to checkpoint / Enter":"Return to checkpoint / R"))Retry(); }
+             if(ModalOpen)
+             {
+                 GUI.color=new Color(.15f,.15f,.18f,1); if(backdrop) GUI.DrawTexture(new Rect(0,0,1440,900),backdrop,ScaleMode.StretchToFill); GUI.color=Color.white;
+--- before/VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptChapter.Input.cs
++++ after/VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptChapter.Input.cs
+@@ -29,6 +29,7 @@
+         public bool IsHudPoint(Vector2 point)
+         {
+             var gui = new Vector2(point.x * 1440 / Screen.width, (Screen.height - point.y) * 900 / Screen.height);
++            if(GetComponent<CryptCombatDriver>() && new Rect(24,610,430,90).Contains(gui))return true;
+             return (!string.IsNullOrEmpty(SaveNotice) && SaveNoticeHud.Contains(gui)) || ChapterHud.Contains(gui) || ObjectiveHud.Contains(gui) || StatusHud.Contains(gui)
+                 || (ShowPreparationButton && PreparationButton.Contains(gui))
+                 || (ShowGuardianHud && GuardianHud.Contains(gui))
+@@ -42,6 +43,8 @@
+ #else
+             inputFrame=CryptInputFrame.Read();
+ #endif
++            var combat=GetComponent<CryptCombatDriver>();
++            if(combat){combat.ProcessInput(inputFrame);return;}
+             if(health.IsDead)return;
+             if(inputFrame.Escape){if(ModalOpen)CloseModal();else TogglePreparation();return;}
+             if(!CanRequestAction)return;
+--- before/VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptChapter.Interaction.cs
++++ after/VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptChapter.Interaction.cs
+@@ -50,6 +50,7 @@
+         }
+         void DrawInteractionHint()
+         {
++            if(GetComponent<CryptCombatDriver>())return; // New controller draws its E interaction prompt.
+             if(!CanRequestAction || menu || ModalOpen || DemoGameplayGate.InputBlocked || EvidenceInspection.IsOpen || inputFrame.PointerOverUI)return;
+             string hint=InteractionHintAt(Input.mousePosition);if(string.IsNullOrEmpty(hint))return;
+             if(interactionHintStyle==null)interactionHintStyle=new GUIStyle(GUI.skin.label){fontSize=17,alignment=TextAnchor.MiddleCenter,wordWrap=true};
+--- before/VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptChapter.Persistence.cs
++++ after/VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptChapter.Persistence.cs
+@@ -152,6 +152,7 @@
+             burstReadyAt=regenerationReadyAt=0;navigationNoticeUntil=interruptNoticeUntil=0;
+             if(setPieces)setPieces.ResetTransient(true);
+             health.RestoreChapterHealth(progress.savedHP);movement.ResetAfterFailure();
++            GetComponent<CryptCombatDriver>()?.HealthRestored(health.Health,true);
+             SyncPresentationStore();ApplyWorld();RestoreSavedLocation();
+             Notice=ProgressNotice();ApplyPause();DemoGameplayGate.DrainInput();
+         }
+--- before/VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptChapter.Skills.cs
++++ after/VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptChapter.Skills.cs
+@@ -24,6 +24,7 @@
+             if(!health || health.IsDead)return State(false,"DEFEATED","Return to the checkpoint before using a skill.");
+             if(SessionBlocked || DemoGameplayGate.InputBlocked || menu || ModalOpen || EvidenceInspection.IsOpen)return State(false,"PAUSED","Resume play before using a skill.");
+             if(movement && movement.IsDodging)return State(false,"DODGING","Finish Dodge before starting another action.");
++            if(!CombatActionReady)return State(false,"BUSY","Finish or cancel the current sword action first.");
+             if(!string.IsNullOrEmpty(Action) && Action!="Basic Attack")
+             {
+                 string own=burst?"Blood Burst":blood?"Regeneration":"Potion";
+@@ -57,7 +58,7 @@
+             }
+             else
+             {
+-                GUI.Label(new Rect(310,807,530,57),"Left click  Move / Attack / Investigate\nWASD  Move     Space  Dodge",textStyle);
++                GUI.Label(new Rect(310,807,530,57),"WASD Move / LMB Attack / E Investigate\nWASD  Move     Space  Dodge",textStyle);
+                 DrawSkillCard(new Rect(1048,800,172,65),GetSkillStatus(CryptSkill.Potion));
+             }
+         }
+--- before/VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptCinematics.cs
++++ after/VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptCinematics.cs
+@@ -109,7 +109,7 @@
+             if(!Presenter || DemoPresentation.Active || Time.timeScale<=0 || (!replay && HasSeen(kind)))return false;
+             view=GetComponent<Camera>();cutaway=GetComponent<CryptCameraCutaway>();
+             actorPosition=chapter.transform.position;actorRotation=chapter.transform.rotation;originalFov=view.fieldOfView;
+-            normalOffset=GetComponent<DemoCamera>().offset;
++            normalOffset=chapter.GetComponent<CryptCombatDriver>()?view.transform.position-chapter.transform.position:GetComponent<DemoCamera>().offset;
+             actorAnimator=chapter.GetComponentInChildren<Animator>();guardianAnimator=chapter.elite?chapter.elite.animator:null;
+             if(chapter.elite){guardianPosition=chapter.elite.transform.position;guardianRotation=chapter.elite.transform.rotation;}
+             if(actorAnimator){actorMode=actorAnimator.updateMode;actorSpeed=actorAnimator.speed;}
+@@ -173,7 +173,7 @@
+                 else
+                 {
+                     float t=Smooth((seconds-6)/3);var point=Vector3.Lerp(actorPosition-Vector3.forward*1.4f,actorPosition,t);
+-                    chapter.GetComponent<NavMeshAgent>().Warp(point);chapter.transform.rotation=Quaternion.LookRotation(Vector3.forward);
++                    chapter.Warp(point);chapter.transform.rotation=Quaternion.LookRotation(Vector3.forward);
+                     chapter.GetComponent<HunterGameplayAnimator>()?.SetState(t<.98f?"Walk":"Idle");
+                     Frame(point+Vector3.up*.5f*(1-t),Vector3.Lerp(new Vector3(0,9,-9.9f),normalOffset,t),Mathf.Lerp(46,originalFov,t));
+                     Presenter.Subtitle="";
+@@ -253,7 +253,7 @@
+             if(performance)performance.End();
+             if(chapter)
+             {
+-                chapter.GetComponent<NavMeshAgent>().Warp(actorPosition);
++                chapter.Warp(actorPosition);
+                 chapter.transform.rotation=actorRotation;
+                 chapter.GetComponent<HunterGameplayAnimator>()?.SetState("Idle");
+                 if(chapter.elite){var agent=chapter.elite.GetComponent<NavMeshAgent>();if(agent.enabled && agent.isOnNavMesh)agent.Warp(guardianPosition);Vector3 facing=actorPosition-guardianPosition;facing.y=0;chapter.elite.transform.rotation=facePlayer && facing.sqrMagnitude>.01f?Quaternion.LookRotation(facing):guardianRotation;}
+--- before/VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptElite.cs
++++ after/VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptElite.cs
+@@ -36,7 +36,7 @@
+         void Update()
+         {
+             if(!chapter || !player) { Cache(); return; }
+-            if(chapter.SessionBlocked || DemoGameplayGate.WorldBlocked || !chapter.progress.InCombat || player.IsDead || EvidenceInspection.IsOpen || chapter.ModalOpen || chapter.PreparationOpen)
++            if(chapter.InspectingMotion || chapter.SessionBlocked || DemoGameplayGate.WorldBlocked || !chapter.progress.InCombat || player.IsDead || EvidenceInspection.IsOpen || chapter.ModalOpen || chapter.PreparationOpen)
+             { if(agent.isOnNavMesh)agent.isStopped=true; return; }
+             if(!body.IsAlive || !agent.isOnNavMesh)return;
+             if(shield)shield.SetActive(Shielded);
+@@ -50,6 +50,7 @@
+                     {
+                         bool blocked=Physics.Linecast(HeavyOrigin+Vector3.up,player.transform.position+Vector3.up,out var hit);
+                         if(!blocked || hit.collider.GetComponent<DemoHealth>())player.TakeDamage(18);
++                        if(AttackState=="Parried")return;
+                     }
+                     attacking=false;ClearHeavyWarning();readyAt=Time.time+1.4f;idlePoseAt=Time.time+.65f;AttackState="Recovery";
+                     SetAttackPose(.3f);
+@@ -102,6 +103,12 @@
+             if(!Shielded)Damage(amount);
+             else CryptEffects.Spark(transform.position+Vector3.up);
+         }
++        public void Parried()
++        {
++            attacking=false;ClearHeavyWarning();readyAt=Time.time+1.1f;idlePoseAt=Time.time+.5f;AttackState="Parried";
++            if(agent && agent.isOnNavMesh)agent.isStopped=true;
++            if(animator){animator.speed=1;animator.CrossFadeInFixedTime("Hit",.06f);}
++        }
+         public bool ReceiveBurst(int amount)
+         {
+             if(!chapter.progress.InCombat || !body.IsAlive)return false;
+--- before/VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptInfectionPerformance.cs
++++ after/VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptInfectionPerformance.cs
+@@ -21,7 +21,8 @@
+             // Interaction is a shared locomotion-capable clip. Keep the planted idle base
+             // and author the infection on top, without changing the shared controller.
+             GetComponent<HunterGameplayAnimator>()?.SetState("Idle");
+-            animator.Play("Idle",0,0);animator.Update(0);
++            var combat=GetComponent<CryptCombatDriver>();
++            if(combat)combat.Fighter.EvaluateVisual(0);else{animator.Play("Idle",0,0);animator.Update(0);}
+             spine=animator.GetBoneTransform(HumanBodyBones.Spine);chest=animator.GetBoneTransform(HumanBodyBones.Chest);head=animator.GetBoneTransform(HumanBodyBones.Head);
+             leftUpper=animator.GetBoneTransform(HumanBodyBones.LeftUpperArm);leftLower=animator.GetBoneTransform(HumanBodyBones.LeftLowerArm);leftHand=animator.GetBoneTransform(HumanBodyBones.LeftHand);
+             rightUpper=animator.GetBoneTransform(HumanBodyBones.RightUpperArm);rightLower=animator.GetBoneTransform(HumanBodyBones.RightLowerArm);rightHand=animator.GetBoneTransform(HumanBodyBones.RightHand);
+--- before/VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptInputFrame.cs
++++ after/VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptInputFrame.cs
+@@ -7,6 +7,9 @@
+     {
+         public Vector2 Move,Pointer;
+         public bool Click,Burst,Potion,Regenerate,Absorb,Dodge,Escape,PointerOverUI;
++        public bool Sprint,Guard,Combo,Equip,Interact,Tab,Lock,Recenter,Inspect;
++        public Vector2 Look;
++        public float Wheel;
+         public static CryptInputFrame Read()
+         {
+             return new CryptInputFrame
+@@ -14,6 +17,10 @@
+                 Move=new Vector2(Input.GetAxisRaw("Horizontal"),Input.GetAxisRaw("Vertical")),Pointer=Input.mousePosition,
+                 Click=Input.GetMouseButtonDown(0),Burst=Input.GetKeyDown(KeyCode.Q),Potion=Input.GetKeyDown(KeyCode.Alpha1),
+                 Regenerate=Input.GetKeyDown(KeyCode.Alpha2),Absorb=Input.GetKey(KeyCode.E),Dodge=Input.GetKeyDown(KeyCode.Space),Escape=Input.GetKeyDown(KeyCode.Escape),
++                Sprint=Input.GetKey(KeyCode.LeftShift),Guard=Input.GetMouseButton(1),Combo=Input.GetKeyDown(KeyCode.R),Equip=Input.GetKeyDown(KeyCode.F),
++                Interact=Input.GetKeyDown(KeyCode.E),Tab=Input.GetKeyDown(KeyCode.Tab),Lock=Input.GetMouseButtonDown(2),Recenter=Input.GetKeyDown(KeyCode.V),
++                Look=new Vector2(Input.GetAxis("Mouse X"),Input.GetAxis("Mouse Y")),Wheel=Input.mouseScrollDelta.y,
++                Inspect=Input.GetKeyDown(KeyCode.F8),
+                 PointerOverUI=EventSystem.current!=null && EventSystem.current.IsPointerOverGameObject()
+             };
+         }
+--- before/VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptRitualPulse.cs
++++ after/VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptRitualPulse.cs
+@@ -37,7 +37,7 @@
+         }
+         void Update()
+         {
+-            if(DemoGameplayGate.WorldBlocked || chapter && chapter.SessionBlocked)return;
++            if(DemoGameplayGate.WorldBlocked || chapter && (chapter.SessionBlocked || chapter.InspectingMotion))return;
+             if(!chapter || !chapter.progress.InCombat || chapter.GetComponent<DemoHealth>().IsDead)
+             {CancelVisual();Warning=false;return;}
+             if(chapter.ModalOpen || EvidenceInspection.IsOpen || chapter.PreparationOpen)return;
+@@ -49,7 +49,7 @@
+                     CryptEffects.Burst(Target,new Color(.85f,.04f,.12f),radius);
+                     chapter.GetComponent<CryptSoundscape>()?.Cue("pulse");
+                     Vector3 delta=chapter.transform.position-Target;delta.y=0;
+-                    if(delta.magnitude<=radius)chapter.GetComponent<DemoHealth>().TakeDamage(damage);
++                    if(delta.magnitude<=radius)chapter.GetComponent<DemoHealth>().TakeDamage(damage,true);
+                     nextAt=Time.time+interval;
+                 }
+             }
+--- before/VampireHunter_Demo_Independent/Assets/Crypt/Generated/Crypt_04_05.unity
++++ after/VampireHunter_Demo_Independent/Assets/Crypt/Generated/Crypt_04_05.unity
+@@ -738,6 +738,38 @@
+   m_PrefabAsset: {fileID: 0}
+   m_GameObject: {fileID: 10976021}
+   m_Mesh: {fileID: 4300000, guid: 0fa61d3ada72378478e28a31017e095b, type: 2}
++--- !u!1 &11797025
++GameObject:
++  m_ObjectHideFlags: 0
++  m_CorrespondingSourceObject: {fileID: 0}
++  m_PrefabInstance: {fileID: 0}
++  m_PrefabAsset: {fileID: 0}
++  serializedVersion: 6
++  m_Component:
++  - component: {fileID: 11797026}
++  m_Layer: 9
++  m_Name: RightLeg
++  m_TagString: Untagged
++  m_Icon: {fileID: 0}
++  m_NavMeshLayer: 0
++  m_StaticEditorFlags: 0
++  m_IsActive: 1
++--- !u!4 &11797026
++Transform:
++  m_ObjectHideFlags: 0
++  m_CorrespondingSourceObject: {fileID: 0}
++  m_PrefabInstance: {fileID: 0}
++  m_PrefabAsset: {fileID: 0}
++  m_GameObject: {fileID: 11797025}
++  serializedVersion: 2
++  m_LocalRotation: {x: 0.4388366, y: 0.0759722, z: 0.07097947, w: 0.8925316}
++  m_LocalPosition: {x: 0.0000014975755, y: 0.3870812, z: -0.00000019371554}
++  m_LocalScale: {x: 0.9999998, y: 0.9999999, z: 0.99999976}
++  m_ConstrainProportionsScale: 0
++  m_Children:
++  - {fileID: 2045438347}
++  m_Father: {fileID: 1507497654}
++  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+ --- !u!1 &12041422
+ GameObject:
+   m_ObjectHideFlags: 0
+@@ -1465,7 +1497,7 @@
+   - component: {fileID: 36280885}
+   - component: {fileID: 36280884}
+   - component: {fileID: 36280883}
+-  m_Layer: 0
++  m_Layer: 8
+   m_Name: Crypt wall
+   m_TagString: Untagged
+   m_Icon: {fileID: 0}
+@@ -1899,10 +1931,45 @@
+     serializedVersion: 3
+     m_TransformParent: {fileID: 0}
+     m_Modifications:
++    - target: {fileID: 675755097447314659, guid: ed65843e1c2774573bbc62be61f09586,
++        type: 3}
++      propertyPath: animator
++      value: 
++      objectReference: {fileID: 102678800}
++    - target: {fileID: 675755097447314659, guid: ed65843e1c2774573bbc62be61f09586,
++        type: 3}
++      propertyPath: m_Enabled
++      value: 0
++      objectReference: {fileID: 0}
+     - target: {fileID: 874315793683539877, guid: ed65843e1c2774573bbc62be61f09586,
+         type: 3}
+       propertyPath: m_Name
+       value: "Hunter \u2014 Crypt chapter"
++      objectReference: {fileID: 0}
++    - target: {fileID: 874315793683539877, guid: ed65843e1c2774573bbc62be61f09586,
++        type: 3}
++      propertyPath: m_Layer
++      value: 9
++      objectReference: {fileID: 0}
++    - target: {fileID: 2326030619167494971, guid: ed65843e1c2774573bbc62be61f09586,
++        type: 3}
++      propertyPath: m_IsActive
++      value: 0
++      objectReference: {fileID: 0}
++    - target: {fileID: 3858039529281907749, guid: ed65843e1c2774573bbc62be61f09586,
++        type: 3}
++      propertyPath: m_Enabled
++      value: 0
++      objectReference: {fileID: 0}
++    - target: {fileID: 3858039529281907749, guid: ed65843e1c2774573bbc62be61f09586,
++        type: 3}
++      propertyPath: groundMask.m_Bits
++      value: 256
++      objectReference: {fileID: 0}
++    - target: {fileID: 4107863939971164106, guid: ed65843e1c2774573bbc62be61f09586,
++        type: 3}
++      propertyPath: m_Enabled
++      value: 0
+       objectReference: {fileID: 0}
+     - target: {fileID: 4644672459984228122, guid: ed65843e1c2774573bbc62be61f09586,
+         type: 3}
+@@ -1963,7 +2030,15 @@
+     m_RemovedGameObjects:
+     - {fileID: 6466447433270436114, guid: ed65843e1c2774573bbc62be61f09586, type: 3}
+     - {fileID: 2675514293119237553, guid: ed65843e1c2774573bbc62be61f09586, type: 3}
+-    m_AddedGameObjects: []
++    m_AddedGameObjects:
++    - targetCorrespondingSourceObject: {fileID: 5197930252537826378, guid: ed65843e1c2774573bbc62be61f09586,
++        type: 3}
++      insertIndex: -1
++      addedObject: {fileID: 102678799}
++    - targetCorrespondingSourceObject: {fileID: 5197930252537826378, guid: ed65843e1c2774573bbc62be61f09586,
++        type: 3}
++      insertIndex: -1
++      addedObject: {fileID: 782665656}
+     m_AddedComponents:
+     - targetCorrespondingSourceObject: {fileID: 874315793683539877, guid: ed65843e1c2774573bbc62be61f09586,
+         type: 3}
+@@ -1993,6 +2068,26 @@
+         type: 3}
+       insertIndex: -1
+       addedObject: {fileID: 45714162}
++    - targetCorrespondingSourceObject: {fileID: 874315793683539877, guid: ed65843e1c2774573bbc62be61f09586,
++        type: 3}
++      insertIndex: -1
++      addedObject: {fileID: 45714171}
++    - targetCorrespondingSourceObject: {fileID: 874315793683539877, guid: ed65843e1c2774573bbc62be61f09586,
++        type: 3}
++      insertIndex: -1
++      addedObject: {fileID: 45714169}
++    - targetCorrespondingSourceObject: {fileID: 874315793683539877, guid: ed65843e1c2774573bbc62be61f09586,
++        type: 3}
++      insertIndex: -1
++      addedObject: {fileID: 45714167}
++    - targetCorrespondingSourceObject: {fileID: 874315793683539877, guid: ed65843e1c2774573bbc62be61f09586,
++        type: 3}
++      insertIndex: -1
++      addedObject: {fileID: 45714168}
++    - targetCorrespondingSourceObject: {fileID: 874315793683539877, guid: ed65843e1c2774573bbc62be61f09586,
++        type: 3}
++      insertIndex: -1
++      addedObject: {fileID: 45714170}
+   m_SourcePrefab: {fileID: 100100000, guid: ed65843e1c2774573bbc62be61f09586, type: 3}
+ --- !u!4 &45714158 stripped
+ Transform:
+@@ -2156,6 +2251,336 @@
+   m_Script: {fileID: 11500000, guid: d14e536e22544175b36ccadf694dd780, type: 3}
+   m_Name: 
+   m_EditorClassIdentifier: 
++--- !u!114 &45714167
++MonoBehaviour:
++  m_ObjectHideFlags: 0
++  m_CorrespondingSourceObject: {fileID: 0}
++  m_PrefabInstance: {fileID: 0}
++  m_PrefabAsset: {fileID: 0}
++  m_GameObject: {fileID: 45714159}
++  m_Enabled: 1
++  m_EditorHideFlags: 0
++  m_Script: {fileID: 11500000, guid: 24e5b45ba45f5af89f128ef09cff5997, type: 3}
++  m_Name: 
++  m_EditorClassIdentifier: 
++  player: 1
++  kind: 0
++  label: Hunter
++  motion: {fileID: 45714171}
++  weapon: {fileID: 45714169}
++  body: {fileID: 45714168}
++  attacks:
++  - id: light0
++    motion: Sword Attack
++    from: 0
++    to: 1
++    speed: 1.35
++    cost: 22
++    damage: 32
++    recovery: 0.92
++    cooldown: 0
++    heavy: 1
++    unblockable: 0
++    reach: 1.7
++    windows:
++    - from: 0.18586956
++      to: 0.35086957
++      limb: 18
++      contact: {fileID: 0}
++    cancelWindows: []
++  - id: light1
++    motion: Sword Attack
++    from: 1
++    to: 0
++    speed: 1.35
++    cost: 22
++    damage: 32
++    recovery: 0.92
++    cooldown: 0
++    heavy: 1
++    unblockable: 0
++    reach: 1.7
++    windows:
++    - from: 0.64913046
++      to: 0.8141304
++      limb: 18
++      contact: {fileID: 0}
++    cancelWindows: []
++  - id: special
++    motion: Mixamo Sword Combo
++    from: 0
++    to: 1
++    speed: 1
++    cost: 36
++    damage: 24
++    recovery: 0.78
++    cooldown: 5
++    heavy: 1
++    unblockable: 0
++    reach: 1.7
++    windows:
++    - from: 0.12908164
++      to: 0.29408163
++      limb: 18
++      contact: {fileID: 0}
++    - from: 0.32806122
++      to: 0.4930612
++      limb: 18
++      contact: {fileID: 0}
++    - from: 0.5882653
++      to: 0.75326526
++      limb: 18
++      contact: {fileID: 0}
++    cancelWindows:
++    - {x: 0.29808164, y: 0.32406121}
++    - {x: 0.49706122, y: 0.5842653}
++  idle: Sword Stance
++  walk: Walk
++  run: Run
++  hit: Hit
++  stagger: Hit
++  death: Mixamo Sword Death
++  intro: 
++  maxHealth: 100
++  health: 0
++  stamina: 100
++  arena: {fileID: 1953927999}
++  moveInput: {x: 0, y: 0, z: 0}
++  sprint: 0
++  target: {fileID: 0}
++  guardStyle: 0
++  hasControl: 1
++  beast: {fileID: 0}
++--- !u!143 &45714168
++CharacterController:
++  m_ObjectHideFlags: 0
++  m_CorrespondingSourceObject: {fileID: 0}
++  m_PrefabInstance: {fileID: 0}
++  m_PrefabAsset: {fileID: 0}
++  m_GameObject: {fileID: 45714159}
++  m_Material: {fileID: 0}
++  m_IncludeLayers:
++    serializedVersion: 2
++    m_Bits: 0
++  m_ExcludeLayers:
++    serializedVersion: 2
++    m_Bits: 0
++  m_LayerOverridePriority: 0
++  m_IsTrigger: 0
++  m_ProvidesContacts: 0
++  m_Enabled: 1
++  serializedVersion: 3
++  m_Height: 1.8
++  m_Radius: 0.32
++  m_SlopeLimit: 45
++  m_StepOffset: 0.25
++  m_SkinWidth: 0.025
++  m_MinMoveDistance: 0.001
++  m_Center: {x: 0, y: 0.9, z: 0}
++--- !u!114 &45714169
++MonoBehaviour:
++  m_ObjectHideFlags: 0
++  m_CorrespondingSourceObject: {fileID: 0}
++  m_PrefabInstance: {fileID: 0}
++  m_PrefabAsset: {fileID: 0}
++  m_GameObject: {fileID: 45714159}
++  m_Enabled: 1
++  m_EditorHideFlags: 0
++  m_Script: {fileID: 11500000, guid: 241bb389cd195137be973c4fc06e2cd1, type: 3}
++  m_Name: 
++  m_EditorClassIdentifier: 
++  motion: {fileID: 45714171}
++  hand: {fileID: 1426278359}
++  socket: {fileID: 167051446}
++  sword: {fileID: 1118346748}
++  skin: {fileID: 51110962}
++  gripShape: 0
++  equipped: 0
++  carryOffset: {x: -0.025, y: -0.065, z: 0.13}
++--- !u!114 &45714170
++MonoBehaviour:
++  m_ObjectHideFlags: 0
++  m_CorrespondingSourceObject: {fileID: 0}
++  m_PrefabInstance: {fileID: 0}
++  m_PrefabAsset: {fileID: 0}
++  m_GameObject: {fileID: 45714159}
++  m_Enabled: 1
++  m_EditorHideFlags: 0
++  m_Script: {fileID: 11500000, guid: 169cdd5ce86253d4aa47e3d455554f0d, type: 3}
++  m_Name: 
++  m_EditorClassIdentifier: 
++  Fighter: {fileID: 45714167}
++  Arena: {fileID: 1953927999}
++  Chapter: {fileID: 45714160}
++  Automated: 0
++--- !u!114 &45714171
++MonoBehaviour:
++  m_ObjectHideFlags: 0
++  m_CorrespondingSourceObject: {fileID: 0}
++  m_PrefabInstance: {fileID: 0}
++  m_PrefabAsset: {fileID: 0}
++  m_GameObject: {fileID: 45714159}
++  m_Enabled: 1
++  m_EditorHideFlags: 0
++  m_Script: {fileID: 11500000, guid: 59a289c41cdd5d74a3eb0038798334a1, type: 3}
++  m_Name: 
++  m_EditorClassIdentifier: 
++  actor: {fileID: 102678800}
++  library:
++  - key: Idle
++    clip: {fileID: 7400000, guid: d1e0b158dc7c34204b76ed05b961cf19, type: 2}
++    loop: 1
++  - key: Walk
++    clip: {fileID: 7400000, guid: 8fe43ec100cdc49a9be0999ba929cd44, type: 2}
++    loop: 1
++  - key: Run
++    clip: {fileID: 7400000, guid: 0b5b4486ad87a4cffbafcfbdb60dda79, type: 2}
++    loop: 1
++  - key: Sword Attack
++    clip: {fileID: 7400000, guid: 15091e4533a2d4a35b8c784c3d023a84, type: 2}
++    loop: 0
++  - key: Roll
++    clip: {fileID: 7400000, guid: d3287bc94be9c456988f81987a442926, type: 2}
++    loop: 0
++  - key: Sword Combo
++    clip: {fileID: -675539586928324132, guid: 7fc128a6a6e064626974a1faf088a591, type: 3}
++    loop: 0
++  - key: Sword Block
++    clip: {fileID: -203655887218126122, guid: aa3be97e7fb664c199f5a9de7b3db85f, type: 3}
++    loop: 0
++  - key: Light Slash A
++    clip: {fileID: -675539586928324132, guid: 528ed03f6a50049549498600bae5ac0a, type: 3}
++    loop: 0
++  - key: Light Slash Recovery
++    clip: {fileID: -675539586928324132, guid: 107b0b27cb05b4c4bb7a89855d029cea, type: 3}
++    loop: 0
++  - key: Sword Stance
++    clip: {fileID: -675539586928324132, guid: e1cdd639ace674cf492ea44da7eb6e70, type: 3}
++    loop: 1
++  - key: Mixamo Sword Combo
++    clip: {fileID: -203655887218126122, guid: a29e8a7ec676243cebe6d075bcaf011c, type: 3}
++    loop: 0
++  - key: Mixamo Sword Death
++    clip: {fileID: -203655887218126122, guid: 375c765d695c24a3e96856ff6043c14e, type: 3}
++    loop: 0
++  - key: Mixamo Draw Sword
++    clip: {fileID: -203655887218126122, guid: fb7144a4c7b0549e686b4161561249ed, type: 3}
++    loop: 0
++  - key: Mixamo Sheathe Sword
++    clip: {fileID: -203655887218126122, guid: 34b3fd5cdd02b4999a59020f3f6d95c0, type: 3}
++    loop: 0
++  - key: Hit
++    clip: {fileID: 7400000, guid: 9935a372cd9f24d71b96c4585045fd15, type: 2}
++    loop: 0
++--- !u!1 &51110961
++GameObject:
++  m_ObjectHideFlags: 0
++  m_CorrespondingSourceObject: {fileID: 0}
++  m_PrefabInstance: {fileID: 0}
++  m_PrefabAsset: {fileID: 0}
++  serializedVersion: 6
++  m_Component:
++  - component: {fileID: 51110963}
++  - component: {fileID: 51110962}
++  m_Layer: 9
++  m_Name: char1
++  m_TagString: Untagged
++  m_Icon: {fileID: 0}
++  m_NavMeshLayer: 0
++  m_StaticEditorFlags: 0
++  m_IsActive: 1
++--- !u!137 &51110962
++SkinnedMeshRenderer:
++  m_ObjectHideFlags: 0
++  m_CorrespondingSourceObject: {fileID: 0}
++  m_PrefabInstance: {fileID: 0}
++  m_PrefabAsset: {fileID: 0}
++  m_GameObject: {fileID: 51110961}
++  m_Enabled: 1
++  m_CastShadows: 1
++  m_ReceiveShadows: 1
++  m_DynamicOccludee: 1
++  m_StaticShadowCaster: 0
++  m_MotionVectors: 1
++  m_LightProbeUsage: 1
++  m_ReflectionProbeUsage: 1
++  m_RayTracingMode: 3
++  m_RayTraceProcedural: 0
++  m_RenderingLayerMask: 1
++  m_RendererPriority: 0
++  m_Materials:
++  - {fileID: 2100000, guid: 3430b2d479ff54b148fc615d2cac1dcb, type: 2}
++  m_StaticBatchInfo:
++    firstSubMesh: 0
++    subMeshCount: 0
++  m_StaticBatchRoot: {fileID: 0}
++  m_ProbeAnchor: {fileID: 0}
++  m_LightProbeVolumeOverride: {fileID: 0}
++  m_ScaleInLightmap: 1
++  m_ReceiveGI: 1
++  m_PreserveUVs: 0
++  m_IgnoreNormalsForChartDetection: 0
++  m_ImportantGI: 0
++  m_StitchLightmapSeams: 1
++  m_SelectedEditorRenderState: 3
++  m_MinimumChartSize: 4
++  m_AutoUVMaxDistance: 0.5
++  m_AutoUVMaxAngle: 89
++  m_LightmapParameters: {fileID: 0}
++  m_SortingLayerID: 0
++  m_SortingLayer: 0
++  m_SortingOrder: 0
++  serializedVersion: 2
++  m_Quality: 0
++  m_UpdateWhenOffscreen: 1
++  m_SkinnedMotionVectors: 1
++  m_Mesh: {fileID: 4300000, guid: 344eec62b03ce4685a78a3217e4e1516, type: 2}
++  m_Bones:
++  - {fileID: 420103065}
++  - {fileID: 1760188687}
++  - {fileID: 1695028261}
++  - {fileID: 1158525871}
++  - {fileID: 1795535358}
++  - {fileID: 1507497654}
++  - {fileID: 11797026}
++  - {fileID: 2045438347}
++  - {fileID: 350540083}
++  - {fileID: 745450274}
++  - {fileID: 846822342}
++  - {fileID: 745021806}
++  - {fileID: 1587336660}
++  - {fileID: 233996149}
++  - {fileID: 2043476086}
++  - {fileID: 72276245}
++  - {fileID: 1011744288}
++  - {fileID: 945394299}
++  - {fileID: 244215351}
++  - {fileID: 648266506}
++  - {fileID: 1712083862}
++  - {fileID: 507843714}
++  - {fileID: 883131608}
++  - {fileID: 1426278359}
++  m_BlendShapeWeights: []
++  m_RootBone: {fileID: 420103065}
++  m_AABB:
++    m_Center: {x: 0.009106636, y: -0.15576005, z: 0.07153353}
++    m_Extent: {x: 0.46661937, y: 0.96626174, z: 0.37617552}
++  m_DirtyAABB: 0
++--- !u!4 &51110963
++Transform:
++  m_ObjectHideFlags: 0
++  m_CorrespondingSourceObject: {fileID: 0}
++  m_PrefabInstance: {fileID: 0}
++  m_PrefabAsset: {fileID: 0}
++  m_GameObject: {fileID: 51110961}
++  serializedVersion: 2
++  m_LocalRotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
++  m_LocalPosition: {x: -0.00010678172, y: 0, z: -0.031000972}
++  m_LocalScale: {x: 1, y: 1, z: 1}
++  m_ConstrainProportionsScale: 0
++  m_Children: []
++  m_Father: {fileID: 102678799}
++  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+ --- !u!1 &51833202
+ GameObject:
+   m_ObjectHideFlags: 0
+@@ -3321,6 +3746,37 @@
+   m_Children: []
+   m_Father: {fileID: 1321690498}
+   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
++--- !u!1 &72276244
++GameObject:
++  m_ObjectHideFlags: 0
++  m_CorrespondingSourceObject: {fileID: 0}
++  m_PrefabInstance: {fileID: 0}
++  m_PrefabAsset: {fileID: 0}
++  serializedVersion: 6
++  m_Component:
++  - component: {fileID: 72276245}
++  m_Layer: 9
++  m_Name: LeftHand
++  m_TagString: Untagged
++  m_Icon: {fileID: 0}
++  m_NavMeshLayer: 0
++  m_StaticEditorFlags: 0
++  m_IsActive: 1
++--- !u!4 &72276245
++Transform:
++  m_ObjectHideFlags: 0
++  m_CorrespondingSourceObject: {fileID: 0}
++  m_PrefabInstance: {fileID: 0}
++  m_PrefabAsset: {fileID: 0}
++  m_GameObject: {fileID: 72276244}
++  serializedVersion: 2
++  m_LocalRotation: {x: 0.10130754, y: 0.21857163, z: -0.03381391, w: 0.96995866}
++  m_LocalPosition: {x: -0.00000019883754, y: 0.25651908, z: 0.00000064424245}
++  m_LocalScale: {x: 1.0000001, y: 0.99999964, z: 0.99999994}
++  m_ConstrainProportionsScale: 0
++  m_Children: []
++  m_Father: {fileID: 2043476086}
++  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+ --- !u!1 &75050981
+ GameObject:
+   m_ObjectHideFlags: 0
+@@ -3499,7 +3955,7 @@
+   - component: {fileID: 79837519}
+   - component: {fileID: 79837518}
+   - component: {fileID: 79837517}
+-  m_Layer: 0
++  m_Layer: 8
+   m_Name: Gothic stone pier
+   m_TagString: Untagged
+   m_Icon: {fileID: 0}
+@@ -4539,6 +4995,61 @@
+   m_PrefabAsset: {fileID: 0}
+   m_GameObject: {fileID: 99032766}
+   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
++--- !u!1 &102678798
++GameObject:
++  m_ObjectHideFlags: 0
++  m_CorrespondingSourceObject: {fileID: 0}
++  m_PrefabInstance: {fileID: 0}
++  m_PrefabAsset: {fileID: 0}
++  serializedVersion: 6
++  m_Component:
++  - component: {fileID: 102678799}
++  - component: {fileID: 102678800}
++  m_Layer: 9
++  m_Name: Hooded Rogue - imported combat visual
++  m_TagString: Untagged
++  m_Icon: {fileID: 0}
++  m_NavMeshLayer: 0
++  m_StaticEditorFlags: 0
++  m_IsActive: 1
++--- !u!4 &102678799
++Transform:
++  m_ObjectHideFlags: 0
++  m_CorrespondingSourceObject: {fileID: 0}
++  m_PrefabInstance: {fileID: 0}
++  m_PrefabAsset: {fileID: 0}
++  m_GameObject: {fileID: 102678798}
++  serializedVersion: 2
++  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
++  m_LocalPosition: {x: 0, y: 0, z: 0}
++  m_LocalScale: {x: 1, y: 1, z: 1}
++  m_ConstrainProportionsScale: 0
++  m_Children:
++  - {fileID: 588401886}
++  - {fileID: 51110963}
++  m_Father: {fileID: 45714158}
++  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
++--- !u!95 &102678800
++Animator:
++  serializedVersion: 5
++  m_ObjectHideFlags: 0
++  m_CorrespondingSourceObject: {fileID: 0}
++  m_PrefabInstance: {fileID: 0}
++  m_PrefabAsset: {fileID: 0}
++  m_GameObject: {fileID: 102678798}
++  m_Enabled: 1
++  m_Avatar: {fileID: 9000000, guid: 6938fc0e098a340209b5db88e8776799, type: 3}
++  m_Controller: {fileID: 9100000, guid: 1e554d255837e4a28be61437b0577de5, type: 2}
++  m_CullingMode: 0
++  m_UpdateMode: 0
++  m_ApplyRootMotion: 0
++  m_LinearVelocityBlending: 0
++  m_StabilizeFeet: 0
++  m_WarningMessage: 
++  m_HasTransformHierarchy: 1
++  m_AllowConstantClipSamplingOptimization: 1
++  m_KeepAnimatorStateOnDisable: 0
++  m_WriteDefaultValuesOnDisable: 0
+ --- !u!1 &104427023
+ GameObject:
+   m_ObjectHideFlags: 0
+@@ -5022,7 +5533,7 @@
+   - component: {fileID: 130455526}
+   - component: {fileID: 130455525}
+   - component: {fileID: 130455524}
+-  m_Layer: 0
++  m_Layer: 8
+   m_Name: "Arena seal \u2014 combat only"
+   m_TagString: Untagged
+   m_Icon: {fileID: 0}
+@@ -5935,7 +6446,7 @@
+   - component: {fileID: 144572992}
+   - component: {fileID: 144572991}
+   - component: {fileID: 144572990}
+-  m_Layer: 0
++  m_Layer: 8
+   m_Name: Gothic stone pier
+   m_TagString: Untagged
+   m_Icon: {fileID: 0}
+@@ -6040,7 +6551,7 @@
+   - component: {fileID: 146016334}
+   - component: {fileID: 146016333}
+   - component: {fileID: 146016332}
+-  m_Layer: 0
++  m_Layer: 8
+   m_Name: Pier base
+   m_TagString: Untagged
+   m_Icon: {fileID: 0}
+@@ -6462,7 +6973,7 @@
+   - component: {fileID: 153000020}
+   - component: {fileID: 153000019}
+   - component: {fileID: 153000018}
+-  m_Layer: 0
++  m_Layer: 8
+   m_Name: Crypt wall
+   m_TagString: Untagged
+   m_Icon: {fileID: 0}
+@@ -11862,6 +12373,38 @@
+   m_PrefabAsset: {fileID: 0}
+   m_GameObject: {fileID: 166652402}
+   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
++--- !u!1 &167051445
++GameObject:
++  m_ObjectHideFlags: 0
++  m_CorrespondingSourceObject: {fileID: 0}
++  m_PrefabInstance: {fileID: 0}
++  m_PrefabAsset: {fileID: 0}
++  serializedVersion: 6
++  m_Component:
++  - component: {fileID: 167051446}
++  m_Layer: 9
++  m_Name: Right Hand Sword Grip
++  m_TagString: Untagged
++  m_Icon: {fileID: 0}
++  m_NavMeshLayer: 0
++  m_StaticEditorFlags: 0
++  m_IsActive: 1
++--- !u!4 &167051446
++Transform:
++  m_ObjectHideFlags: 0
++  m_CorrespondingSourceObject: {fileID: 0}
++  m_PrefabInstance: {fileID: 0}
++  m_PrefabAsset: {fileID: 0}
++  m_GameObject: {fileID: 167051445}
++  serializedVersion: 2
++  m_LocalRotation: {x: 0.6851817, y: 0.6851816, z: 0.17471722, w: 0.17471722}
++  m_LocalPosition: {x: -0.014, y: 0.123, z: -0.026}
++  m_LocalScale: {x: 1, y: 1, z: 1}
++  m_ConstrainProportionsScale: 0
++  m_Children:
++  - {fileID: 1118346748}
++  m_Father: {fileID: 1426278359}
++  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+ --- !u!1 &167194995
+ GameObject:
+   m_ObjectHideFlags: 0
+@@ -11874,7 +12417,7 @@
+   - component: {fileID: 167194999}
+   - component: {fileID: 167194998}
+   - component: {fileID: 167194997}
+-  m_Layer: 0
++  m_Layer: 8
+   m_Name: Ritual altar base
+   m_TagString: Untagged
+   m_Icon: {fileID: 0}
+@@ -13717,7 +14260,7 @@
+   - component: {fileID: 197687055}
+   - component: {fileID: 197687054}
+   - component: {fileID: 197687053}
+-  m_Layer: 0
++  m_Layer: 8
+   m_Name: Crypt wall
+   m_TagString: Untagged
+   m_Icon: {fileID: 0}
+@@ -14998,7 +15541,7 @@
+   - component: {fileID: 226524558}
+   - component: {fileID: 226524557}
+   - component: {fileID: 226524556}
+-  m_Layer: 0
++  m_Layer: 8
+   m_Name: Pier base
+   m_TagString: Untagged
+   m_Icon: {fileID: 0}
+@@ -15091,6 +15634,38 @@
+   m_PrefabAsset: {fileID: 0}
+   m_GameObject: {fileID: 226524554}
+   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
++--- !u!1 &233996148
++GameObject:
++  m_ObjectHideFlags: 0
++  m_CorrespondingSourceObject: {fileID: 0}
++  m_PrefabInstance: {fileID: 0}
++  m_PrefabAsset: {fileID: 0}
++  serializedVersion: 6
++  m_Component:
++  - component: {fileID: 233996149}
++  m_Layer: 9
++  m_Name: LeftArm
++  m_TagString: Untagged
++  m_Icon: {fileID: 0}
++  m_NavMeshLayer: 0
++  m_StaticEditorFlags: 0
++  m_IsActive: 1
++--- !u!4 &233996149
++Transform:
++  m_ObjectHideFlags: 0
++  m_CorrespondingSourceObject: {fileID: 0}
++  m_PrefabInstance: {fileID: 0}
++  m_PrefabAsset: {fileID: 0}
++  m_GameObject: {fileID: 233996148}
++  serializedVersion: 2
++  m_LocalRotation: {x: 0.03085876, y: -0.31311637, z: 0.7256565, w: 0.6119057}
++  m_LocalPosition: {x: -0.00000035390295, y: 0.13744074, z: -0.00000016391292}
++  m_LocalScale: {x: 0.99999994, y: 0.9999993, z: 0.99999976}
++  m_ConstrainProportionsScale: 0
++  m_Children:
++  - {fileID: 2043476086}
++  m_Father: {fileID: 1587336660}
++  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+ --- !u!1 &234456443
+ GameObject:
+   m_ObjectHideFlags: 0
+@@ -15568,6 +16143,38 @@
+   m_PrefabAsset: {fileID: 0}
+   m_GameObject: {fileID: 240552435}
+   m_Mesh: {fileID: 4300000, guid: dfadb11191f9694478f35537d258fbdb, type: 2}
++--- !u!1 &244215350
++GameObject:
++  m_ObjectHideFlags: 0
++  m_CorrespondingSourceObject: {fileID: 0}
++  m_PrefabInstance: {fileID: 0}
++  m_PrefabAsset: {fileID: 0}
++  serializedVersion: 6
++  m_Component:
++  - component: {fileID: 244215351}
++  m_Layer: 9
++  m_Name: head_end
++  m_TagString: Untagged
++  m_Icon: {fileID: 0}
++  m_NavMeshLayer: 0
++  m_StaticEditorFlags: 0
++  m_IsActive: 1
++--- !u!4 &244215351
++Transform:
++  m_ObjectHideFlags: 0
++  m_CorrespondingSourceObject: {fileID: 0}
++  m_PrefabInstance: {fileID: 0}
++  m_PrefabAsset: {fileID: 0}
++  m_GameObject: {fileID: 244215350}
++  serializedVersion: 2
++  m_LocalRotation: {x: 0.000000028056089, y: 0.00000006216577, z: 0.00000020879078,
++    w: 1}
++  m_LocalPosition: {x: 0.00000084610656, y: 0.2567233, z: -0.0000018865103}
++  m_LocalScale: {x: 1.0000006, y: 1.0000004, z: 0.99999994}
++  m_ConstrainProportionsScale: 0
++  m_Children: []
++  m_Father: {fileID: 945394299}
++  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+ --- !u!1 &247514076
+ GameObject:
+   m_ObjectHideFlags: 0
+@@ -21891,7 +22498,7 @@
+   - component: {fileID: 295890821}
+   - component: {fileID: 295890820}
+   - component: {fileID: 295890822}
+-  m_Layer: 0
++  m_Layer: 8
+   m_Name: Gothic stone pier
+   m_TagString: Untagged
+   m_Icon: {fileID: 0}
+@@ -23120,7 +23727,7 @@
+   - component: {fileID: 345910307}
+   - component: {fileID: 345910306}
+   - component: {fileID: 345910305}
+-  m_Layer: 0
++  m_Layer: 8
+   m_Name: Pier base
+   m_TagString: Untagged
+   m_Icon: {fileID: 0}
+@@ -23379,6 +23986,37 @@
+   m_PrefabAsset: {fileID: 0}
+   m_GameObject: {fileID: 349684370}
+   m_Mesh: {fileID: 4300000, guid: 407390559914a1a4fbbf8c6d0388fe31, type: 2}
++--- !u!1 &350540082
++GameObject:
++  m_ObjectHideFlags: 0
++  m_CorrespondingSourceObject: {fileID: 0}
++  m_PrefabInstance: {fileID: 0}
++  m_PrefabAsset: {fileID: 0}
++  serializedVersion: 6
++  m_Component:
++  - component: {fileID: 350540083}
++  m_Layer: 9
++  m_Name: RightToeBase
++  m_TagString: Untagged
++  m_Icon: {fileID: 0}
++  m_NavMeshLayer: 0
++  m_StaticEditorFlags: 0
++  m_IsActive: 1
++--- !u!4 &350540083
++Transform:
++  m_ObjectHideFlags: 0
++  m_CorrespondingSourceObject: {fileID: 0}
++  m_PrefabInstance: {fileID: 0}
++  m_PrefabAsset: {fileID: 0}
++  m_GameObject: {fileID: 350540082}
++  serializedVersion: 2
++  m_LocalRotation: {x: 0.16364819, y: 0.80769706, z: -0.43974015, w: 0.35703406}
++  m_LocalPosition: {x: 0.00000053458217, y: 0.13003166, z: -0.0000014454149}
++  m_LocalScale: {x: 0.9999998, y: 0.9999998, z: 0.9999996}
++  m_ConstrainProportionsScale: 0
++  m_Children: []
++  m_Father: {fileID: 2045438347}
++  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+ --- !u!1 &359230379
+ GameObject:
+   m_ObjectHideFlags: 0
+@@ -23723,7 +24361,7 @@
+   - component: {fileID: 369161594}
+   - component: {fileID: 369161593}
+   - component: {fileID: 369161592}
+-  m_Layer: 0
++  m_Layer: 8
+   m_Name: Crypt wall
+   m_TagString: Untagged
+   m_Icon: {fileID: 0}
+@@ -23828,7 +24466,7 @@
+   - component: {fileID: 372490201}
+   - component: {fileID: 372490200}
+   - component: {fileID: 372490199}
+-  m_Layer: 0
++  m_Layer: 8
+   m_Name: Walkable stone foundation
+   m_TagString: Untagged
+   m_Icon: {fileID: 0}
+@@ -24584,7 +25222,7 @@
+   - component: {fileID: 387506815}
+   - component: {fileID: 387506814}
+   - component: {fileID: 387506816}
+-  m_Layer: 0
++  m_Layer: 8
+   m_Name: Pier base
+   m_TagString: Untagged
+   m_Icon: {fileID: 0}
+@@ -25504,7 +26142,7 @@
+   - component: {fileID: 402260260}
+   - component: {fileID: 402260259}
+   - component: {fileID: 402260258}
+-  m_Layer: 0
++  m_Layer: 8
+   m_Name: Crypt wall
+   m_TagString: Untagged
+   m_Icon: {fileID: 0}
+@@ -25858,7 +26496,7 @@
+   - component: {fileID: 410661056}
+   - component: {fileID: 410661055}
+   - component: {fileID: 410661054}
+-  m_Layer: 0
++  m_Layer: 8
+   m_Name: Crypt wall
+   m_TagString: Untagged
+   m_Icon: {fileID: 0}
+@@ -25963,7 +26601,7 @@
+   - component: {fileID: 411173315}
+   - component: {fileID: 411173314}
+   - component: {fileID: 411173313}
+-  m_Layer: 0
++  m_Layer: 8
+   m_Name: Crypt wall
+   m_TagString: Untagged
+   m_Icon: {fileID: 0}
+@@ -26456,6 +27094,40 @@
+   m_PrefabAsset: {fileID: 0}
+   m_GameObject: {fileID: 418632965}
+   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
++--- !u!1 &420103064
++GameObject:
++  m_ObjectHideFlags: 0
++  m_CorrespondingSourceObject: {fileID: 0}
++  m_PrefabInstance: {fileID: 0}
++  m_PrefabAsset: {fileID: 0}
++  serializedVersion: 6
++  m_Component:
++  - component: {fileID: 420103065}
++  m_Layer: 9
++  m_Name: Hips
++  m_TagString: Untagged
++  m_Icon: {fileID: 0}
++  m_NavMeshLayer: 0
++  m_StaticEditorFlags: 0
++  m_IsActive: 1
++--- !u!4 &420103065
++Transform:
++  m_ObjectHideFlags: 0
++  m_CorrespondingSourceObject: {fileID: 0}
++  m_PrefabInstance: {fileID: 0}
++  m_PrefabAsset: {fileID: 0}
++  m_GameObject: {fileID: 420103064}
++  serializedVersion: 2
++  m_LocalRotation: {x: 0.7318446, y: -0.07153003, z: 0.00022993238, w: 0.67770714}
++  m_LocalPosition: {x: 0.030677702, y: 0.022501826, z: 0.913406}
++  m_LocalScale: {x: 1.0000001, y: 0.9999996, z: 1}
++  m_ConstrainProportionsScale: 0
++  m_Children:
++  - {fileID: 1760188687}
++  - {fileID: 1507497654}
++  - {fileID: 745450274}
++  m_Father: {fileID: 588401886}
++  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+ --- !u!1 &428636353
+ GameObject:
+   m_ObjectHideFlags: 0
+@@ -26468,7 +27140,7 @@
+   - component: {fileID: 428636357}
+   - component: {fileID: 428636356}
+   - component: {fileID: 428636355}
+-  m_Layer: 0
++  m_Layer: 8
+   m_Name: Crypt wall
+   m_TagString: Untagged
+   m_Icon: {fileID: 0}
+@@ -38490,6 +39162,38 @@
+     m_Center: {x: -0.0013260437, y: 0.0058245533, z: 0.0009586237}
+     m_Extent: {x: 0.00089987426, y: 0.0010012914, z: 0.00079648534}
+   m_DirtyAABB: 0
++--- !u!1 &507843713
++GameObject:
++  m_ObjectHideFlags: 0
++  m_CorrespondingSourceObject: {fileID: 0}
++  m_PrefabInstance: {fileID: 0}
++  m_PrefabAsset: {fileID: 0}
++  serializedVersion: 6
++  m_Component:
++  - component: {fileID: 507843714}
++  m_Layer: 9
++  m_Name: RightArm
++  m_TagString: Untagged
++  m_Icon: {fileID: 0}
++  m_NavMeshLayer: 0
++  m_StaticEditorFlags: 0
++  m_IsActive: 1
++--- !u!4 &507843714
++Transform:
++  m_ObjectHideFlags: 0
++  m_CorrespondingSourceObject: {fileID: 0}
++  m_PrefabInstance: {fileID: 0}
++  m_PrefabAsset: {fileID: 0}
++  m_GameObject: {fileID: 507843713}
++  serializedVersion: 2
++  m_LocalRotation: {x: 0.17542821, y: -0.39973393, z: 0.5423635, w: -0.71782976}
++  m_LocalPosition: {x: 0.00000061746744, y: 0.13452835, z: -0.00000054202985}
++  m_LocalScale: {x: 0.99999964, y: 0.9999994, z: 0.9999995}
++  m_ConstrainProportionsScale: 0
++  m_Children:
++  - {fileID: 883131608}
++  m_Father: {fileID: 1712083862}
++  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+ --- !u!1 &509827398
+ GameObject:
+   m_ObjectHideFlags: 0
+@@ -44090,7 +44794,7 @@
+   - component: {fileID: 523855932}
+   - component: {fileID: 523855931}
+   - component: {fileID: 523855930}
+-  m_Layer: 0
++  m_Layer: 8
+   m_Name: Gothic stone pier
+   m_TagString: Untagged
+   m_Icon: {fileID: 0}
+@@ -46454,6 +47158,38 @@
+   m_SortingLayer: 0
+   m_SortingOrder: 0
+   m_AdditionalVertexStreams: {fileID: 0}
++--- !u!1 &588401885
++GameObject:
++  m_ObjectHideFlags: 0
++  m_CorrespondingSourceObject: {fileID: 0}
++  m_PrefabInstance: {fileID: 0}
++  m_PrefabAsset: {fileID: 0}
++  serializedVersion: 6
++  m_Component:
++  - component: {fileID: 588401886}
++  m_Layer: 9
++  m_Name: Armature
++  m_TagString: Untagged
++  m_Icon: {fileID: 0}
++  m_NavMeshLayer: 0
++  m_StaticEditorFlags: 0
++  m_IsActive: 1
++--- !u!4 &588401886
++Transform:
++  m_ObjectHideFlags: 0
++  m_CorrespondingSourceObject: {fileID: 0}
++  m_PrefabInstance: {fileID: 0}
++  m_PrefabAsset: {fileID: 0}
++  m_GameObject: {fileID: 588401885}
++  serializedVersion: 2
++  m_LocalRotation: {x: -0.7071068, y: -0, z: -0, w: 0.7071067}
++  m_LocalPosition: {x: -0.00010678172, y: 0, z: -0.031001091}
++  m_LocalScale: {x: 1, y: 1, z: 1}
++  m_ConstrainProportionsScale: 0
++  m_Children:
++  - {fileID: 420103065}
++  m_Father: {fileID: 102678799}
++  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+ --- !u!1 &589513737
+ GameObject:
+   m_ObjectHideFlags: 0
+@@ -46466,7 +47202,7 @@
+   - component: {fileID: 589513741}
+   - component: {fileID: 589513740}
+   - component: {fileID: 589513739}
+-  m_Layer: 0
++  m_Layer: 8
+   m_Name: Gothic stone pier
+   m_TagString: Untagged
+   m_Icon: {fileID: 0}
+@@ -46769,7 +47505,7 @@
+   - component: {fileID: 594447426}
+   - component: {fileID: 594447425}
+   - component: {fileID: 594447424}
+-  m_Layer: 0
++  m_Layer: 8
+   m_Name: Pier base
+   m_TagString: Untagged
+   m_Icon: {fileID: 0}
+@@ -48348,7 +49084,9 @@
+   - component: {fileID: 632215123}
+   - component: {fileID: 632215122}
+   - component: {fileID: 632215120}
+-  m_Layer: 0
++  - component: {fileID: 632215126}
++  - component: {fileID: 632215127}
++  m_Layer: 9
+   m_Name: "Ritual guardian \u2014 armored prototype"
+   m_TagString: Untagged
+   m_Icon: {fileID: 0}
+@@ -48464,6 +49202,55 @@
+   m_Height: 2
+   m_Direction: 1
+   m_Center: {x: 0, y: 1, z: 0}
++--- !u!114 &632215126
++MonoBehaviour:
++  m_ObjectHideFlags: 0
++  m_CorrespondingSourceObject: {fileID: 0}
++  m_PrefabInstance: {fileID: 0}
++  m_PrefabAsset: {fileID: 0}
++  m_GameObject: {fileID: 632215119}
++  m_Enabled: 0
++  m_EditorHideFlags: 0
++  m_Script: {fileID: 11500000, guid: 24e5b45ba45f5af89f128ef09cff5997, type: 3}
++  m_Name: 
++  m_EditorClassIdentifier: 
++  player: 0
++  kind: 0
++  label: 
++  motion: {fileID: 0}
++  weapon: {fileID: 0}
++  body: {fileID: 0}
++  attacks: []
++  idle: zombie idle
++  walk: walking
++  run: zombie running
++  hit: zombie reaction hit
++  stagger: zombie stumbling
++  death: Death
++  intro: 
++  maxHealth: 120
++  health: 120
++  stamina: 100
++  arena: {fileID: 1953927999}
++  moveInput: {x: 0, y: 0, z: 0}
++  sprint: 0
++  target: {fileID: 0}
++  guardStyle: 0
++  hasControl: 1
++  beast: {fileID: 0}
++--- !u!114 &632215127
++MonoBehaviour:
++  m_ObjectHideFlags: 0
++  m_CorrespondingSourceObject: {fileID: 0}
++  m_PrefabInstance: {fileID: 0}
++  m_PrefabAsset: {fileID: 0}
++  m_GameObject: {fileID: 632215119}
++  m_Enabled: 1
++  m_EditorHideFlags: 0
++  m_Script: {fileID: 11500000, guid: 0081317543d56ca4f93d22467ec258e4, type: 3}
++  m_Name: 
++  m_EditorClassIdentifier: 
++  elite: {fileID: 632215120}
+ --- !u!1 &633653433
+ GameObject:
+   m_ObjectHideFlags: 0
+@@ -48559,7 +49346,7 @@
+   - component: {fileID: 636156561}
+   - component: {fileID: 636156560}
+   - component: {fileID: 636156559}
+-  m_Layer: 0
++  m_Layer: 8
+   m_Name: Gothic stone pier
+   m_TagString: Untagged
+   m_Icon: {fileID: 0}
+@@ -48816,7 +49603,7 @@
+   - component: {fileID: 639581709}
+   - component: {fileID: 639581708}
+   - component: {fileID: 639581707}
+-  m_Layer: 0
++  m_Layer: 8
+   m_Name: Unconsumed guardian essence
+   m_TagString: Untagged
+   m_Icon: {fileID: 0}
+@@ -49019,7 +49806,7 @@
+   - component: {fileID: 640344021}
+   - component: {fileID: 640344020}
+   - component: {fileID: 640344019}
+-  m_Layer: 0
++  m_Layer: 8
+   m_Name: Pier base
+   m_TagString: Untagged
+   m_Icon: {fileID: 0}
+@@ -49124,7 +49911,7 @@
+   - component: {fileID: 641713521}
+   - component: {fileID: 641713520}
+   - component: {fileID: 641713519}
+-  m_Layer: 0
++  m_Layer: 8
+   m_Name: Gothic stone pier
+   m_TagString: Untagged
+   m_Icon: {fileID: 0}
+@@ -49427,7 +50214,7 @@
+   - component: {fileID: 646853467}
+   - component: {fileID: 646853466}
+   - component: {fileID: 646853465}
+-  m_Layer: 0
++  m_Layer: 8
+   m_Name: Walkable stone foundation
+   m_TagString: Untagged
+   m_Icon: {fileID: 0}
+@@ -54360,6 +55147,37 @@
+         m_PostInfinity: 2
+         m_RotationOrder: 4
+     vectorLabel1_3: W
++--- !u!1 &648266505
++GameObject:
++  m_ObjectHideFlags: 0
++  m_CorrespondingSourceObject: {fileID: 0}
++  m_PrefabInstance: {fileID: 0}
++  m_PrefabAsset: {fileID: 0}
++  serializedVersion: 6
++  m_Component:
++  - component: {fileID: 648266506}
++  m_Layer: 9
++  m_Name: headfront
++  m_TagString: Untagged
++  m_Icon: {fileID: 0}
++  m_NavMeshLayer: 0
++  m_StaticEditorFlags: 0
++  m_IsActive: 1
++--- !u!4 &648266506
++Transform:
++  m_ObjectHideFlags: 0
++  m_CorrespondingSourceObject: {fileID: 0}
++  m_PrefabInstance: {fileID: 0}
++  m_PrefabAsset: {fileID: 0}
++  m_GameObject: {fileID: 648266505}
++  serializedVersion: 2
++  m_LocalRotation: {x: -0.0043861573, y: 0.6891497, z: 0.72296435, w: 0.048744604}
++  m_LocalPosition: {x: -0.008113011, y: 0.016788237, z: 0.12452454}
++  m_LocalScale: {x: 1.0000007, y: 1.0000002, z: 0.99999994}
++  m_ConstrainProportionsScale: 0
++  m_Children: []
++  m_Father: {fileID: 945394299}
++  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+ --- !u!1 &653438296
+ GameObject:
+   m_ObjectHideFlags: 0
+@@ -54455,7 +55273,7 @@
+   - component: {fileID: 653637700}
+   - component: {fileID: 653637699}
+   - component: {fileID: 653637698}
+-  m_Layer: 0
++  m_Layer: 8
+   m_Name: Ancient stone sarcophagus
+   m_TagString: Untagged
+   m_Icon: {fileID: 0}
+@@ -60132,7 +60950,7 @@
+   - component: {fileID: 673177334}
+   - component: {fileID: 673177333}
+   - component: {fileID: 673177332}
+-  m_Layer: 0
++  m_Layer: 8
+   m_Name: Ancient stone sarcophagus
+   m_TagString: Untagged
+   m_Icon: {fileID: 0}
+@@ -67402,6 +68220,72 @@
+   m_PrefabAsset: {fileID: 0}
+   m_GameObject: {fileID: 740581868}
+   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
++--- !u!1 &745021805
++GameObject:
++  m_ObjectHideFlags: 0
++  m_CorrespondingSourceObject: {fileID: 0}
++  m_PrefabInstance: {fileID: 0}
++  m_PrefabAsset: {fileID: 0}
++  serializedVersion: 6
++  m_Component:
++  - component: {fileID: 745021806}
++  m_Layer: 9
++  m_Name: Spine
++  m_TagString: Untagged
++  m_Icon: {fileID: 0}
++  m_NavMeshLayer: 0
++  m_StaticEditorFlags: 0
++  m_IsActive: 1
++--- !u!4 &745021806
++Transform:
++  m_ObjectHideFlags: 0
++  m_CorrespondingSourceObject: {fileID: 0}
++  m_PrefabInstance: {fileID: 0}
++  m_PrefabAsset: {fileID: 0}
++  m_GameObject: {fileID: 745021805}
++  serializedVersion: 2
++  m_LocalRotation: {x: 0.06555765, y: 0.031192767, z: 0.033608947, w: 0.9967947}
++  m_LocalPosition: {x: 0.000000024796478, y: 0.12069056, z: -0.00000015017575}
++  m_LocalScale: {x: 0.9999998, y: 0.99999946, z: 0.99999964}
++  m_ConstrainProportionsScale: 0
++  m_Children:
++  - {fileID: 1587336660}
++  - {fileID: 1011744288}
++  - {fileID: 1712083862}
++  m_Father: {fileID: 846822342}
++  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
++--- !u!1 &745450273
++GameObject:
++  m_ObjectHideFlags: 0
++  m_CorrespondingSourceObject: {fileID: 0}
++  m_PrefabInstance: {fileID: 0}
++  m_PrefabAsset: {fileID: 0}
++  serializedVersion: 6
++  m_Component:
++  - component: {fileID: 745450274}
++  m_Layer: 9
++  m_Name: Spine02
++  m_TagString: Untagged
++  m_Icon: {fileID: 0}
++  m_NavMeshLayer: 0
++  m_StaticEditorFlags: 0
++  m_IsActive: 1
++--- !u!4 &745450274
++Transform:
++  m_ObjectHideFlags: 0
++  m_CorrespondingSourceObject: {fileID: 0}
++  m_PrefabInstance: {fileID: 0}
++  m_PrefabAsset: {fileID: 0}
++  m_GameObject: {fileID: 745450273}
++  serializedVersion: 2
++  m_LocalRotation: {x: 0.033076767, y: 0.011561797, z: 0.013321029, w: 0.9992972}
++  m_LocalPosition: {x: 0.00000002305023, y: 0.117141195, z: 0.000000017927958}
++  m_LocalScale: {x: 0.99999964, y: 0.99999946, z: 1}
++  m_ConstrainProportionsScale: 0
++  m_Children:
++  - {fileID: 846822342}
++  m_Father: {fileID: 420103065}
++  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+ --- !u!1 &745867216
+ GameObject:
+   m_ObjectHideFlags: 0
+@@ -68191,6 +69075,100 @@
+   m_PrefabAsset: {fileID: 0}
+   m_GameObject: {fileID: 781426294}
+   m_Mesh: {fileID: 10210, guid: 0000000000000000e000000000000000, type: 0}
++--- !u!1 &782665655
++GameObject:
++  m_ObjectHideFlags: 0
++  m_CorrespondingSourceObject: {fileID: 0}
++  m_PrefabInstance: {fileID: 0}
++  m_PrefabAsset: {fileID: 0}
++  serializedVersion: 6
++  m_Component:
++  - component: {fileID: 782665656}
++  - component: {fileID: 782665657}
++  m_Layer: 0
++  m_Name: Hunter carried warm light
++  m_TagString: Untagged
++  m_Icon: {fileID: 0}
++  m_NavMeshLayer: 0
++  m_StaticEditorFlags: 0
++  m_IsActive: 1
++--- !u!4 &782665656
++Transform:
++  m_ObjectHideFlags: 0
++  m_CorrespondingSourceObject: {fileID: 0}
++  m_PrefabInstance: {fileID: 0}
++  m_PrefabAsset: {fileID: 0}
++  m_GameObject: {fileID: 782665655}
++  serializedVersion: 2
++  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
++  m_LocalPosition: {x: 0, y: 1.5, z: 0}
++  m_LocalScale: {x: 1, y: 1, z: 1}
++  m_ConstrainProportionsScale: 0
++  m_Children: []
++  m_Father: {fileID: 45714158}
++  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
++--- !u!108 &782665657
++Light:
++  m_ObjectHideFlags: 0
++  m_CorrespondingSourceObject: {fileID: 0}
++  m_PrefabInstance: {fileID: 0}
++  m_PrefabAsset: {fileID: 0}
++  m_GameObject: {fileID: 782665655}
++  m_Enabled: 1
++  serializedVersion: 10
++  m_Type: 2
++  m_Shape: 0
++  m_Color: {r: 1, g: 0.55, b: 0.25, a: 1}
++  m_Intensity: 2
++  m_Range: 6
++  m_SpotAngle: 30
++  m_InnerSpotAngle: 21.80208
++  m_CookieSize: 10
++  m_Shadows:
++    m_Type: 0
++    m_Resolution: -1
++    m_CustomResolution: -1
++    m_Strength: 1
++    m_Bias: 0.05
++    m_NormalBias: 0.4
++    m_NearPlane: 0.2
++    m_CullingMatrixOverride:
++      e00: 1
++      e01: 0
++      e02: 0
++      e03: 0
++      e10: 0
++      e11: 1
++      e12: 0
++      e13: 0
++      e20: 0
++      e21: 0
++      e22: 1
++      e23: 0
++      e30: 0
++      e31: 0
++      e32: 0
++      e33: 1
++    m_UseCullingMatrixOverride: 0
++  m_Cookie: {fileID: 0}
++  m_DrawHalo: 0
++  m_Flare: {fileID: 0}
++  m_RenderMode: 0
++  m_CullingMask:
++    serializedVersion: 2
++    m_Bits: 4294967295
++  m_RenderingLayerMask: 1
++  m_Lightmapping: 4
++  m_LightShadowCasterMode: 0
++  m_AreaSize: {x: 1, y: 1}
++  m_BounceIntensity: 1
++  m_ColorTemperature: 6570
++  m_UseColorTemperature: 0
++  m_BoundingSphereOverride: {x: 0, y: 0, z: 0, w: 0}
++  m_UseBoundingSphereOverride: 0
++  m_UseViewFrustumForShadowCasterCull: 1
++  m_ShadowRadius: 0
++  m_ShadowAngle: 0
+ --- !u!1 &784458341
+ GameObject:
+   m_ObjectHideFlags: 0
+@@ -68914,7 +69892,7 @@
+   - component: {fileID: 823002717}
+   - component: {fileID: 823002716}
+   - component: {fileID: 823002715}
+-  m_Layer: 0
++  m_Layer: 8
+   m_Name: Gothic stone pier
+   m_TagString: Untagged
+   m_Icon: {fileID: 0}
+@@ -69434,6 +70412,38 @@
+   m_PrefabAsset: {fileID: 0}
+   m_GameObject: {fileID: 839117544}
+   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
++--- !u!1 &846822341
++GameObject:
++  m_ObjectHideFlags: 0
++  m_CorrespondingSourceObject: {fileID: 0}
++  m_PrefabInstance: {fileID: 0}
++  m_PrefabAsset: {fileID: 0}
++  serializedVersion: 6
++  m_Component:
++  - component: {fileID: 846822342}
++  m_Layer: 9
++  m_Name: Spine01
++  m_TagString: Untagged
++  m_Icon: {fileID: 0}
++  m_NavMeshLayer: 0
++  m_StaticEditorFlags: 0
++  m_IsActive: 1
++--- !u!4 &846822342
++Transform:
++  m_ObjectHideFlags: 0
++  m_CorrespondingSourceObject: {fileID: 0}
++  m_PrefabInstance: {fileID: 0}
++  m_PrefabAsset: {fileID: 0}
++  m_GameObject: {fileID: 846822341}
++  serializedVersion: 2
++  m_LocalRotation: {x: 0.06611668, y: 0.023063915, z: 0.026319955, w: 0.99719805}
++  m_LocalPosition: {x: -0.0000000024447224, y: 0.117138624, z: 0.000000033061948}
++  m_LocalScale: {x: 0.99999964, y: 1.0000001, z: 1}
++  m_ConstrainProportionsScale: 0
++  m_Children:
++  - {fileID: 745021806}
++  m_Father: {fileID: 745450274}
++  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+ --- !u!1 &848553021
+ GameObject:
+   m_ObjectHideFlags: 0
+@@ -75120,7 +76130,7 @@
+   - component: {fileID: 872709765}
+   - component: {fileID: 872709764}
+   - component: {fileID: 872709763}
+-  m_Layer: 0
++  m_Layer: 8
+   m_Name: Ritual altar slab
+   m_TagString: Untagged
+   m_Icon: {fileID: 0}
+@@ -80065,7 +81075,7 @@
+   - component: {fileID: 876016057}
+   - component: {fileID: 876016056}
+   - component: {fileID: 876016055}
+-  m_Layer: 0
++  m_Layer: 8
+   m_Name: Pier base
+   m_TagString: Untagged
+   m_Icon: {fileID: 0}
+@@ -80324,6 +81334,38 @@
+   m_PrefabAsset: {fileID: 0}
+   m_GameObject: {fileID: 882881763}
+   m_Mesh: {fileID: 4300000, guid: da0ef234008a51e4d899db43f485860f, type: 2}
++--- !u!1 &883131607
++GameObject:
++  m_ObjectHideFlags: 0
++  m_CorrespondingSourceObject: {fileID: 0}
++  m_PrefabInstance: {fileID: 0}
++  m_PrefabAsset: {fileID: 0}
++  serializedVersion: 6
++  m_Component:
++  - component: {fileID: 883131608}
++  m_Layer: 9
++  m_Name: RightForeArm
++  m_TagString: Untagged
++  m_Icon: {fileID: 0}
++  m_NavMeshLayer: 0
++  m_StaticEditorFlags: 0
++  m_IsActive: 1
++--- !u!4 &883131608
++Transform:
++  m_ObjectHideFlags: 0
++  m_CorrespondingSourceObject: {fileID: 0}
++  m_PrefabInstance: {fileID: 0}
++  m_PrefabAsset: {fileID: 0}
++  m_GameObject: {fileID: 883131607}
++  serializedVersion: 2
++  m_LocalRotation: {x: 0.5137034, y: -0.19080292, z: -0.40865594, w: 0.7298654}
++  m_LocalPosition: {x: 0.00000009499507, y: 0.24309322, z: 0.0000001289883}
++  m_LocalScale: {x: 0.99999994, y: 0.99999964, z: 0.9999995}
++  m_ConstrainProportionsScale: 0
++  m_Children:
++  - {fileID: 1426278359}
++  m_Father: {fileID: 507843714}
++  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+ --- !u!1 &884117747
+ GameObject:
+   m_ObjectHideFlags: 0
+@@ -87909,6 +88951,39 @@
+   m_PrefabAsset: {fileID: 0}
+   m_GameObject: {fileID: 943597634}
+   m_Mesh: {fileID: 4300000, guid: 9b70ab5476d619e4d9da150ab8d37613, type: 2}
++--- !u!1 &945394298
++GameObject:
++  m_ObjectHideFlags: 0
++  m_CorrespondingSourceObject: {fileID: 0}
++  m_PrefabInstance: {fileID: 0}
++  m_PrefabAsset: {fileID: 0}
++  serializedVersion: 6
++  m_Component:
++  - component: {fileID: 945394299}
++  m_Layer: 9
++  m_Name: Head
++  m_TagString: Untagged
++  m_Icon: {fileID: 0}
++  m_NavMeshLayer: 0
++  m_StaticEditorFlags: 0
++  m_IsActive: 1
++--- !u!4 &945394299
++Transform:
++  m_ObjectHideFlags: 0
++  m_CorrespondingSourceObject: {fileID: 0}
++  m_PrefabInstance: {fileID: 0}
++  m_PrefabAsset: {fileID: 0}
++  m_GameObject: {fileID: 945394298}
++  serializedVersion: 2
++  m_LocalRotation: {x: 0.18131524, y: -0.24060875, z: 0.042576462, w: 0.9525857}
++  m_LocalPosition: {x: -0.00000004319012, y: 0.07552233, z: -0.00000003515745}
++  m_LocalScale: {x: 0.9999996, y: 0.9999999, z: 0.9999993}
++  m_ConstrainProportionsScale: 0
++  m_Children:
++  - {fileID: 244215351}
++  - {fileID: 648266506}
++  m_Father: {fileID: 1011744288}
++  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+ --- !u!1 &945420015
+ GameObject:
+   m_ObjectHideFlags: 0
+@@ -88004,7 +89079,7 @@
+   - component: {fileID: 945421787}
+   - component: {fileID: 945421786}
+   - component: {fileID: 945421785}
+-  m_Layer: 0
++  m_Layer: 8
+   m_Name: Walkable stone foundation
+   m_TagString: Untagged
+   m_Icon: {fileID: 0}
+@@ -91452,7 +92527,7 @@
+   - component: {fileID: 986111288}
+   - component: {fileID: 986111287}
+   - component: {fileID: 986111286}
+-  m_Layer: 0
++  m_Layer: 8
+   m_Name: Gothic stone pier
+   m_TagString: Untagged
+   m_Icon: {fileID: 0}
+@@ -91723,7 +92798,7 @@
+   - component: {fileID: 987927764}
+   - component: {fileID: 987927763}
+   - component: {fileID: 987927762}
+-  m_Layer: 0
++  m_Layer: 8
+   m_Name: Walkable stone foundation
+   m_TagString: Untagged
+   m_Icon: {fileID: 0}
+@@ -92446,7 +93521,7 @@
+   - component: {fileID: 1010330775}
+   - component: {fileID: 1010330774}
+   - component: {fileID: 1010330773}
+-  m_Layer: 0
++  m_Layer: 8
+   m_Name: Ancient stone sarcophagus
+   m_TagString: Untagged
+   m_Icon: {fileID: 0}
+@@ -92622,6 +93697,38 @@
+   m_PrefabAsset: {fileID: 0}
+   m_GameObject: {fileID: 1010902335}
+   m_Mesh: {fileID: 10207, guid: 0000000000000000e000000000000000, type: 0}
++--- !u!1 &1011744287
++GameObject:
++  m_ObjectHideFlags: 0
++  m_CorrespondingSourceObject: {fileID: 0}
++  m_PrefabInstance: {fileID: 0}
++  m_PrefabAsset: {fileID: 0}
++  serializedVersion: 6
++  m_Component:
++  - component: {fileID: 1011744288}
++  m_Layer: 9
++  m_Name: neck
++  m_TagString: Untagged
++  m_Icon: {fileID: 0}
++  m_NavMeshLayer: 0
++  m_StaticEditorFlags: 0
++  m_IsActive: 1
++--- !u!4 &1011744288
++Transform:
++  m_ObjectHideFlags: 0
++  m_CorrespondingSourceObject: {fileID: 0}
++  m_PrefabInstance: {fileID: 0}
++  m_PrefabAsset: {fileID: 0}
++  m_GameObject: {fileID: 1011744287}
++  serializedVersion: 2
++  m_LocalRotation: {x: -0.100419044, y: -0.25418958, z: 0.026913706, w: 0.9615505}
++  m_LocalPosition: {x: -0.000000076601346, y: 0.076647155, z: 0.000000028405346}
++  m_LocalScale: {x: 1, y: 0.99999976, z: 0.9999998}
++  m_ConstrainProportionsScale: 0
++  m_Children:
++  - {fileID: 945394299}
++  m_Father: {fileID: 745021806}
++  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+ --- !u!1 &1011918024
+ GameObject:
+   m_ObjectHideFlags: 0
+@@ -93201,7 +94308,7 @@
+   - component: {fileID: 1018431631}
+   - component: {fileID: 1018431630}
+   - component: {fileID: 1018431629}
+-  m_Layer: 0
++  m_Layer: 8
+   m_Name: Crypt wall
+   m_TagString: Untagged
+   m_Icon: {fileID: 0}
+@@ -105783,7 +106890,7 @@
+   - component: {fileID: 1093260499}
+   - component: {fileID: 1093260498}
+   - component: {fileID: 1093260497}
+-  m_Layer: 0
++  m_Layer: 8
+   m_Name: Crypt wall
+   m_TagString: Untagged
+   m_Icon: {fileID: 0}
+@@ -106538,7 +107645,7 @@
+   - component: {fileID: 1114102281}
+   - component: {fileID: 1114102280}
+   - component: {fileID: 1114102279}
+-  m_Layer: 0
++  m_Layer: 8
+   m_Name: Gothic stone pier
+   m_TagString: Untagged
+   m_Icon: {fileID: 0}
+@@ -106726,7 +107833,7 @@
+   - component: {fileID: 1115503975}
+   - component: {fileID: 1115503974}
+   - component: {fileID: 1115503973}
+-  m_Layer: 0
++  m_Layer: 8
+   m_Name: Gothic stone pier
+   m_TagString: Untagged
+   m_Icon: {fileID: 0}
+@@ -106819,6 +107926,38 @@
+   m_PrefabAsset: {fileID: 0}
+   m_GameObject: {fileID: 1115503971}
+   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
++--- !u!1 &1118346747
++GameObject:
++  m_ObjectHideFlags: 0
++  m_CorrespondingSourceObject: {fileID: 0}
++  m_PrefabInstance: {fileID: 0}
++  m_PrefabAsset: {fileID: 0}
++  serializedVersion: 6
++  m_Component:
++  - component: {fileID: 1118346748}
++  m_Layer: 9
++  m_Name: Hunter Sword
++  m_TagString: Untagged
++  m_Icon: {fileID: 0}
++  m_NavMeshLayer: 0
++  m_StaticEditorFlags: 0
++  m_IsActive: 1
++--- !u!4 &1118346748
++Transform:
++  m_ObjectHideFlags: 0
++  m_CorrespondingSourceObject: {fileID: 0}
++  m_PrefabInstance: {fileID: 0}
++  m_PrefabAsset: {fileID: 0}
++  m_GameObject: {fileID: 1118346747}
++  serializedVersion: 2
++  m_LocalRotation: {x: 0, y: -0, z: -0, w: 1}
++  m_LocalPosition: {x: -0, y: 0, z: 0}
++  m_LocalScale: {x: 1, y: 1, z: 1}
++  m_ConstrainProportionsScale: 0
++  m_Children:
++  - {fileID: 1936544752}
++  m_Father: {fileID: 167051446}
++  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+ --- !u!1 &1119426945
+ GameObject:
+   m_ObjectHideFlags: 0
+@@ -107460,7 +108599,7 @@
+   - component: {fileID: 1136159996}
+   - component: {fileID: 1136159995}
+   - component: {fileID: 1136159994}
+-  m_Layer: 0
++  m_Layer: 8
+   m_Name: Gothic stone pier
+   m_TagString: Untagged
+   m_Icon: {fileID: 0}
+@@ -108610,6 +109749,38 @@
+   - {fileID: 1131564429}
+   m_Father: {fileID: 859175693}
+   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
++--- !u!1 &1158525870
++GameObject:
++  m_ObjectHideFlags: 0
++  m_CorrespondingSourceObject: {fileID: 0}
++  m_PrefabInstance: {fileID: 0}
++  m_PrefabAsset: {fileID: 0}
++  serializedVersion: 6
++  m_Component:
++  - component: {fileID: 1158525871}
++  m_Layer: 9
++  m_Name: LeftFoot
++  m_TagString: Untagged
++  m_Icon: {fileID: 0}
++  m_NavMeshLayer: 0
++  m_StaticEditorFlags: 0
++  m_IsActive: 1
++--- !u!4 &1158525871
++Transform:
++  m_ObjectHideFlags: 0
++  m_CorrespondingSourceObject: {fileID: 0}
++  m_PrefabInstance: {fileID: 0}
++  m_PrefabAsset: {fileID: 0}
++  m_GameObject: {fileID: 1158525870}
++  serializedVersion: 2
++  m_LocalRotation: {x: -0.35444915, y: -0.10116856, z: 0.096385345, w: 0.9245759}
++  m_LocalPosition: {x: -0.0000026001478, y: 0.38980493, z: -0.0000024475044}
++  m_LocalScale: {x: 0.9999998, y: 0.9999999, z: 0.9999998}
++  m_ConstrainProportionsScale: 0
++  m_Children:
++  - {fileID: 1795535358}
++  m_Father: {fileID: 1695028261}
++  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+ --- !u!1 &1161761849
+ GameObject:
+   m_ObjectHideFlags: 0
+@@ -109106,7 +110277,7 @@
+   - component: {fileID: 1175289862}
+   - component: {fileID: 1175289861}
+   - component: {fileID: 1175289860}
+-  m_Layer: 0
++  m_Layer: 8
+   m_Name: Pier base
+   m_TagString: Untagged
+   m_Icon: {fileID: 0}
+@@ -115380,7 +116551,7 @@
+   - component: {fileID: 1231284619}
+   - component: {fileID: 1231284618}
+   - component: {fileID: 1231284617}
+-  m_Layer: 0
++  m_Layer: 8
+   m_Name: Pier base
+   m_TagString: Untagged
+   m_Icon: {fileID: 0}
+@@ -115485,7 +116656,7 @@
+   - component: {fileID: 1233942625}
+   - component: {fileID: 1233942624}
+   - component: {fileID: 1233942623}
+-  m_Layer: 0
++  m_Layer: 8
+   m_Name: Pier base
+   m_TagString: Untagged
+   m_Icon: {fileID: 0}
+@@ -134881,7 +136052,7 @@
+   - component: {fileID: 1330355537}
+   - component: {fileID: 1330355536}
+   - component: {fileID: 1330355535}
+-  m_Layer: 0
++  m_Layer: 8
+   m_Name: Crypt wall
+   m_TagString: Untagged
+   m_Icon: {fileID: 0}
+@@ -140241,7 +141412,7 @@
+   - component: {fileID: 1346000032}
+   - component: {fileID: 1346000031}
+   - component: {fileID: 1346000030}
+-  m_Layer: 0
++  m_Layer: 8
+   m_Name: Crypt wall
+   m_TagString: Untagged
+   m_Icon: {fileID: 0}
+@@ -140429,7 +141600,7 @@
+   - component: {fileID: 1349448665}
+   - component: {fileID: 1349448664}
+   - component: {fileID: 1349448666}
+-  m_Layer: 0
++  m_Layer: 8
+   m_Name: Pier base
+   m_TagString: Untagged
+   m_Icon: {fileID: 0}
+@@ -157560,7 +158731,7 @@
+   - component: {fileID: 1404029298}
+   - component: {fileID: 1404029297}
+   - component: {fileID: 1404029296}
+-  m_Layer: 0
++  m_Layer: 8
+   m_Name: Pier base
+   m_TagString: Untagged
+   m_Icon: {fileID: 0}
+@@ -158409,7 +159580,7 @@
+   - component: {fileID: 1418322530}
+   - component: {fileID: 1418322529}
+   - component: {fileID: 1418322528}
+-  m_Layer: 0
++  m_Layer: 8
+   m_Name: Gothic stone pier
+   m_TagString: Untagged
+   m_Icon: {fileID: 0}
+@@ -158964,6 +160135,38 @@
+     type: 3}
+   m_PrefabInstance: {fileID: 1423924457}
+   m_PrefabAsset: {fileID: 0}
++--- !u!1 &1426278358
++GameObject:
++  m_ObjectHideFlags: 0
++  m_CorrespondingSourceObject: {fileID: 0}
++  m_PrefabInstance: {fileID: 0}
++  m_PrefabAsset: {fileID: 0}
++  serializedVersion: 6
++  m_Component:
++  - component: {fileID: 1426278359}
++  m_Layer: 9
++  m_Name: RightHand
++  m_TagString: Untagged
++  m_Icon: {fileID: 0}
++  m_NavMeshLayer: 0
++  m_StaticEditorFlags: 0
++  m_IsActive: 1
++--- !u!4 &1426278359
++Transform:
++  m_ObjectHideFlags: 0
++  m_CorrespondingSourceObject: {fileID: 0}
++  m_PrefabInstance: {fileID: 0}
++  m_PrefabAsset: {fileID: 0}
++  m_GameObject: {fileID: 1426278358}
++  serializedVersion: 2
++  m_LocalRotation: {x: 0.38683856, y: -0.4183538, z: -0.10321823, w: 0.8152804}
++  m_LocalPosition: {x: 0.000005759775, y: 0.25574717, z: -0.0000028224936}
++  m_LocalScale: {x: 0.99999994, y: 0.9999995, z: 0.9999997}
++  m_ConstrainProportionsScale: 0
++  m_Children:
++  - {fileID: 167051446}
++  m_Father: {fileID: 883131608}
++  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+ --- !u!1 &1428538306
+ GameObject:
+   m_ObjectHideFlags: 0
+@@ -159608,7 +160811,7 @@
+   - component: {fileID: 1437407391}
+   - component: {fileID: 1437407390}
+   - component: {fileID: 1437407389}
+-  m_Layer: 0
++  m_Layer: 8
+   m_Name: "Forgotten hunter seal \u2014 attune"
+   m_TagString: Untagged
+   m_Icon: {fileID: 0}
+@@ -167707,7 +168910,7 @@
+   - component: {fileID: 1480283767}
+   - component: {fileID: 1480283766}
+   - component: {fileID: 1480283765}
+-  m_Layer: 0
++  m_Layer: 8
+   m_Name: Ancient stone sarcophagus
+   m_TagString: Untagged
+   m_Icon: {fileID: 0}
+@@ -169214,6 +170417,38 @@
+   m_PrefabAsset: {fileID: 0}
+   m_GameObject: {fileID: 1507387580}
+   m_Mesh: {fileID: 4300000, guid: 7cd4060e8b507704e9c601105e9776c2, type: 2}
++--- !u!1 &1507497653
++GameObject:
++  m_ObjectHideFlags: 0
++  m_CorrespondingSourceObject: {fileID: 0}
++  m_PrefabInstance: {fileID: 0}
++  m_PrefabAsset: {fileID: 0}
++  serializedVersion: 6
++  m_Component:
++  - component: {fileID: 1507497654}
++  m_Layer: 9
++  m_Name: RightUpLeg
++  m_TagString: Untagged
++  m_Icon: {fileID: 0}
++  m_NavMeshLayer: 0
++  m_StaticEditorFlags: 0
++  m_IsActive: 1
++--- !u!4 &1507497654
++Transform:
++  m_ObjectHideFlags: 0
++  m_CorrespondingSourceObject: {fileID: 0}
++  m_PrefabInstance: {fileID: 0}
++  m_PrefabAsset: {fileID: 0}
++  m_GameObject: {fileID: 1507497653}
++  serializedVersion: 2
++  m_LocalRotation: {x: 0.96032965, y: 0.069121815, z: 0.04941067, w: 0.2656083}
++  m_LocalPosition: {x: 0.09573685, y: -0.09497077, z: -0.010788956}
++  m_LocalScale: {x: 0.9999941, y: 0.99999875, z: 0.9999975}
++  m_ConstrainProportionsScale: 0
++  m_Children:
++  - {fileID: 11797026}
++  m_Father: {fileID: 420103065}
++  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+ --- !u!1 &1511350453
+ GameObject:
+   m_ObjectHideFlags: 0
+@@ -174712,7 +175947,7 @@
+   - component: {fileID: 1529865170}
+   - component: {fileID: 1529865169}
+   - component: {fileID: 1529865168}
+-  m_Layer: 0
++  m_Layer: 8
+   m_Name: Walkable stone foundation
+   m_TagString: Untagged
+   m_Icon: {fileID: 0}
+@@ -174900,7 +176135,7 @@
+   - component: {fileID: 1534467383}
+   - component: {fileID: 1534467382}
+   - component: {fileID: 1534467381}
+-  m_Layer: 0
++  m_Layer: 8
+   m_Name: Collapsed burial pier
+   m_TagString: Untagged
+   m_Icon: {fileID: 0}
+@@ -175299,7 +176534,7 @@
+   - component: {fileID: 1543567374}
+   - component: {fileID: 1543567373}
+   - component: {fileID: 1543567372}
+-  m_Layer: 0
++  m_Layer: 8
+   m_Name: Pier base
+   m_TagString: Untagged
+   m_Icon: {fileID: 0}
+@@ -176729,7 +177964,7 @@
+   - component: {fileID: 1577755963}
+   - component: {fileID: 1577755962}
+   - component: {fileID: 1577755961}
+-  m_Layer: 0
++  m_Layer: 8
+   m_Name: Gothic stone pier
+   m_TagString: Untagged
+   m_Icon: {fileID: 0}
+@@ -177000,7 +178235,7 @@
+   - component: {fileID: 1580761387}
+   - component: {fileID: 1580761386}
+   - component: {fileID: 1580761385}
+-  m_Layer: 0
++  m_Layer: 8
+   m_Name: Crypt wall
+   m_TagString: Untagged
+   m_Icon: {fileID: 0}
+@@ -177290,6 +178525,38 @@
+   m_Children:
+   - {fileID: 299549117}
+   m_Father: {fileID: 27472211}
++  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
++--- !u!1 &1587336659
++GameObject:
++  m_ObjectHideFlags: 0
++  m_CorrespondingSourceObject: {fileID: 0}
++  m_PrefabInstance: {fileID: 0}
++  m_PrefabAsset: {fileID: 0}
++  serializedVersion: 6
++  m_Component:
++  - component: {fileID: 1587336660}
++  m_Layer: 9
++  m_Name: LeftShoulder
++  m_TagString: Untagged
++  m_Icon: {fileID: 0}
++  m_NavMeshLayer: 0
++  m_StaticEditorFlags: 0
++  m_IsActive: 1
++--- !u!4 &1587336660
++Transform:
++  m_ObjectHideFlags: 0
++  m_CorrespondingSourceObject: {fileID: 0}
++  m_PrefabInstance: {fileID: 0}
++  m_PrefabAsset: {fileID: 0}
++  m_GameObject: {fileID: 1587336659}
++  serializedVersion: 2
++  m_LocalRotation: {x: -0.43163207, y: 0.54715115, z: 0.5308594, w: 0.48219058}
++  m_LocalPosition: {x: -0.03530089, y: 0.03166443, z: -0.0012377484}
++  m_LocalScale: {x: 1, y: 0.9999996, z: 0.99999946}
++  m_ConstrainProportionsScale: 0
++  m_Children:
++  - {fileID: 233996149}
++  m_Father: {fileID: 745021806}
+   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+ --- !u!1 &1587481497
+ GameObject:
+@@ -177397,7 +178664,7 @@
+   - component: {fileID: 1587767838}
+   - component: {fileID: 1587767837}
+   - component: {fileID: 1587767836}
+-  m_Layer: 0
++  m_Layer: 8
+   m_Name: Reading plinth
+   m_TagString: Untagged
+   m_Icon: {fileID: 0}
+@@ -178178,7 +179445,7 @@
+   - component: {fileID: 1592883867}
+   - component: {fileID: 1592883866}
+   - component: {fileID: 1592883865}
+-  m_Layer: 0
++  m_Layer: 8
+   m_Name: Crypt wall
+   m_TagString: Untagged
+   m_Icon: {fileID: 0}
+@@ -178283,7 +179550,7 @@
+   - component: {fileID: 1594659158}
+   - component: {fileID: 1594659157}
+   - component: {fileID: 1594659156}
+-  m_Layer: 0
++  m_Layer: 8
+   m_Name: Gothic stone pier
+   m_TagString: Untagged
+   m_Icon: {fileID: 0}
+@@ -178471,7 +179738,7 @@
+   - component: {fileID: 1599987883}
+   - component: {fileID: 1599987882}
+   - component: {fileID: 1599987881}
+-  m_Layer: 0
++  m_Layer: 8
+   m_Name: Pier base
+   m_TagString: Untagged
+   m_Icon: {fileID: 0}
+@@ -178810,7 +180077,7 @@
+   - component: {fileID: 1608668780}
+   - component: {fileID: 1608668779}
+   - component: {fileID: 1608668778}
+-  m_Layer: 0
++  m_Layer: 8
+   m_Name: Crypt wall
+   m_TagString: Untagged
+   m_Icon: {fileID: 0}
+@@ -184886,7 +186153,7 @@
+   - component: {fileID: 1631407030}
+   - component: {fileID: 1631407029}
+   - component: {fileID: 1631407028}
+-  m_Layer: 0
++  m_Layer: 8
+   m_Name: Gothic stone pier
+   m_TagString: Untagged
+   m_Icon: {fileID: 0}
+@@ -191571,7 +192838,7 @@
+   - component: {fileID: 1693435678}
+   - component: {fileID: 1693435677}
+   - component: {fileID: 1693435676}
+-  m_Layer: 0
++  m_Layer: 8
+   m_Name: Pier base
+   m_TagString: Untagged
+   m_Icon: {fileID: 0}
+@@ -191664,6 +192931,38 @@
+   m_PrefabAsset: {fileID: 0}
+   m_GameObject: {fileID: 1693435674}
+   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
++--- !u!1 &1695028260
++GameObject:
++  m_ObjectHideFlags: 0
++  m_CorrespondingSourceObject: {fileID: 0}
++  m_PrefabInstance: {fileID: 0}
++  m_PrefabAsset: {fileID: 0}
++  serializedVersion: 6
++  m_Component:
++  - component: {fileID: 1695028261}
++  m_Layer: 9
++  m_Name: LeftLeg
++  m_TagString: Untagged
++  m_Icon: {fileID: 0}
++  m_NavMeshLayer: 0
++  m_StaticEditorFlags: 0
++  m_IsActive: 1
++--- !u!4 &1695028261
++Transform:
++  m_ObjectHideFlags: 0
++  m_CorrespondingSourceObject: {fileID: 0}
++  m_PrefabInstance: {fileID: 0}
++  m_PrefabAsset: {fileID: 0}
++  m_GameObject: {fileID: 1695028260}
++  serializedVersion: 2
++  m_LocalRotation: {x: 0.29703015, y: 0.06182052, z: -0.09913765, w: 0.9476935}
++  m_LocalPosition: {x: 0.0000022946833, y: 0.384426, z: 0.0000028013926}
++  m_LocalScale: {x: 0.99999976, y: 1, z: 0.99999994}
++  m_ConstrainProportionsScale: 0
++  m_Children:
++  - {fileID: 1158525871}
++  m_Father: {fileID: 1760188687}
++  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+ --- !u!1 &1695957857
+ GameObject:
+   m_ObjectHideFlags: 0
+@@ -192079,6 +193378,38 @@
+   m_PrefabAsset: {fileID: 0}
+   m_GameObject: {fileID: 1709684786}
+   m_Mesh: {fileID: 4300000, guid: 651aa82f812c21245b2480636f198710, type: 2}
++--- !u!1 &1712083861
++GameObject:
++  m_ObjectHideFlags: 0
++  m_CorrespondingSourceObject: {fileID: 0}
++  m_PrefabInstance: {fileID: 0}
++  m_PrefabAsset: {fileID: 0}
++  serializedVersion: 6
++  m_Component:
++  - component: {fileID: 1712083862}
++  m_Layer: 9
++  m_Name: RightShoulder
++  m_TagString: Untagged
++  m_Icon: {fileID: 0}
++  m_NavMeshLayer: 0
++  m_StaticEditorFlags: 0
++  m_IsActive: 1
++--- !u!4 &1712083862
++Transform:
++  m_ObjectHideFlags: 0
++  m_CorrespondingSourceObject: {fileID: 0}
++  m_PrefabInstance: {fileID: 0}
++  m_PrefabAsset: {fileID: 0}
++  m_GameObject: {fileID: 1712083861}
++  serializedVersion: 2
++  m_LocalRotation: {x: -0.44366017, y: -0.5362797, z: -0.49399033, w: 0.5210982}
++  m_LocalPosition: {x: 0.03232207, y: 0.033780023, z: 0.0011334524}
++  m_LocalScale: {x: 0.9999997, y: 1.0000001, z: 0.99999976}
++  m_ConstrainProportionsScale: 0
++  m_Children:
++  - {fileID: 507843714}
++  m_Father: {fileID: 745021806}
++  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+ --- !u!1 &1712889975
+ GameObject:
+   m_ObjectHideFlags: 0
+@@ -203754,7 +205085,7 @@
+   - component: {fileID: 1759578860}
+   - component: {fileID: 1759578859}
+   - component: {fileID: 1759578861}
+-  m_Layer: 0
++  m_Layer: 8
+   m_Name: Gothic stone pier
+   m_TagString: Untagged
+   m_Icon: {fileID: 0}
+@@ -203847,6 +205178,38 @@
+   m_SortingLayer: 0
+   m_SortingOrder: 0
+   m_AdditionalVertexStreams: {fileID: 0}
++--- !u!1 &1760188686
++GameObject:
++  m_ObjectHideFlags: 0
++  m_CorrespondingSourceObject: {fileID: 0}
++  m_PrefabInstance: {fileID: 0}
++  m_PrefabAsset: {fileID: 0}
++  serializedVersion: 6
++  m_Component:
++  - component: {fileID: 1760188687}
++  m_Layer: 9
++  m_Name: LeftUpLeg
++  m_TagString: Untagged
++  m_Icon: {fileID: 0}
++  m_NavMeshLayer: 0
++  m_StaticEditorFlags: 0
++  m_IsActive: 1
++--- !u!4 &1760188687
++Transform:
++  m_ObjectHideFlags: 0
++  m_CorrespondingSourceObject: {fileID: 0}
++  m_PrefabInstance: {fileID: 0}
++  m_PrefabAsset: {fileID: 0}
++  m_GameObject: {fileID: 1760188686}
++  serializedVersion: 2
++  m_LocalRotation: {x: 0.9030074, y: -0.34072375, z: 0.16180466, w: 0.20568003}
++  m_LocalPosition: {x: -0.100306004, y: -0.09420822, z: -0.012656163}
++  m_LocalScale: {x: 1.0000416, y: 1.0000014, z: 1.0000088}
++  m_ConstrainProportionsScale: 0
++  m_Children:
++  - {fileID: 1695028261}
++  m_Father: {fileID: 420103065}
++  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+ --- !u!1 &1766893074
+ GameObject:
+   m_ObjectHideFlags: 0
+@@ -209104,7 +210467,7 @@
+   - component: {fileID: 1779792094}
+   - component: {fileID: 1779792093}
+   - component: {fileID: 1779792092}
+-  m_Layer: 0
++  m_Layer: 8
+   m_Name: Pier base
+   m_TagString: Untagged
+   m_Icon: {fileID: 0}
+@@ -209458,7 +210821,7 @@
+   - component: {fileID: 1788111583}
+   - component: {fileID: 1788111582}
+   - component: {fileID: 1788111581}
+-  m_Layer: 0
++  m_Layer: 8
+   m_Name: Crypt wall
+   m_TagString: Untagged
+   m_Icon: {fileID: 0}
+@@ -209614,6 +210977,37 @@
+   m_Children:
+   - {fileID: 1137086183}
+   m_Father: {fileID: 471160503}
++  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
++--- !u!1 &1795535357
++GameObject:
++  m_ObjectHideFlags: 0
++  m_CorrespondingSourceObject: {fileID: 0}
++  m_PrefabInstance: {fileID: 0}
++  m_PrefabAsset: {fileID: 0}
++  serializedVersion: 6
++  m_Component:
++  - component: {fileID: 1795535358}
++  m_Layer: 9
++  m_Name: LeftToeBase
++  m_TagString: Untagged
++  m_Icon: {fileID: 0}
++  m_NavMeshLayer: 0
++  m_StaticEditorFlags: 0
++  m_IsActive: 1
++--- !u!4 &1795535358
++Transform:
++  m_ObjectHideFlags: 0
++  m_CorrespondingSourceObject: {fileID: 0}
++  m_PrefabInstance: {fileID: 0}
++  m_PrefabAsset: {fileID: 0}
++  m_GameObject: {fileID: 1795535357}
++  serializedVersion: 2
++  m_LocalRotation: {x: -0.14376383, y: 0.82158506, z: -0.4045797, w: -0.37502715}
++  m_LocalPosition: {x: -0.00000088472234, y: 0.14199264, z: 0.0000018253844}
++  m_LocalScale: {x: 0.9999998, y: 0.9999993, z: 0.99999994}
++  m_ConstrainProportionsScale: 0
++  m_Children: []
++  m_Father: {fileID: 1158525871}
+   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+ --- !u!1 &1797611216
+ GameObject:
+@@ -211065,7 +212459,7 @@
+   - component: {fileID: 1827230550}
+   - component: {fileID: 1827230549}
+   - component: {fileID: 1827230548}
+-  m_Layer: 0
++  m_Layer: 8
+   m_Name: Gothic stone pier
+   m_TagString: Untagged
+   m_Icon: {fileID: 0}
+@@ -216946,7 +218340,7 @@
+   - component: {fileID: 1849239127}
+   - component: {fileID: 1849239126}
+   - component: {fileID: 1849239125}
+-  m_Layer: 0
++  m_Layer: 8
+   m_Name: Pier base
+   m_TagString: Untagged
+   m_Icon: {fileID: 0}
+@@ -222764,7 +224158,7 @@
+   - component: {fileID: 1868827344}
+   - component: {fileID: 1868827343}
+   - component: {fileID: 1868827342}
+-  m_Layer: 0
++  m_Layer: 8
+   m_Name: Pier base
+   m_TagString: Untagged
+   m_Icon: {fileID: 0}
+@@ -223845,7 +225239,7 @@
+   - component: {fileID: 1903351878}
+   - component: {fileID: 1903351880}
+   - component: {fileID: 1903351879}
+-  m_Layer: 0
++  m_Layer: 8
+   m_Name: Blood-sealed northern passage
+   m_TagString: Untagged
+   m_Icon: {fileID: 0}
+@@ -224091,7 +225485,7 @@
+   - component: {fileID: 1911726769}
+   - component: {fileID: 1911726768}
+   - component: {fileID: 1911726767}
+-  m_Layer: 0
++  m_Layer: 8
+   m_Name: Gothic stone pier
+   m_TagString: Untagged
+   m_Icon: {fileID: 0}
+@@ -224196,7 +225590,7 @@
+   - component: {fileID: 1912794348}
+   - component: {fileID: 1912794347}
+   - component: {fileID: 1912794346}
+-  m_Layer: 0
++  m_Layer: 8
+   m_Name: Crypt wall
+   m_TagString: Untagged
+   m_Icon: {fileID: 0}
+@@ -225428,6 +226822,89 @@
+   m_PrefabAsset: {fileID: 0}
+   m_GameObject: {fileID: 1932065374}
+   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
++--- !u!1 &1936544751
++GameObject:
++  m_ObjectHideFlags: 0
++  m_CorrespondingSourceObject: {fileID: 0}
++  m_PrefabInstance: {fileID: 0}
++  m_PrefabAsset: {fileID: 0}
++  serializedVersion: 6
++  m_Component:
++  - component: {fileID: 1936544752}
++  - component: {fileID: 1936544754}
++  - component: {fileID: 1936544753}
++  m_Layer: 9
++  m_Name: default
++  m_TagString: Untagged
++  m_Icon: {fileID: 0}
++  m_NavMeshLayer: 0
++  m_StaticEditorFlags: 0
++  m_IsActive: 1
++--- !u!4 &1936544752
++Transform:
++  m_ObjectHideFlags: 0
++  m_CorrespondingSourceObject: {fileID: 0}
++  m_PrefabInstance: {fileID: 0}
++  m_PrefabAsset: {fileID: 0}
++  m_GameObject: {fileID: 1936544751}
++  serializedVersion: 2
++  m_LocalRotation: {x: 0, y: -0, z: -0, w: 1}
++  m_LocalPosition: {x: -0, y: 0, z: 0}
++  m_LocalScale: {x: 1, y: 1, z: 1}
++  m_ConstrainProportionsScale: 0
++  m_Children: []
++  m_Father: {fileID: 1118346748}
++  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
++--- !u!23 &1936544753
++MeshRenderer:
++  m_ObjectHideFlags: 0
++  m_CorrespondingSourceObject: {fileID: 0}
++  m_PrefabInstance: {fileID: 0}
++  m_PrefabAsset: {fileID: 0}
++  m_GameObject: {fileID: 1936544751}
++  m_Enabled: 1
++  m_CastShadows: 1
++  m_ReceiveShadows: 1
++  m_DynamicOccludee: 1
++  m_StaticShadowCaster: 0
++  m_MotionVectors: 1
++  m_LightProbeUsage: 1
++  m_ReflectionProbeUsage: 1
++  m_RayTracingMode: 2
++  m_RayTraceProcedural: 0
++  m_RenderingLayerMask: 1
++  m_RendererPriority: 0
++  m_Materials:
++  - {fileID: 2100000, guid: 5b862b7b47e50421e9730d1429cd7300, type: 2}
++  m_StaticBatchInfo:
++    firstSubMesh: 0
++    subMeshCount: 0
++  m_StaticBatchRoot: {fileID: 0}
++  m_ProbeAnchor: {fileID: 0}
++  m_LightProbeVolumeOverride: {fileID: 0}
++  m_ScaleInLightmap: 1
++  m_ReceiveGI: 1
++  m_PreserveUVs: 0
++  m_IgnoreNormalsForChartDetection: 0
++  m_ImportantGI: 0
++  m_StitchLightmapSeams: 1
++  m_SelectedEditorRenderState: 3
++  m_MinimumChartSize: 4
++  m_AutoUVMaxDistance: 0.5
++  m_AutoUVMaxAngle: 89
++  m_LightmapParameters: {fileID: 0}
++  m_SortingLayerID: 0
++  m_SortingLayer: 0
++  m_SortingOrder: 0
++  m_AdditionalVertexStreams: {fileID: 0}
++--- !u!33 &1936544754
++MeshFilter:
++  m_ObjectHideFlags: 0
++  m_CorrespondingSourceObject: {fileID: 0}
++  m_PrefabInstance: {fileID: 0}
++  m_PrefabAsset: {fileID: 0}
++  m_GameObject: {fileID: 1936544751}
++  m_Mesh: {fileID: -2432090755550338912, guid: f2815a876aebf45b3b79aa61822dc528, type: 3}
+ --- !u!1 &1938417611
+ GameObject:
+   m_ObjectHideFlags: 0
+@@ -230826,7 +232303,7 @@
+   m_PrefabInstance: {fileID: 0}
+   m_PrefabAsset: {fileID: 0}
+   m_GameObject: {fileID: 1948710867}
+-  m_Enabled: 1
++  m_Enabled: 0
+   m_EditorHideFlags: 0
+   m_Script: {fileID: 11500000, guid: 553d5829910d94acdbef191d12affa41, type: 3}
+   m_Name: 
+@@ -230874,7 +232351,7 @@
+     height: 1
+   near clip plane: 0.1
+   far clip plane: 90
+-  field of view: 47
++  field of view: 58
+   orthographic: 0
+   orthographic size: 5
+   m_Depth: 0
+@@ -231073,6 +232550,60 @@
+   m_PrefabAsset: {fileID: 0}
+   m_GameObject: {fileID: 1953066157}
+   m_Mesh: {fileID: 4300000, guid: 2beff7d2318e6be4886affd481ebd88d, type: 2}
++--- !u!1 &1953927998
++GameObject:
++  m_ObjectHideFlags: 0
++  m_CorrespondingSourceObject: {fileID: 0}
++  m_PrefabInstance: {fileID: 0}
++  m_PrefabAsset: {fileID: 0}
++  serializedVersion: 6
++  m_Component:
++  - component: {fileID: 1953928000}
++  - component: {fileID: 1953927999}
++  m_Layer: 0
++  m_Name: Crypt new combat arbitration
++  m_TagString: Untagged
++  m_Icon: {fileID: 0}
++  m_NavMeshLayer: 0
++  m_StaticEditorFlags: 0
++  m_IsActive: 1
++--- !u!114 &1953927999
++MonoBehaviour:
++  m_ObjectHideFlags: 0
++  m_CorrespondingSourceObject: {fileID: 0}
++  m_PrefabInstance: {fileID: 0}
++  m_PrefabAsset: {fileID: 0}
++  m_GameObject: {fileID: 1953927998}
++  m_Enabled: 1
++  m_EditorHideFlags: 0
++  m_Script: {fileID: 11500000, guid: 0407dbb8c19c5bc7bee7722fefbfe138, type: 3}
++  m_Name: 
++  m_EditorClassIdentifier: 
++  hero: {fileID: 45714167}
++  enemies:
++  - {fileID: 632215126}
++  view: {fileID: 1948710875}
++  automated: 1
++  chapterDriven: 1
++  healingCharges: 2
++  yaw: 0
++  pitch: 30
++  distance: 5
++--- !u!4 &1953928000
++Transform:
++  m_ObjectHideFlags: 0
++  m_CorrespondingSourceObject: {fileID: 0}
++  m_PrefabInstance: {fileID: 0}
++  m_PrefabAsset: {fileID: 0}
++  m_GameObject: {fileID: 1953927998}
++  serializedVersion: 2
++  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
++  m_LocalPosition: {x: 0, y: 0, z: 0}
++  m_LocalScale: {x: 1, y: 1, z: 1}
++  m_ConstrainProportionsScale: 0
++  m_Children: []
++  m_Father: {fileID: 0}
++  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+ --- !u!1 &1955322065
+ GameObject:
+   m_ObjectHideFlags: 0
+@@ -243927,7 +245458,7 @@
+   - component: {fileID: 2014945481}
+   - component: {fileID: 2014945480}
+   - component: {fileID: 2014945479}
+-  m_Layer: 0
++  m_Layer: 8
+   m_Name: Crypt wall
+   m_TagString: Untagged
+   m_Icon: {fileID: 0}
+@@ -244485,7 +246016,7 @@
+   - component: {fileID: 2030586849}
+   - component: {fileID: 2030586848}
+   - component: {fileID: 2030586847}
+-  m_Layer: 0
++  m_Layer: 8
+   m_Name: Gothic stone pier
+   m_TagString: Untagged
+   m_Icon: {fileID: 0}
+@@ -244590,7 +246121,7 @@
+   - component: {fileID: 2034283804}
+   - component: {fileID: 2034283803}
+   - component: {fileID: 2034283802}
+-  m_Layer: 0
++  m_Layer: 8
+   m_Name: Pier base
+   m_TagString: Untagged
+   m_Icon: {fileID: 0}
+@@ -249757,6 +251288,70 @@
+     m_Center: {x: 0.004359059, y: 0.01288697, z: 0.00070868176}
+     m_Extent: {x: 0.0014221027, y: 0.0013926793, z: 0.0008594459}
+   m_DirtyAABB: 0
++--- !u!1 &2043476085
++GameObject:
++  m_ObjectHideFlags: 0
++  m_CorrespondingSourceObject: {fileID: 0}
++  m_PrefabInstance: {fileID: 0}
++  m_PrefabAsset: {fileID: 0}
++  serializedVersion: 6
++  m_Component:
++  - component: {fileID: 2043476086}
++  m_Layer: 9
++  m_Name: LeftForeArm
++  m_TagString: Untagged
++  m_Icon: {fileID: 0}
++  m_NavMeshLayer: 0
++  m_StaticEditorFlags: 0
++  m_IsActive: 1
++--- !u!4 &2043476086
++Transform:
++  m_ObjectHideFlags: 0
++  m_CorrespondingSourceObject: {fileID: 0}
++  m_PrefabInstance: {fileID: 0}
++  m_PrefabAsset: {fileID: 0}
++  m_GameObject: {fileID: 2043476085}
++  serializedVersion: 2
++  m_LocalRotation: {x: 0.29367113, y: -0.12351957, z: 0.17602564, w: 0.93140495}
++  m_LocalPosition: {x: 0.0000022044435, y: 0.22866483, z: -0.0000038738376}
++  m_LocalScale: {x: 0.9999999, y: 0.9999999, z: 1.0000004}
++  m_ConstrainProportionsScale: 0
++  m_Children:
++  - {fileID: 72276245}
++  m_Father: {fileID: 233996149}
++  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
++--- !u!1 &2045438346
++GameObject:
++  m_ObjectHideFlags: 0
++  m_CorrespondingSourceObject: {fileID: 0}
++  m_PrefabInstance: {fileID: 0}
++  m_PrefabAsset: {fileID: 0}
++  serializedVersion: 6
++  m_Component:
++  - component: {fileID: 2045438347}
++  m_Layer: 9
++  m_Name: RightFoot
++  m_TagString: Untagged
++  m_Icon: {fileID: 0}
++  m_NavMeshLayer: 0
++  m_StaticEditorFlags: 0
++  m_IsActive: 1
++--- !u!4 &2045438347
++Transform:
++  m_ObjectHideFlags: 0
++  m_CorrespondingSourceObject: {fileID: 0}
++  m_PrefabInstance: {fileID: 0}
++  m_PrefabAsset: {fileID: 0}
++  m_GameObject: {fileID: 2045438346}
++  serializedVersion: 2
++  m_LocalRotation: {x: -0.47441608, y: 0.13219471, z: -0.25316492, w: 0.8326833}
++  m_LocalPosition: {x: -0.0000007674143, y: 0.38697058, z: -0.0000012191034}
++  m_LocalScale: {x: 1, y: 1, z: 0.99999994}
++  m_ConstrainProportionsScale: 0
++  m_Children:
++  - {fileID: 350540083}
++  m_Father: {fileID: 11797026}
++  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+ --- !u!1 &2047182318
+ GameObject:
+   m_ObjectHideFlags: 0
+@@ -249769,7 +251364,7 @@
+   - component: {fileID: 2047182322}
+   - component: {fileID: 2047182321}
+   - component: {fileID: 2047182320}
+-  m_Layer: 0
++  m_Layer: 8
+   m_Name: Crypt wall
+   m_TagString: Untagged
+   m_Icon: {fileID: 0}
+@@ -250917,7 +252512,7 @@
+   - component: {fileID: 2116600803}
+   - component: {fileID: 2116600802}
+   - component: {fileID: 2116600804}
+-  m_Layer: 0
++  m_Layer: 8
+   m_Name: Pier base
+   m_TagString: Untagged
+   m_Icon: {fileID: 0}
+@@ -252127,3 +253722,4 @@
+   - {fileID: 1948710876}
+   - {fileID: 973532318}
+   - {fileID: 284957051}
++  - {fileID: 1953928000}
+--- before/VampireHunter_Demo_Independent/Assets/Demo/Scripts/DemoHealth.cs
++++ after/VampireHunter_Demo_Independent/Assets/Demo/Scripts/DemoHealth.cs
+@@ -1,5 +1,11 @@
+ using UnityEngine;
+ using UnityEngine.SceneManagement;
++
++public interface IDemoDamageHandler
++{
++    bool HandleDamage(int amount,bool unblockable);
++    void HealthRestored(int health,bool retry);
++}
+ 
+ public class DemoHealth : MonoBehaviour
+ {
+@@ -9,9 +15,11 @@
+     public bool Victory { get; private set; }
+     float feedbackUntil;
+     void Awake() { Health = maxHealth; }
+-    public void TakeDamage(int amount)
++    public void TakeDamage(int amount,bool unblockable=false)
+     {
+         if(DemoGameplayGate.WorldBlocked)return;
++        var handler=GetComponent<IDemoDamageHandler>();
++        if(handler!=null && handler.HandleDamage(amount,unblockable))return;
+         var movement = GetComponent<DemoMovement>();
+         if (IsDead || Victory || amount <= 0 || (movement && movement.IsInvulnerable)) return;
+         Health = Mathf.Max(0, Health - amount);
+@@ -26,8 +34,8 @@
+         if (flow) flow.EnemyDefeated(); else Victory = true;
+     }
+     public void CompletePrologue() { if (!IsDead) Victory = true; }
+-    public void RestoreForRetry() { Health = maxHealth; Victory = false; feedbackUntil = 0; }
+-    public void RestoreChapterHealth(int value) { Health = Mathf.Clamp(value, 0, maxHealth); Victory = false; }
++    public void RestoreForRetry() { Health = maxHealth; Victory = false; feedbackUntil = 0; GetComponent<IDemoDamageHandler>()?.HealthRestored(Health,true); }
++    public void RestoreChapterHealth(int value) { Health = Mathf.Clamp(value, 0, maxHealth); Victory = false; GetComponent<IDemoDamageHandler>()?.HealthRestored(Health,false); }
+     void Update()
+     {
+         if (EvidenceInspection.IsOpen || Time.frameCount <= EvidenceInspection.BlockWorldInputThroughFrame) return;
+--- before/VampireHunter_Demo_Independent/Assets/Demo/Characters/Hunter/Integration/HunterGameplayAnimator.cs
++++ after/VampireHunter_Demo_Independent/Assets/Demo/Characters/Hunter/Integration/HunterGameplayAnimator.cs
+@@ -15,5 +15,5 @@
+  else {float clock=GetComponent<IDemoTimedCombatHooks>()!=null?observedAttack:movement&&AttackClock!=null?(float)AttackClock.GetValue(movement):0;if(clock>observedAttack){observedAttack=clock;actionUntil=Time.time+movement.attackInterval;state="";next="Attack";}else if(health&&health.Health<hp){actionUntil=Time.time+.35f;state="";next="Hit";}else if(Time.time<actionUntil)return;}
+  if(health)hp=health.Health;SetState(next);
+  }
+- public bool SetState(string next){if(state==next)return true;int hash=Animator.StringToHash(next);if(!animator.HasState(0,hash))return false;if(next=="Attack"&&movement.Target){var d=movement.Target.transform.position-transform.position;d.y=0;if(d.sqrMagnitude>.001f)animator.transform.rotation=Quaternion.LookRotation(d);}else if(next=="Run"||next=="Idle"||next=="Dodge")animator.transform.localRotation=Quaternion.identity;animator.speed=next=="Dodge"?1.466667f/Mathf.Max(.1f,movement.dodgeDuration):next=="Attack"?1.533333f/Mathf.Max(.2f,movement.attackInterval):1;animator.CrossFadeInFixedTime(hash,next=="Dodge"?.02f:.08f);state=next;return true;}
++ public bool SetState(string next){var combat=GetComponent<VampireHunter.Crypt.CryptCombatDriver>();if(combat)return combat.PlayChapterPose(next);if(state==next)return true;int hash=Animator.StringToHash(next);if(!animator.HasState(0,hash))return false;if(next=="Attack"&&movement.Target){var d=movement.Target.transform.position-transform.position;d.y=0;if(d.sqrMagnitude>.001f)animator.transform.rotation=Quaternion.LookRotation(d);}else if(next=="Run"||next=="Idle"||next=="Dodge")animator.transform.localRotation=Quaternion.identity;animator.speed=next=="Dodge"?1.466667f/Mathf.Max(.1f,movement.dodgeDuration):next=="Attack"?1.533333f/Mathf.Max(.2f,movement.attackInterval):1;animator.CrossFadeInFixedTime(hash,next=="Dodge"?.02f:.08f);state=next;return true;}
+ }
+--- before/VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptBuilder.cs
++++ after/VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptBuilder.cs
+@@ -20,8 +20,8 @@
+     static System.Random random;
+     static int groundLayer;
+     [MenuItem("Vampire Demo/Crypt/Build 04 and 05")]
+-    public static void BuildMenu(){Build(false);}
+-    public static void BuildBatch(){Build(true);}
++    public static void BuildMenu(){Build(false);CryptCombatIntegration.Install();}
++    public static void BuildBatch(){BuildMenu();EditorApplication.Exit(0);}
+     [MenuItem("Vampire Demo/Crypt/Build Windows Playtest")]
+     public static void BuildPlayerBatch()
+     {

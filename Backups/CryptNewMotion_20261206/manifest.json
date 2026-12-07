@@ -1,0 +1,138 @@
+[
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptCameraCutaway.cs",
+    "sha256": "b50e8ca7a3910d0038baf76f449bdc4f79f17851812f1d5a9d7cffcba546855a"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptCameraFeedback.cs",
+    "sha256": "1ca839fccd60d0f08ce0f8ffa9cf9c1c5f314e4cb5d34634264df811d8f4fa46"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptChapter.cs",
+    "sha256": "9f3989a5254513f8715bd7077eb2c1a02ed046d4a2e5884f5df3b1b185dba3d2"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptChapter.Input.cs",
+    "sha256": "930cf206d80a45cdd29602ee1350b79b9e04695a1720ded3e297970947ca981e"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptChapter.Interaction.cs",
+    "sha256": "551a0b0ccfb1c853ca216c3c3095db4bb9e87e5ea16fd81ddb34f420ff70a18f"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptChapter.Persistence.cs",
+    "sha256": "d7175bf861724396d1cba68dfa3d5b00b23cb1d3b4cc69d1d1b37ec30f90511d"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptChapter.Session.cs",
+    "sha256": "f6227337b450e94f378120f228a4cf591da9f8175b6fba4b97c57a225ee0edc8"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptChapter.Skills.cs",
+    "sha256": "c996e02bd5723bd991ab7f6b84bd336e720ad4d89e79dfe34306bfd17fc3f98b"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptCinematics.cs",
+    "sha256": "32626c60692d3d30aa8e408e8ca28c6f28f54f047e086dfefcd6f004f76a6b03"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptCinematicShowcase.cs",
+    "sha256": "be81c8f935bada755dc284b617d92b8a0f34e23423c3cc4d3ca9c6c656449c4b"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptClickTarget.cs",
+    "sha256": "c4b29bfab6c08acb15d831ac5ee8b6a175615de1bda31a48000ecd453cb374a0"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptEffects.cs",
+    "sha256": "72159605794057efa0cc9283f0c4722783f85af6ddb835ffa3a0d73587d14d6e"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptEffectsBuildVerification.cs",
+    "sha256": "811031fb7bb369d5ed47aa2646fbb8f916f1cd42f3d7cb7df4d08c997e367262"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptElite.cs",
+    "sha256": "ad250bd83dbd55ca08f700e90c23d5991f988d4e8146b4c5941dcfec31e364eb"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptGuidance.cs",
+    "sha256": "67582d254e3e285ac6a0c1a38384c9efe4a3a7aa587f8acdbd51c7bba15eb5e1"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptHUDCapture.cs",
+    "sha256": "3054ae830e5b295a3dc661911cf44cfb8d0b509ebb9206d043a9f7ed03eebe88"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptInfectionPerformance.cs",
+    "sha256": "76a0837ba1513d48d22fd7fd5f6c1de49dd2e7c9eaf668ccf090cc5fff341bbe"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptInputFrame.cs",
+    "sha256": "a3407d13e79295b4142f9a856422e0bb2b7000f31dc0807e49ae7b7b3cea1b60"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptInteractable.cs",
+    "sha256": "5323356227164a380974344d5849b3293fbaf8c7d02d41acb058066fd5b5a457"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptMemoryFigure.cs",
+    "sha256": "f18113d5827b7a57885da4dedb5f79beb634015025e80fc7829a55dfd288aae3"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptPerception.cs",
+    "sha256": "e78db5b7278b6c6cda080d15f17c46aa196435a63c15395f957fe848aec6978e"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptProgress.cs",
+    "sha256": "118ff88c441ee7d3e1b3c60f9f3f4773b30f0ecf209990688326315764b6f04a"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptRitualPulse.cs",
+    "sha256": "2a03a01abf6a01f8fce7ed101b7564384c248ff9d0761bf6fbe3bb2171035e5d"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptSetPieces.cs",
+    "sha256": "a4e744771c59fb3e9f859f0250016787ff8dd81e810f02fd5a026c591d510713"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptSoundscape.cs",
+    "sha256": "6a166b770eab48126c5c8979765e368249a5fde290238750bcd57110d0dc0775"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptSurvivorPose.cs",
+    "sha256": "bb0dc6209678cd6cd05946224ba4d9744404c57bb52ea4d6986dd086f0e38e69"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptTargetIndicator.cs",
+    "sha256": "0a7cf0eb2ffc7147ead7bca9ee445d27aa7d6da1af508708f866ad0d4d36701d"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptTorchFlicker.cs",
+    "sha256": "de80dbf4827dcfbe494a4e831f8e146e4b1f13c004279ba90a88b271c7a80ee4"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Crypt/Generated/Crypt_04_05.unity",
+    "sha256": "1dc4b72d5e21ade68fd1ccf544ff360c2d166610f28670d21df4dba29062e997"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Demo/Scripts/DemoHealth.cs",
+    "sha256": "aa59a60d738495137bd27da8967dd743f10bb9a2b40539e0f440bdb4aa324a97"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/Hunter/Integration/HunterGameplayAnimator.cs",
+    "sha256": "f7656589c96eb51846b5f3e8a8cdfd4ac9b4049451b3a82206ae156d104e6051"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/ProjectSettings/ProjectSettings.asset",
+    "sha256": "8a9c827e05ac68db456d48e2e5f2da2c0f06da9c2ec2f07bf1cdacda19dcfaf7"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/ProjectSettings/EditorBuildSettings.asset",
+    "sha256": "d48555273e5d444df99baab6483e891c04ce67599c1af3e8fcdaa4ebfb0d2eb4"
+  },
+  {
+    "path": "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptBuilder.cs",
+    "sha256": "0a23c9feb2464404ae969347c846f47321d843226f9a2da0cfc4f4eac4c2b3ef"
+  }
+]

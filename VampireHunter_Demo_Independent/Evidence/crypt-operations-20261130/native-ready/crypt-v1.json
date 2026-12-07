@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 3,
+  "infected": true,
+  "echoAttuned": true,
+  "burstEquipped": true,
+  "committedC": 25,
+  "pendingC": 0,
+  "bp": 20,
+  "potions": 2,
+  "checkpoint": 1,
+  "resumeRoom": 5,
+  "savedHP": 100,
+  "phase": "Explore"
+}

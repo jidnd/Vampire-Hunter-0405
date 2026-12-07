@@ -1,0 +1,21 @@
+{
+  "baselineFiles": 1508,
+  "artFilesUnchanged": 627,
+  "changed": [
+    "Assets/Crypt/Runtime/CryptChapter.cs",
+    "Assets/Crypt/Runtime/CryptChapter.Input.cs",
+    "Assets/Crypt/Runtime/CryptChapter.Persistence.cs",
+    "Assets/Crypt/Runtime/CryptCombatDriver.cs",
+    "Assets/Crypt/Runtime/CryptElite.cs",
+    "Assets/Demo/CombatTest_20261129/CombatArena.cs",
+    "Assets/Demo/CombatTest_20261129/CombatFighter.cs"
+  ],
+  "added": [
+    "Assets/Crypt/Editor/CryptFunctionalFixVerification.cs",
+    "Assets/Crypt/Editor/CryptFunctionalFixVerification.cs.meta",
+    "Assets/Crypt/Runtime/CryptFunctionalFixReview.cs",
+    "Assets/Crypt/Runtime/CryptFunctionalFixReview.cs.meta"
+  ],
+  "changedArt": [],
+  "changedScenes": []
+}

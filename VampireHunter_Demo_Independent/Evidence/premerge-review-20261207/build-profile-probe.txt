@@ -1,0 +1,4 @@
+Before: legacy prologue + crypt (2 enabled scenes)
+After Validate: Assets/Crypt/Generated/Crypt_04_05.unity
+Count=1
+Original build settings restored after probe.

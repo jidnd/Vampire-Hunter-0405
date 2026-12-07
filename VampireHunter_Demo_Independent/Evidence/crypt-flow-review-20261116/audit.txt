@@ -1,0 +1,15 @@
+MenuStartVisibleOutsideArena=True
+OutsidePlayerZ=31.000
+ArenaGateZ=33.400
+FirstStartPlaysReveal=True
+SecondStartAcceptedOutsideArena=True
+OutsideToPreparationAfterGateClosed=True / PathPartial
+GateActiveWhilePlayerOutside=True
+PhysicalBlockingObject=Arena seal — combat only
+PresentationPaused=True
+ExistingHeartbeatIsPlayingWhilePaused=True
+ExistingHeartbeatSamplesAdvancedWhilePaused=True
+OwnCinematicSourcesPaused=True
+FragmentInteractionRange=2.800
+FragmentHeight=1.350
+Exit=0

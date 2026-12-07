@@ -1,0 +1,35 @@
+Real Unity Play Mode; authored natural camera captures exclude IMGUI overlays.
+PASS scene binds one chapter director, camera and audio listener
+PASS 04 entrance can begin in Human state
+PASS pause suspends the authored camera motion
+PASS pause also freezes the actor animation and carried flame simulation
+PASS 04-entrance runs its natural camera timeline and captures real rendered frames
+PASS 04 entrance reveals no blood system and cannot infect the player
+PASS 04 walk-in returns to the safe original spawn and hands back input
+PASS completed 04 opening is remembered and does not replay on a return visit
+PASS investigating the seal starts the 13-second infection sequence
+PASS infection resources remain uncommitted during the initial response and pain
+PASS 04-infection runs its natural camera timeline and captures real rendered frames
+PASS natural infection commits the original result exactly once and ends the action
+PASS infection restores blood sight and the gameplay occlusion target
+PASS infection restores the actor animation clock
+PASS 05 guardian reveal begins in the safe preparation state
+PASS 05-guardian runs its natural camera timeline and captures real rendered frames
+PASS 05 reveal neither locks the arena nor starts combat or ritual hazards
+PASS 05 reveal spends no resources and deals no damage
+PASS 05 reveal leaves player and guardian in their original safe positions / guardian delta=(0.00000, 0.00000, 0.00000)
+PASS 05 arrival is remembered and does not replay on revisits
+PASS guardian turns toward the arriving player without starting its AI encounter
+PASS a new profile can watch 04 independently
+PASS skipping 04 has the same safe Human result as watching
+PASS skipping the new infection still commits its fixed result once
+PASS the infected seal cannot replay or charge again
+PASS an interrupted 05 reveal stays unwatched and releases the content owner
+PASS cancel restores gameplay camera and time
+PASS cancel before infection commit does not fabricate a story result
+PASS cancel after infection commit retains exactly one permanent event through JSON reload
+PASS fresh normal entry automatically starts 04 rather than relying on a test menu
+PASS automatic 04 entry ends without starting infection
+PASS first arrival in 05 automatically reveals the guardian
+PASS 05 still waits for an explicit player battle request after its reveal
+Exit=0

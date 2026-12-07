@@ -1,0 +1,74 @@
+[
+  {
+    "category": "ambience",
+    "page": "https://opengameart.org/content/loopable-dungeon-ambience",
+    "download": "https://opengameart.org/sites/default/files/dungeon_ambient_1_0.ogg",
+    "file": "dungeon_ambient_1_0.ogg",
+    "bytes": 1626352,
+    "sha256": "df491823e4877371c34dbda4e9321cd83a4a14fa7573cee0ebca1ae423b70e6e",
+    "license": "CC0"
+  },
+  {
+    "category": "fire",
+    "page": "https://opengameart.org/content/fireplace-sound-loop",
+    "download": "https://opengameart.org/sites/default/files/fire.wav",
+    "file": "fire.wav",
+    "bytes": 10026674,
+    "sha256": "7614f78cb16f89bb5d68af4f1bd4d584cdf6b6797de63a35cf5b7bc9bb22b54c",
+    "license": "CC0"
+  },
+  {
+    "category": "swish",
+    "page": "https://opengameart.org/content/swishes-sound-pack",
+    "download": "https://opengameart.org/sites/default/files/swishes.zip",
+    "file": "swishes.zip",
+    "bytes": 385150,
+    "sha256": "7980215241b739a787dcf26f660ce510bb237900968789395a86911619795693",
+    "license": "CC0"
+  },
+  {
+    "category": "sword",
+    "page": "https://opengameart.org/content/20-sword-sound-effects-attacks-and-clashes",
+    "download": "https://opengameart.org/sites/default/files/sword_-_starninjas_1.zip",
+    "file": "sword_-_starninjas_1.zip",
+    "bytes": 149512,
+    "sha256": "87a1fe1cfeee5f282fe06a7a9c25ab9ebf24b7674fe19171b7f2762dffb628c1",
+    "license": "CC0"
+  },
+  {
+    "category": "sword",
+    "page": "https://opengameart.org/content/20-sword-sound-effects-attacks-and-clashes",
+    "download": "https://opengameart.org/sites/default/files/sword_clash_-_starninjas_0.zip",
+    "file": "sword_clash_-_starninjas_0.zip",
+    "bytes": 144575,
+    "sha256": "f363c80ea1627548d336370750651b0d2d092978148ecfb3642717c2efb54b6b",
+    "license": "CC0"
+  },
+  {
+    "category": "metalwood",
+    "page": "https://opengameart.org/content/100-cc0-metal-and-wood-sfx",
+    "download": "https://opengameart.org/sites/default/files/100-CC0-wood-metal-SFX.zip",
+    "file": "100-CC0-wood-metal-SFX.zip",
+    "bytes": 1990361,
+    "sha256": "be6eba63b03409ac0c77787a956b1503a7c186403d04aef9725c52644a4b7878",
+    "license": "CC0"
+  },
+  {
+    "category": "liquid",
+    "page": "https://opengameart.org/content/40-cc0-water-splash-slime-sfx",
+    "download": "https://opengameart.org/sites/default/files/water-splash-slime-sfx.zip",
+    "file": "water-splash-slime-sfx.zip",
+    "bytes": 2259262,
+    "sha256": "7cd39abb49d4362a37ba18dc0e454c7dc1d08029d4e5b683149046bc237b2eba",
+    "license": "CC0"
+  },
+  {
+    "category": "creature",
+    "page": "https://opengameart.org/content/80-cc0-creature-sfx",
+    "download": "https://opengameart.org/sites/default/files/80-CC0-creature-SFX_0.zip",
+    "file": "80-CC0-creature-SFX_0.zip",
+    "bytes": 1885648,
+    "sha256": "5d4002eea42f278e76543bb36e8ddd2cb978588a13271984191d8228f5d26768",
+    "license": "CC0"
+  }
+]

@@ -1,0 +1,10 @@
+Unity 2022.3.62f3 / WindowsEditor
+Real imported motion, CharacterController, blade collision, chapter and save APIs; no OS keyboard/mouse.
+PASS imported Hooded Rogue has a valid Humanoid and real animation graph
+PASS saved chapter HP survives imported fighter initialization
+FAIL only CharacterController owns physical movement; legacy motor is disabled
+FAIL System.Exception: only CharacterController owns physical movement; legacy motor is disabled
+  at CryptNewMotionDriver.Check (System.Boolean pass, System.String label) [0x0003a] in C:\Users\TX6\Desktop\Vampire-Hunter-main\Vampire-Hunter-main\VampireHunter_Demo_Independent\Assets\Crypt\Editor\CryptNewMotionVerification.cs:38 
+  at CryptNewMotionDriver+<Checks>d__12.MoveNext () [0x00137] in C:\Users\TX6\Desktop\Vampire-Hunter-main\Vampire-Hunter-main\VampireHunter_Demo_Independent\Assets\Crypt\Editor\CryptNewMotionVerification.cs:57 
+  at CryptNewMotionDriver+<Start>d__11.MoveNext () [0x000f0] in C:\Users\TX6\Desktop\Vampire-Hunter-main\Vampire-Hunter-main\VampireHunter_Demo_Independent\Assets\Crypt\Editor\CryptNewMotionVerification.cs:48 
+Exit=1

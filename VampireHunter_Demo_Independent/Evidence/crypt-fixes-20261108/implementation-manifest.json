@@ -1,0 +1,355 @@
+[
+  {
+    "path": "Assets/Demo/Scripts/DemoMovement.cs",
+    "before_sha256": "fe39aea532c686ef7910ebc137524db8ff6555c0ae785b1271b9db9820e0b976",
+    "after_sha256": "81712d56cbc6f0f0857fb293d73836e8098e01a283bc26fcfa3456d18b2e9188"
+  },
+  {
+    "path": "Assets/Demo/Scripts/DemoChapterHooks.cs",
+    "before_sha256": "e7ec39aff64d2ca9ce2799f236b0522403a5cd76eee7ed822a676b99fc21dfd1",
+    "after_sha256": "b0a59eadec3d93f178ea0092b50b7c458aa123c1928ecaf63e661b5d36e79346"
+  },
+  {
+    "path": "Assets/Demo/Scripts/DemoHealth.cs",
+    "before_sha256": "f8bcef35a36b6fd5c7dc55b9b0e3003c2e04b6d4b93908ce066391e9ad19ad3b",
+    "after_sha256": "f8bcef35a36b6fd5c7dc55b9b0e3003c2e04b6d4b93908ce066391e9ad19ad3b"
+  },
+  {
+    "path": "Assets/Demo/Scripts/DemoEnemy.cs",
+    "before_sha256": "f1f1ed3be4a5941d386484f99f6ffc8c1422ae6dae9ac2a0fe71c7efc92d8425",
+    "after_sha256": "f1f1ed3be4a5941d386484f99f6ffc8c1422ae6dae9ac2a0fe71c7efc92d8425"
+  },
+  {
+    "path": "Assets/Demo/Characters/Hunter/Integration/HunterGameplayAnimator.cs",
+    "before_sha256": "b30d8b2abb47ffd400ebffa629fae2eb85c0fccce1dba2ffa5e1f20361e36e3a",
+    "after_sha256": "eefd4935d59e57054712a9730288cc47a165722f8e2293f8ecac8455652739b7"
+  },
+  {
+    "path": "Assets/Crypt/Editor.meta",
+    "sha256": "21cd18b7b2897706887d53abb2485e5e767100afd2ec899f7683ec9ed9a92d01"
+  },
+  {
+    "path": "Assets/Crypt/Generated.meta",
+    "sha256": "942263af29ace98aba06b12ebfcd0d448446bbbea44e6998541e7ffc4a46d6ac"
+  },
+  {
+    "path": "Assets/Crypt/Runtime.meta",
+    "sha256": "340bbcfc96ea1535f0079f19fc0b5cd6ac8dec296770b4f9fc9c7151f6986b63"
+  },
+  {
+    "path": "Assets/Crypt/Shaders.meta",
+    "sha256": "d4a598254e4322746dd23392ef1aa2c066e5f6d5b9a7fa186fb38f787d92d74e"
+  },
+  {
+    "path": "Assets/Crypt/Editor/CryptBuilder.cs",
+    "sha256": "3ce19fe7519f6e52f38eac6f30e05b05767dcfe169f627aa6724805dc79c4770"
+  },
+  {
+    "path": "Assets/Crypt/Editor/CryptBuilder.cs.meta",
+    "sha256": "da23d6030084152ed4cc791ef08406823f4f6521a186e0027885648418f17d45"
+  },
+  {
+    "path": "Assets/Crypt/Editor/CryptBuilder.Experience.cs",
+    "sha256": "6e4c7ea83ca26f54e13e26be8841de2ed471356cb6eea28ee085912f2a10c0b9"
+  },
+  {
+    "path": "Assets/Crypt/Editor/CryptBuilder.Experience.cs.meta",
+    "sha256": "e14bec503a45893288999a8cc5a235bad75258dc0e8a5f3d99c1ed6807ff1d92"
+  },
+  {
+    "path": "Assets/Crypt/Editor/CryptFourFixVerification.cs",
+    "sha256": "570c8ad39ab94b7d1033374682e9ff174261c056d1bdaf68eaf00eb32fdfa410"
+  },
+  {
+    "path": "Assets/Crypt/Editor/CryptFourFixVerification.cs.meta",
+    "sha256": "299d06030b2dee880f6ead6db089a60429fe4694e369cd32c10e576a79edd1e3"
+  },
+  {
+    "path": "Assets/Crypt/Editor/CryptVerification.cs",
+    "sha256": "6b134956cd9c872e99999dd6effc9ca025016466dadf9e70a54088e0d0c149c8"
+  },
+  {
+    "path": "Assets/Crypt/Editor/CryptVerification.cs.meta",
+    "sha256": "eb8c5797b5d9f0928034cb050b779c0ade41db62f1094ddf3e5c8c4fcf18e134"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Black iron.mat",
+    "sha256": "204b6d28a40b1fdcdc8ab8d32c05fb405228515deb952cceb7fb02c4b82678f3"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Black iron.mat.meta",
+    "sha256": "4ad48a4fc386f72ad26b366477c17cf7c4d37ffaf6cff2f05180be2e5de4bf6c"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Blood runes.mat",
+    "sha256": "92c437aaa14a8840ade8208997792d576cb680a32a479c7418ff00b37454a0b4"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Blood runes.mat.meta",
+    "sha256": "d50e10601ca0922ded16773e2fa9663e8097bd0cd13b1ece798c93f7ca4ee3ef"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Blood shield.mat",
+    "sha256": "7ef353e14e32b71d52af06350b085e92f0c6bab7607c046e5c1ff5c6cad7c367"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Blood shield.mat.meta",
+    "sha256": "54611e052fd457e77bb62c8ae80e9b8180c24e9bdc30b45730d421d0b94659d7"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Charcoal.mat",
+    "sha256": "6851a24f644674f70910f7e6993ccf5e6f57a96da0a48b9ed9f2add0edf4ae16"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Charcoal.mat.meta",
+    "sha256": "6d9c87fe3ff52473eaae246b3112141c729001519a8261c3a4411eb3f0c4ab1d"
+  },
+  {
+    "path": "Assets/Crypt/Generated/CryptRenderer.asset",
+    "sha256": "16d70c29f47cecec869b9530492d8dbd4a76a8ae3a55fcb40b957a6b5bdde3a5"
+  },
+  {
+    "path": "Assets/Crypt/Generated/CryptRenderer.asset.meta",
+    "sha256": "e275ef9d360fd78bc99b0e96f1fc5c99a1b536323e40ee605109f5c9d39125dc"
+  },
+  {
+    "path": "Assets/Crypt/Generated/CryptURP.asset",
+    "sha256": "e5fe97b418b55825aefeb083b0f7f9da5456dfb7a4e9175ec938cd1ea4bba2f3"
+  },
+  {
+    "path": "Assets/Crypt/Generated/CryptURP.asset.meta",
+    "sha256": "8b8b4767563e475dbaef8ec0150c75b1d03ddf1b94378914284903b39ab3b1a5"
+  },
+  {
+    "path": "Assets/Crypt/Generated/CryptVolume.asset",
+    "sha256": "404db10408eff37ab48ca06909e4fb035d5fcf8005530fc6becff6d8f511faa9"
+  },
+  {
+    "path": "Assets/Crypt/Generated/CryptVolume.asset.meta",
+    "sha256": "54bdf9cfd96c481b65d90770223375197bea497694bc30def34edccecabf3d0f"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Crypt_04_05.unity",
+    "sha256": "8364822542c11d9f9eeb5f17d063f12951010d3650634de68d79c3b11da52434"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Crypt_04_05.unity.meta",
+    "sha256": "9f5e7f06bb54178c8bfa589e89073b63b79904cd73c0e9e72411d4e54807627f"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Crypt_NavMesh.asset",
+    "sha256": "1123a7516fe89bf0825fb8ac75ca8f8aceea4d70c85aea3ea75e894044b0b510"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Crypt_NavMesh.asset.meta",
+    "sha256": "3e7444d4f20f862126afc81e174d7b008f1f9f7d7563c0a61f32a72f08643f65"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Ember.mat",
+    "sha256": "c24ad3c4b0e2e8b84569f36a1e9983dcef6220b6d035031c028a95ef943d8863"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Ember.mat.meta",
+    "sha256": "791e214820711385553c058befd4c06efad435a5e99780eafd69b130fdd3dbd8"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Essence glow.mat",
+    "sha256": "874f42a5c9baec17935c6d487678898ec6fa9e3bd4eb647c01ff2faecff99780"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Essence glow.mat.meta",
+    "sha256": "1ce9c292b3aab856fd29815356f9215a2d29542bfa1c87410b47ce035667a2cd"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Mist.mat",
+    "sha256": "1698bd73f762668e9b5922f50f72fd861931d595b53bb12bd07594308b9cec45"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Mist.mat.meta",
+    "sha256": "ba082dd9c2b6d921b74258171b5e2106afb6087aed2046d1a52b04940e8499c6"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Old brass.mat",
+    "sha256": "7ef5442ada81a0ba8ba969feec206ac9d26eeb8f3f44413936c54ef023f86fd4"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Old brass.mat.meta",
+    "sha256": "0c367e760f5d790237cf09a124567718c2a75d0d5fedf75bffc10c8367f9dbeb"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Pulse.mat",
+    "sha256": "5652067bf1ebf33cb82cab8a1994c96f464f7a048cfe4366881620c8adce0c9f"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Pulse.mat.meta",
+    "sha256": "8fd3560d69f16394b598f826b3165fbfd4579a6bce18483cfe186c031cdba62f"
+  },
+  {
+    "path": "Assets/Crypt/Generated/RevealedVeins.mat",
+    "sha256": "744c710e3fbf802410df09594ace2b68a2f5ef5b0f290f9539863962cbaf5c46"
+  },
+  {
+    "path": "Assets/Crypt/Generated/RevealedVeins.mat.meta",
+    "sha256": "30f95abb9337003e552cc70ad0042d36e985746b618620401ad29e7b61308168"
+  },
+  {
+    "path": "Assets/Crypt/Generated/RitualSpire.asset",
+    "sha256": "42b4727e9d543aca7bc12bcd388b0bf9e5e5373a12d6f200b559478b7086c356"
+  },
+  {
+    "path": "Assets/Crypt/Generated/RitualSpire.asset.meta",
+    "sha256": "35230029cf6a96afaae701e7c0664da498fd723511799f8567ea5b2578ed6dd1"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Still water.mat",
+    "sha256": "37a16954371406c81c4f584409ae6c024e5586f21a6130d8f0a70328969028f6"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Still water.mat.meta",
+    "sha256": "51e17d4a272a192c2c3567105f5d5834fe56ccd88d9b4a67913cd71d565d92d1"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Stone.mat",
+    "sha256": "ed51a1ebd284006e7d07acbddfdd63df5bef5084e3de7bb60f65c6971aefa3d1"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Stone.mat.meta",
+    "sha256": "64bd22b279ba05df538da0b2738070126dc9de5852eed1186811ddae48c76cf4"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneGrain.asset",
+    "sha256": "cfa5da82f2fa52b90341d5ef31ca9d87e935225a70486ffc4252617a969f8b88"
+  },
+  {
+    "path": "Assets/Crypt/Generated/StoneGrain.asset.meta",
+    "sha256": "ea5c98c25b130a9ac13c2254b4d13c9de274fff21a2cc77eb47cc74d6fdf3d96"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Survivor cloth.mat",
+    "sha256": "228b0b2e29160f5f527ed4c6108e4139a7f61580ff3f0448c30260d09b213c33"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Survivor cloth.mat.meta",
+    "sha256": "956332de86a4614120207967f617245cc7806ef13f78375398fbfb657902f571"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Warden blackened armor.mat",
+    "sha256": "a5aa735a2dbccfa20471c16132d1c27310bfae71b3f86fcd8eb9bb7b4095513c"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Warden blackened armor.mat.meta",
+    "sha256": "5617e9239d658113cc0a883838ff24e207b2fbbe4d733257ada3d4e6223271a0"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Worn edges.mat",
+    "sha256": "b4288f0e111368754871face8888d467f6e0fa51a622d630d3e93e9fb6254f3b"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Worn edges.mat.meta",
+    "sha256": "75631395ca13ecdbc3e36bbf0fa7a1d1afe24e21498b1751f82a72b72ec434b6"
+  },
+  {
+    "path": "Assets/Crypt/Runtime/CryptCameraCutaway.cs",
+    "sha256": "be5029a679f83752ae360265f104d86cd3a284e89db8d48ba322483404526dff"
+  },
+  {
+    "path": "Assets/Crypt/Runtime/CryptCameraCutaway.cs.meta",
+    "sha256": "593982815ed596714979984f81d21cfcab8d32901f009d0324f46627c0c2b56f"
+  },
+  {
+    "path": "Assets/Crypt/Runtime/CryptCameraFeedback.cs",
+    "sha256": "1ca839fccd60d0f08ce0f8ffa9cf9c1c5f314e4cb5d34634264df811d8f4fa46"
+  },
+  {
+    "path": "Assets/Crypt/Runtime/CryptCameraFeedback.cs.meta",
+    "sha256": "8b219e47a2a5c5a93e3d3ea654e3fb711ebe09758730b55b1c4fc0cdce16f36f"
+  },
+  {
+    "path": "Assets/Crypt/Runtime/CryptChapter.cs",
+    "sha256": "004f5cc969e73f612390cc7bcf3f2451aa61fa72ccd5619c31004ed558e80a4c"
+  },
+  {
+    "path": "Assets/Crypt/Runtime/CryptChapter.cs.meta",
+    "sha256": "0d400da5d8f9f83a30463b97c978b0ef71d424b18998909487ca51b73c202536"
+  },
+  {
+    "path": "Assets/Crypt/Runtime/CryptEffects.cs",
+    "sha256": "98f568fc0bd9c5f3adda880854c5f63905fcd7ab500ee9cedc7db84367dd4255"
+  },
+  {
+    "path": "Assets/Crypt/Runtime/CryptEffects.cs.meta",
+    "sha256": "c3dcff03d6d8407c9d772830883d5d682ecfb627076e4ee5dbd49f927d1b4299"
+  },
+  {
+    "path": "Assets/Crypt/Runtime/CryptElite.cs",
+    "sha256": "30af7c7600662365684a4ceb48209b32cdecdcce29632b1d37b90b356edd75b2"
+  },
+  {
+    "path": "Assets/Crypt/Runtime/CryptElite.cs.meta",
+    "sha256": "a7c2e59b0d932aafa5203783bd0e3ee20bd3cf14a052d383588302bfadf583d5"
+  },
+  {
+    "path": "Assets/Crypt/Runtime/CryptInteractable.cs",
+    "sha256": "5323356227164a380974344d5849b3293fbaf8c7d02d41acb058066fd5b5a457"
+  },
+  {
+    "path": "Assets/Crypt/Runtime/CryptInteractable.cs.meta",
+    "sha256": "a646d899a4984879acd2756f108159c3cd2b1a67b9141abcd4c8e19881b6ac14"
+  },
+  {
+    "path": "Assets/Crypt/Runtime/CryptPerception.cs",
+    "sha256": "759d7babcefe44c24867e075d7f15591e6f1c0e75618b11c60928f98fc40f3d9"
+  },
+  {
+    "path": "Assets/Crypt/Runtime/CryptPerception.cs.meta",
+    "sha256": "173bdd608b43a546b704fbd82e0a6a8d107d07566b478a314b550b3bd1584840"
+  },
+  {
+    "path": "Assets/Crypt/Runtime/CryptProgress.cs",
+    "sha256": "5df41fa430f4b65607f17c812e98cc8c374a6beff10f40da240b053034256144"
+  },
+  {
+    "path": "Assets/Crypt/Runtime/CryptProgress.cs.meta",
+    "sha256": "9175c80bafaf481fd0db205e2bc3d5d91e54c0f31d5e1ce02349486278df3107"
+  },
+  {
+    "path": "Assets/Crypt/Runtime/CryptRitualPulse.cs",
+    "sha256": "57cf90549c1752a8c556ebdb865ff9535e7fda6cd7470b67fb54a53f8c529f58"
+  },
+  {
+    "path": "Assets/Crypt/Runtime/CryptRitualPulse.cs.meta",
+    "sha256": "e387ca82855a74d087decfcbb0e9b01012bfadee7fc482f748fe5220513bbf00"
+  },
+  {
+    "path": "Assets/Crypt/Runtime/CryptSoundscape.cs",
+    "sha256": "c32cd3e1eae7f9a84d5b324a150ec9c832b1c1a1edbe09c8db9d18976b503144"
+  },
+  {
+    "path": "Assets/Crypt/Runtime/CryptSoundscape.cs.meta",
+    "sha256": "daebf3ffef3f7a9e6b0b77c9d2d3783799313fb4fb7d49aac14d32467ce106c2"
+  },
+  {
+    "path": "Assets/Crypt/Runtime/CryptSurvivorPose.cs",
+    "sha256": "360f29fc0011e525010bb6963196cc7d74c79be06028654d7da16a201d628660"
+  },
+  {
+    "path": "Assets/Crypt/Runtime/CryptSurvivorPose.cs.meta",
+    "sha256": "14acbf7ea004c73c5cf75492d8bc47bd73eec10f25ed5ad2d8c99482af9da68b"
+  },
+  {
+    "path": "Assets/Crypt/Shaders/CryptEnergy.shader",
+    "sha256": "622980d14610b31242392c7feb1429ba82f298ba586ab18bd011db9a57a8a1c5"
+  },
+  {
+    "path": "Assets/Crypt/Shaders/CryptEnergy.shader.meta",
+    "sha256": "a42021fcbff3e9a97a13ba13900a88e6aa6ce58c80d739884ec60568c39ca58c"
+  },
+  {
+    "path": "Assets/Crypt/Shaders/CryptMist.shader",
+    "sha256": "928f2fbb3c4694e6eca940e280db371e8a557fc7c460ba74da735a167bbbfdbc"
+  },
+  {
+    "path": "Assets/Crypt/Shaders/CryptMist.shader.meta",
+    "sha256": "59d76229a64655a7e1fc0c995d6bf8435db4b26e8441999c58fc6dcee07150f3"
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-07 Asia/Taipei",
+  "checks": {
+    "editor": 75,
+    "packaged": 75,
+    "four-repairs-regression": 54
+  },
+  "runtimeErrors": 0,
+  "build": "Succeeded\nErrors=0\nWarnings=6\nOutput=C:\\Users\\TX6\\Desktop\\Vampire-Hunter-main\\Vampire-Hunter-main\\VampireHunter_Demo_Independent\\Builds\\CryptFunctionalFixes_20261207\\VampireHunter_Crypt.exe",
+  "playerSHA256": "76a4560e40ec43334f5300f52d45e74f55579709d5ea01eb838f24c7ac9e568b",
+  "changedProductionFiles": [
+    "Assets/Crypt/Runtime/CryptChapter.cs",
+    "Assets/Crypt/Runtime/CryptChapter.Input.cs",
+    "Assets/Crypt/Runtime/CryptChapter.Persistence.cs",
+    "Assets/Crypt/Runtime/CryptCombatDriver.cs",
+    "Assets/Crypt/Runtime/CryptElite.cs",
+    "Assets/Demo/CombatTest_20261129/CombatArena.cs",
+    "Assets/Demo/CombatTest_20261129/CombatFighter.cs"
+  ],
+  "status": "Testing; scoped regressions passed; formal systems 0/13; T01-T16 not executed"
+}

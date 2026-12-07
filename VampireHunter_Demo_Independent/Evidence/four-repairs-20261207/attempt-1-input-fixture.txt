@@ -1,0 +1,30 @@
+Unity=2022.3.62f3
+Platform=WindowsEditor
+GPU=Null Device
+Actual chapter input/controller/camera/physics/AI; explicit fixtures, isolated saves; not a complete OS input playthrough.
+PASS five solid body colliders installed separately from activation triggers
+PASS four physical prop navigation footprints carve around solid objects
+PASS all original activation triggers and components retained
+PASS start blocks physical approach (0.00, 0.00, 1.00); remaining=0.79
+PASS start blocks physical approach (0.00, 0.00, -1.00); remaining=0.79
+PASS start blocks physical approach (1.00, 0.00, 0.00); remaining=0.69
+PASS start blocks physical approach (-1.00, 0.00, 0.00); remaining=0.69
+PASS preparation blocks physical approach (0.00, 0.00, 1.00); remaining=0.57
+PASS preparation blocks physical approach (0.00, 0.00, -1.00); remaining=0.57
+PASS preparation blocks physical approach (1.00, 0.00, 0.00); remaining=0.61
+PASS preparation blocks physical approach (-1.00, 0.00, 0.00); remaining=0.61
+PASS checkpoint blocks physical approach (0.00, 0.00, 1.00); remaining=0.67
+PASS checkpoint blocks physical approach (0.00, 0.00, -1.00); remaining=0.67
+PASS checkpoint blocks physical approach (1.00, 0.00, 0.00); remaining=0.67
+PASS checkpoint blocks physical approach (-1.00, 0.00, 0.00); remaining=0.67
+PASS checkpoint blocks physical approach (0.00, 0.00, 1.00); remaining=0.67
+PASS checkpoint blocks physical approach (0.00, 0.00, -1.00); remaining=0.67
+PASS checkpoint blocks physical approach (1.00, 0.00, 0.00); remaining=0.67
+FAIL checkpoint blocks physical approach (-1.00, 0.00, 0.00); remaining=-1.07
+FAIL System.Exception: checkpoint blocks physical approach (-1.00, 0.00, 0.00); remaining=-1.07
+  at VampireHunter.Crypt.CryptTraversalRepairReview.Check (System.Boolean pass, System.String text) [0x0003a] in C:\Users\TX6\Desktop\Vampire-Hunter-main\Vampire-Hunter-main\VampireHunter_Demo_Independent\Assets\Crypt\Runtime\CryptTraversalRepairReview.cs:27 
+  at VampireHunter.Crypt.CryptTraversalRepairReview+<Body>d__18.MoveNext () [0x00346] in C:\Users\TX6\Desktop\Vampire-Hunter-main\Vampire-Hunter-main\VampireHunter_Demo_Independent\Assets\Crypt\Runtime\CryptTraversalRepairReview.cs:69 
+  at VampireHunter.Crypt.CryptTraversalRepairReview+<Start>d__12.MoveNext () [0x000e4] in C:\Users\TX6\Desktop\Vampire-Hunter-main\Vampire-Hunter-main\VampireHunter_Demo_Independent\Assets\Crypt\Runtime\CryptTraversalRepairReview.cs:33 
+RuntimeErrors=0
+
+Exit=1

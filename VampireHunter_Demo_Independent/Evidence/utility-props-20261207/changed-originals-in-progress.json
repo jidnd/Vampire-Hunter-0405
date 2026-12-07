@@ -1,0 +1,12 @@
+[
+  {
+    "path": "Assets/Crypt/Editor/CryptBuilder.cs",
+    "before": "ae84367c2e31a678dd78de23e3650e46b900edc431ce4c1d9fd1238a71f5147d",
+    "after": "7fa44548ceeba68d9bfec4f7bb34479f0f8b4a89bef2391d21ea600fbb41dcd0"
+  },
+  {
+    "path": "Assets/Crypt/Generated/Crypt_04_05.unity",
+    "before": "b29b8d8644cb3caa8a028e474ad2e5dfcea627a56ff91acb3d29d893cbc4a865",
+    "after": "dec9a84685ff49d742fbecc62b5b3151d91baa804cffbb98f2d90fc0018a3a25"
+  }
+]

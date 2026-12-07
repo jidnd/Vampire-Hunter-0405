@@ -1,0 +1,239 @@
+--- before/VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptCinematicVerification.cs
++++ after/VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptCinematicVerification.cs
+@@ -11,7 +11,7 @@
+ [InitializeOnLoad]
+ public static class CryptCinematicVerification
+ {
+-    public const string Evidence="Evidence/crypt-cinematics-20261116";
++    public const string Evidence="Evidence/crypt-flow-fixes-20261116";
+     static CryptCinematicVerification(){EditorApplication.playModeStateChanged+=Changed;}
+     public static void Run()
+     {
+@@ -27,7 +27,7 @@
+         SessionState.SetBool("Crypt.Cinematics.Verify",false);new GameObject("Cinematic verification").AddComponent<CryptCinematicVerificationDriver>();
+     }
+ }
+-public sealed class CryptCinematicVerificationDriver:MonoBehaviour
++public sealed partial class CryptCinematicVerificationDriver:MonoBehaviour
+ {
+     readonly List<string> results=new List<string>();
+     CryptChapter chapter;CryptCinematics sequence;DemoPresentation presentation;string root;
+@@ -131,6 +131,9 @@
+         presentation.Skip();yield return null;yield return null;yield return null;
+         Check(!chapter.progress.InCombat && chapter.BeginBattle(),"05 still waits for an explicit player battle request after its reveal");
+         chapter.autoLoad=false;chapter.SetPreset(0);
++        // Flatten the helper so its failures use the driver's fail/exit path rather than
++        // leaving a failed Unity nested coroutine running in batch mode.
++        var flow=FlowFixChecks();while(flow.MoveNext())yield return flow.Current;
+     }
+     static void Shot(string path)
+     {
+--- before/VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptVerification.cs
++++ after/VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptVerification.cs
+@@ -12,7 +12,7 @@
+ public static class CryptVerification
+ {
+     const string Key="CryptVerification.Running";
+-    public const string Evidence="Evidence/crypt-cinematics-20261116";
++    public const string Evidence="Evidence/crypt-flow-fixes-20261116";
+     static CryptVerification(){EditorApplication.playModeStateChanged+=Changed;}
+     public static void Run()
+     {
+@@ -128,12 +128,12 @@
+         yield return new WaitForSeconds(.9f);Check(health.Health==100,"interrupted ritual warning never resolves damage");
+         chapter.Retry();Check(!ritual.Warning && ritual.CompletedPulses==0 && !chapter.progress.InCombat,"checkpoint retry clears every transient ritual state");
+         Check(chapter.progress.echoAttuned,"infection return-loop unlock survives checkpoint retry");
+-        chapter.BeginBattle();chapter.Warp(new Vector3(0,0,42.6f));chapter.elite.enabled=false;
++        chapter.Warp(chapter.preparationSpawn.position);Check(chapter.BeginBattle(),"returning from checkpoint to the safe preparation area permits another challenge");chapter.Warp(new Vector3(0,0,42.6f));chapter.elite.enabled=false;
+         Check(chapter.TryBurst(new Vector3(5,0,42)),"Burst can target open ground away from the guardian");yield return new WaitForSeconds(1);
+         Check(chapter.progress.bp==0 && chapter.elite.Shielded,"missed Burst pays its cost and leaves shield intact");
+         for(int i=0;i<5;i++)chapter.elite.GetComponent<DemoEnemy>().TakeDamage(10);
+         Check(chapter.progress.bp==20,"valid basic hits recover BP after a missed Burst, preventing resource deadlock");
+-        chapter.Retry();Check(chapter.BeginBattle(),"encounter remains retryable after missed skill");
++        chapter.Retry();chapter.Warp(chapter.preparationSpawn.position);Check(chapter.BeginBattle(),"encounter remains retryable from the preparation area after missed skill");
+         chapter.elite.enabled=false;chapter.Warp(new Vector3(0,0,42.6f));yield return null;
+         Screenshot("05-ritual.png");
+         var enemy=chapter.elite.GetComponent<DemoEnemy>();int shieldHP=enemy.Health;
+@@ -152,7 +152,7 @@
+         int potionCount=chapter.progress.potions;health.TakeDamage(1);yield return new WaitForSeconds(1.5f);
+         Check(chapter.progress.potions==potionCount && health.Health==49,"interrupted potion neither consumes inventory nor heals");
+         health.TakeDamage(1000);chapter.Retry();Check(health.Health==100 && chapter.progress.pendingC==0 && chapter.progress.committedC==25 && !chapter.arenaGate.activeSelf,"live checkpoint retry restores HP and rolls back battle only");
+-        Check(chapter.BeginBattle(),"battle can restart from checkpoint");
++        chapter.Warp(chapter.preparationSpawn.position);Check(chapter.BeginBattle(),"battle can restart after returning from the checkpoint to preparation");
+         chapter.Warp(new Vector3(0,0,42.8f));chapter.elite.enabled=false;chapter.elite.ReceiveBurst(30);
+         for(int i=0;i<9;i++)enemy.TakeDamage(10);
+         Check(chapter.progress.cleared && !chapter.arenaGate.activeSelf && chapter.fragmentObject.activeSelf && !health.Victory,"elite death clears its room without prologue victory coupling");
+--- before/VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptChapter.cs
++++ after/VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptChapter.cs
+@@ -25,6 +25,19 @@
+         public string Action { get; private set; }
+         public bool ModalOpen => modalTitle != null;
+         public bool PreparationOpen => menu;
++        public bool InBattlePreparationArea
++        {
++            get
++            {
++                if(!preparationSpawn || !arenaGate || !agent || Vector3.Distance(transform.position,preparationSpawn.position)>=7)return false;
++                var barrier=arenaGate.GetComponent<BoxCollider>();
++                if(!barrier)return false;
++                // Collider.bounds is empty while the gate is inactive; use its authored local box.
++                float side=Vector3.Dot(preparationSpawn.position-barrier.transform.position,barrier.transform.forward)>=0?1:-1;
++                Vector3 insideFace=barrier.transform.TransformPoint(barrier.center+Vector3.forward*(barrier.size.z*.5f*side));
++                return Vector3.Dot(transform.position-insideFace,barrier.transform.forward*side)>agent.radius+.05f;
++            }
++        }
+         public string NavigationNotice => Time.unscaledTime<navigationNoticeUntil?navigationNotice:null;
+         public string InterruptNotice => Time.time<interruptNoticeUntil?"RITUAL INTERRUPTED — source silenced":null;
+         public bool CanBeginAction => !DemoGameplayGate.InputBlocked && health && !health.IsDead && !BlocksActions && movement && !movement.IsDodging;
+@@ -222,13 +235,14 @@
+         public bool BeginBattle()
+         {
+             if(DemoGameplayGate.InputBlocked)return false;
++            if(!progress.echoAttuned){Notice="Follow the revealed veins back to the old seal first.";return false;}
++            if(!InBattlePreparationArea){Notice="Enter the ritual hall and its preparation area before beginning the fight.";return false;}
+             var arrival=movement.viewCamera.GetComponent<CryptCinematics>();
+             if(autoLoad && arrival && !arrival.GuardianSeen && !progress.cleared && !progress.InCombat && progress.echoAttuned)
+             {
+                 if(menu)SetMenu(false);
+                 if(arrival.PlayGuardian()){Notice="Prepare before approaching the ritual.";return false;}
+             }
+-            if(!progress.echoAttuned){Notice="Follow the revealed veins back to the old seal first.";return false;}
+             if (!string.IsNullOrEmpty(Action) || ModalOpen || EvidenceInspection.IsOpen || health.IsDead || movement.IsDodging) return false;
+             if (!progress.BeginCombat()) { Notice = "Equip Blood Burst before beginning the ritual fight."; return false; }
+             menu = false; arenaGate.SetActive(true); elite.gameObject.SetActive(true); elite.ResetEncounter();
+@@ -312,7 +326,11 @@
+         void SyncPresentationStore()
+         {
+             var presentation=movement && movement.viewCamera?movement.viewCamera.GetComponent<DemoPresentation>():null;
+-            if(presentation)presentation.SaveDirectoryOverride=Path.Combine(SaveDirectory,"Presentations");
++            if(presentation)
++            {
++                presentation.SaveDirectoryOverride=Path.Combine(SaveDirectory,"Presentations");
++                presentation.GetComponent<CryptCinematics>()?.RefreshWatchedState();
++            }
+         }
+         public void ApplyWorld()
+         {
+@@ -451,7 +469,7 @@
+             Panel(new Rect(330,160,780,550)); GUI.color=gold;GUI.Label(new Rect(370,190,700,55),"PREPARATION",titleStyle);GUI.color=Color.white;
+             GUI.Label(new Rect(370,255,700,85),progress.infected?"Blood Burst shatters the ritual shield.\n"+GetSkillStatus(CryptSkill.BloodBurst).Cost+" / 3 second cooldown.\nBasic hits restore 4 BP. Equipment changes require safety.":"The crypt lies beyond the library.\nInvestigate the seal and search for the missing villagers.\nYour torch reveals the path through the dark.",textStyle);
+             if(!progress.InCombat && progress.infected && GUI.Button(new Rect(370,353,700,42),progress.burstEquipped?"Blood Burst equipped — click to unequip":"Equip Blood Burst")){progress.burstEquipped=!progress.burstEquipped;Save();}
+-            if(!progress.InCombat && progress.infected && !progress.cleared && Vector3.Distance(transform.position,preparationSpawn.position)<7 && GUI.Button(new Rect(370,407,700,42),"Begin ritual fight"))BeginBattle();
++            if(!progress.InCombat && progress.infected && !progress.cleared && InBattlePreparationArea && GUI.Button(new Rect(370,407,700,42),"Begin ritual fight"))BeginBattle();
+             if(DevelopmentEntriesEnabled)
+             {
+                 GUI.Label(new Rect(370,474,700,28),"DEVELOPMENT ENTRIES / isolated from normal progress",smallStyle);
+--- before/VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptCinematics.cs
++++ after/VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptCinematics.cs
+@@ -16,7 +16,7 @@
+         public const string EntranceId="crypt.04.entrance.v1", GuardianId="crypt.05.guardian.v1";
+         public CryptChapter chapter;
+         public CryptSequence Current { get; private set; }
+-        public bool GuardianSeen => Presenter && Presenter.HasSeen(GuardianId);
++        public bool GuardianSeen {get{EnsureWatchedState();return guardianSeen;}}
+         public float Seconds => Presenter ? Presenter.Progress*Duration : 0;
+         public float Duration => Current==CryptSequence.Entrance?EntranceSeconds:Current==CryptSequence.Infection?InfectionSeconds:GuardianSeconds;
+         DemoPresentation Presenter => GetComponent<DemoPresentation>();
+@@ -45,7 +45,25 @@
+         readonly List<Renderer> veins=new List<Renderer>();
+         readonly List<MaterialPropertyBlock> oldVeinBlocks=new List<MaterialPropertyBlock>();
+         bool audioPaused;
++        CryptSoundscape soundscape;
++        bool watchedLoaded,entranceSeen,guardianSeen;
++        string watchedDirectory;
+         GUIStyle titleStyle,smallStyle;
++
++        public void RefreshWatchedState(){watchedLoaded=false;EnsureWatchedState();}
++        void EnsureWatchedState()
++        {
++            var presenter=Presenter;
++            if(!presenter)return;
++            if(watchedLoaded && string.Equals(watchedDirectory,presenter.SaveDirectoryOverride,StringComparison.Ordinal))return;
++            watchedDirectory=presenter.SaveDirectoryOverride;
++            entranceSeen=presenter.HasSeen(EntranceId);guardianSeen=presenter.HasSeen(GuardianId);watchedLoaded=true;
++        }
++        bool HasSeen(CryptSequence kind)
++        {
++            EnsureWatchedState();
++            return kind==CryptSequence.Entrance?entranceSeen:kind==CryptSequence.Guardian && guardianSeen;
++        }
+ 
+         IEnumerator Start(){yield return null;TryAutomatic();}
+         void Update()
+@@ -56,6 +74,7 @@
+             {
+                 audioPaused=Presenter.Paused;
+                 if(audioPaused){drone.Pause();events.Pause();}else{drone.UnPause();events.UnPause();}
++                if(soundscape)soundscape.SetCinematicPaused(audioPaused);
+                 if(actorAnimator){if(audioPaused){pausedActorSpeed=actorAnimator.speed;actorAnimator.speed=0;}else actorAnimator.speed=pausedActorSpeed;}
+                 if(guardianAnimator){if(audioPaused){pausedGuardianSpeed=guardianAnimator.speed;guardianAnimator.speed=0;}else guardianAnimator.speed=pausedGuardianSpeed;}
+                 for(int i=0;i<torchParticles.Count;i++)if(torchParticles[i]){var main=torchParticles[i].main;main.simulationSpeed=audioPaused?0:particleSpeeds[i];}
+@@ -86,7 +105,7 @@
+         }
+         bool Begin(CryptSequence kind,string id,float duration,Action<float> state,Action completed,Action canceled,bool replay)
+         {
+-            if(!Presenter || DemoPresentation.Active || Time.timeScale<=0 || (!replay && Presenter.HasSeen(id)))return false;
++            if(!Presenter || DemoPresentation.Active || Time.timeScale<=0 || (!replay && HasSeen(kind)))return false;
+             view=GetComponent<Camera>();cutaway=GetComponent<CryptCameraCutaway>();
+             actorPosition=chapter.transform.position;actorRotation=chapter.transform.rotation;originalFov=view.fieldOfView;
+             normalOffset=GetComponent<DemoCamera>().offset;
+@@ -103,7 +122,7 @@
+             if(kind==CryptSequence.Infection && chapter.perception && chapter.perception.bloodSight)
+                 foreach(var renderer in chapter.perception.bloodSight.GetComponentsInChildren<Renderer>(true))
+                 {var block=new MaterialPropertyBlock();renderer.GetPropertyBlock(block);veins.Add(renderer);oldVeinBlocks.Add(block);}
+-            PrepareAudio();Current=kind;lastSeconds=-.01f;audioPaused=false;
++            PrepareAudio();soundscape=chapter.GetComponent<CryptSoundscape>();Current=kind;lastSeconds=-.01f;audioPaused=false;
+             if(!fill){fill=new GameObject("Cinematic soft bounce").AddComponent<Light>();fill.transform.SetParent(transform);fill.type=LightType.Point;fill.shadows=LightShadows.None;fill.range=8;fill.intensity=6.5f;fill.color=new Color(.55f,.62f,.78f);}
+             fill.enabled=true;
+             shieldRenderer=kind==CryptSequence.Guardian && chapter.elite.shield?chapter.elite.shield.GetComponent<Renderer>():null;
+@@ -112,7 +131,7 @@
+             try
+             {
+                 accepted=Presenter.Play(id,duration,t=>{state?.Invoke(t);Sample(t*duration);},
+-                    ()=>{try{completed?.Invoke();}finally{Restore(kind==CryptSequence.Guardian);}},
++                    ()=>{try{completed?.Invoke();if(kind==CryptSequence.Entrance)entranceSeen=true;else if(kind==CryptSequence.Guardian)guardianSeen=true;}finally{Restore(kind==CryptSequence.Guardian);}},
+                     ()=>{try{canceled?.Invoke();}finally{Restore();}},replay);
+             }
+             catch{Restore();throw;}
+@@ -239,6 +258,7 @@
+             if(entryBlock)entryBlock.forceRenderingOff=entryBlockHidden;
+             if(cutaway){cutaway.target=oldCutawayTarget;cutaway.SendMessage("LateUpdate");}
+             if(drone)drone.Stop();if(events)events.Stop();
++            if(soundscape)soundscape.SetCinematicPaused(false);
+         }
+         void PrepareAudio()
+         {
+--- before/VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptSoundscape.cs
++++ after/VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptSoundscape.cs
+@@ -6,6 +6,7 @@
+     public sealed class CryptSoundscape : MonoBehaviour
+     {
+         AudioSource ambient,heart,events;
++        bool cinematicPaused;
+         readonly Dictionary<string,AudioClip> clips=new Dictionary<string,AudioClip>();
+         void Start()
+         {
+@@ -16,11 +17,22 @@
+         }
+         void Update()
+         {
++            if(cinematicPaused)return;
+             var chapter=GetComponent<CryptChapter>();
+             if(heart)heart.volume=Mathf.Lerp(heart.volume,chapter.progress.infected?.16f:chapter.Action=="Infection"?.25f:0,Time.unscaledDeltaTime*2);
+             if(ambient)ambient.volume=chapter.Action=="Infection"?.025f:.12f;
+         }
+-        public void Cue(string cue){if(events && clips.TryGetValue(cue,out var clip))events.PlayOneShot(clip);}
++        public void SetCinematicPaused(bool paused)
++        {
++            if(cinematicPaused==paused)return;
++            cinematicPaused=paused;
++            foreach(var source in new[]{ambient,heart,events})
++            {
++                if(!source)continue;
++                if(paused)source.Pause();else source.UnPause();
++            }
++        }
++        public void Cue(string cue){if(!cinematicPaused && events && clips.TryGetValue(cue,out var clip))events.PlayOneShot(clip);}
+         static AudioClip Make(string kind,int seconds)
+         {
+             const int rate=22050;var data=new float[rate*seconds];var random=new System.Random(kind.Length*41);float low=0;

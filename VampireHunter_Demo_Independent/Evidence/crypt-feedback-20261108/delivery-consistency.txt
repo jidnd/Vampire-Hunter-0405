@@ -1,0 +1,4 @@
+PASS source/stage byte equality: 321 files
+PASS generated scene includes target indicator
+PASS Windows build dependencies exist
+Package manifest: 230 files

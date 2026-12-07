@@ -1,0 +1,26 @@
+Unity=2022.3.62f3
+Platform=WindowsPlayer
+GPU=NVIDIA GeForce RTX 5060 Laptop GPU
+Capture=actual player framebuffer including HUD
+Scripted chapter and actual rendering; isolated saves; not a complete OS input playthrough.
+PASS reapplying polish leaves one inventory
+PASS entrance obstruction uses three fractured masses
+PASS all four coffins use layered bodies and split lids
+PASS near-ground rubble uses twelve irregular shared mesh variants; objects=60
+PASS visual polish adds no collision or interaction authority
+PASS replaced placeholder renderers stay hidden
+PASS all fracture meshes retain normals UVs tangents and separate cut surfaces
+PASS all generated fracture faces point outward with nonzero closed volume
+PASS foreground stone materials use supported URP shaders
+PASS previous solid prop repairs remain installed
+PASS previous safe orbit policy remains installed
+PASS human HUD identifies exploration phase
+PASS removed left instruction panel no longer blocks world pointer input
+FAIL review image contains presented scene pixels: 04-entry-hud-and-fractured-pier / 0
+FAIL System.Exception: review image contains presented scene pixels: 04-entry-hud-and-fractured-pier / 0
+  at VampireHunter.Crypt.CryptHudStonePolishReview.Check (System.Boolean pass, System.String text) [0x00042] in C:\Users\TX6\Desktop\Vampire-Hunter-main\Vampire-Hunter-main\VampireHunter_Demo_Independent\Assets\Crypt\Runtime\CryptHudStonePolishReview.cs:34 
+  at VampireHunter.Crypt.CryptHudStonePolishReview+<Photo>d__13.MoveNext () [0x000b4] in C:\Users\TX6\Desktop\Vampire-Hunter-main\Vampire-Hunter-main\VampireHunter_Demo_Independent\Assets\Crypt\Runtime\CryptHudStonePolishReview.cs:60 
+  at VampireHunter.Crypt.CryptHudStonePolishReview+<Start>d__11.MoveNext () [0x00118] in C:\Users\TX6\Desktop\Vampire-Hunter-main\Vampire-Hunter-main\VampireHunter_Demo_Independent\Assets\Crypt\Runtime\CryptHudStonePolishReview.cs:40 
+RuntimeErrors=0
+
+Exit=1

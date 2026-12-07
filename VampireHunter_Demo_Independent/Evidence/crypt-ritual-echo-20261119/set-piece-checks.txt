@@ -1,0 +1,25 @@
+Real Unity Play Mode; authored natural camera captures exclude IMGUI overlays.
+PASS scene binds two memory figures and four route torches
+PASS Humans cannot see the return memory
+PASS infected player returning on foot reveals both villager silhouettes
+PASS the optional memory leaves the player in control and the gate locked
+PASS the memory figures have no physical or navigation obstruction
+PASS the memory fades and does not immediately repeat while standing on its route
+PASS attunement commits once, keeps iron closed during the reveal and spends nothing
+PASS the nearest torch lights first with movement available
+PASS preparation pauses the traveling light and iron gate
+PASS center bars rise ahead of outer bars while the passage remains solid
+PASS fully raised iron gate opens a complete path to 05
+PASS loading during the gate reveal retains the committed attunement
+PASS loading the committed state settles the gate open
+PASS guardian introduction starts on a fresh save
+PASS guardian intro sends the current from the conduit toward the shield
+PASS skipping the introduction clears its current without starting a ritual pulse
+PASS 05 encounter starts from the authorized preparation position
+PASS one in-range burst aims between the guardian and a charging conduit
+PASS one paid release breaks the shield and stops the warning with its normal damage and corruption
+PASS the combined action visibly sends blood back to the conduit and labels both results
+PASS backflow fades while the existing ritual interrupt remains active
+PASS ordinary burst remains available without a ritual warning
+PASS shield-only release never shows the simultaneous break effect
+Exit=0

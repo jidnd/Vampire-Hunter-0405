@@ -1,0 +1,9 @@
+Windows native Development review; 2026-11-16.
+Isolated --crypt-review-session save; developer preset used only for UI sampling.
+PASS Human HUD remained free of BP/C before infection.
+PASS selected 05 Ready via the real preparation UI and observed the automatic guardian reveal.
+PASS survivor close shot, belongings, readable English subtitle and pause hint visible in native window.
+PASS short Escape paused/resumed the survivor shot; stable NPC posture also covered in Play Mode checks.
+PASS after reveal, the three-line Equip / Q shield / basic hits BP objective fits its panel.
+PASS real Escape preparation menu displays all three steps, cost line and existing controls without text clipping.
+Screenshots were displayed by Computer Use tools; no saved native recording. Limited default-window sampling, not full human route or all-resolution UI certification.

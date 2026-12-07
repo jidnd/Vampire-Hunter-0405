@@ -1,0 +1,9 @@
+Stone columns=20
+Altar=1
+Gravestones=6
+Skulls=3
+Runestones=3
+Torches=4
+Timbers=4
+Floor chunks=108
+Original colliders, interaction transforms and NavMesh retained exactly.

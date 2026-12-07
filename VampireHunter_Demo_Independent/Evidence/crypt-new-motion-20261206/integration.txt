@@ -1,0 +1,3 @@
+Imported commit 03741ed73c16193057a36b09813604dc133231d5
+CharacterController / manual combat / Hooded Rogue / held guard / orbit-lock camera installed in existing 04/05.
+Map geometry retained. Runtime validation pending.

@@ -1,0 +1,177 @@
+Unity 2022.3.62f3 / WindowsEditor
+API-driven real Play Mode; no synthetic keyboard/mouse.
+PASS Human has no blood system / no Fallen transition
+PASS infection commits exactly once and remains below threshold
+PASS missing equipped Burst prevents combat lock
+PASS zero BP entry supplies exactly one Burst
+PASS repeated start cannot stack blood supply
+PASS successful release records pending battle corruption
+PASS failure retains infection / permanent consumption and discards pending corruption
+PASS battle threshold enters temporary Fallen
+PASS failed battle removes temporary state and excess blood capacity
+PASS victory commits corruption and locks permanent Fallen
+PASS permanent Fallen survives failure
+PASS main fragment can be collected once only
+PASS repeated victory does not award more kill blood
+PASS original hunter Humanoid model is present
+PASS only player owns movement and its camera is bound
+PASS scene has exactly one audio listener
+PASS chapter has a single camera with foreground cutaway
+PASS saved crypt post-processing keeps all three components persistently inside the profile asset
+PASS serialized post-processing component references survive scene reload without null entries
+PASS reloaded profile retains the authored Bloom, lighter vignette and ACES tone mapping
+PASS blood effects use an explicitly referenced supported energy shader
+PASS guardian attachment has sane world dimensions: Warden shoulder thorn
+PASS guardian attachment has sane world dimensions: Warden shoulder thorn
+PASS guardian attachment has sane world dimensions: Warden shoulder thorn
+PASS guardian attachment has sane world dimensions: Ritual cleaver
+PASS guardian attachment has sane world dimensions: Ritual cleaver worn edge
+PASS guardian attachment has sane world dimensions: Warden shoulder thorn
+PASS guardian attachment has sane world dimensions: Warden shoulder thorn
+PASS guardian attachment has sane world dimensions: Warden shoulder thorn
+PASS guardian attachment has sane world dimensions: Warden crown
+PASS guardian attachment has sane world dimensions: Warden crown
+PASS guardian attachment has sane world dimensions: Warden crown
+PASS guardian attachment has sane world dimensions: Warden exposed blood core
+PASS guardian attachment has sane world dimensions: Blood shield
+PASS Human sees no blood veins and the northern passage is sealed
+PASS sealed passage cannot be bypassed by navigation
+PASS connected navigation to z=19
+PASS connected navigation to z=10
+PASS connected navigation to z=16.2
+PASS hunter cloth provides a persistent clue and pauses the world
+PASS empty chains establish the villagers' route
+PASS closing narrative restores the previous time scale
+PASS shared navigation moves the original hunter through room 04
+PASS live seal interaction completes infection
+PASS infection reveals veins while keeping the return-loop objective active
+PASS repeated live seal interaction has no second infection cost
+PASS shared click-interaction walks back to the old seal and opens the passage
+PASS attuning the revealed seal has no extra mandatory blood cost
+PASS awakened passage reconnects navigation to z=28
+PASS awakened passage reconnects navigation to z=36
+PASS awakened passage reconnects navigation to z=49
+PASS awakened passage reconnects navigation to z=58
+PASS live missing-equipment entry leaves arena open
+PASS live zero BP starts battle with minimum supply
+PASS independent elite AI approaches and lands a telegraphed heavy attack
+PASS ritual pulse exposes a timed warning at the player's position
+PASS narrative pause freezes ritual warning and damage timers
+PASS standing in warned ground takes exactly one ritual hit
+PASS ritual pulse does not repeat damage over subsequent frames
+PASS leaving the marked area avoids the ritual pulse
+PASS Dodge remains available during the ritual warning
+PASS Dodge protection avoids pulse contact without mandatory blood use
+PASS Blood Burst can target the ritual supply source
+PASS one paid Burst interrupts the source without a second resource charge
+PASS interrupted ritual warning never resolves damage
+PASS checkpoint retry clears every transient ritual state
+PASS infection return-loop unlock survives checkpoint retry
+PASS returning from checkpoint to the safe preparation area permits another challenge
+PASS Burst can target open ground away from the guardian
+PASS missed Burst pays its cost and leaves shield intact
+PASS valid basic hits recover BP after a missed Burst, preventing resource deadlock
+PASS encounter remains retryable from the preparation area after missed skill
+PASS shield blocks body damage while valid basic hit regenerates BP
+PASS real Burst accepts visible in-range target
+PASS Burst windup does not pay before Release
+PASS interrupted windup has no BP / corruption / cooldown cost
+PASS Burst can be retried after interruption
+PASS Burst Release pays once, breaks shield and damages elite
+PASS potion starts through chapter action arbitration
+PASS Dodge cannot cancel an active healing channel
+PASS interrupted potion neither consumes inventory nor heals
+PASS live checkpoint retry restores HP and rolls back battle only
+PASS battle can restart after returning from the checkpoint to preparation
+PASS elite death clears its room without prologue victory coupling
+PASS fragment pickup is persistent, unique and does not cure infection
+PASS survivor testimony opens modal and blocks world actions
+PASS clearing the room stops ritual hazards and extinguishes the supply source
+PASS cleared guardian exposes absorbable essence
+PASS essence absorbs once without corruption and disappears
+PASS JSON reload restores permanent room / story rewards
+PASS completed version-one saves migrate without losing their unlocked passage
+PASS corrupt current JSON recovers coherent backup
+PASS original skeletal hand / torch binding remains available
+PASS preparation menu owns pause before attempting battle
+PASS missing Burst keeps the preparation menu visible without locking the arena
+PASS failed preparation request preserves a coherent paused clock
+PASS equipping Burst then retrying the same menu request starts battle and resumes time
+PASS repeated start during combat cannot strand the clock in pause
+PASS start Dodge for reverse action-exclusion checks
+PASS Dodge rejects Blood Burst without replacing its movement
+PASS Dodge rejects potion, regeneration and essence channels
+PASS rejected requests preserve Dodge, resources and action state
+PASS potion can start after Dodge finishes
+PASS active potion rejects Dodge, Burst and a second healing channel
+PASS effective hit interrupts healing and rejects new actions during stagger
+PASS interrupted pre-release potion consumes nothing and heals nothing
+PASS start Burst for reciprocal action-exclusion checks
+PASS Burst rejects Dodge and both heal types until recovery completes
+PASS basic attack windup starts without immediate damage or BP gain
+PASS swing animation starts before the basic hit commits
+PASS basic hit commits damage and on-hit BP at its release point
+PASS Dodge replaces basic recovery without overlapping the next skill
+PASS basic recovery neither repeats damage nor leaves a stale action lock
+PASS timed chapter animation does not replay an extra swing from the legacy attack clock
+PASS an explicit skill request replaces auto-attack windup instead of being starved by continuous attacks
+PASS cancelled auto-attack cannot commit during the replacement skill windup
+PASS replacement Burst alone commits its single damage and resource transaction
+PASS pause-menu request can stop continuous auto-attack without being starved
+PASS paused cancelled attack cannot commit damage
+PASS closing preparation after cancelling melee resumes time without a stale hit
+PASS effective damage cancels an unreleased basic hit and its BP reward
+PASS target leaving melee range during windup avoids damage and on-hit reward
+PASS guardian begins a real heavy-strike windup
+PASS heavy strike includes its front and excludes its rear
+PASS heavy strike rejects positions beyond fan angle or range
+PASS every telegraph boundary vertex uses the same heavy-strike shape
+PASS moving behind the guardian during windup avoids the actual heavy hit
+PASS guardian can repeat the encounter after resetting its fan state
+PASS remaining in the shown fan takes the existing 18 damage once
+PASS heavy recovery does not produce repeated hit callbacks
+PASS actual timed player attacks can clear an encounter with both guardian AI and ritual active
+PASS integrated victory commits blood costs and clears the live ritual consistently
+PASS legacy shared player without timed hooks retains its existing attack behavior
+PASS legacy regression restores the real chapter camera before later captures and profiling
+PASS locked passage produces visible HUD navigation feedback without a stale path
+PASS navigation feedback uses a separate HUD channel from story notices
+PASS paid Burst starts the ritual interruption feedback check
+PASS ritual interrupt survives the ordinary release notice and suppresses the source
+PASS interrupted source extinguishes its own light without changing shared vein materials
+PASS blood burst includes a supported alpha-blended dark core distinct from additive danger rings
+PASS interrupt banner and source feedback outlast the short Burst effect
+PASS next warning restores the source for a new readable hazard cycle
+PASS retry clears interrupt HUD and source suppression
+PASS pulse tracks navigable edge or passage position (-9.30, 0.00, 40.00)
+PASS standing at arena edge does not permanently bypass the pulse (-9.30, 0.00, 40.00)
+PASS pulse tracks navigable edge or passage position (9.30, 0.00, 41.00)
+PASS standing at arena edge does not permanently bypass the pulse (9.30, 0.00, 41.00)
+PASS pulse tracks navigable edge or passage position (0.00, 0.00, 34.50)
+PASS standing at arena edge does not permanently bypass the pulse (0.00, 0.00, 34.50)
+PASS pulse tracks navigable edge or passage position (-9.30, 0.00, 52.00)
+PASS standing at arena edge does not permanently bypass the pulse (-9.30, 0.00, 52.00)
+PASS pulse tracks navigable edge or passage position (9.30, 0.00, 52.00)
+PASS standing at arena edge does not permanently bypass the pulse (9.30, 0.00, 52.00)
+PASS pulse tracks navigable edge or passage position (0.00, 0.00, 58.00)
+PASS standing at arena edge does not permanently bypass the pulse (0.00, 0.00, 58.00)
+PASS leaving an edge warning still avoids damage with no extra blood cost
+PASS guardian essence spawns at the actual off-center death position
+PASS essence visual and absorption anchor remain aligned
+PASS off-center essence save reloads
+PASS unconsumed essence retains its death position after reload
+PASS clicking essence approaches its current drop without auto-absorbing
+PASS off-center essence can be absorbed through the normal hold action
+PASS consumed off-center essence stays absent after reload
+PASS version-two saves migrate to the positional essence schema
+PASS legacy unconsumed essence keeps its original anchor without inventing a new reward
+PASS blood-sight route uses slender primary veins and darker decorative branches
+PASS guardian has a local cool silhouette light without an additional shadow map
+PASS decorative stone is combined in spatial chunks while active renderer count stays bounded
+PASS blood sight has physical crack ribbons and an explicitly referenced vein shader
+FAIL System.Exception: surface veins use supported shaders without changing navigation collisions
+  at CryptVerificationDriver.Check (System.Boolean value, System.String label) [0x00030] in C:\Users\TX6\Desktop\Vampire-Hunter-main\Vampire-Hunter-main\Validation\Crypt\Assets\Crypt\Editor\CryptVerification.cs:57 
+  at CryptVerificationDriver+<VisualChecks>d__22.MoveNext () [0x000fa] in C:\Users\TX6\Desktop\Vampire-Hunter-main\Vampire-Hunter-main\Validation\Crypt\Assets\Crypt\Editor\CryptVisualVerification.cs:13 
+  at CryptVerificationDriver+<Checks>d__19.MoveNext () [0x01a17] in C:\Users\TX6\Desktop\Vampire-Hunter-main\Vampire-Hunter-main\Validation\Crypt\Assets\Crypt\Editor\CryptVerification.cs:177 
+  at CryptVerificationDriver+<Start>d__17.MoveNext () [0x00099] in C:\Users\TX6\Desktop\Vampire-Hunter-main\Vampire-Hunter-main\Validation\Crypt\Assets\Crypt\Editor\CryptVerification.cs:51 
+Exit=1

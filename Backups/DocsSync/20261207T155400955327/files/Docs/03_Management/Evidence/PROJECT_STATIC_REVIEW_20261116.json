@@ -1,0 +1,44 @@
+{
+  "date": "2026-11-16",
+  "timezone": "Asia/Taipei",
+  "mode": "Static source/configuration/filesystem audit; no new Unity run",
+  "main_assets": {
+    "files": 4014,
+    "unresolved_lfs_pointers": 582
+  },
+  "isolated_crypt_assets": {
+    "files": 822,
+    "unresolved_lfs_pointers": 0
+  },
+  "crypt_comparison": {
+    "main_files": 442,
+    "isolated_files": 442,
+    "path_set_equal": true,
+    "all_bytes_equal": true
+  },
+  "main_build_scenes": [
+    {
+      "path": "Assets/Demo/Scenes/PrologueSettlement.unity",
+      "exists": true,
+      "guid_matches": true
+    },
+    {
+      "path": "Assets/Scenes/The_Viking_Village.unity",
+      "exists": false,
+      "guid_matches": false
+    }
+  ],
+  "isolated_build_scene": {
+    "path": "Assets/Crypt/Generated/Crypt_04_05.unity",
+    "exists": true,
+    "guid_matches": true
+  },
+  "method": "Enumerated Assets files; checked LFS pointer header in files smaller than 1024 bytes; compared all Crypt relative file names and SHA-256 values; resolved build scene paths and meta GUIDs.",
+  "reviewed_file_sha256": {
+    "VampireHunter_Demo_Independent/ProjectSettings/EditorBuildSettings.asset": "713d9668f7207eedff7111a5b9401249f87e78e8018136c1df30989e20789413",
+    "Validation/Crypt/ProjectSettings/EditorBuildSettings.asset": "e5c66d57a758d995c2ff9736b5e6e24281b13fc6f3310d880ad8d1cb1adc0838",
+    "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptChapter.cs": "f8a60c7b0b4b2d58c2fc29904e8230c9a64a509505c2023a087e7c24a068cf8a",
+    "VampireHunter_Demo_Independent/Assets/Demo/Scripts/DemoCamera.cs": "5d55c370aa4e6fc1a1c95a1d44bb4ab51abf986edb52bf64cd9cda939a9ad76e",
+    "VampireHunter_Demo_Independent/Packages/manifest.json": "a0e3e7e558e66aabf25ff447936b41410e613709f243f3cc136f8e5f8bc50961"
+  }
+}

@@ -1,0 +1,36 @@
+{
+    "unity": "2022.3.62f3",
+    "platform": "WindowsEditor",
+    "method": "Current scene and production controller, input path, physics, guardian AI and save APIs. Scripted inputs and explicit fixtures; isolated saves; no scene/material saves; not an OS keyboard full playthrough.",
+    "observations": [
+        {
+            "id": "steady-sprint-(0.00, 1.00)",
+            "detail": "Steady horizontal speed=4.500 m/s; end=(0.00, 0.02, 41.51)",
+            "issue": false,
+            "a": 4.500000476837158,
+            "b": 0.0
+        },
+        {
+            "id": "steady-sprint-(1.00, 1.00)",
+            "detail": "Steady horizontal speed=6.364 m/s; end=(3.38, 0.02, 40.75)",
+            "issue": false,
+            "a": 6.363953590393066,
+            "b": 0.0
+        },
+        {
+            "id": "steady-sprint-diagonal",
+            "detail": "Steady straight=4.500, diagonal=6.364, ratio=1.414",
+            "issue": true,
+            "a": 4.500000476837158,
+            "b": 6.363953590393066
+        },
+        {
+            "id": "natural-npc-cover",
+            "detail": "Guardian started=(0.00, 0.00, 45.00), chased to=(7.99, 0.02, 48.96), player=(10.00, 0.02, 49.10), heavy completed=True, damage=0, first collider=Surviving villager, trigger=True",
+            "issue": true,
+            "a": 0.0,
+            "b": 0.0
+        }
+    ],
+    "errors": []
+}

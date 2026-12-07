@@ -1,0 +1,47 @@
+[
+  {
+    "source": "crypt-altar-with-candles",
+    "sha256": "fdaf088c286158bc2b6e261ae6c855f7de774d64cd66df131858d084dbddbd5a",
+    "matches_official": true
+  },
+  {
+    "source": "dungeon-stone-pillar",
+    "sha256": "19e413edb98d1f243580073e8f2f52f6949c462c1563e1fdd77938315f975756",
+    "matches_official": true
+  },
+  {
+    "source": "vault-pillar",
+    "sha256": "22ba65b632b40ed8f41860baf995e0132aff4a2a54f5220d97e50b9f75134b88",
+    "matches_official": true
+  },
+  {
+    "source": "weathered-pointed-top-gravestone",
+    "sha256": "7e596830e522a981a2454c06a1dfbbc6ef6918144952b7a877465128aed18a00",
+    "matches_official": true
+  },
+  {
+    "source": "weathered-round-top-gravestone",
+    "sha256": "28bef40859f73c270d55a2911344db450ef3b12407451fa29c3d278bca7c1e38",
+    "matches_official": true
+  },
+  {
+    "source": "weathered-stone-cross-gravestone",
+    "sha256": "74c98be73035affa586a8f50f403fda20aaeb8c7aa761bd1e7b55d584a04fb8d",
+    "matches_official": true
+  },
+  {
+    "source": "Diffuse",
+    "sha256": "aa12137fff1728bbbfe98b30480e33a34cba3b5c096575702c1d66939214e14a",
+    "matches_official": true
+  },
+  {
+    "source": "nor_gl",
+    "sha256": "8f3e131a9d6d9c3a95c872173393830f7c1de389cd60d4878b2211058d706d2c",
+    "matches_official": true
+  },
+  {
+    "source": "Rough",
+    "sha256": "61f87f8049b21153b6db25fdcd184c4297642ada2e31c07db03f6810c9f952c3",
+    "matches_official": true
+  }
+]

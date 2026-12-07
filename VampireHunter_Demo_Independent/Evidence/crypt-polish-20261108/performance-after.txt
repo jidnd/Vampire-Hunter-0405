@@ -1,0 +1,10 @@
+Unity 2022.3.62f3 / WindowsEditor
+GPU=NVIDIA GeForce RTX 5060 Laptop GPU
+CPU=AMD Ryzen 9 9955HX 16-Core Processor 
+1440x900 explicit Camera.Render once per sampled frame; uncapped WindowsEditor batch D3D11. Render-driven frame interval, not GPU-only time or standalone benchmark.
+ActiveMeshRenderers=410
+Lights=22
+04-human frames=5787 mean_ms=1.38 median_ms=1.33 p95_ms=1.85
+04-infected frames=5717 mean_ms=1.40 median_ms=1.36 p95_ms=1.81
+05-AI-pulse-effects frames=6862 mean_ms=1.17 median_ms=1.13 p95_ms=1.51
+WarmSceneReload_ms=179.68

@@ -1,0 +1,19 @@
+{
+  "changed_existing_files": [
+    "Assets/Crypt/Editor/CryptUtilityPropPass.cs",
+    "Assets/Crypt/Generated/Crypt_04_05.unity",
+    "Assets/Crypt/Runtime/CryptCameraCutaway.cs",
+    "Assets/Crypt/Runtime/CryptChapter.Input.cs",
+    "Assets/Crypt/Runtime/CryptCombatDriver.cs",
+    "Assets/Crypt/Shaders/CryptRuneStone.shader",
+    "Assets/Demo/CombatTest_20261129/CombatCameraRig.cs",
+    "Assets/Demo/CombatTest_20261129/CombatArena.cs"
+  ],
+  "preserved_art_files": 627,
+  "total_art_files": 627,
+  "shared_changes": [
+    "Assets/Demo/CombatTest_20261129/CombatCameraRig.cs",
+    "Assets/Demo/CombatTest_20261129/CombatArena.cs"
+  ],
+  "package_and_project_settings_unchanged": true
+}

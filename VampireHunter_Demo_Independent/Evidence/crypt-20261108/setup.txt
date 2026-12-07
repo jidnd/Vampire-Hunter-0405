@@ -1,0 +1,3 @@
+Built Assets/Crypt/Generated/Crypt_04_05.unity
+Unity 2022.3.62f3
+Shared hunter prefab reused; procedural stone architecture; prototype rules v1.

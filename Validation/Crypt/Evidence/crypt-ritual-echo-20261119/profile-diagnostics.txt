@@ -1,0 +1,4 @@
+Profile=CryptVolume Path=Assets/Crypt/Generated/CryptVolume.asset Components=3
+Bloom Path=Assets/Crypt/Generated/CryptVolume.asset Persistent=True SubAsset=False
+Vignette Path=Assets/Crypt/Generated/CryptVolume.asset Persistent=True SubAsset=False
+Tonemapping Path=Assets/Crypt/Generated/CryptVolume.asset Persistent=True SubAsset=False

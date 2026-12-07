@@ -1,0 +1,83 @@
+Unity=2022.3.62f3
+Platform=WindowsEditor
+GPU=NVIDIA GeForce RTX 5060 Laptop GPU
+Production camera/materials/controller/physics/guardian AI, scripted fixtures, isolated saves; camera images are runtime renders without HUD. Not complete native-input playthrough or human difficulty acceptance.
+PASS guardian body and combat proxy consistently use 150 HP
+PASS rune has visible scene renderers
+PASS rune remains rendered near player, side=(0.00, 0.00, 1.00), minimum opacity=1.00
+PASS rune approach keeps hero visible
+PASS rune remains rendered near player, side=(0.00, 0.00, -1.00), minimum opacity=1.00
+PASS rune approach keeps hero visible
+PASS book has visible scene renderers
+PASS book remains rendered near player, side=(0.00, 0.00, 1.00), minimum opacity=1.00
+PASS book approach keeps hero visible
+PASS book remains rendered near player, side=(0.00, 0.00, -1.00), minimum opacity=1.00
+PASS book approach keeps hero visible
+PASS checkpoint04 has visible scene renderers
+PASS checkpoint04 remains rendered near player, side=(0.00, 0.00, 1.00), minimum opacity=0.45
+PASS checkpoint04 approach keeps hero visible
+PASS checkpoint04 remains rendered near player, side=(0.00, 0.00, -1.00), minimum opacity=0.45
+PASS checkpoint04 approach keeps hero visible
+PASS checkpoint05 has visible scene renderers
+PASS checkpoint05 remains rendered near player, side=(0.00, 0.00, 1.00), minimum opacity=0.45
+PASS checkpoint05 approach keeps hero visible
+PASS checkpoint05 remains rendered near player, side=(0.00, 0.00, -1.00), minimum opacity=1.00
+PASS checkpoint05 approach keeps hero visible
+PASS column has visible scene renderers
+PASS column remains rendered near player, side=(0.00, 0.00, 1.00), minimum opacity=1.00
+PASS column approach keeps hero visible
+PASS column remains rendered near player, side=(0.00, 0.00, -1.00), minimum opacity=1.00
+PASS column approach keeps hero visible
+PASS coffin has visible scene renderers
+PASS coffin remains rendered near player, side=(0.00, 0.00, 1.00), minimum opacity=1.00
+PASS coffin approach keeps hero visible
+PASS coffin remains rendered near player, side=(0.00, 0.00, -1.00), minimum opacity=1.00
+PASS coffin approach keeps hero visible
+PASS rubble has visible scene renderers
+PASS rubble remains rendered near player, side=(0.00, 0.00, 1.00), minimum opacity=1.00
+PASS rubble approach keeps hero visible
+PASS rubble remains rendered near player, side=(0.00, 0.00, -1.00), minimum opacity=1.00
+PASS rubble approach keeps hero visible
+PASS collapsed has visible scene renderers
+PASS collapsed remains rendered near player, side=(0.00, 0.00, 1.00), minimum opacity=1.00
+PASS collapsed approach keeps hero visible
+PASS collapsed remains rendered near player, side=(0.00, 0.00, -1.00), minimum opacity=1.00
+PASS collapsed approach keeps hero visible
+PASS grave has visible scene renderers
+PASS grave remains rendered near player, side=(0.00, 0.00, 1.00), minimum opacity=1.00
+PASS grave approach keeps hero visible
+PASS grave remains rendered near player, side=(0.00, 0.00, -1.00), minimum opacity=1.00
+PASS grave approach keeps hero visible
+PASS skull has visible scene renderers
+PASS skull remains rendered near player, side=(0.00, 0.00, 1.00), minimum opacity=1.00
+PASS skull approach keeps hero visible
+PASS skull remains rendered near player, side=(0.00, 0.00, -1.00), minimum opacity=1.00
+PASS skull approach keeps hero visible
+PASS torch has visible scene renderers
+PASS torch remains rendered near player, side=(0.00, 0.00, 1.00), minimum opacity=0.45
+PASS torch approach keeps hero visible
+PASS torch remains rendered near player, side=(0.00, 0.00, -1.00), minimum opacity=0.45
+PASS torch approach keeps hero visible
+PASS brazier has visible scene renderers
+PASS brazier remains rendered near player, side=(0.00, 0.00, 1.00), minimum opacity=0.45
+PASS brazier approach keeps hero visible
+PASS brazier remains rendered near player, side=(0.00, 0.00, -1.00), minimum opacity=0.45
+PASS brazier approach keeps hero visible
+PASS a nearby column outside the camera-to-hero line stays fully opaque
+PASS actual foreground occlusion fades partially and retains a visible silhouette
+PASS NPC and entrance are never disabled by proximity visibility policy
+PASS entrance cinematic still opens
+PASS cinematic cutaway ownership releases its hidden flags back to gameplay
+PASS guardian tuning trial starts through original preparation rules
+PASS shielded pursuit uses modestly increased 1.4 m/s speed
+PASS broken-shield pursuit uses 1.8 m/s speed
+PASS blood burst still deals exactly 30 and opens shield
+PASS real guardian AI enters readable heavy windup
+PASS heavy telegraph retains 0.9 second reaction time
+PASS heavy damage remains 18 rather than increasing punishment
+PASS real AI returns to attack after 1.25 second recovery
+PASS guardian windup sound remains repository-gap creature breath/grunt cues
+PASS guardian swing sound remains Swish10 weapon whoosh
+RuntimeErrors=0
+
+Exit=0

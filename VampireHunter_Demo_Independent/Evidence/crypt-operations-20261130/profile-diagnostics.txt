@@ -1,0 +1,7 @@
+Profile=CryptVolume Path=Assets/Crypt/Generated/CryptVolume.asset Components=6
+Tonemapping Path=Assets/Crypt/Generated/CryptVolume.asset Persistent=True SubAsset=False
+Bloom Path=Assets/Crypt/Generated/CryptVolume.asset Persistent=True SubAsset=False
+ColorAdjustments Path=Assets/Crypt/Generated/CryptVolume.asset Persistent=True SubAsset=False
+SplitToning Path=Assets/Crypt/Generated/CryptVolume.asset Persistent=True SubAsset=False
+Vignette Path=Assets/Crypt/Generated/CryptVolume.asset Persistent=True SubAsset=False
+FilmGrain Path=Assets/Crypt/Generated/CryptVolume.asset Persistent=True SubAsset=False

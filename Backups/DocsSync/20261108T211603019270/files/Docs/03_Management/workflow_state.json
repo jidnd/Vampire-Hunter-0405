@@ -1,0 +1,311 @@
+{
+  "schema_version": 1,
+  "updated_date": "2026-11-08",
+  "phase": "Phase2_S01_Review",
+  "next_action": "04/05 后续打磨完成：仪式打断独立反馈、HUD 寻路失败提示、实际死亡点精华/存档迁移、全场边缘脉冲，以及血脉/血爆/守卫轮廓调整和装饰分块合并。Unity WindowsEditor 162 项检查通过；下一步完整实际键鼠、独立包长时性能和观感验收，正式系统仍 0/13 批准。",
+  "systems": [
+    {
+      "id": "S01",
+      "name": "Player Control & Interaction Routing",
+      "template": "Docs/02_Systems/Templates/S01_Player_Control_Template.md",
+      "document": "Docs/02_Systems/S01_Player_Control.md",
+      "version": "0.1",
+      "design_status": "AwaitingReview",
+      "development_status": "NotStarted"
+    },
+    {
+      "id": "S02",
+      "name": "Combat & Skills",
+      "template": "Docs/02_Systems/Templates/S02_Combat_Skills_Template.md",
+      "document": null,
+      "version": "0.0",
+      "design_status": "Template",
+      "development_status": "NotStarted"
+    },
+    {
+      "id": "S03",
+      "name": "Character Forms",
+      "template": "Docs/02_Systems/Templates/S03_Character_Forms_Template.md",
+      "document": null,
+      "version": "0.0",
+      "design_status": "Template",
+      "development_status": "NotStarted"
+    },
+    {
+      "id": "S04",
+      "name": "Resources & Corruption",
+      "template": "Docs/02_Systems/Templates/S04_Resources_Corruption_Template.md",
+      "document": null,
+      "version": "0.0",
+      "design_status": "Template",
+      "development_status": "NotStarted"
+    },
+    {
+      "id": "S05",
+      "name": "Enemy & Boss Design",
+      "template": "Docs/02_Systems/Templates/S05_Enemy_Boss_Template.md",
+      "document": null,
+      "version": "0.0",
+      "design_status": "Template",
+      "development_status": "NotStarted"
+    },
+    {
+      "id": "S06",
+      "name": "Progression & Loadouts",
+      "template": "Docs/02_Systems/Templates/S06_Progression_Loadouts_Template.md",
+      "document": null,
+      "version": "0.0",
+      "design_status": "Template",
+      "development_status": "NotStarted"
+    },
+    {
+      "id": "S07",
+      "name": "World & Level Flow",
+      "template": "Docs/02_Systems/Templates/S07_World_Level_Template.md",
+      "document": null,
+      "version": "0.0",
+      "design_status": "Template",
+      "development_status": "NotStarted"
+    },
+    {
+      "id": "S08",
+      "name": "Puzzles & Interactables",
+      "template": "Docs/02_Systems/Templates/S08_Puzzles_Interactables_Template.md",
+      "document": null,
+      "version": "0.0",
+      "design_status": "Template",
+      "development_status": "NotStarted"
+    },
+    {
+      "id": "S09",
+      "name": "Narrative & Quests",
+      "template": "Docs/02_Systems/Templates/S09_Narrative_Quests_Template.md",
+      "document": null,
+      "version": "0.0",
+      "design_status": "Template",
+      "development_status": "NotStarted"
+    },
+    {
+      "id": "S10",
+      "name": "Final Choice & Endings",
+      "template": "Docs/02_Systems/Templates/S10_Endings_Template.md",
+      "document": null,
+      "version": "0.0",
+      "design_status": "Template",
+      "development_status": "NotStarted"
+    },
+    {
+      "id": "S11",
+      "name": "UI / UX & Feedback",
+      "template": "Docs/02_Systems/Templates/S11_UI_UX_Template.md",
+      "document": null,
+      "version": "0.0",
+      "design_status": "Template",
+      "development_status": "NotStarted"
+    },
+    {
+      "id": "S12",
+      "name": "Checkpoints & Persistence Rules",
+      "template": "Docs/02_Systems/Templates/S12_Checkpoints_Persistence_Template.md",
+      "document": null,
+      "version": "0.0",
+      "design_status": "Template",
+      "development_status": "NotStarted"
+    },
+    {
+      "id": "S13",
+      "name": "Camera, Art & Audio Direction",
+      "template": "Docs/02_Systems/Templates/S13_Camera_Art_Audio_Template.md",
+      "document": null,
+      "version": "0.0",
+      "design_status": "Template",
+      "development_status": "NotStarted"
+    }
+  ],
+  "approvals": [],
+  "tests": [
+    {
+      "id": "T01",
+      "status": "NotRun",
+      "evidence": null
+    },
+    {
+      "id": "T02",
+      "status": "NotRun",
+      "evidence": null
+    },
+    {
+      "id": "T03",
+      "status": "NotRun",
+      "evidence": null
+    },
+    {
+      "id": "T04",
+      "status": "NotRun",
+      "evidence": null
+    },
+    {
+      "id": "T05",
+      "status": "NotRun",
+      "evidence": null
+    },
+    {
+      "id": "T06",
+      "status": "NotRun",
+      "evidence": null
+    },
+    {
+      "id": "T07",
+      "status": "NotRun",
+      "evidence": null
+    },
+    {
+      "id": "T08",
+      "status": "NotRun",
+      "evidence": null
+    },
+    {
+      "id": "T09",
+      "status": "NotRun",
+      "evidence": null
+    },
+    {
+      "id": "T10",
+      "status": "NotRun",
+      "evidence": null
+    },
+    {
+      "id": "T11",
+      "status": "NotRun",
+      "evidence": null
+    },
+    {
+      "id": "T12",
+      "status": "NotRun",
+      "evidence": null
+    },
+    {
+      "id": "T13",
+      "status": "NotRun",
+      "evidence": null
+    },
+    {
+      "id": "T14",
+      "status": "NotRun",
+      "evidence": null
+    },
+    {
+      "id": "T15",
+      "status": "NotRun",
+      "evidence": null
+    },
+    {
+      "id": "T16",
+      "status": "NotRun",
+      "evidence": null
+    }
+  ],
+  "development_tasks_created": false,
+  "demo_goal": {
+    "document": "Docs/02_Systems/DEMO_GOAL_DRAFT.md",
+    "status": "ScopeAccepted",
+    "cloud_repository": "GitHubOriginVerified",
+    "unity_project": "VampireHunter_Demo_Independent",
+    "editor_version": "2022.3.62f3",
+    "independent": true,
+    "movement_status": "Testing",
+    "play_mode_smoke": "Passed",
+    "manual_input_test": "UserReported",
+    "interaction_status": "Testing",
+    "interaction_playmode_smoke": "Passed",
+    "combat_status": "Testing",
+    "combat_playmode_smoke": "Passed",
+    "combat_manual_input": "NotRun",
+    "combat_loop_status": "Testing",
+    "combat_loop_playmode_smoke": "Passed",
+    "combat_loop_manual_input": "NotRun",
+    "dodge_status": "Testing",
+    "dodge_playmode_smoke": "Passed",
+    "dodge_manual_input": "UserReportedPassed",
+    "manual_input_evidence": "VampireHunter_Demo_Independent/Evidence/user-input-confirmation-20261028.md",
+    "dodge_manual_evidence": "VampireHunter_Demo_Independent/Evidence/user-dodge-confirmation-20261028.md",
+    "investigation_status": "Testing",
+    "investigation_playmode_smoke": "Passed",
+    "investigation_manual_input": "NotRun",
+    "prologue_status": "UserReportedPassed",
+    "prologue_playmode_smoke": "Passed",
+    "prologue_manual_playthrough": "UserReportedPassed",
+    "prologue_manual_evidence": "VampireHunter_Demo_Independent/Evidence/user-prologue-feedback-20261028.md",
+    "greybox_status": "Testing",
+    "greybox_playmode_smoke": "NotRunAfterForestUpdate",
+    "greybox_manual_walkthrough": "NotRun",
+    "greybox_map": "Docs/06_Demo_Integration/World/Prologue_Greybox_Map.md",
+    "forest_status": "ImplementedUnverified",
+    "forest_playmode_test": "NotRun",
+    "ending_status": "ImplementedUnverified",
+    "ending_playmode_test": "NotRun",
+    "font_size_status": "ImplementedUnverified",
+    "art_direction": "UserApprovedDarkFogDirection",
+    "art_reference": "VampireHunter_Demo_Independent/Art_Direction/Prologue_Dark_Fog_Concept_20261028.png",
+    "atmosphere_status": "DraftUnverified",
+    "atmosphere_scene": "Assets/Demo/Scenes/PrologueAtmosphere.unity",
+    "atmosphere_visual_test": "NotRun",
+    "fog_sample_status": "PartialUnverified",
+    "fog_sample_scene": "Assets/Demo/Scenes/PrologueFogSample.unity",
+    "kenney_particles": "ImportedMirror",
+    "village_asset": "BlockedBySourceQuota",
+    "forest_asset": "NotAcquired",
+    "fog_visual_test": "NotRun",
+    "soft_fog_status": "PreviewRendered",
+    "soft_fog_scene": "Assets/Demo/Scenes/PrologueSoftFog.unity",
+    "soft_fog_preview": "VampireHunter_Demo_Independent/Art_Direction/SoftFog_UnityPreview_20261028.png",
+    "soft_fog_playmode": "NotRun",
+    "delivery_scope": "CompletePrologue",
+    "free_assets_only": true,
+    "current_scope_evidence": "Docs/03_Management/Review_Evidence/DEMO_BLOOD_SCOPE_20261106.md",
+    "blood_clue_status": "Testing",
+    "blood_clue_playmode": "PassedWithArm",
+    "blood_clue_evidence": "VampireHunter_Demo_Independent/Evidence/blood-clue-20261106/REPORT.md",
+    "severed_arm_status": "Testing",
+    "hunter_badge_status": "Testing",
+    "hunter_badge_source": "OriginalProjectGeometryNoCost",
+    "blood_cluster_extra_stains": 12,
+    "clue_details_playmode": "Passed",
+    "clue_details_evidence": "VampireHunter_Demo_Independent/Evidence/clue-details-20261106/REPORT.md",
+    "severed_arm_playmode": "Passed",
+    "severed_arm_evidence": "VampireHunter_Demo_Independent/Evidence/severed-arm-20261106/REPORT.md",
+    "evidence_inspection_status": "Testing",
+    "evidence_inspection_playmode": "Passed",
+    "evidence_inspection_os_input": "PassedScopedChecks",
+    "evidence_inspection_evidence": "VampireHunter_Demo_Independent/Evidence/evidence-inspection-20261106/REPORT.md",
+    "evidence_story_copy": "DraftPendingUserReview",
+    "trail_interaction_target": "SeveredArmBoundsCenter",
+    "zombie_integration_status": "Testing",
+    "zombie_integration_playmode": "PassedScopedChecks",
+    "zombie_integration_manual_input": "NotRun",
+    "zombie_integration_scene": "Assets/Demo/Scenes/PrologueSettlement_TerracedInteriors.unity",
+    "zombie_integration_evidence": "VampireHunter_Demo_Independent/Evidence/zombie-integration-20261107/REPORT.md",
+    "documentation_index": "Docs/06_Demo_Integration/README.md",
+    "github_sync_evidence": "Docs/03_Management/Evidence/GITHUB_SYNC_20261108.md",
+    "github_uploaded_source_commit": "da392b53fc49c75d312acec4605da44b9b7744de",
+    "github_sync_status": "SourceCommitVerified",
+    "repository_visibility": "Public",
+    "repository_access_evidence": "Docs/03_Management/Evidence/GITHUB_VISIBILITY_20261108.md",
+    "player_motion_module": "Modules/PlayerMotion/README.md",
+    "player_motion_module_status": "Testing",
+    "player_motion_module_playmode": "PassedTwoExampleScenes",
+    "player_motion_module_evidence": "VampireHunter_Demo_Independent/Evidence/player-motion-module-20261108/REPORT.md",
+    "crypt_status": "Testing",
+    "crypt_playmode": "Passed162PolishScopedWindowsEditorChecks",
+    "crypt_scene": "Assets/Crypt/Generated/Crypt_04_05.unity",
+    "crypt_evidence": "VampireHunter_Demo_Independent/Evidence/crypt-polish-20261108/REPORT.md",
+    "crypt_scope_evidence": "Docs/03_Management/Review_Evidence/CRYPT_POLISH_20261108.md",
+    "crypt_experience_version": 2,
+    "crypt_four_fixes_status": "Testing",
+    "crypt_polish_status": "Testing",
+    "crypt_performance": "ScopedWindowsEditorRenderDrivenComparison",
+    "crypt_save_schema": 3
+  },
+  "demo_summary": "既有序章保留；04/05 墓穴 v2 已完成四项纠错及后续打磨：仪式/寻路反馈、随死亡点保存的精华、边缘脉冲、血脉/血爆/守卫轮廓与装饰分块。162 项 Play Mode 检查通过，Windows 包已更新；同机编辑器短测启用 MeshRenderer 1841→410。完整键鼠、观感和独立包长期性能待验收，状态仍为 Testing。",
+  "environment_summary": "原有 5 份 Markdown 保留。Crypt 在 Windows Unity 2022.3.62f3 / URP 14.0.12 / D3D11 隔离工程实测，162 项检查通过，Windows 独立构建成功；已有三段路线显式渲染帧间隔与预热场景重载对照，完整 OS 键鼠、冷启动和独立包长期性能未测。本轮无 Git 提交或推送；源码与文档前置快照保留。"
+}

@@ -1,0 +1,19 @@
+SAMPLE 0 actor=(0.00, 0.03, 18.80) target=(0.00, 0.40, 21.00) hud=False hits=Carved circular blood-seal plinth[solid] -> Ancient seal — investigate[interactable] -> Walkable stone foundation[solid]
+selected=none accepted=True nav=PathComplete
+after action= infected=False attuned=False message=Destination unreachable.
+SAMPLE 1 actor=(0.00, 0.03, 16.00) target=(0.00, 0.40, 21.00) hud=False hits=Carved circular blood-seal plinth[solid] -> Ancient seal — investigate[interactable] -> Walkable stone foundation[solid]
+selected=none accepted=True nav=PathComplete
+after action= infected=False attuned=False message=Destination unreachable.
+SAMPLE 2 actor=(0.00, 0.03, 18.80) target=(1.90, 0.06, 21.00) hud=False hits=Walkable stone foundation[solid]
+selected=none accepted=True nav=PathComplete
+after action= infected=False attuned=False message=Moving to destination.
+SAMPLE 3 actor=(-2.40, 0.03, 8.00) target=(-2.40, 0.24, 10.00) hud=False hits=Forgotten hunter seal — attune[interactable] -> Walkable stone foundation[solid]
+selected=Forgotten hunter seal — attune accepted=True nav=PathComplete
+after action= infected=True attuned=True message=Forgotten hunter seal — attune
+SAMPLE 4 actor=(-2.40, 0.03, 5.00) target=(-2.40, 0.24, 10.00) hud=False hits=Forgotten hunter seal — attune[interactable] -> Walkable stone foundation[solid]
+selected=Forgotten hunter seal — attune accepted=True nav=PathComplete
+after action= infected=True attuned=True message=Forgotten hunter seal — attune
+SAMPLE 5 actor=(-2.40, 0.03, 8.00) target=(-1.55, 0.16, 10.00) hud=False hits=Collapsed burial pier[solid] -> Walkable stone foundation[solid]
+selected=none accepted=True nav=PathComplete
+after action= infected=True attuned=False message=Destination unreachable.
+Exit=0

@@ -1,0 +1,8 @@
+A1 puddles=4
+B1 lantern checkpoints=2
+C1 crimson rune stone=1
+D1 reused open-book lectern=1
+E1 oak door=1
+Hidden original renderers=9
+Original chapter targets=5, retained with unchanged triggers, transforms, ranges and scripts.
+Authority signature identical. No new colliders or interactables.

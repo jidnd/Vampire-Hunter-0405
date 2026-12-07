@@ -1,0 +1,74 @@
+Unity=2022.3.62f3
+Platform=WindowsEditor
+GPU=NVIDIA GeForce RTX 5060 Laptop GPU
+Actual chapter input/physics/AI/audio sources and listener mix capture, isolated saves. Scripted fixtures; not complete OS input or human listening acceptance.
+PASS bank loads original four repository footsteps and landing
+PASS repository audio references kept instead of downloaded replacements
+PASS bank references exactly five existing and twenty-two selected CC0 clips
+PASS decoded non-silent bounded audio: Footstep01 / duration=0.544, peak=1.0000
+PASS decoded non-silent bounded audio: Footstep02 / duration=0.563, peak=1.0000
+PASS decoded non-silent bounded audio: Footstep03 / duration=0.599, peak=0.9167
+PASS decoded non-silent bounded audio: Footstep04 / duration=0.434, peak=0.7095
+PASS decoded non-silent bounded audio: Land / duration=0.515, peak=1.0000
+PASS decoded non-silent bounded audio: DungeonAmbience / duration=29.750, peak=0.5959
+PASS decoded non-silent bounded audio: FireLoop / duration=15.750, peak=0.5999
+PASS decoded non-silent bounded audio: Swish1 / duration=0.108, peak=0.7562
+PASS decoded non-silent bounded audio: Swish3 / duration=0.120, peak=0.7473
+PASS decoded non-silent bounded audio: Swish10 / duration=0.120, peak=0.7364
+PASS decoded non-silent bounded audio: MetalOpen / duration=0.502, peak=0.6901
+PASS decoded non-silent bounded audio: MetalClose / duration=0.474, peak=0.7021
+PASS decoded non-silent bounded audio: Clash1 / duration=0.881, peak=1.0000
+PASS decoded non-silent bounded audio: Clash3 / duration=0.715, peak=0.8952
+PASS decoded non-silent bounded audio: Clash5 / duration=0.540, peak=0.9167
+PASS decoded non-silent bounded audio: BodyHit / duration=0.232, peak=0.7126
+PASS decoded non-silent bounded audio: BloodWet1 / duration=0.551, peak=0.7333
+PASS decoded non-silent bounded audio: GuardianBreath / duration=0.524, peak=0.7333
+PASS decoded non-silent bounded audio: GuardianGrunt / duration=0.717, peak=0.7528
+PASS decoded non-silent bounded audio: GuardianHurt / duration=0.397, peak=0.6942
+PASS decoded non-silent bounded audio: GuardianDeath / duration=0.319, peak=0.7572
+PASS decoded non-silent bounded audio: BloodSplash / duration=0.617, peak=0.7221
+PASS decoded non-silent bounded audio: Crack / duration=0.172, peak=0.7078
+PASS decoded non-silent bounded audio: ChainKeys / duration=0.302, peak=0.6949
+PASS decoded non-silent bounded audio: BloodWet2 / duration=0.437, peak=0.7473
+PASS decoded non-silent bounded audio: MetalSheet / duration=0.360, peak=0.7555
+PASS decoded non-silent bounded audio: PotionBubble / duration=0.569, peak=0.7473
+PASS exploration plays imported dungeon ambience
+PASS nearby flames play at most three spatial loops
+PASS actual walking triggers varied repository footsteps without immediate repeats
+PASS standing still does not generate footsteps
+PASS teleport does not create a false footstep
+PASS real roll lands once using repository Land.wav
+CAPTURE 04 samples=346112, seconds=3.605, peak=0.09610, rms=0.01020
+PASS recorded real 04 listener mix is audible and has clipping headroom
+PASS audio DSP clock advances during gameplay
+PASS preparation pauses audio samples and blocks late gameplay cues
+PASS closing preparation resumes retained ambience
+PASS window focus pause freezes audio
+PASS explicit focus resume restores audio
+PASS capture-only first mouse click produces no sword sound
+PASS real light attack emits one swing at strike window
+PASS three-hit special emits three synchronized swings
+PASS cancelled before release emits no delayed sword sound
+PASS combat audio fixture explicitly starts guardian encounter
+PASS shielded hit routes metal shield impact
+PASS real Blood Burst cast starts
+PASS paid burst release triggers wet burst, shield crack and guardian hurt once
+PASS actual arena feedback callback uses chapter impact audio
+PASS ritual warning retains distinct priority cue
+PASS ritual interrupt retains its distinct cue
+PASS real guardian AI emits windup and heavy-swing sounds
+PASS potion action starts normally
+PASS potion sound occurs at actual healing release
+CAPTURE 05 samples=475136, seconds=4.949, peak=0.18831, rms=0.01312
+PASS recorded real 05 listener mix is audible and has clipping headroom
+PASS guard feedback routes distinct metal clash
+PASS cinematic pause covers chapter ambience and pooled sources
+PASS cinematic resume restores chapter sound
+FAIL existing entrance cinematic still opens
+FAIL System.Exception: existing entrance cinematic still opens
+  at VampireHunter.Crypt.CryptAudioPassReview.Check (System.Boolean pass, System.String text) [0x0003a] in C:\Users\TX6\Desktop\Vampire-Hunter-main\Vampire-Hunter-main\VampireHunter_Demo_Independent\Assets\Crypt\Runtime\CryptAudioPassReview.cs:49 
+  at VampireHunter.Crypt.CryptAudioPassReview+<Cases>d__18.MoveNext () [0x01138] in C:\Users\TX6\Desktop\Vampire-Hunter-main\Vampire-Hunter-main\VampireHunter_Demo_Independent\Assets\Crypt\Runtime\CryptAudioPassReview.cs:123 
+  at VampireHunter.Crypt.CryptAudioPassReview+<Start>d__14.MoveNext () [0x00143] in C:\Users\TX6\Desktop\Vampire-Hunter-main\Vampire-Hunter-main\VampireHunter_Demo_Independent\Assets\Crypt\Runtime\CryptAudioPassReview.cs:56 
+RuntimeErrors=0
+
+Exit=1

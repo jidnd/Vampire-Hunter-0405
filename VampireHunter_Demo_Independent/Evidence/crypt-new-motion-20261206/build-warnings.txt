@@ -1,0 +1,6 @@
+Assets\Demo\Editor\CreateDemoScene.cs(14,56): warning CS0618: 'StaticEditorFlags.NavigationStatic' is obsolete: 'Enum member StaticEditorFlags.NavigationStatic has been deprecated. The precise selection of the objects is now done using NavMeshBuilder.CollectSources() and NavMeshBuildMarkup.'
+Assets\Demo\Editor\CreateDemoScene.cs(17,54): warning CS0618: 'StaticEditorFlags.NavigationStatic' is obsolete: 'Enum member StaticEditorFlags.NavigationStatic has been deprecated. The precise selection of the objects is now done using NavMeshBuilder.CollectSources() and NavMeshBuildMarkup.'
+Assets\Demo\Editor\CreatePrologueGreybox.cs(58,52): warning CS0618: 'StaticEditorFlags.NavigationStatic' is obsolete: 'Enum member StaticEditorFlags.NavigationStatic has been deprecated. The precise selection of the objects is now done using NavMeshBuilder.CollectSources() and NavMeshBuildMarkup.'
+Assets\Viking Village\Scripts\FlyingRigidbodyFirstPersonController.cs(8,24): warning CS0109: The member 'FlyingRigidbodyFirstPersonController.rigidbody' does not hide an accessible member. The new keyword is not required.
+Assets\Viking Village\Scripts\ForceToAcessibleVolume.cs(17,24): warning CS0109: The member 'ForceToAcessibleVolume.rigidbody' does not hide an accessible member. The new keyword is not required.
+Renderer at index 1 is missing, falling back to Default Renderer Renderer

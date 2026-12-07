@@ -1,0 +1,143 @@
+--- before/VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptBrazierLecternPass.cs
++++ after/VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptBrazierLecternPass.cs
+@@ -181,25 +181,25 @@
+         File.WriteAllText(Evidence + "/applied.txt", "Braziers=" + braziers.Count + "\nLectern=1\nLegacy fire systems disabled=" + effects.Count + "\nCore data unchanged; idempotent application.\n");
+         Debug.Log("BRAZIER LECTERN PASS: nine iron braziers, open-book lectern, URP textures and local lights applied.");
+     }
+-    static void CreateFire(Transform parent, Vector3 position, bool ember)
+-    {
+-        var go = new GameObject(ember ? "Brazier soft embers" : "Brazier tapered flame"); go.transform.SetParent(parent, true); go.transform.position = position + (ember ? Vector3.zero : Vector3.up * .11f);
++    public static void CreateFire(Transform parent, Vector3 position, bool ember, float scale = 1)
++    {
++        var go = new GameObject(ember ? "Brazier soft embers" : "Brazier tapered flame"); go.transform.SetParent(parent, true); go.transform.position = position + (ember ? Vector3.zero : Vector3.up * .11f * scale);
+         var particles = go.AddComponent<ParticleSystem>(); particles.Stop(true, ParticleSystemStopBehavior.StopEmittingAndClear);
+         var main = particles.main; main.loop = true; main.prewarm = true; main.simulationSpace = ParticleSystemSimulationSpace.World;
+         main.startLifetime = new ParticleSystem.MinMaxCurve(ember ? .7f : 1.1f, ember ? 1.2f : 1.5f);
+-        main.startSpeed = new ParticleSystem.MinMaxCurve(ember ? .45f : .025f, ember ? .85f : .055f);
+-        main.startSize = new ParticleSystem.MinMaxCurve(.006f, .012f);
++        main.startSpeed = new ParticleSystem.MinMaxCurve((ember ? .45f : .025f) * scale, (ember ? .85f : .055f) * scale);
++        main.startSize = new ParticleSystem.MinMaxCurve(.006f * scale, .012f * scale);
+         main.startColor = new Color(1, 1, 1, .7f); main.maxParticles = ember ? 10 : 12;
+         if(!ember)
+         {
+-            main.startSize3D = true; main.startSizeX = new ParticleSystem.MinMaxCurve(.65f,.85f);
+-            main.startSizeY = new ParticleSystem.MinMaxCurve(.72f,1.0f); main.startSizeZ = 1;
++            main.startSize3D = true; main.startSizeX = new ParticleSystem.MinMaxCurve(.65f * scale,.85f * scale);
++            main.startSizeY = new ParticleSystem.MinMaxCurve(.72f * scale,1.0f * scale); main.startSizeZ = 1;
+             var sheet = particles.textureSheetAnimation; sheet.enabled = true; sheet.numTilesX = 8; sheet.numTilesY = 4;
+             sheet.animation = ParticleSystemAnimationType.WholeSheet; sheet.cycleCount = 1;
+             sheet.frameOverTime = new ParticleSystem.MinMaxCurve(1,AnimationCurve.Linear(0,0,1,1));
+         }
+         var emission = particles.emission; emission.rateOverTime = ember ? 3 : 5;
+-        var shape = particles.shape; shape.shapeType = ParticleSystemShapeType.Cone; shape.angle = ember ? 16 : 2; shape.radius = ember ? .13f : .10f; shape.rotation = new Vector3(-90, 0, 0);
++        var shape = particles.shape; shape.shapeType = ParticleSystemShapeType.Cone; shape.angle = ember ? 16 : 2; shape.radius = (ember ? .13f : .10f) * scale; shape.rotation = new Vector3(-90, 0, 0);
+         var color = particles.colorOverLifetime; color.enabled = true;
+         var gradient = new Gradient(); gradient.SetKeys(ember ? new[] { new GradientColorKey(new Color(1,.65f,.18f),0),new GradientColorKey(new Color(.65f,.14f,.025f),1) } : new[] { new GradientColorKey(Color.white,0),new GradientColorKey(new Color(1,.9f,.8f),1) }, new[] { new GradientAlphaKey(0,0),new GradientAlphaKey(.8f,.15f),new GradientAlphaKey(.7f,.65f),new GradientAlphaKey(0,1) }); color.color = gradient;
+         var size = particles.sizeOverLifetime; size.enabled = true; size.size = new ParticleSystem.MinMaxCurve(1, new AnimationCurve(new Keyframe(0, ember ? 1 : .85f), new Keyframe(.3f,1),new Keyframe(1,ember ? .1f : .8f)));
+--- before/VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptBuilder.cs
++++ after/VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptBuilder.cs
+@@ -20,7 +20,7 @@
+     static System.Random random;
+     static int groundLayer;
+     [MenuItem("Vampire Demo/Crypt/Build 04 and 05")]
+-    public static void BuildMenu(){Build(false);CryptCombatIntegration.Install();CryptFreeAssetPass.ApplyIfAvailable();CryptBrazierLecternPass.ApplyIfAvailable();}
++    public static void BuildMenu(){Build(false);CryptCombatIntegration.Install();CryptFreeAssetPass.ApplyIfAvailable();CryptBrazierLecternPass.ApplyIfAvailable();CryptWallTorchPass.ApplyIfAvailable();}
+     public static void BuildBatch(){BuildMenu();EditorApplication.Exit(0);}
+     [MenuItem("Vampire Demo/Crypt/Build Windows Playtest")]
+     public static void BuildPlayerBatch()
+--- before/VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptEffectsBuildVerification.cs
++++ after/VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptEffectsBuildVerification.cs
+@@ -87,9 +87,21 @@
+                 Check(flames.All(p=>p.GetComponent<Renderer>().sharedMaterial.IsKeywordEnabled("_FLIPBOOKBLENDING_ON") && p.GetComponent<Renderer>().sharedMaterial.GetColor("_BaseColor").maxColorComponent<=1.2f),"packaged fire keeps flipbook interpolation and restrained brightness");
+                 Check(furnishings.stoppedEffects.All(e=>!e.activeInHierarchy) && FindObjectsOfType<CryptInteractable>().Any(t=>t.action=="record"),"packaged scene stops the old block fire and preserves the notes investigation target");
+             }
++            var walls=FindObjectOfType<CryptWallTorchSet>();
++            if(walls)
++            {
++                Check(walls.wallSegments.Length==19 && walls.wallPanels.Length==80 && walls.torches.Length==6,"packaged scene retains A1 masonry and all six B2 wall torches");
++                Check(walls.wallPanels.All(p=>{var m=p.GetComponent<Renderer>().sharedMaterial;return m.shader.isSupported && m.GetTexture("_BaseMap") && m.GetTexture("_BumpMap");}) && walls.torches.All(t=>t.GetComponentInChildren<MeshRenderer>().sharedMaterial.shader.isSupported),"packaged stone walls and iron torches retain supported textured URP materials");
++                Check(walls.croppedTorch.bounds.max.z<=.406f && walls.croppedTorch.GetIndexCount(0)/3<19336 && walls.removedLegacyWallTriangles>1000,"packaged scene keeps the supplied-wall trim and legacy brick removal");
++                var wallFlames=walls.GetComponentsInChildren<ParticleSystem>().Where(p=>p.name=="Wall torch natural flame").ToArray();
++                Check(wallFlames.Length==6 && wallFlames.All(p=>p.isPlaying && p.particleCount>0 && p.textureSheetAnimation.enabled && p.textureSheetAnimation.numTilesX==8 && p.textureSheetAnimation.numTilesY==4 && p.GetComponent<Renderer>().sharedMaterial.IsKeywordEnabled("_FLIPBOOKBLENDING_ON")),"packaged B2 torches emit the refined 32-frame natural fire");
++                Check(walls.GetComponentsInChildren<Collider>(true).Length==0 && walls.GetComponentsInChildren<DemoInteractable>(true).Length==0 && FindObjectsOfType<CryptInteractable>().Any(t=>t.action=="record"),"packaged wall imports preserve existing collision and investigation authority");
++                var cut=FindObjectOfType<CryptCameraCutaway>();Check(walls.GetComponentsInChildren<MeshRenderer>().All(r=>cut.vaultRibs.Contains(r)),"packaged masonry retains the chapter camera cutaway links");
++            }
+             yield return new WaitForSeconds(1.8f);
+             Check(!FindObjectsOfType<CryptEffects>().Any(),"all temporary packaged effects expire");
+             if(Environment.GetCommandLineArgs().Contains("--crypt-fire-review")) yield return CryptFireBuildReview.Capture(chapter,Path.Combine(output,"images"));
++            if(Environment.GetCommandLineArgs().Contains("--crypt-wall-review")) yield return CryptWallTorchBuildReview.Capture(chapter,Path.Combine(output,"images"));
+         }
+     }
+ }
+--- before/Docs/03_Management/workflow_state.json
++++ after/Docs/03_Management/workflow_state.json
+@@ -1,8 +1,8 @@
+ {
+   "schema_version": 1,
+-  "updated_date": "2026-12-06",
++  "updated_date": "2026-12-07",
+   "phase": "Phase2_S01_Review",
+-  "next_action": "试玩04/05火焰调整版，确认32帧橙红火舌、较小火星及较低的石柱反光；24项专项与22项实际包内检查通过，外观人工验收与长期性能待验，Testing。",
++  "next_action": "试玩A1石墙＋B2壁挂火把版04/05，确认墙砖、铁托火把、URP暖光及自然火焰观感；31项换模、33项场景、29项玩法和28项真实包内检查通过，完整人工和长期性能待验，Testing。",
+   "systems": [
+     {
+       "id": "S01",
+@@ -298,8 +298,8 @@
+     "crypt_status": "Testing",
+     "crypt_playmode": "Passed55NewMotionIntegrationChecks_NoRuntimeErrors",
+     "crypt_scene": "Assets/Crypt/Generated/Crypt_04_05.unity",
+-    "crypt_evidence": "VampireHunter_Demo_Independent/Evidence/natural-fire-20261206/REPORT.md",
+-    "crypt_scope_evidence": "Docs/03_Management/Review_Evidence/CRYPT_NATURAL_FIRE_20261206.md",
++    "crypt_evidence": "VampireHunter_Demo_Independent/Evidence/wall-torch-20261207/REPORT.md",
++    "crypt_scope_evidence": "Docs/03_Management/Review_Evidence/CRYPT_WALL_TORCH_20261207.md",
+     "crypt_experience_version": 2,
+     "crypt_four_fixes_status": "Testing",
+     "crypt_polish_status": "Testing",
+@@ -363,8 +363,12 @@
+     "crypt_natural_fire_status": "Testing",
+     "crypt_natural_fire_evidence": "VampireHunter_Demo_Independent/Evidence/natural-fire-20261206/REPORT.md",
+     "crypt_natural_fire_build": "VampireHunter_Demo_Independent/Builds/CryptNaturalFire_20261206/Play_From04.cmd",
+-    "crypt_natural_fire_validation": "24 targeted Editor/Play Mode + 22 real WindowsPlayer checks passed; player camera images saved; build 0 errors / 10 warnings; appearance acceptance and long-term performance pending."
++    "crypt_natural_fire_validation": "24 targeted Editor/Play Mode + 22 real WindowsPlayer checks passed; player camera images saved; build 0 errors / 10 warnings; appearance acceptance and long-term performance pending.",
++    "crypt_wall_torch_status": "Testing",
++    "crypt_wall_torch_evidence": "VampireHunter_Demo_Independent/Evidence/wall-torch-20261207/REPORT.md",
++    "crypt_wall_torch_build": "VampireHunter_Demo_Independent/Builds/CryptWallTorch_20261207/Play_From04.cmd",
++    "crypt_wall_torch_validation": "31 art + 33 scene + 29 gameplay + 28 actual WindowsPlayer checks passed; build 0 errors / 10 warnings; native full playthrough, full-angle appearance and long-term performance pending."
+   },
+-  "demo_summary": "04/05九处火盆已改用现有32帧火焰动画，降低黄色叠加、上升速度、火星尺寸及局部过曝；保留模型、E阅读、碰撞和导航。46项检查通过，Windows构建0错误/10警告，已提供实际WindowsPlayer相机截图。外观与长期性能待验，Testing。",
+-  "environment_summary": "Windows Unity 2022.3.62f3 / URP 14.0.12 / D3D11。本轮24项Editor/Play Mode与22项真实WindowsPlayer检查通过，构建0错误/10警告；新包实际相机截图，不含HUD。未做完整实体键鼠通关或长期性能验收。"
++  "demo_summary": "04/05十九段墙替换为80片A1粗石墙，移除8328个旧合并墙砖三角形；B2壁挂火把共6处，完成URP、暖光与现有32帧自然火焰适配。原碰撞、门洞、导航、E阅读和既有美术保留。121项检查通过，Windows构建0错误/10警告；实际新包截图已保存，人工观感与长期性能待验，Testing。",
++  "environment_summary": "Windows Unity2022.3.62f3 / URP14.0.12 / D3D11。当前31项换模、33项场景、29项玩法与28项真实WindowsPlayer检查通过，构建0错误/10警告，实际包内相机截图不含HUD。完整实体键鼠与长期性能未验收。"
+ }
+--- before/Docs/03_Management/CHANGE_LOG.md
++++ after/Docs/03_Management/CHANGE_LOG.md
+@@ -1,4 +1,7 @@
+ # 文档变更日志
++
++2026-12-07 · DEMO-CRYPT-WALL-TORCH：按用户A1＋B2选择，19段墙使用80片粗石墙，剔除8328个旧合并墙砖三角形，保留非墙部分；B2壁挂火把6处，去掉自带浅色墙块并保留铁托结构，URP/暖光/既有自然火焰适配。31项专项、33项场景、29项玩法及28项实际包内检查通过；构建0错误/10警告，保存新包截图。原碰撞、导航、互动和规则保留，独立Demo Testing、正式0/13与T01–T16不变。[报告](../../VampireHunter_Demo_Independent/Evidence/wall-torch-20261207/REPORT.md)；[授权](Review_Evidence/CRYPT_WALL_TORCH_20261207.md)。
++
+ 
+ 2026-12-06 · DEMO-CRYPT-NATURAL-FIRE：按用户对黄色光团的反馈，九处火盆复用Viking现有32帧火焰图集、URP帧间插值，降低叠加、上升速度、火星大小和局部过曝。24项专项与22项WindowsPlayer检查通过；构建0错误/10警告，保存新包实际相机截图。模型、互动、碰撞、导航和规则保留。独立Demo Testing，正式0/13与T01–T16不变。[报告](../../VampireHunter_Demo_Independent/Evidence/natural-fire-20261206/REPORT.md)；[授权](Review_Evidence/CRYPT_NATURAL_FIRE_20261206.md)。
+ 
+--- before/Docs/06_Demo_Integration/CRYPT_04_05.md
++++ after/Docs/06_Demo_Integration/CRYPT_04_05.md
+@@ -1,4 +1,7 @@
+ # 04 墓穴入口 / 05 血祭大厅：独立可玩原型
++
++2026-12-07 A1＋B2：19段墙使用80片粗石墙，B2壁挂火把6处，URP和自然火焰已适配；原碰撞、导航、门洞和E阅读保留。121项检查通过。[最新试玩](../../VampireHunter_Demo_Independent/Builds/CryptWallTorch_20261207/Play_From04.cmd) · [实际图片与报告](../../VampireHunter_Demo_Independent/Evidence/wall-torch-20261207/REPORT.md)。完整人工和长期性能待验，Testing。下方为历史交付。
++
+ 
+ 2026-12-06 火焰调整：九处火盆使用32帧橙红火舌，降低亮度叠加、火星尺寸和石柱反光；模型、E阅读与原碰撞/路径保留。46项检查通过。[最新试玩](../../VampireHunter_Demo_Independent/Builds/CryptNaturalFire_20261206/Play_From04.cmd) · [新包实际画面与报告](../../VampireHunter_Demo_Independent/Evidence/natural-fire-20261206/REPORT.md)。外观人工与长期性能待验，Testing。下方为历史交付。
+ 
+--- before/README.md
++++ after/README.md
+@@ -1,4 +1,9 @@
+ # Vampire Hunter — 工程与开发记录
++
++## 04/05 石墙与壁挂火把版（2026-12-07）
++
++19段墙替换为80片A1粗石墙，B2壁挂火把6处，完成URP、暖光与自然火焰适配。121项检查通过。[最新试玩](VampireHunter_Demo_Independent/Builds/CryptWallTorch_20261207/Play_From04.cmd) · [新包实际图片与报告](VampireHunter_Demo_Independent/Evidence/wall-torch-20261207/REPORT.md)。外观人工及长期性能待验，Testing。下方为历史交付。
++
+ 
+ ## 04/05 火焰调整版（2026-12-06）
+ 

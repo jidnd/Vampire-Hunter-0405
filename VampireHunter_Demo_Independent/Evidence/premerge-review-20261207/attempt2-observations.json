@@ -1,0 +1,34 @@
+{
+    "unity": "2022.3.62f3",
+    "method": "Read-only production audit using temporary editor probe. Normal fresh Crypt startup, real story/skill APIs and legacy prologue scene-switch fixtures. Isolated save, no saved scene or production source edits. Not full OS keyboard playthrough or integration with unavailable remote chapters.",
+    "observations": [
+        {
+            "id": "missing-scripts",
+            "detail": "Missing scene components=0",
+            "issue": false
+        },
+        {
+            "id": "normal-start",
+            "detail": "AutoLoad=True, Development=False, fresh entrance played=True, HP=100, FighterHP=100, infected=False, gate=False",
+            "issue": false
+        },
+        {
+            "id": "normal-infection",
+            "detail": "infected=True, C=25, BP=20, Action=",
+            "issue": false
+        },
+        {
+            "id": "normal-echo",
+            "detail": "Echo attuned=True, passageOpening=False",
+            "issue": false
+        },
+        {
+            "id": "normal-guardian-start",
+            "detail": "Reveal=True, combat=True, guardianSeen=True",
+            "issue": false
+        }
+    ],
+    "errors": [
+        "System.Exception: Fixture: normal real blood burst\r\n  at CryptPremergeAuditDriver.Require (System.Boolean pass, System.String text) [0x00014] in C:\\Users\\TX6\\Desktop\\Vampire-Hunter-main\\Vampire-Hunter-main\\VampireHunter_Demo_Independent\\Assets\\Crypt\\Editor\\CryptPremergeAuditTemporary.cs:58 \r\n  at CryptPremergeAuditDriver+<Cases>d__19.MoveNext () [0x006e9] in C:\\Users\\TX6\\Desktop\\Vampire-Hunter-main\\Vampire-Hunter-main\\VampireHunter_Demo_Independent\\Assets\\Crypt\\Editor\\CryptPremergeAuditTemporary.cs:89 \r\n  at CryptPremergeAuditDriver+<Start>d__18.MoveNext () [0x000a7] in C:\\Users\\TX6\\Desktop\\Vampire-Hunter-main\\Vampire-Hunter-main\\VampireHunter_Demo_Independent\\Assets\\Crypt\\Editor\\CryptPremergeAuditTemporary.cs:69 "
+    ]
+}

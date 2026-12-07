@@ -1,0 +1,22 @@
+{
+  "playmode-operations.txt": {
+    "pass": 45,
+    "fail": 0,
+    "text": ""
+  },
+  "playmode.txt": {
+    "pass": 370,
+    "fail": 0,
+    "text": ""
+  },
+  "build-player-development.txt": {
+    "pass": 0,
+    "fail": 0,
+    "text": "Succeeded\nErrors=0\nWarnings=6\nOutput=C:\\Users\\TX6\\Desktop\\Vampire-Hunter-main\\Vampire-Hunter-main\\VampireHunter_Demo_Independent\\Builds\\CryptOperations_20261130\\VampireHunter_Crypt.exe"
+  },
+  "packaged/packaged-effects.txt": {
+    "pass": 12,
+    "fail": 0,
+    "text": ""
+  }
+}

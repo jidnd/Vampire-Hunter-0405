@@ -1,0 +1,29 @@
+{
+  "furnishings": {
+    "passed": 21,
+    "failed": 0,
+    "source": "after/review.txt"
+  },
+  "scene": {
+    "passed": 33,
+    "failed": 0,
+    "source": "regression/scene/targeted.txt"
+  },
+  "gameplay": {
+    "passed": 29,
+    "failed": 0,
+    "source": "regression/gameplay/targeted.txt"
+  },
+  "packaged": {
+    "passed": 20,
+    "failed": 0,
+    "source": "packaged/packaged-effects.txt"
+  },
+  "build": {
+    "errors": 0,
+    "warnings": 10,
+    "path": "VampireHunter_Demo_Independent/Builds/CryptBrazierLectern_20261206"
+  },
+  "total": 103,
+  "run_at": "2026-12-06T19:11:25.479408+08:00"
+}

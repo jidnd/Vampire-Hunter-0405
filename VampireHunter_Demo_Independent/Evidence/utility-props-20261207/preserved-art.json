@@ -1,0 +1,2206 @@
+{
+  "checked": 550,
+  "unchanged": 550,
+  "files": [
+    {
+      "path": "Assets/Crypt/Art/Prepared.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/BL_library-reading-lectern.prefab",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/BL_library-reading-lectern.prefab.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/BL_library-reading-lectern_0.mat",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/BL_library-reading-lectern_0.mat.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/BL_library-reading-lectern_0_ao.png",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/BL_library-reading-lectern_0_ao.png.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/BL_library-reading-lectern_0_metal_smooth.png",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/BL_library-reading-lectern_0_metal_smooth.png.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/BL_library-reading-lectern_reading_lectern_mesh_0.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/BL_library-reading-lectern_reading_lectern_mesh_0.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/BL_SoftEmber.mat",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/BL_SoftEmber.mat.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/BL_SoftEmber.png",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/BL_SoftEmber.png.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/BL_TaperedFlame.mat",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/BL_TaperedFlame.mat.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/BL_TaperedFlame.png",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/BL_TaperedFlame.png.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/BL_tripod-brazier.prefab",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/BL_tripod-brazier.prefab.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/BL_tripod-brazier_0.mat",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/BL_tripod-brazier_0.mat.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/BL_tripod-brazier_0_ao.png",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/BL_tripod-brazier_0_ao.png.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/BL_tripod-brazier_0_metal_smooth.png",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/BL_tripod-brazier_0_metal_smooth.png.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/BL_tripod-brazier_1.mat",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/BL_tripod-brazier_1.mat.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/BL_tripod-brazier_1_ao.png",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/BL_tripod-brazier_1_ao.png.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/BL_tripod-brazier_1_metal_smooth.png",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/BL_tripod-brazier_1_metal_smooth.png.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/BL_tripod-brazier_2.mat",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/BL_tripod-brazier_2.mat.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/BL_tripod-brazier_2_ao.png",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/BL_tripod-brazier_2_ao.png.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/BL_tripod-brazier_2_metal_smooth.png",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/BL_tripod-brazier_2_metal_smooth.png.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/BL_tripod-brazier_TB_Bowl_0.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/BL_tripod-brazier_TB_Bowl_0.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/BL_tripod-brazier_TB_Collars_0.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/BL_tripod-brazier_TB_Collars_0.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/BL_tripod-brazier_TB_Legs_0.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/BL_tripod-brazier_TB_Legs_0.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/BL_tripod-brazier_TB_RingLow_0.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/BL_tripod-brazier_TB_RingLow_0.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/BL_tripod-brazier_TB_RingTop_0.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/BL_tripod-brazier_TB_RingTop_0.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/crypt-altar-with-candles.prefab",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/crypt-altar-with-candles.prefab.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/crypt-altar-with-candles_0.mat",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/crypt-altar-with-candles_0.mat.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/crypt-altar-with-candles_0_ao.png",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/crypt-altar-with-candles_0_ao.png.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/crypt-altar-with-candles_0_metal_smooth.png",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/crypt-altar-with-candles_0_metal_smooth.png.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/crypt-altar-with-candles_altar_mesh_0.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/crypt-altar-with-candles_altar_mesh_0.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/CryptFloor.mat",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/CryptFloor.mat.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/dungeon-stone-pillar.prefab",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/dungeon-stone-pillar.prefab.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/dungeon-stone-pillar_0.mat",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/dungeon-stone-pillar_0.mat.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/dungeon-stone-pillar_0_ao.png",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/dungeon-stone-pillar_0_ao.png.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/dungeon-stone-pillar_0_metal_smooth.png",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/dungeon-stone-pillar_0_metal_smooth.png.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/dungeon-stone-pillar_pillar_mesh_0.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/dungeon-stone-pillar_pillar_mesh_0.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/Existing_Default-Particle.mat",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/Existing_Default-Particle.mat.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/Existing_mat_fx_fire_01.mat",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/Existing_mat_fx_fire_01.mat.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/Existing_mat_fx_sparks_01.mat",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/Existing_mat_fx_sparks_01.mat.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/Existing_mat_plank_01.mat",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/Existing_mat_plank_01.mat.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/Existing_mat_rune_01.mat",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/Existing_mat_rune_01.mat.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/Existing_mat_skull_01.mat",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/Existing_mat_skull_01.mat.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/Existing_mat_sword_shovel_halberd_01.mat",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/Existing_mat_sword_shovel_halberd_01.mat.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/Existing_mat_torch_01.mat",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/Existing_mat_torch_01.mat.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_0.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_0.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_1.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_1.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_10.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_10.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_100.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_100.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_101.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_101.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_102.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_102.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_103.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_103.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_104.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_104.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_105.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_105.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_106.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_106.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_107.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_107.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_11.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_11.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_12.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_12.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_13.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_13.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_14.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_14.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_15.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_15.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_16.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_16.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_17.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_17.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_18.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_18.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_19.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_19.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_2.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_2.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_20.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_20.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_21.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_21.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_22.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_22.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_23.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_23.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_24.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_24.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_25.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_25.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_26.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_26.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_27.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_27.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_28.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_28.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_29.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_29.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_3.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_3.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_30.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_30.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_31.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_31.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_32.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_32.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_33.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_33.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_34.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_34.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_35.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_35.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_36.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_36.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_37.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_37.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_38.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_38.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_39.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_39.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_4.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_4.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_40.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_40.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_41.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_41.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_42.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_42.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_43.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_43.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_44.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_44.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_45.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_45.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_46.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_46.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_47.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_47.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_48.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_48.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_49.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_49.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_5.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_5.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_50.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_50.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_51.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_51.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_52.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_52.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_53.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_53.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_54.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_54.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_55.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_55.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_56.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_56.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_57.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_57.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_58.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_58.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_59.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_59.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_6.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_6.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_60.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_60.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_61.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_61.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_62.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_62.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_63.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_63.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_64.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_64.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_65.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_65.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_66.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_66.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_67.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_67.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_68.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_68.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_69.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_69.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_7.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_7.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_70.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_70.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_71.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_71.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_72.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_72.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_73.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_73.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_74.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_74.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_75.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_75.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_76.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_76.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_77.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_77.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_78.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_78.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_79.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_79.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_8.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_8.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_80.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_80.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_81.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_81.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_82.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_82.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_83.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_83.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_84.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_84.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_85.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_85.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_86.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_86.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_87.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_87.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_88.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_88.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_89.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_89.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_9.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_9.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_90.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_90.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_91.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_91.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_92.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_92.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_93.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_93.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_94.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_94.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_95.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_95.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_96.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_96.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_97.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_97.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_98.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_98.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_99.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/FloorChunk_99.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/HallFloor.mat",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/HallFloor.mat.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/MonasteryFloor_metal_smooth.png",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/MonasteryFloor_metal_smooth.png.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/vault-pillar.prefab",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/vault-pillar.prefab.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/vault-pillar_0.mat",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/vault-pillar_0.mat.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/vault-pillar_0_ao.png",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/vault-pillar_0_ao.png.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/vault-pillar_0_metal_smooth.png",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/vault-pillar_0_metal_smooth.png.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/vault-pillar_vault-pillar_0.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/vault-pillar_vault-pillar_0.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/weathered-pointed-top-gravestone.prefab",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/weathered-pointed-top-gravestone.prefab.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/weathered-pointed-top-gravestone_0.mat",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/weathered-pointed-top-gravestone_0.mat.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/weathered-pointed-top-gravestone_0_ao.png",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/weathered-pointed-top-gravestone_0_ao.png.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/weathered-pointed-top-gravestone_0_metal_smooth.png",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/weathered-pointed-top-gravestone_0_metal_smooth.png.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/weathered-pointed-top-gravestone_pointed_top_mesh_0.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/weathered-pointed-top-gravestone_pointed_top_mesh_0.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/weathered-round-top-gravestone.prefab",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/weathered-round-top-gravestone.prefab.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/weathered-round-top-gravestone_0.mat",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/weathered-round-top-gravestone_0.mat.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/weathered-round-top-gravestone_0_ao.png",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/weathered-round-top-gravestone_0_ao.png.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/weathered-round-top-gravestone_0_metal_smooth.png",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/weathered-round-top-gravestone_0_metal_smooth.png.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/weathered-round-top-gravestone_round_top_mesh_0.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/weathered-round-top-gravestone_round_top_mesh_0.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/weathered-stone-cross-gravestone.prefab",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/weathered-stone-cross-gravestone.prefab.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/weathered-stone-cross-gravestone_0.mat",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/weathered-stone-cross-gravestone_0.mat.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/weathered-stone-cross-gravestone_0_ao.png",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/weathered-stone-cross-gravestone_0_ao.png.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/weathered-stone-cross-gravestone_0_metal_smooth.png",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/weathered-stone-cross-gravestone_0_metal_smooth.png.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/weathered-stone-cross-gravestone_cross_mesh_0.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/weathered-stone-cross-gravestone_cross_mesh_0.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/WT_CroppedTorch.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/WT_CroppedTorch.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/WT_Ends_12p000_4p000_0p865.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/WT_Ends_12p000_4p000_0p865.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/WT_Ends_15p000_4p500_0p865.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/WT_Ends_15p000_4p500_0p865.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/WT_Ends_22p000_5p700_0p865.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/WT_Ends_22p000_5p700_0p865.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/WT_Ends_4p600_1p250_0p865.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/WT_Ends_4p600_1p250_0p865.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/WT_Ends_4p600_4p500_0p865.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/WT_Ends_4p600_4p500_0p865.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/WT_Ends_6p000_4p000_0p865.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/WT_Ends_6p000_4p000_0p865.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/WT_Ends_8p000_1p300_0p865.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/WT_Ends_8p000_1p300_0p865.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/WT_Ends_8p000_5p700_0p865.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/WT_Ends_8p000_5p700_0p865.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/WT_IronTorch.mat",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/WT_IronTorch.mat.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/WT_IronTorch_ao.png",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/WT_IronTorch_ao.png.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/WT_IronTorch_metal_smooth.png",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/WT_IronTorch_metal_smooth.png.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/WT_RecessedStoneEnds.mat",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/WT_RecessedStoneEnds.mat.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/WT_RoughLimestone.mat",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/WT_RoughLimestone.mat.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/WT_RoughLimestone_ao.png",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/WT_RoughLimestone_ao.png.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/WT_RoughLimestone_metal_smooth.png",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/WT_RoughLimestone_metal_smooth.png.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/WT_Tile_0p000_4p151_0p000_1p250_0p865.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/WT_Tile_0p000_4p151_0p000_1p250_0p865.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/WT_Tile_0p000_4p151_0p000_1p300_0p865.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/WT_Tile_0p000_4p151_0p000_1p300_0p865.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/WT_Tile_0p000_4p151_0p000_4p000_0p865.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/WT_Tile_0p000_4p151_0p000_4p000_0p865.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/WT_Tile_0p000_4p151_1p500_2p000_0p865.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/WT_Tile_0p000_4p151_1p500_2p000_0p865.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/WT_Tile_0p000_4p151_1p500_3p200_0p865.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/WT_Tile_0p000_4p151_1p500_3p200_0p865.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/WT_Tile_n0p150_0p600_0p000_1p250_0p865.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/WT_Tile_n0p150_0p600_0p000_1p250_0p865.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/WT_Tile_n0p150_0p600_0p000_4p000_0p865.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/WT_Tile_n0p150_0p600_0p000_4p000_0p865.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/WT_Tile_n0p150_0p600_1p500_2p000_0p865.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/WT_Tile_n0p150_0p600_1p500_2p000_0p865.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/WT_Tile_n0p150_2p000_0p000_4p000_0p865.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/WT_Tile_n0p150_2p000_0p000_4p000_0p865.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/WT_Tile_n0p150_2p000_1p500_3p200_0p865.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/WT_Tile_n0p150_2p000_1p500_3p200_0p865.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/WT_Tile_n0p150_3p000_0p000_4p000_0p865.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/WT_Tile_n0p150_3p000_0p000_4p000_0p865.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/WT_Tile_n0p150_3p000_1p500_2p000_0p865.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/WT_Tile_n0p150_3p000_1p500_2p000_0p865.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/WT_Tile_n0p150_4p000_0p000_1p300_0p865.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/WT_Tile_n0p150_4p000_0p000_1p300_0p865.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/WT_Tile_n0p150_4p000_0p000_4p000_0p865.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/WT_Tile_n0p150_4p000_0p000_4p000_0p865.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/WT_Tile_n0p150_4p000_1p500_3p200_0p865.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/WT_Tile_n0p150_4p000_1p500_3p200_0p865.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/WT_Tile_n0p150_4p151_0p000_4p000_0p865.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/WT_Tile_n0p150_4p151_0p000_4p000_0p865.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/WT_Tile_n0p150_4p151_1p500_2p000_0p865.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/WT_Tile_n0p150_4p151_1p500_2p000_0p865.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/WT_Tile_n0p150_4p151_1p500_3p200_0p865.asset",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/Prepared/WT_Tile_n0p150_4p151_1p500_3p200_0p865.asset.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/BrazierLecternCC0.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/PolyHaven_MonasteryFloor.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/README.md",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/README.md.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/TevyCC0.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/WallTorchCC0.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/BrazierLecternCC0/library-reading-lectern.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/BrazierLecternCC0/tripod-brazier.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/BrazierLecternCC0/library-reading-lectern/model.json",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/BrazierLecternCC0/library-reading-lectern/model.json.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/BrazierLecternCC0/library-reading-lectern/SOURCE.txt",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/BrazierLecternCC0/library-reading-lectern/SOURCE.txt.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/BrazierLecternCC0/library-reading-lectern/texture_0.png",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/BrazierLecternCC0/library-reading-lectern/texture_0.png.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/BrazierLecternCC0/library-reading-lectern/texture_1.png",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/BrazierLecternCC0/library-reading-lectern/texture_1.png.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/BrazierLecternCC0/library-reading-lectern/texture_2.png",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/BrazierLecternCC0/library-reading-lectern/texture_2.png.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/BrazierLecternCC0/tripod-brazier/model.json",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/BrazierLecternCC0/tripod-brazier/model.json.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/BrazierLecternCC0/tripod-brazier/SOURCE.txt",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/BrazierLecternCC0/tripod-brazier/SOURCE.txt.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/BrazierLecternCC0/tripod-brazier/texture_0.png",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/BrazierLecternCC0/tripod-brazier/texture_0.png.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/BrazierLecternCC0/tripod-brazier/texture_1.png",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/BrazierLecternCC0/tripod-brazier/texture_1.png.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/BrazierLecternCC0/tripod-brazier/texture_2.png",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/BrazierLecternCC0/tripod-brazier/texture_2.png.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/BrazierLecternCC0/tripod-brazier/texture_3.png",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/BrazierLecternCC0/tripod-brazier/texture_3.png.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/BrazierLecternCC0/tripod-brazier/texture_4.png",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/BrazierLecternCC0/tripod-brazier/texture_4.png.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/BrazierLecternCC0/tripod-brazier/texture_5.png",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/BrazierLecternCC0/tripod-brazier/texture_5.png.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/BrazierLecternCC0/tripod-brazier/texture_6.png",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/BrazierLecternCC0/tripod-brazier/texture_6.png.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/BrazierLecternCC0/tripod-brazier/texture_7.png",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/BrazierLecternCC0/tripod-brazier/texture_7.png.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/BrazierLecternCC0/tripod-brazier/texture_8.png",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/BrazierLecternCC0/tripod-brazier/texture_8.png.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/PolyHaven_MonasteryFloor/monastery_stone_floor_diff_2k.jpg",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/PolyHaven_MonasteryFloor/monastery_stone_floor_diff_2k.jpg.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/PolyHaven_MonasteryFloor/monastery_stone_floor_nor_gl_2k.jpg",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/PolyHaven_MonasteryFloor/monastery_stone_floor_nor_gl_2k.jpg.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/PolyHaven_MonasteryFloor/monastery_stone_floor_rough_2k.jpg",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/PolyHaven_MonasteryFloor/monastery_stone_floor_rough_2k.jpg.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/TevyCC0/crypt-altar-with-candles.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/TevyCC0/dungeon-stone-pillar.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/TevyCC0/vault-pillar.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/TevyCC0/weathered-pointed-top-gravestone.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/TevyCC0/weathered-round-top-gravestone.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/TevyCC0/weathered-stone-cross-gravestone.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/TevyCC0/crypt-altar-with-candles/model.json",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/TevyCC0/crypt-altar-with-candles/model.json.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/TevyCC0/crypt-altar-with-candles/SOURCE.txt",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/TevyCC0/crypt-altar-with-candles/SOURCE.txt.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/TevyCC0/crypt-altar-with-candles/texture_0.png",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/TevyCC0/crypt-altar-with-candles/texture_0.png.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/TevyCC0/crypt-altar-with-candles/texture_1.png",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/TevyCC0/crypt-altar-with-candles/texture_1.png.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/TevyCC0/crypt-altar-with-candles/texture_2.png",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/TevyCC0/crypt-altar-with-candles/texture_2.png.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/TevyCC0/dungeon-stone-pillar/model.json",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/TevyCC0/dungeon-stone-pillar/model.json.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/TevyCC0/dungeon-stone-pillar/SOURCE.txt",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/TevyCC0/dungeon-stone-pillar/SOURCE.txt.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/TevyCC0/dungeon-stone-pillar/texture_0.png",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/TevyCC0/dungeon-stone-pillar/texture_0.png.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/TevyCC0/dungeon-stone-pillar/texture_1.png",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/TevyCC0/dungeon-stone-pillar/texture_1.png.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/TevyCC0/dungeon-stone-pillar/texture_2.png",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/TevyCC0/dungeon-stone-pillar/texture_2.png.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/TevyCC0/vault-pillar/model.json",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/TevyCC0/vault-pillar/model.json.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/TevyCC0/vault-pillar/SOURCE.txt",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/TevyCC0/vault-pillar/SOURCE.txt.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/TevyCC0/vault-pillar/texture_0.png",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/TevyCC0/vault-pillar/texture_0.png.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/TevyCC0/vault-pillar/texture_1.png",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/TevyCC0/vault-pillar/texture_1.png.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/TevyCC0/vault-pillar/texture_2.png",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/TevyCC0/vault-pillar/texture_2.png.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/TevyCC0/weathered-pointed-top-gravestone/model.json",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/TevyCC0/weathered-pointed-top-gravestone/model.json.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/TevyCC0/weathered-pointed-top-gravestone/SOURCE.txt",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/TevyCC0/weathered-pointed-top-gravestone/SOURCE.txt.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/TevyCC0/weathered-pointed-top-gravestone/texture_0.png",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/TevyCC0/weathered-pointed-top-gravestone/texture_0.png.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/TevyCC0/weathered-pointed-top-gravestone/texture_1.png",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/TevyCC0/weathered-pointed-top-gravestone/texture_1.png.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/TevyCC0/weathered-pointed-top-gravestone/texture_2.png",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/TevyCC0/weathered-pointed-top-gravestone/texture_2.png.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/TevyCC0/weathered-round-top-gravestone/model.json",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/TevyCC0/weathered-round-top-gravestone/model.json.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/TevyCC0/weathered-round-top-gravestone/SOURCE.txt",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/TevyCC0/weathered-round-top-gravestone/SOURCE.txt.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/TevyCC0/weathered-round-top-gravestone/texture_0.png",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/TevyCC0/weathered-round-top-gravestone/texture_0.png.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/TevyCC0/weathered-round-top-gravestone/texture_1.png",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/TevyCC0/weathered-round-top-gravestone/texture_1.png.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/TevyCC0/weathered-round-top-gravestone/texture_2.png",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/TevyCC0/weathered-round-top-gravestone/texture_2.png.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/TevyCC0/weathered-stone-cross-gravestone/model.json",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/TevyCC0/weathered-stone-cross-gravestone/model.json.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/TevyCC0/weathered-stone-cross-gravestone/SOURCE.txt",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/TevyCC0/weathered-stone-cross-gravestone/SOURCE.txt.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/TevyCC0/weathered-stone-cross-gravestone/texture_0.png",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/TevyCC0/weathered-stone-cross-gravestone/texture_0.png.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/TevyCC0/weathered-stone-cross-gravestone/texture_1.png",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/TevyCC0/weathered-stone-cross-gravestone/texture_1.png.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/TevyCC0/weathered-stone-cross-gravestone/texture_2.png",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/TevyCC0/weathered-stone-cross-gravestone/texture_2.png.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/WallTorchCC0/dungeon-wall-straight.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/WallTorchCC0/wall-torch-sconce.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/WallTorchCC0/dungeon-wall-straight/model.json",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/WallTorchCC0/dungeon-wall-straight/model.json.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/WallTorchCC0/dungeon-wall-straight/SOURCE.txt",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/WallTorchCC0/dungeon-wall-straight/SOURCE.txt.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/WallTorchCC0/dungeon-wall-straight/texture_0.png",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/WallTorchCC0/dungeon-wall-straight/texture_0.png.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/WallTorchCC0/dungeon-wall-straight/texture_1.png",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/WallTorchCC0/dungeon-wall-straight/texture_1.png.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/WallTorchCC0/dungeon-wall-straight/texture_2.png",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/WallTorchCC0/dungeon-wall-straight/texture_2.png.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/WallTorchCC0/wall-torch-sconce/model.json",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/WallTorchCC0/wall-torch-sconce/model.json.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/WallTorchCC0/wall-torch-sconce/SOURCE.txt",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/WallTorchCC0/wall-torch-sconce/SOURCE.txt.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/WallTorchCC0/wall-torch-sconce/texture_0.jpg",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/WallTorchCC0/wall-torch-sconce/texture_0.jpg.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/WallTorchCC0/wall-torch-sconce/texture_1.jpg",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/WallTorchCC0/wall-torch-sconce/texture_1.jpg.meta",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/WallTorchCC0/wall-torch-sconce/texture_2.jpg",
+      "unchanged": true
+    },
+    {
+      "path": "Assets/Crypt/Art/ThirdParty/WallTorchCC0/wall-torch-sconce/texture_2.jpg.meta",
+      "unchanged": true
+    }
+  ]
+}

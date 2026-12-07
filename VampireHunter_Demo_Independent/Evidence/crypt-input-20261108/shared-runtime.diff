@@ -1,0 +1,88 @@
+--- before/Assets/Demo/Scripts/DemoMovement.cs
++++ after/Assets/Demo/Scripts/DemoMovement.cs
+@@ -41,10 +41,12 @@
+         var health = GetComponent<DemoHealth>();
+         if (health && health.IsDead) { if (agent.isOnNavMesh && agent.hasPath) agent.ResetPath(); return; }
+         if (!agent.isOnNavMesh) { ReportNavigationFailure("Player is outside the walkable area."); return; }
+-        Vector3 input = new Vector3(Input.GetAxisRaw("Horizontal"), 0, Input.GetAxisRaw("Vertical"));
++        var inputOwner=GetComponent<IDemoInputHooks>();
++        Vector2 axes=inputOwner!=null?inputOwner.MovementInput:new Vector2(Input.GetAxisRaw("Horizontal"),Input.GetAxisRaw("Vertical"));
++        Vector3 input = new Vector3(axes.x, 0, axes.y);
+         Vector3 forward = Vector3.ProjectOnPlane(viewCamera.transform.forward, Vector3.up).normalized;
+         Vector3 right = Vector3.ProjectOnPlane(viewCamera.transform.right, Vector3.up).normalized;
+-        if (!IsDodging && Input.GetKeyDown(KeyCode.Space))
++        if (!IsDodging && (inputOwner!=null?inputOwner.DodgePressed:Input.GetKeyDown(KeyCode.Space)))
+         {
+             Vector3 requested = (right * input.x + forward * input.z).normalized;
+             TryDodge(requested.sqrMagnitude > .01f ? requested : transform.forward);
+@@ -108,29 +110,33 @@
+             interaction = null;
+             agent.ResetPath();
+         }
+-        var investigation = GetComponent<DemoInvestigation>();
+-        if (Input.GetMouseButtonDown(0) && (EventSystem.current == null || !EventSystem.current.IsPointerOverGameObject())
+-            && (chapter == null || !chapter.BlocksWorldClick(Input.mousePosition))
+-            && (!investigation || !investigation.BlocksWorldClick(Input.mousePosition)))
+-        {
+-            interaction = null;
+-            if (Physics.Raycast(viewCamera.ScreenPointToRay(Input.mousePosition), out var objectHit, 200f))
+-            {
+-                var selectedEnemy = objectHit.collider.GetComponent<DemoEnemy>();
+-                if (selectedEnemy && selectedEnemy.IsAlive) { SelectEnemy(selectedEnemy); return; }
+-                var selected = objectHit.collider.GetComponent<DemoInteractable>();
+-                if (selected) { BeginInteraction(selected); return; }
+-            }
+-            enemy = null; chaseEnemy = false;
+-            if (Physics.Raycast(viewCamera.ScreenPointToRay(Input.mousePosition), out var hit, 200f, groundMask))
+-            {
+-                var path = new NavMeshPath();
+-                if (NavMesh.SamplePosition(hit.point, out var target, .5f, NavMesh.AllAreas) &&
+-                    agent.CalculatePath(target.position, path) && path.status == NavMeshPathStatus.PathComplete)
+-                { agent.SetPath(path); message = "Moving to destination."; }
+-                else { agent.ResetPath(); ReportNavigationFailure("Destination unreachable."); }
+-            }
+-        }
++        if ((inputOwner==null || !inputOwner.OwnsPointerInput) && Input.GetMouseButtonDown(0))TryWorldClick(Input.mousePosition);
++    }
++    public bool TryWorldClick(Vector2 point,bool pointerOverUI=false)
++    {
++        if(EvidenceInspection.IsOpen || Time.frameCount<=EvidenceInspection.BlockWorldInputThroughFrame || !agent || !agent.isOnNavMesh || IsDodging)return false;
++        var health=GetComponent<DemoHealth>();if(health && health.IsDead)return false;
++        var chapter=GetComponent<IDemoChapterHooks>();var investigation=GetComponent<DemoInvestigation>();
++        if(pointerOverUI || EventSystem.current!=null && EventSystem.current.IsPointerOverGameObject() || chapter!=null && chapter.BlocksWorldClick(point) || investigation && investigation.BlocksWorldClick(point))return false;
++        var ray=viewCamera.ScreenPointToRay(point);DemoEnemy selectedEnemy=null;DemoInteractable selected=null;
++        if(Physics.Raycast(ray,out var objectHit,200f))
++        {
++            selectedEnemy=objectHit.collider.GetComponent<DemoEnemy>();if(selectedEnemy && !selectedEnemy.IsAlive)selectedEnemy=null;
++            selected=objectHit.collider.GetComponent<DemoInteractable>();
++        }
++        bool groundHit=Physics.Raycast(ray,out var hit,200f,groundMask);
++        if(!selectedEnemy && !selected && !groundHit)return false;
++        if(chapter!=null && chapter.BlocksActions)
++        {var timed=GetComponent<IDemoTimedCombatHooks>();if(timed==null || !timed.TryCancelBasicAttack())return false;}
++        interaction=null;
++        if(selectedEnemy){SelectEnemy(selectedEnemy);return true;}
++        if(selected){BeginInteraction(selected);return true;}
++        enemy=null;chaseEnemy=false;
++        var path=new NavMeshPath();
++        if(NavMesh.SamplePosition(hit.point,out var target,.5f,NavMesh.AllAreas) && agent.CalculatePath(target.position,path) && path.status==NavMeshPathStatus.PathComplete)
++        {agent.SetPath(path);message="Moving to destination.";}
++        else{agent.ResetPath();ReportNavigationFailure("Destination unreachable.");}
++        return true;
+     }
+     public bool TryDodge(Vector3 direction)
+     {
+--- before/Assets/Demo/Scripts/DemoChapterHooks.cs
++++ after/Assets/Demo/Scripts/DemoChapterHooks.cs
+@@ -20,3 +20,11 @@
+     bool TryBeginBasicAttack(DemoEnemy target);
+     bool TryCancelBasicAttack();
+ }
++
++// Optional frame input owner; old chapters keep reading Unity input directly.
++public interface IDemoInputHooks
++{
++    Vector2 MovementInput { get; }
++    bool DodgePressed { get; }
++    bool OwnsPointerInput { get; }
++}

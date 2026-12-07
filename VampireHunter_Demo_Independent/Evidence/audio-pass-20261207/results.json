@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-07 Asia/Taipei",
+  "checks": {
+    "editor": 64,
+    "packaged": 64,
+    "functional-regression": 75,
+    "four-repairs-regression": 54
+  },
+  "runtimeErrors": 0,
+  "repositoryClipsReferencedDirectly": 5,
+  "externalCC0SelectedClips": 22,
+  "build": "Succeeded\nErrors=0\nWarnings=10\nOutput=C:\\Users\\TX6\\Desktop\\Vampire-Hunter-main\\Vampire-Hunter-main\\VampireHunter_Demo_Independent\\Builds\\CryptAudio_20261207\\VampireHunter_Crypt.exe",
+  "recordings": {
+    "04-walk-and-flames.wav": {
+      "seconds": 3.7546666666666666,
+      "channels": 2,
+      "rate": 48000,
+      "peak": 0.0992431640625,
+      "rms": 0.009979248046875
+    },
+    "05-combat.wav": {
+      "seconds": 5.12,
+      "channels": 2,
+      "rate": 48000,
+      "peak": 0.214752197265625,
+      "rms": 0.012969970703125
+    }
+  },
+  "status": "Testing; scoped regressions passed; no full native-input or human listening acceptance; formal systems 0/13 and T01-T16 unchanged"
+}

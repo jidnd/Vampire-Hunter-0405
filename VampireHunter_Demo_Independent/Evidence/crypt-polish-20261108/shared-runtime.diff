@@ -1,0 +1,58 @@
+--- before/Assets/Demo/Scripts/DemoMovement.cs
++++ after/Assets/Demo/Scripts/DemoMovement.cs
+@@ -29,6 +29,8 @@
+     public bool IsInvulnerable => Time.time < invulnerableEnd;
+     public DemoEnemy Target => enemy;
+     public string message = "Left click to move; WASD takes control.";
++    public event System.Action<string> NavigationFailed;
++    void ReportNavigationFailure(string reason){message=reason;NavigationFailed?.Invoke(reason);}
+ 
+     void Awake() { agent = GetComponent<NavMeshAgent>(); agent.speed = speed; }
+     void Update()
+@@ -38,7 +40,7 @@
+         if (chapter != null && chapter.BlocksActions) { if (agent.isOnNavMesh && agent.hasPath) agent.ResetPath(); return; }
+         var health = GetComponent<DemoHealth>();
+         if (health && health.IsDead) { if (agent.isOnNavMesh && agent.hasPath) agent.ResetPath(); return; }
+-        if (!agent.isOnNavMesh) { message = "Player is outside the walkable area."; return; }
++        if (!agent.isOnNavMesh) { ReportNavigationFailure("Player is outside the walkable area."); return; }
+         Vector3 input = new Vector3(Input.GetAxisRaw("Horizontal"), 0, Input.GetAxisRaw("Vertical"));
+         Vector3 forward = Vector3.ProjectOnPlane(viewCamera.transform.forward, Vector3.up).normalized;
+         Vector3 right = Vector3.ProjectOnPlane(viewCamera.transform.right, Vector3.up).normalized;
+@@ -93,16 +95,16 @@
+                 {
+                     var path = new NavMeshPath();
+                     if (agent.CalculatePath(enemyPoint.position, path) && path.status == NavMeshPathStatus.PathComplete) agent.SetPath(path);
+-                    else { chaseEnemy = false; message = "Target unreachable."; }
++                    else { chaseEnemy = false; ReportNavigationFailure("Target unreachable."); }
+                 }
+-                else { chaseEnemy = false; message = "Target unreachable."; }
++                else { chaseEnemy = false; ReportNavigationFailure("Target unreachable."); }
+             }
+         }
+         if (interaction && !agent.pathPending && agent.remainingDistance <= agent.stoppingDistance + .2f)
+         {
+             if (Vector3.Distance(transform.position, interaction.transform.position) <= interaction.range)
+                 message = interaction.Activate();
+-            else message = "Object unreachable.";
++            else ReportNavigationFailure("Object unreachable.");
+             interaction = null;
+             agent.ResetPath();
+         }
+@@ -126,7 +128,7 @@
+                 if (NavMesh.SamplePosition(hit.point, out var target, .5f, NavMesh.AllAreas) &&
+                     agent.CalculatePath(target.position, path) && path.status == NavMeshPathStatus.PathComplete)
+                 { agent.SetPath(path); message = "Moving to destination."; }
+-                else { agent.ResetPath(); message = "Destination unreachable."; }
++                else { agent.ResetPath(); ReportNavigationFailure("Destination unreachable."); }
+             }
+         }
+     }
+@@ -199,7 +201,7 @@
+             agent.SetPath(path);
+             message = "Approaching evidence...";
+         }
+-        else { interaction = null; agent.ResetPath(); message = "Object unreachable."; }
++        else { interaction = null; agent.ResetPath(); ReportNavigationFailure("Object unreachable."); }
+     }
+     void OnGUI()
+     {

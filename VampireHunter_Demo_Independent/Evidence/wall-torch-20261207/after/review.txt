@@ -1,0 +1,36 @@
+Unity 2022.3.62f3 / WindowsEditor / NVIDIA GeForce RTX 5060 Laptop GPU
+Actual chapter, camera, character, input and NavMesh; captures exclude HUD.
+PASS idempotent art pass creates one inventory
+PASS all 19 original wall segments use 80 A1 masonry panels
+PASS original mortar is hidden and merged wall bricks are removed while non-wall geometry is retained
+PASS B2 replaces two 04 wall torches and adds four 05 perimeter mounts
+PASS old thin wall torches and their original lights and particles are stopped
+PASS B2 supplied wall block is trimmed while retaining the torch and bracket geometry
+PASS new art adds no collision or investigation authority
+PASS original collision and investigation serialization remains identical
+PASS wall and torch geometry uses supported URP Lit materials
+PASS A1 retains color, normal, metal-smoothness and occlusion textures
+PASS B2 retains cropped original UVs and textured URP surfaces
+PASS masonry is clipped to the original wall lengths and heights
+PASS central doorway remains visually open at Z=12
+PASS central doorway remains visually open at Z=27
+PASS central doorway remains visually open at Z=33
+PASS central doorway remains visually open at Z=55
+PASS new masonry and torch surfaces participate in the existing camera cutaway
+PASS each B2 torch has one natural flame and one fine-ember system
+PASS wall torches share the refined 32-frame brazier flame material and interpolation
+PASS new wall flames and fine embers emit bounded live particles
+PASS new wall fire lights use local restrained warm flicker
+PASS stone columns, graves, altar and nine refined braziers remain present
+PASS the original Voss notes target remains selectable
+PASS actual E input still opens the Voss field notes
+PASS 04 close wall camera remains outside solid geometry
+PASS original chapter route remains complete (0.00, 0.00, 3.00) to (0.00, 0.00, 20.00)
+PASS original chapter route remains complete (0.00, 0.00, 23.50) to (0.00, 0.00, 31.00)
+PASS original chapter route remains complete (0.00, 0.00, 35.50) to (0.00, 0.00, 50.40)
+PASS original chapter route remains complete (0.00, 0.00, 50.40) to (8.10, 0.00, 49.00)
+PASS 05 wall camera remains outside solid geometry
+PASS both rooms render and investigate without runtime errors
+RuntimeErrors=0
+
+Exit=0

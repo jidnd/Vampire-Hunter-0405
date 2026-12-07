@@ -1,0 +1,713 @@
+{
+  "commit": "03741ed73c16193057a36b09813604dc133231d5",
+  "files": [
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/CombatTest_20261129/ArenaFloor.mat",
+      "sha256": "580b203e8427f1bcca0f3db48e43d8fe1c32e029b8fec0f167453b21e9c37d31"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/CombatTest_20261129/ArenaFloor.mat.meta",
+      "sha256": "6c64b27215459c412b285e0dca565e86ff86d2699019c770f7d21b86a618f113"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/CombatTest_20261129/BloodBeast.meta",
+      "sha256": "f646f610c2647dc712658563e560773151f3d0faf5e4452422512f14b3afed8c"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/CombatTest_20261129/BloodBeastBrain.cs",
+      "sha256": "e3879224a2e71e4d1f26ad43bbf71a83f7ce2e194861805c5c2ae856eff7e2dd"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/CombatTest_20261129/BloodBeastBrain.cs.meta",
+      "sha256": "e1786f376bc98679392754511067db49fb72fdbc1e74032ab60f221d240b2122"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/CombatTest_20261129/CombatArena.cs",
+      "sha256": "07653a41eafcf7990d5ee2579085a697b50abd25c4be17f504aa91e09e98a47c"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/CombatTest_20261129/CombatArena.cs.meta",
+      "sha256": "f0b44b4e4198fbc7e0a939f664584ae38687caf4a33678ca47279edcd03568c9"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/CombatTest_20261129/CombatCameraRig.cs",
+      "sha256": "5a7d849c5614f1717b481af938178c05c9f016b62a39c941c0974e9c5d1eceac"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/CombatTest_20261129/CombatCameraRig.cs.meta",
+      "sha256": "52afec9020c76f2be744253927deb1a5bd55c91a84814b677003923e60716e2e"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/CombatTest_20261129/CombatFighter.cs",
+      "sha256": "4d08571ea21016d3bfbafb34d64540d18083b34fce79e8e4938375b384b24dad"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/CombatTest_20261129/CombatFighter.cs.meta",
+      "sha256": "51d79b7d675e9ffc1e3fcddb8d11d4c2462179fcbc1f1c73ca002963bd5da27d"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/CombatTest_20261129/CombatMotion.cs",
+      "sha256": "316516d776707d042811a795ceb36e45b95303d2fb8361671eaadb1cba989a36"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/CombatTest_20261129/CombatMotion.cs.meta",
+      "sha256": "89eed89e13cf2cbdda7fa8cf809db5ce99ae668215ad8097ae859dc5a28d7629"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/CombatTest_20261129/CombatTest_20261129.unity",
+      "sha256": "5218f155fd89ded3d9d3968c3009ecc602beca4b5666882a72a40d9b06ca6ae6"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/CombatTest_20261129/CombatTest_20261129.unity.meta",
+      "sha256": "eaa943523ce8f6bf969de60d2a9edf9b9818b709e06c830bca74d21702144278"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/CombatTest_20261129/CombatWeapon.cs",
+      "sha256": "bb42db9d0bd77a15aa260ddf93c62c4768f5e1385c02bc64f6634861d843172a"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/CombatTest_20261129/CombatWeapon.cs.meta",
+      "sha256": "2b6a7328af525f4c9eeb14b0296135a2880358bcd57231c1624baadb1ef4f4c3"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/CombatTest_20261129/Dodgecollisiontest.mat",
+      "sha256": "a4755be8fee0303a3494585186b6c02586f20327b3bc60d88c6f3bf1bdedaefe"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/CombatTest_20261129/Dodgecollisiontest.mat.meta",
+      "sha256": "258b11a2c43a8544034c1596869b36e329b3a1eeb5304a4e6d5798636c4d8648"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/CombatTest_20261129/Eastwall.mat",
+      "sha256": "aa6de7593ba7a0d897ffa06f91962175447e0639ccd859c81c2c8a21e4d33d25"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/CombatTest_20261129/Eastwall.mat.meta",
+      "sha256": "504b0a3af79ad8c46c8759e4bbf520b1fa31b895c4dff2bd735e45f8c053c77f"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/CombatTest_20261129/Lineofsighttestpillar.mat",
+      "sha256": "20c27e85efd69c9ef796c3be4ffa38cdf387a13c399d0460f92ea824bfefab7d"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/CombatTest_20261129/Lineofsighttestpillar.mat.meta",
+      "sha256": "253be64951c7fc43c79d7a44e77d15da818a1db8620205a9f9feceed4bfec7e7"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/CombatTest_20261129/MotionAudit.txt",
+      "sha256": "2cefd6de0e581d6f2188ca2599167535031255231ce3ca39dbe1741cc6efe668"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/CombatTest_20261129/MotionAudit.txt.meta",
+      "sha256": "defbfd696ee1a3c5b591f4172d7a42afe840fbac21426bf46c90c5373253adb7"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/CombatTest_20261129/Northwall.mat",
+      "sha256": "74f75ad4173b5b109dce28b37e7d6bfd0068d5dc43a8e4d58bd139f1321e5ce4"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/CombatTest_20261129/Northwall.mat.meta",
+      "sha256": "c8a4632f2be9538d449681e48885417346dcf4e87f107b849cfe1e7f632d1dfa"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/CombatTest_20261129/README.md",
+      "sha256": "0ef7767d942806534c0925850908687ff7894209b1884b0fdb43bd78d5694f47"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/CombatTest_20261129/README.md.meta",
+      "sha256": "f5f3b8ad135020453bc8a2a8a954730f6ef7374f195d34500569c19c5526f00c"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/CombatTest_20261129/Southwall.mat",
+      "sha256": "8b583c549be5f7b2cee9c1e43510d2e0d068c8a67ce40a243c712f1c6a05667f"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/CombatTest_20261129/Southwall.mat.meta",
+      "sha256": "14f4873b8c19d4b167e7e25ff75f4503a9525f8e722fdc495a5ac2017eb57000"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/CombatTest_20261129/Westwall.mat",
+      "sha256": "7d53d0d74cc6a2882c2a6a45eec849ae89cf44c6ad9ecd1e49b51ceb94ca5a2a"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/CombatTest_20261129/Westwall.mat.meta",
+      "sha256": "afbf4e7f07e17ff244fcbb172f5f37a0e31053114403d97c38efcaad5b725c56"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/CombatTest_20261129/BloodBeast/Beast_Pounce.anim",
+      "sha256": "1653ac25da0f0aeac401574b3a370d8ec859ad2233624a84b7f05eac5df5d233"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/CombatTest_20261129/BloodBeast/Beast_Pounce.anim.meta",
+      "sha256": "fa207bd6fed83a46af589c29c6e945bec0b158a67949aefbe3eb2fa63d011380"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/CombatTest_20261129/BloodBeast/Beast_Recoil.anim",
+      "sha256": "375b557dad8a716f2b26425d5549d3a9c17cb13b25e1e87d2a1d2f2b8ffeced8"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/CombatTest_20261129/BloodBeast/Beast_Recoil.anim.meta",
+      "sha256": "dc8438e58c2de75db001b8f465628c43ff1aeccf9996eaa1b97162ae3afc3574"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/CombatTest_20261129/BloodBeast/BloodBeast.prefab",
+      "sha256": "feefd69f8a0b116d19d21678d7391de79609c90a320fd69f18488c6180b2724d"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/CombatTest_20261129/BloodBeast/BloodBeast.prefab.meta",
+      "sha256": "69c7b2a51c77a4f9daab85740d45e88ec6452546d3dc018e8578d6e42c44c9ed"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/CombatTest_20261129/BloodBeast/BloodBeast_Normal.png",
+      "sha256": "ab548b4b23bb63b1a85fcaf56d9ae707d45923c7af60e3db7a9ba069230d35a5"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/CombatTest_20261129/BloodBeast/BloodBeast_Normal.png.meta",
+      "sha256": "662dcee17150cbbe360e55cc76ac060fffea0a2003bd04cecdd853dadf65150c"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/CombatTest_20261129/BloodBeast/BloodBeast_URP.mat",
+      "sha256": "37335de7522fdfc852901463c35dc41087510559a854e62ba21c89ba92189801"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/CombatTest_20261129/BloodBeast/BloodBeast_URP.mat.meta",
+      "sha256": "d3875c3ccd3d35540d125fdf8fa34ad15376d5556fff53bb3e3cc30738530b36"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/CombatTest_20261129.meta",
+      "sha256": "b0b0cd17a0fa6aced10ba3bbb6f65e7a4b63cd498d5bbee936a2fe5ee36610cf"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/Hooded Rogue.mat",
+      "sha256": "fbd5dad207416d8c6c6292adda631ddaa2ceee7dec7c555030d9fcd3ff8d0b59"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/Hooded Rogue.mat.meta",
+      "sha256": "baa2cb3981657292bf511711f954b7049970534c93003dc40e6b02d55ba801ee"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/hooded-rogue-rigged.fbx",
+      "sha256": "f12dc29c0edbe168a7ed2b57794eb7e443e03a287ef3daaac216aef1505363b3"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/hooded-rogue-rigged.fbx.meta",
+      "sha256": "7f442db88750454650168b687a0c1fad64471bd36aabdf1ce4081e1857632dc2"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/hooded-rogue-rigged_basecolor.jpg",
+      "sha256": "34a265a2785fd56ccba148f2fc45bedeb4ea2f0802083d66b4a0164b69b98ab5"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/hooded-rogue-rigged_basecolor.jpg.meta",
+      "sha256": "2253e10163fb35d53f3d2ca472ad474aaaf5064f240f6fb3c3774f494976c75d"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/hooded-rogue-rigged_metallic-roughness_metallic.jpg",
+      "sha256": "0ad802aabb4a56f0bed9342e1a02dc0bc3173d75fdd5c5ca64be23ca7f6170c2"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/hooded-rogue-rigged_metallic-roughness_metallic.jpg.meta",
+      "sha256": "938cd1bf12c7ead07f0f0d58f37a6dd53c6863d25603c6b6fa2db7ec89ddf66b"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/hooded-rogue-rigged_metallic-roughness_roughness.jpg",
+      "sha256": "ee13806a799b238dab5538625be1eb8ef79424e814833349d4cc55a2757ff801"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/hooded-rogue-rigged_metallic-roughness_roughness.jpg.meta",
+      "sha256": "c81cb9c9bbde22e4fdb707e899df864b90ce52daba16751d584434304eb295ff"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/hooded-rogue-rigged_normal.jpg",
+      "sha256": "219b6b7aff20ff08af51e9e5c7d8975620957c5e8d6167847c97aeb5553a4ff9"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/hooded-rogue-rigged_normal.jpg.meta",
+      "sha256": "990c397a47faf8f7b768d27ee762c66861ff87ca6ddbbaf730ab15eb6204fb32"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/HoodedRogueReview.controller",
+      "sha256": "5ab4a0ba6af6164e56f253be8b424eefceb07fe225dca462847c05790f01563f"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/HoodedRogueReview.controller.meta",
+      "sha256": "942769320df44c61ee70147d96a9341c00adb91abf666b018224a2e468efc2ff"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/HoodedRogueReview.cs",
+      "sha256": "bf79c3f63caf5f4c4a7bffec89f07ce7c21e756d5e299182207fa1be95a65c67"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/HoodedRogueReview.cs.meta",
+      "sha256": "aa19781f183b4284508295db6bfcb54c190a7ec436f859abbf79407e7e5a6442"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/HoodedRogueReview.unity",
+      "sha256": "f7318ef333279c7e86cb56615b740b432878f1bc31166aa516801e8f007a1970"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/HoodedRogueReview.unity.meta",
+      "sha256": "cd0ee5bcaa085192beb14283f178296a7e540ee42f651fc870dd139007953f2a"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/HoodedRogueSwordGrip.cs",
+      "sha256": "2b87e1e95183f9c51fb27479a9fba94b6029058190d81e68c45902e52042cde7"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/HoodedRogueSwordGrip.cs.meta",
+      "sha256": "02ad1ec7029cc5170ffea500800c533be9f65d7bb487d9ad68146bc7e485594c"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/MixamoSwordMotions.meta",
+      "sha256": "fbd242f7d2c6b4786dd3cc2ad0a6df87980df9fcfef5f9be00f061687be10b27"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/Review Floor.mat",
+      "sha256": "56a1f5e0f9c33ec2836f0e2e7486154728e488b76e80142016cb27c56aad649e"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/Review Floor.mat.meta",
+      "sha256": "bf0e80f1073c108c20c83d5b284ff422adb4e50ca7ed5b1d6a48af8724f476b0"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/ReviewSword.meta",
+      "sha256": "f0badb9fe3c7e68328d55c3524cb93de874fcd9a6b243ef59b494a42a6ddebb1"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/SwordMotions.meta",
+      "sha256": "3941ced8b551369415e5b658fcfbbeaf132fb7ec8be4219525ec00c933c2334a"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/ZombiePack.meta",
+      "sha256": "95fbb6dd0f5e7e30b560cbc92af75e79a2cf876aaa38a250dee0a8548fdbf163"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/ZombiePackReview.cs",
+      "sha256": "6aba70a77ce1f5d15e8e796c8a4ad58445247013c2c20d6f1c93aa4af513d384"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/ZombiePackReview.cs.meta",
+      "sha256": "db4d7adc36cf5ee396bb12ad24a63baa010f463624e731987eeca0ea580b7e1f"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/MixamoSwordMotions/Rifle Block.fbx",
+      "sha256": "302a6eeebe616df2de45f9b16854040fc66ef98d3d76e6a66042f0221063984b"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/MixamoSwordMotions/Rifle Block.fbx.meta",
+      "sha256": "2535509b34de45b32f928a4546e1b61809babf4cb2dbde8c26f8eea43b20270c"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/MixamoSwordMotions/Sheathing Sword.fbx",
+      "sha256": "8eb466be50efa08d6694f45b907222f3e809606c1316f3209b53129548d61dde"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/MixamoSwordMotions/Sheathing Sword.fbx.meta",
+      "sha256": "b704fedb46272e92f5e06e03d2b22a8ad074b52c45e4de057f89fa68188b67d8"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/MixamoSwordMotions/Sword Combo.fbx",
+      "sha256": "654130625f4a399144ed855129c68ca13adb076f9e6cf17b587dd05b1ac84cfe"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/MixamoSwordMotions/Sword Combo.fbx.meta",
+      "sha256": "708a548dcc940a3c06a649b9ecabf26ff00ff8d91ec7737cfe1f6dcb9e8f751f"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/MixamoSwordMotions/Sword Death.fbx",
+      "sha256": "9ecb0738e15882be6cd11bdf782908079762ccf4cf4afc6895101971b368451e"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/MixamoSwordMotions/Sword Death.fbx.meta",
+      "sha256": "1df76236d3d125361b2f37c8e128040d502e422005b6bd83cabd01bb1177f34d"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/MixamoSwordMotions/Withdrawing Sword.fbx",
+      "sha256": "8e4de1653c857b3531e082ab3c2c9bf1a151cefd0f90b110dff1b1147e778807"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/MixamoSwordMotions/Withdrawing Sword.fbx.meta",
+      "sha256": "7c24d51e6fb41f64ed2fbf01cf2f01c5f7cd8925272110188dd5eda29b88a54c"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/ReviewSword/BaseColor.png",
+      "sha256": "468aba47efd7368532f38938025459254e40df06af81ab64364aafc26b38c9a5"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/ReviewSword/BaseColor.png.meta",
+      "sha256": "35f5e7e271156f5e69b3858b6f1cadf5ed8ee74ec22330ecfb1866ccfda58589"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/ReviewSword/Hooded Rogue Grip Mesh.asset",
+      "sha256": "4060943daf810c353fa66ba038e5c8f88b163d28557e6c2f7edc5ee498b50cd0"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/ReviewSword/Hooded Rogue Grip Mesh.asset.meta",
+      "sha256": "a727e99a3890cb7319d9b56cc42438dcc7dcc7adaf5e584351e7856db7bded2c"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/ReviewSword/Hunter Sword.mat",
+      "sha256": "e044a32d9bb17df7b63ca4615b9fed2f1a33f2eda5736d143abb5d682adaa116"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/ReviewSword/Hunter Sword.mat.meta",
+      "sha256": "82c0c0721ee3e6c43fbddffce465d4b0cd22283e5845a91c3a21d9ee0bcf2edb"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/ReviewSword/Metallic.png",
+      "sha256": "bc0b2a39ebd4e88a845cab14d6f83df90e0b1f4fb4e9a8c33857bc667fa73bc8"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/ReviewSword/Metallic.png.meta",
+      "sha256": "536d72cf7a99b55bff0dfa0dee3433606c2fb172d0376949f30da4078bd9c06e"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/ReviewSword/MetallicSmoothness.png",
+      "sha256": "defa819584362744fb380f691929345063b72f05a8fa9fb74512adfb321b721b"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/ReviewSword/MetallicSmoothness.png.meta",
+      "sha256": "4538d79825bbd6fd8f444a5e18059069a5012eb3f0c5517ed08e50f8cd7ba96a"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/ReviewSword/Normal.png",
+      "sha256": "7e7ec891d7891d110f9aaeb9f1d55356ca55bb738d0940f297f81ebcc38b728e"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/ReviewSword/Normal.png.meta",
+      "sha256": "c094f22d713891b4d0d282733948ef256dd0ce08ae452451888109cb04e7cc03"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/ReviewSword/Roughness.png",
+      "sha256": "1c266245083ce159ca9cddf1b43daf9586fc424a6138a20c1b485b12c84e8f58"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/ReviewSword/Roughness.png.meta",
+      "sha256": "16636ab49f94ec58182d6497c67f1b14c5f519bbb4bea895df26aaf50c89a8a6"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/ReviewSword/UserSword.obj",
+      "sha256": "10e55dc103667969bb86b606c7180898ede281bb394939ce6a2989708e825cf2"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/ReviewSword/UserSword.obj.meta",
+      "sha256": "dbad82bd423fc556d3ad0ed2cc087fce48b25e7b76b948138d13f3e49dea9bbf"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/SwordMotions/SOURCE.txt",
+      "sha256": "1716d177bc974b7ba7953d01af3010d0d5a62efe8a9663f2200a7d5b6b4e1d95"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/SwordMotions/SOURCE.txt.meta",
+      "sha256": "a806ed7a060db23115abc4023133b2c4e42b41e4a591fde87263ca95ccf5e575"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/SwordMotions/sword_block.fbx",
+      "sha256": "98782cc26b8df22f6f4daff2d2209b5cc2e7d86e77e24651cb5cf134b571dc4c"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/SwordMotions/sword_block.fbx.meta",
+      "sha256": "5a5ed61b4c6ab75149281804fd3223932b7c5d195ba592d748d4ebb7b365dad1"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/SwordMotions/sword_idle.fbx",
+      "sha256": "1f67301bc7b3d71c3ab57a8afe0d3d8a85017425acc2f3d339abd65bef4b5d07"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/SwordMotions/sword_idle.fbx.meta",
+      "sha256": "58de0f855fb28e7229c8256f94be3df3d2cd18134fde43404bec80c49f821398"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/SwordMotions/sword_light_a.fbx",
+      "sha256": "754bea099f875a6561fb720f7c356bf4795941b4bf406d0bd358df9134f9e78e"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/SwordMotions/sword_light_a.fbx.meta",
+      "sha256": "0e6126cec36b808c3de0f7abc2488c804c26d068be27261b9371ed8eb2c589fa"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/SwordMotions/sword_light_a_rec.fbx",
+      "sha256": "115fc0f4afc60691322d9f804511dbdf1159e4fe79bf112242efe1f19bd30e24"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/SwordMotions/sword_light_a_rec.fbx.meta",
+      "sha256": "d9a113ec7c2efd2189d8f7c25090b2f4b91a52f7cb201579073fcebc238eaaee"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/SwordMotions/sword_regular_combo.fbx",
+      "sha256": "d2959e033823955990296332b0099a2db9dd4aa68ce6cfffd32e2412cd670e21"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/SwordMotions/sword_regular_combo.fbx.meta",
+      "sha256": "30162fe799b8a6ab0be581c8c6943e75b095852254910f462f604acf2304de99"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/ZombiePack/Ch10_body URP.mat",
+      "sha256": "ad13a1ab430958ce03a15659a34456c5786bf0d6f8fdbe04f9a5595764cabf0b"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/ZombiePack/Ch10_body URP.mat.meta",
+      "sha256": "18866d5d6635a42ffa16b412996a36649462b4d8ec6b869ba7066156cca046de"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/ZombiePack/Ch10_body1 URP.mat",
+      "sha256": "a827f8f3de53aa11579fe785415d249936c8049170f0cea59ddc6e487aa24973"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/ZombiePack/Ch10_body1 URP.mat.meta",
+      "sha256": "e64e592fcd81c9dcafb387da36aa17de24fd9c78b2870b6712a984cec6f4ca31"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/ZombiePack/Ch10_nonPBR.fbx",
+      "sha256": "6d2beb644eeff81bdfd6db912af486657873d6be29d5d2b5f8f3dd7cb32aa7e9"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/ZombiePack/Ch10_nonPBR.fbx.meta",
+      "sha256": "6706f5551f970711d90d9384d74f592efa2c3df3ba58feaef9c75a965e1bbd54"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/ZombiePack/Motions.meta",
+      "sha256": "8472b9fcaab6158255cf459adf860097c6b0a36013693edd300bd4a45cef1869"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/ZombiePack/Textures.meta",
+      "sha256": "f249acdd02f2eb9fcd6906288a824021f4250a73ed499a05e104ad528c4da126"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/ZombiePack/ZombiePackReview.controller",
+      "sha256": "68e210a84203c731ff8da59974a9056efef45e2359b9b291f9e79a03a8ee78a7"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/ZombiePack/ZombiePackReview.controller.meta",
+      "sha256": "003e7432e8bb14202b5305c0d946e21f0d0ee67a2c1041f83888dd8f45e3fb0d"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/ZombiePack/Motions/walking (2).fbx",
+      "sha256": "c9cd8f0c2d4bb3dbd90d934ec8b45246c5578230934b589d7c10916ebfd1eae0"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/ZombiePack/Motions/walking (2).fbx.meta",
+      "sha256": "76db0c0e97b1dca9911acc74ea8c5f32c5be00f98b0375b17c3791e809d15a92"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/ZombiePack/Motions/walking.fbx",
+      "sha256": "b4cfe406d29d540db02ac7ef5a15cb948e6b68c2769dfef8150edb5ec8b69cc3"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/ZombiePack/Motions/walking.fbx.meta",
+      "sha256": "e8caf97a1e58fc40f1d1071551fecbf251f0e6be1d18217aa87a61b749832b8c"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/ZombiePack/Motions/zombie agonizing.fbx",
+      "sha256": "bfb4a03e2537da4c5b4e22717e7d40be0a217220fee8ffd4f94a44e3078dead7"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/ZombiePack/Motions/zombie agonizing.fbx.meta",
+      "sha256": "f98233bd99e6ea2538bc829652d3a92e88ba1aee4190318cc6cfb98c87f7162b"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/ZombiePack/Motions/zombie attack.fbx",
+      "sha256": "109d579cebbda9ad2ef928565095cb435f9c8c9db841b51cb76f390add3b7aea"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/ZombiePack/Motions/zombie attack.fbx.meta",
+      "sha256": "f22f878187b7a548ffaff9b3e8c5dd45a7409d384fe232056f219a0e30925d31"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/ZombiePack/Motions/zombie headbutt.fbx",
+      "sha256": "2834dc1bd9afe855f1d582611bef3a6f154ed3f41e75577953f399e55d2c805a"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/ZombiePack/Motions/zombie headbutt.fbx.meta",
+      "sha256": "987bd02d4350201f467142d33572bd1ab3264f8ef3012a1f4ec04a77b5b839b3"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/ZombiePack/Motions/zombie idle (2).fbx",
+      "sha256": "30c50bef7d7e6859cbc8df19c1ede18c9704ce53b63deb6384efe82527e4d839"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/ZombiePack/Motions/zombie idle (2).fbx.meta",
+      "sha256": "ee34051f8ceb1a84772956554dd830558b7f42e7ebc49d97c1b125c26ebf7c57"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/ZombiePack/Motions/zombie idle (3).fbx",
+      "sha256": "9cf1aafb9b7a83cd141f6596550de809eebd3060ba7bc41c10c5882fbcf1ec2e"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/ZombiePack/Motions/zombie idle (3).fbx.meta",
+      "sha256": "252406d480dad78dce0e4d72397ddf50c59c1194a33369bed6d70ea040596963"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/ZombiePack/Motions/zombie idle (4).fbx",
+      "sha256": "2a9edba82ebde6af5ce960baea2db3c462a4b27b23147d5dd66d56eb45be0bfd"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/ZombiePack/Motions/zombie idle (4).fbx.meta",
+      "sha256": "fb50f38ab0c32b4b977a09f1a55e3e252383c9bd98642cccd53c05a9dd6ec682"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/ZombiePack/Motions/zombie idle.fbx",
+      "sha256": "027879d8528ddd1745ea0dc5fdcb3054c495abfe806614f98a330ade281ba67d"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/ZombiePack/Motions/zombie idle.fbx.meta",
+      "sha256": "2a063e3e651d66a59d946078357224adb6a3f2d61f4852715bc770c514198dd6"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/ZombiePack/Motions/zombie kicking (2).fbx",
+      "sha256": "248fa93a1de9e6e466a104bb2e6d2c18fd88933d15a5618d46ff6e8c03a88099"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/ZombiePack/Motions/zombie kicking (2).fbx.meta",
+      "sha256": "7bc8e5ebd8415e89a205fbda2aa89a5830b5d82e70a71ca588363c6be7e5376f"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/ZombiePack/Motions/zombie kicking.fbx",
+      "sha256": "cfdd009df6e970f6d5a790fb2a11c713be5e805e8d3b3feb5e30c46b0bb825c8"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/ZombiePack/Motions/zombie kicking.fbx.meta",
+      "sha256": "9a94f2388e6f26a6092e6b840cda8cbe0c29cb1aea7bec3752f5591d6d41c286"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/ZombiePack/Motions/zombie punching (2).fbx",
+      "sha256": "2938ee4b76338c731714d81217af7ce5bd6f2022af14e685079b68f10176133f"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/ZombiePack/Motions/zombie punching (2).fbx.meta",
+      "sha256": "4278cceb3367f9a2f17c0a9eda4b902e23039032d9e4d9c1ef9e6378b1d5cad8"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/ZombiePack/Motions/zombie punching.fbx",
+      "sha256": "a3564d14f6aa292d1d562b4c71f36eed670a3730cce07605bc25051569d2d59a"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/ZombiePack/Motions/zombie punching.fbx.meta",
+      "sha256": "a52f707787d94f38c5c23d85844887fe915242676a9b4c2c5b48e3ea81a9f16c"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/ZombiePack/Motions/zombie reaction hit (2).fbx",
+      "sha256": "15926fe54a939357c99911bdf3894c968d21d9fd14cf155ada3eae1bad037e4c"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/ZombiePack/Motions/zombie reaction hit (2).fbx.meta",
+      "sha256": "5367ba3a354e5af0a144f916edcc3bb526c37b1d6d89672e0c5893f854da69a0"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/ZombiePack/Motions/zombie reaction hit.fbx",
+      "sha256": "5f03e884d0710a733cc4e7bef6d148d2ca5c284e73856938cc4439266ef35fc8"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/ZombiePack/Motions/zombie reaction hit.fbx.meta",
+      "sha256": "396159413869497db0f65cc26ed331131a95bb954767fccf0c82bab884359fe1"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/ZombiePack/Motions/zombie running.fbx",
+      "sha256": "8095e456770e38c81f771820bfbd52e1cc89001a3cc4509888cc9b0b4bb2368b"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/ZombiePack/Motions/zombie running.fbx.meta",
+      "sha256": "4e9d0c4f9ee379f67f15e67267041226927bba5937e061e314f8c6f22da2d661"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/ZombiePack/Motions/zombie scratch idle.fbx",
+      "sha256": "809427f3b32ecc22400b95a0371cb8cfd0d04c0fa7c00fc19c80743c94d181bf"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/ZombiePack/Motions/zombie scratch idle.fbx.meta",
+      "sha256": "fcec707d9cd36765b006e2b0fac40ae1eb9df1b829eabff96aafa080c838a4aa"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/ZombiePack/Motions/zombie stand up (2).fbx",
+      "sha256": "c3e5b40a848b0fd905c1cd1f7c5661db805a511ada8907b8b54ec8e1bcd2c0d8"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/ZombiePack/Motions/zombie stand up (2).fbx.meta",
+      "sha256": "eae4570afa44bdac1ac85d6cc28b4d2187d222ae8925a9e9245318e656fb388c"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/ZombiePack/Motions/zombie stand up (3).fbx",
+      "sha256": "6315f9e3f910bf090dbfd51f0c270e8a61d05aa88888569e0affa1070b74c878"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/ZombiePack/Motions/zombie stand up (3).fbx.meta",
+      "sha256": "dbd2689c392aadfabb4b5592c66e777091b3d6a1e6f05ad41aab620a1e5f16fc"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/ZombiePack/Motions/zombie stand up.fbx",
+      "sha256": "f5589a9051e42c5062fe23249283d98800b958d00caa67cebcdc6059f5160e6d"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/ZombiePack/Motions/zombie stand up.fbx.meta",
+      "sha256": "949497f38cc8cd7be6a3ae246420d9818aec2337d8303b3227366e632e32464e"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/ZombiePack/Motions/zombie stumbling.fbx",
+      "sha256": "07b2721c80d84e1c4491d9f23eb9b8175f5d6acaa4d52d68bcff7658d07e117a"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/ZombiePack/Motions/zombie stumbling.fbx.meta",
+      "sha256": "91ce6e17eed61ece9c0c88c1a563c7dfcc47b57ec9797421c2c61fbe21c547de"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/ZombiePack/Motions/zombie transition (2).fbx",
+      "sha256": "15c173899b0809cd7ea0653b7c2223dbb9589ae808a6aad30f4c1219080612a0"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/ZombiePack/Motions/zombie transition (2).fbx.meta",
+      "sha256": "87f493c7634cbf8fe3478835cf262c0ce002119024722b1568ea07520992ef34"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/ZombiePack/Motions/zombie transition.fbx",
+      "sha256": "27086f18979c63842b55e89b76396b516eb7beeab1da737ef0580183edec69e8"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/ZombiePack/Motions/zombie transition.fbx.meta",
+      "sha256": "5579e18a147b58174d3e6c334734395b9d866a463c7c5a247ec5b6470faf0428"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/ZombiePack/Motions/zombie turn.fbx",
+      "sha256": "bd23634126d5ea72426a358fd1bcfc803e0d94dd16056de2a8b9f8789dddbbc6"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/ZombiePack/Motions/zombie turn.fbx.meta",
+      "sha256": "9175bc3d53b0547cd9fa67c5d0ca421ea393381daf622ffd9f522133cf048d3a"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/ZombiePack/Textures/Ch10_1001_Diffuse.png",
+      "sha256": "bf6d497c8e4f6a286a3001a57c08ae6384f382b88e7a8b109e5117e2c99f4021"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/ZombiePack/Textures/Ch10_1001_Diffuse.png.meta",
+      "sha256": "81c78946a094dfa21eb2b1245f925ea011a480c0a0239378cfc5f4f8cb7b5fc6"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/ZombiePack/Textures/Ch10_1001_Normal.png",
+      "sha256": "4a18a2455608906d79cb99b949f64b120d2413623d93735945b77b094fe8fe30"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/ZombiePack/Textures/Ch10_1001_Normal.png.meta",
+      "sha256": "fb5158c66cf7aa72cf0942b14543c1d984e5c1e472045a53f3997426342fdc7e"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/ZombiePack/Textures/Ch10_1002_Diffuse.png",
+      "sha256": "2a3eaf4890e80c90bbc2117f83aa21321bd3ba467aeb49aeee7a36ac95938d05"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/ZombiePack/Textures/Ch10_1002_Diffuse.png.meta",
+      "sha256": "0823347dce045d3237134aab206d6f330a94d1f73d3c33b27f0ec4d30ff86c46"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/ZombiePack/Textures/Ch10_1002_Normal.png",
+      "sha256": "aa675f5cd787329a555de618150623aa074f91a18ee7f8ab52888700241efd17"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview/ZombiePack/Textures/Ch10_1002_Normal.png.meta",
+      "sha256": "b1019c93a51a387895e98bd6b4d798a9f2dfb5f4318cf19b422fa9db865752e8"
+    },
+    {
+      "path": "VampireHunter_Demo_Independent/Assets/Demo/Characters/HoodedRogueReview.meta",
+      "sha256": "47ca89361f99a033ba208d5a4be95266ae27f39c8c72f1aeffea1aa0bf89d656"
+    }
+  ]
+}

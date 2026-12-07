@@ -1,0 +1,131 @@
+--- Validation\Crypt\Assets\Crypt\Editor\CryptBuilder.Masonry.cs
++++ VampireHunter_Demo_Independent\Assets\Crypt\Editor\CryptBuilder.Masonry.cs
+@@ -19,42 +19,45 @@
+         Object.DestroyImmediate(limestoneSource);
+         Object.DestroyImmediate(sandstoneSource);
+ 
+-        stone = StoneMaterial("Stone", new Color(.49f,.48f,.455f), limestone, .64f);
+-        trim = StoneMaterial("Worn edges", new Color(.52f,.50f,.46f), limestone, .48f);
+-        dark = StoneMaterial("Charcoal", new Color(.31f,.315f,.32f), limestone, .62f);
+-        dampStone = StoneMaterial("Damp wall limestone", new Color(.49f,.48f,.455f), damp, .63f);
+-        cryptPaving = StoneMaterial("Crypt flagstone", new Color(.44f,.445f,.435f), slate, .48f);
+-        stoneWarm = StoneMaterial("Stone warm", new Color(.46f,.43f,.393f), slate, .53f);
+-        stoneCold = StoneMaterial("Stone cold", new Color(.40f,.435f,.46f), slate, .49f);
+-        mortar = StoneMaterial("Crypt mortar", new Color(.365f,.353f,.327f), worn, .26f);
+-        coffinLid = StoneMaterial("Hewn coffin limestone", new Color(.48f,.51f,.54f), limestone, .74f);
+-        coffinBody = StoneMaterial("Weathered coffin limestone", new Color(.407f,.425f,.442f), limestone, .77f);
+-        limestoneCut = StoneMaterial("Exposed limestone fracture", new Color(.58f,.563f,.525f), limestone, 1.02f);
+-
+-        ashPaving = StoneMaterial("Worn hall sandstone", new Color(.435f,.418f,.389f), worn, .42f);
+-        ashPavingWorn = StoneMaterial("Hall sandstone worn faces", new Color(.457f,.439f,.407f), worn, .36f);
+-        ashPavingEdge = StoneMaterial("Hall sandstone edges", new Color(.402f,.382f,.35f), sandstone, .65f);
+-        ashWall = StoneMaterial("Hall masonry", new Color(.424f,.398f,.36f), sandstone, .59f);
+-        ashMortar = StoneMaterial("Hall mortar", new Color(.312f,.292f,.267f), worn, .29f);
+-        altarStone = StoneMaterial("Carved altar sandstone", new Color(.46f,.422f,.364f), sandstone, .78f);
+-        altarSoot = StoneMaterial("Soot in altar recesses", new Color(.30f,.282f,.256f), sandstone, .65f);
+-        altarCut = StoneMaterial("Exposed sandstone fracture", new Color(.54f,.481f,.397f), sandstone, .9f);
+-        burialIron = Mat("Oxidized burial iron", new Color(.203f,.16f,.112f), .39f);
+-        burialIron.SetFloat("_Smoothness", .14f);
++        stone = StoneMaterial("Stone", new Color(.39f,.41f,.47f), limestone, .95f, .34f);
++        trim = StoneMaterial("Worn edges", new Color(.45f,.46f,.50f), limestone, .72f, .40f);
++        dark = StoneMaterial("Charcoal", new Color(.23f,.25f,.30f), limestone, .88f, .30f);
++        dampStone = StoneMaterial("Damp wall limestone", new Color(.36f,.39f,.46f), damp, .92f, .62f);
++        cryptPaving = StoneMaterial("Crypt flagstone", new Color(.35f,.38f,.44f), slate, .78f, .46f);
++        stoneWarm = StoneMaterial("Stone warm", new Color(.39f,.38f,.40f), slate, .82f, .44f);
++        stoneCold = StoneMaterial("Stone cold", new Color(.31f,.37f,.46f), slate, .78f, .52f);
++        mortar = StoneMaterial("Crypt mortar", new Color(.22f,.23f,.27f), worn, .45f, .18f);
++        coffinLid = StoneMaterial("Hewn coffin limestone", new Color(.42f,.46f,.54f), limestone, 1.05f, .42f);
++        coffinBody = StoneMaterial("Weathered coffin limestone", new Color(.33f,.37f,.44f), limestone, 1.08f, .36f);
++        limestoneCut = StoneMaterial("Exposed limestone fracture", new Color(.52f,.52f,.55f), limestone, 1.25f, .24f);
++
++        ashPaving = StoneMaterial("Worn hall sandstone", new Color(.37f,.36f,.38f), worn, .72f, .48f);
++        ashPavingWorn = StoneMaterial("Hall sandstone worn faces", new Color(.42f,.40f,.42f), worn, .62f, .56f);
++        ashPavingEdge = StoneMaterial("Hall sandstone edges", new Color(.31f,.31f,.35f), sandstone, .95f, .36f);
++        ashWall = StoneMaterial("Hall masonry", new Color(.34f,.33f,.37f), sandstone, .92f, .34f);
++        ashMortar = StoneMaterial("Hall mortar", new Color(.20f,.20f,.24f), worn, .48f, .18f);
++        altarStone = StoneMaterial("Carved altar sandstone", new Color(.41f,.38f,.39f), sandstone, 1.08f, .44f);
++        altarSoot = StoneMaterial("Soot in altar recesses", new Color(.22f,.21f,.24f), sandstone, .92f, .22f);
++        altarCut = StoneMaterial("Exposed sandstone fracture", new Color(.48f,.44f,.42f), sandstone, 1.18f, .26f);
++        burialIron = Mat("Oxidized burial iron", new Color(.18f,.16f,.18f), .78f);
++        burialIron.SetFloat("_Smoothness", .48f);
+         burialIron.SetTexture("_BaseMap", limestone.color);
+     }
+ 
+     static Material StoneMaterial(string name, Color tint,
+-        (Texture2D color, Texture2D normal) maps, float relief)
++        (Texture2D color, Texture2D normal) maps, float relief, float smoothness = .38f)
+     {
+         var material = Mat(name, tint);
+         material.SetTexture("_BaseMap", maps.color);
+         material.SetTexture("_BumpMap", maps.normal);
+         material.SetFloat("_BumpScale", relief);
+-        material.SetFloat("_Smoothness", .055f);
+-        material.SetFloat("_EnvironmentReflections", 0);
++        material.SetFloat("_Smoothness", smoothness);
++        // Use Albedo Alpha channel for per-texel micro-roughness / wet sheen variation
++        material.SetFloat("_SmoothnessTextureChannel", 1f);
++        material.EnableKeyword("_SMOOTHNESS_TEXTURE_ALBEDO_CHANNEL_A");
++        material.SetFloat("_EnvironmentReflections", 1f);
++        material.DisableKeyword("_ENVIRONMENTREFLECTIONS_OFF");
+         material.EnableKeyword("_NORMALMAP");
+-        material.EnableKeyword("_ENVIRONMENTREFLECTIONS_OFF");
+         return material;
+     }
+ 
+@@ -70,7 +73,7 @@
+     static (Texture2D color, Texture2D normal) BakeStoneMaps(string name, Texture2D source,
+         float referenceGrey, int seed, float bedding, float erosion, bool dampWall = false)
+     {
+-        const int size = 256;
++        const int size = 512;
+         var samples = new float[size * size];
+         var albedo = new Color32[samples.Length];
+         var normals = new Color32[samples.Length];
+@@ -85,24 +88,29 @@
+             float grain = StoneNoise(u + shift, v, 31, 39, seed + 7);
+             float pits = 1 - Mathf.SmoothStep(0, 1, Mathf.InverseLerp(.17f, .42f, grain));
+             var original = TileStoneSource(source, u, v);
+-            float weathering = (masses - .5f) * (.046f + .09f * erosion)
+-                + (bands - .5f) * erosion * .052f;
+-            samples[index] = weathering + grain * erosion * .14f - pits * erosion * .093f
+-                + original.grayscale * erosion * .2f;
+-            float value = .74f + (original.grayscale - referenceGrey) * (1f + .85f * erosion) + weathering;
++            float weathering = (masses - .5f) * (.055f + .11f * erosion)
++                + (bands - .5f) * erosion * .065f;
++            samples[index] = weathering + grain * erosion * .16f - pits * erosion * .12f
++                + original.grayscale * erosion * .24f;
++            float value = .72f + (original.grayscale - referenceGrey) * (1.15f + .95f * erosion) + weathering;
+             float wet = 0;
+             if (dampWall)
+             {
+                 // The damp map is sampled upright on the lowest course only, with its bottom kept at the floor.
+-                float tide = .13f + .48f * StoneNoise(u, .2f, 8, 3, 89)
++                float tide = .16f + .48f * StoneNoise(u, .2f, 8, 3, 89)
+                     + .065f * StoneNoise(u, v, 27, 12, 91);
+                 wet = 1 - Mathf.SmoothStep(0, 1, Mathf.InverseLerp(tide-.18f, tide+.04f, v));
+                 float crust = Mathf.Max(0, 1 - Mathf.Abs(v - tide) / .065f)
+                     * Mathf.InverseLerp(.38f, .9f, grain);
+-                value = value * (1 - wet * .36f) + crust * .18f;
++                value = value * (1 - wet * .42f) + crust * .16f;
+             }
+-            albedo[index] = new Color(value + (original.r - original.grayscale) * .23f, value + wet * .014f,
+-                value + (original.b - original.grayscale) * .23f - wet * .027f);
++            // Pack per-texel smoothness into alpha: worn high spots & damp zones glint under torchlight, pits stay matte.
++            float gloss = Mathf.Clamp01(0.32f + (masses - 0.5f) * 0.42f + (original.grayscale - referenceGrey) * 0.35f - pits * 0.38f + wet * 0.52f);
++            albedo[index] = new Color(
++                Mathf.Clamp01(value + (original.r - original.grayscale) * .24f),
++                Mathf.Clamp01(value + wet * .014f),
++                Mathf.Clamp01(value + (original.b - original.grayscale) * .26f + .018f - wet * .01f),
++                gloss);
+         }
+ 
+         for (int y = 0; y < size; y++)
+@@ -110,7 +118,7 @@
+         {
+             float dx = samples[y * size + (x + 1) % size] - samples[y * size + (x + size - 1) % size];
+             float dy = samples[((y + 1) % size) * size + x] - samples[((y + size - 1) % size) * size + x];
+-            var normal = new Vector3(-dx * 7, -dy * 7, 1).normalized;
++            var normal = new Vector3(-dx * 11, -dy * 11, 1).normalized;
+             // Alpha 1 supports both RGB unpacking and URP's packed RG/AG unpacking.
+             normals[y * size + x] = new Color(normal.x * .5f + .5f, normal.y * .5f + .5f, normal.z * .5f + .5f, 1);
+         }

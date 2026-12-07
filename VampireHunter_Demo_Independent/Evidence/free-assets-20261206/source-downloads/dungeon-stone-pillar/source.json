@@ -1,0 +1,56 @@
+{
+  "slug": "dungeon-stone-pillar",
+  "name": "Dungeon Stone Pillar",
+  "category": "buildings",
+  "tags": [
+    "dungeon",
+    "pillar",
+    "column",
+    "limestone",
+    "stone",
+    "medieval",
+    "fantasy",
+    "kit piece"
+  ],
+  "description": "Freestanding limestone pillar 4 m tall and about 0.9 m wide, sized to carry the dungeon vaults. Rough-cut grey stone with damp stains.",
+  "license": "CC0-1.0",
+  "version": 1,
+  "changes": "First release.",
+  "created": "2026-11-07",
+  "updated": "2026-11-07",
+  "units": "meters",
+  "up": "+Y",
+  "forward": "+Z",
+  "dimensions": {
+    "x": 0.92,
+    "y": 4.06,
+    "z": 0.92
+  },
+  "parts": [],
+  "animations": [],
+  "wind": false,
+  "preview": "/models/dungeon-stone-pillar/v1/preview.webp",
+  "files": [
+    {
+      "lod": 0,
+      "path": "/models/dungeon-stone-pillar/v1/lod0.glb",
+      "bytes": 194016,
+      "sha256": "19e413edb98d1f243580073e8f2f52f6949c462c1563e1fdd77938315f975756",
+      "triangles": 2782
+    },
+    {
+      "lod": 1,
+      "path": "/models/dungeon-stone-pillar/v1/lod1.glb",
+      "bytes": 65216,
+      "sha256": "d04603d2e33228030fcc495fc206f59aa56c3546cb66726ec63571e0aa93465b",
+      "triangles": 1006
+    },
+    {
+      "lod": 2,
+      "path": "/models/dungeon-stone-pillar/v1/lod2.glb",
+      "bytes": 25016,
+      "sha256": "58b678cc6cf44810189beb1a9f17d08ccebea07804f52d7fa7069a36e5bb2e5b",
+      "triangles": 256
+    }
+  ]
+}

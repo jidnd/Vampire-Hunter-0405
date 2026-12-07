@@ -1,0 +1,5 @@
+Three real-AI runs per strategy. No forced enemy damage, HP restoration, healing, invulnerability extension or reward injection.
+Stand mean damage=66.00
+Dodge mean damage=6.00
+All miss-recovery clears=True
+Scripted reaction timings; not a human difficulty study. No parameter changes made.

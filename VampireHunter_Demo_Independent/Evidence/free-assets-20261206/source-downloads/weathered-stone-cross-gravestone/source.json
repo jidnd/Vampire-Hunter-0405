@@ -1,0 +1,57 @@
+{
+  "slug": "weathered-stone-cross-gravestone",
+  "name": "Weathered Stone Cross Gravestone",
+  "category": "seasonal",
+  "tags": [
+    "gravestone",
+    "headstone",
+    "tombstone",
+    "grave",
+    "cemetery",
+    "churchyard",
+    "stone",
+    "halloween",
+    "cross"
+  ],
+  "description": "A stone cross on a stepped square plinth, about 1.3 m tall, in grey stone. Weathered, with lichen, black crust and moss toward the base; the front is blank and worn.",
+  "license": "CC0-1.0",
+  "version": 1,
+  "changes": "First release.",
+  "created": "2026-11-07",
+  "updated": "2026-11-07",
+  "units": "meters",
+  "up": "+Y",
+  "forward": "+Z",
+  "dimensions": {
+    "x": 0.564,
+    "y": 1.263,
+    "z": 0.382
+  },
+  "parts": [],
+  "animations": [],
+  "wind": false,
+  "preview": "/models/weathered-stone-cross-gravestone/v1/preview.webp",
+  "files": [
+    {
+      "lod": 0,
+      "path": "/models/weathered-stone-cross-gravestone/v1/lod0.glb",
+      "bytes": 370104,
+      "sha256": "74c98be73035affa586a8f50f403fda20aaeb8c7aa761bd1e7b55d584a04fb8d",
+      "triangles": 1900
+    },
+    {
+      "lod": 1,
+      "path": "/models/weathered-stone-cross-gravestone/v1/lod1.glb",
+      "bytes": 89264,
+      "sha256": "bde304ec5308843f54adc6436933357649b469e0ee1fcc6b6af0eb6d05efd984",
+      "triangles": 560
+    },
+    {
+      "lod": 2,
+      "path": "/models/weathered-stone-cross-gravestone/v1/lod2.glb",
+      "bytes": 56616,
+      "sha256": "d298686caefa5f6bfa4cf8182a9893a8a6cec8b4df3f90ab76901ebb0e369369",
+      "triangles": 110
+    }
+  ]
+}

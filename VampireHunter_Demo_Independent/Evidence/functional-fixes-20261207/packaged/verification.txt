@@ -1,0 +1,90 @@
+Unity=2022.3.62f3
+Platform=WindowsPlayer
+GPU=NVIDIA GeForce RTX 5060 Laptop GPU
+Production chapter/controller, injected input frames, real physics and guardian AI, isolated save fault injection; not a full OS input playthrough.
+MEASURE movement=(0.00, 1.00), sprint=False, speed=2.300
+MEASURE movement=(1.00, 1.00), sprint=False, speed=2.300
+PASS walking cardinal/diagonal both capped at 2.3 m/s: 2.3 / 2.3
+MEASURE movement=(0.00, 0.50), sprint=False, speed=1.150
+PASS half magnitude movement remains proportional
+MEASURE movement=(0.00, 1.00), sprint=True, speed=4.500
+MEASURE movement=(1.00, 1.00), sprint=True, speed=4.500
+PASS steady sprint cardinal/diagonal both capped at 4.5 m/s: 4.500004 / 4.499998
+PASS Space roll independent of capture=False, pointerUI=False
+PASS Space roll independent of capture=False, pointerUI=True
+PASS Space roll independent of capture=True, pointerUI=False
+PASS Space roll independent of capture=True, pointerUI=True
+PASS R sheathe accepted with free cursor over HUD
+PASS F special accepted with free cursor over HUD
+PASS first free-cursor mouse click captures without an accidental attack
+PASS preparation menu still blocks keyboard actions
+PASS unstarted guardian excluded from lock/threat and gives preparation guidance
+PASS unstarted guardian excluded from melee aim assist
+PASS aimed melee on unstarted guardian gives guidance without action
+PASS real Q against unstarted guardian costs no BP/C and retains shield/health
+PASS direct Q API also rejects unstarted guardian
+PASS ordinary exploration Q remains available: Development preset loaded. Normal play progress is protected.
+PASS legitimate exploration Q keeps original cost
+PASS explicit start remains available
+PASS started guardian becomes a lockable combat threat
+PASS started guardian accepts Blood Burst
+PASS combat Q breaks shield, deals 30 and pays pending C once
+PASS menu still freezes skill cooldown
+PASS death retry restores controller and rolls back pending corruption
+PASS guardian strike fixture begins explicitly
+MEASURE heavy damage=18, trigger=True, solid=False, state=Recovery
+PASS guardian strike fixture begins explicitly
+MEASURE heavy damage=18, trigger=False, solid=False, state=Recovery
+PASS guardian strike fixture begins explicitly
+MEASURE heavy damage=0, trigger=True, solid=True, state=Recovery
+PASS NPC interaction trigger no longer absorbs real guardian heavy strike
+PASS solid cover still blocks real guardian heavy strike
+PASS reject impossible save: uninfected clear
+PASS protect invalid originals: uninfected clear
+PASS valid replacement restores recovery path: uninfected clear
+PASS reject impossible save: echo gate before infection
+PASS protect invalid originals: echo gate before infection
+PASS valid replacement restores recovery path: echo gate before infection
+PASS reject impossible save: unknown phase
+PASS protect invalid originals: unknown phase
+PASS valid replacement restores recovery path: unknown phase
+PASS reject impossible save: phase/clear contradiction
+PASS protect invalid originals: phase/clear contradiction
+PASS valid replacement restores recovery path: phase/clear contradiction
+PASS reject impossible save: combat without infection
+PASS protect invalid originals: combat without infection
+PASS valid replacement restores recovery path: combat without infection
+PASS reject impossible save: combat without echo gate
+PASS protect invalid originals: combat without echo gate
+PASS valid replacement restores recovery path: combat without echo gate
+PASS reject impossible save: reward before victory
+PASS protect invalid originals: reward before victory
+PASS valid replacement restores recovery path: reward before victory
+PASS reject impossible save: essence before victory
+PASS protect invalid originals: essence before victory
+PASS valid replacement restores recovery path: essence before victory
+PASS reject impossible save: permanent fallen without infection
+PASS protect invalid originals: permanent fallen without infection
+PASS valid replacement restores recovery path: permanent fallen without infection
+PASS reject impossible save: pending corruption outside combat
+PASS protect invalid originals: pending corruption outside combat
+PASS valid replacement restores recovery path: pending corruption outside combat
+PASS reject impossible save: corruption overflow
+PASS protect invalid originals: corruption overflow
+PASS valid replacement restores recovery path: corruption overflow
+PASS coherent cleared save retains rewards, supplies, health and room 04
+PASS lock after victory does not show unstarted-ritual guidance
+PASS schema one completed save migrates echo gate
+PASS schema two completed save migrates normally
+PASS combat interruption preserves supplies and rolls back pending C at safe 05 entry
+PASS schema one interrupted combat migrates and recovers
+PASS dead save still recovers through retry rules
+PASS valid permanent fallen state remains irreversible
+PASS fresh pre-infection save remains valid
+PASS syntax-bad primary recovers backup
+PASS saving recovered progress preserves last good backup
+PASS logical-bad primary also recovers backup
+PASS logical-bad primary never replaces valid backup during rotation
+RuntimeErrors=0
+
+Exit=0

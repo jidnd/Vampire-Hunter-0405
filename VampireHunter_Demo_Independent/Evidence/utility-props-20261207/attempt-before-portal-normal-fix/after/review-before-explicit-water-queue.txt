@@ -1,0 +1,20 @@
+Unity 2022.3.62f3 / WindowsEditor / NVIDIA GeForce RTX 5060 Laptop GPU
+Actual chapter, E input path, NavMesh and URP rendering; isolated saves.
+PASS reapplying the pass leaves one visual inventory
+PASS all five approved replacement categories are installed
+PASS all nine rectangular placeholder renderers are hidden
+PASS both checkpoints and preparation/start/exit keep original authority
+PASS new art introduces no duplicate interaction or collision
+PASS original transforms, triggers, ranges, chapter scripts and NavMesh obstacles serialize identically
+PASS both old checkpoint lights are replaced once without doubled light
+PASS every replacement uses a supported URP shader
+PASS C1 uses strongly darkened moss and restrained crimson runes
+PASS C1 preserves authored albedo, normal and roughness detail
+FAIL A1 is transparent water rather than an opaque plate
+FAIL System.Exception: A1 is transparent water rather than an opaque plate
+  at CryptUtilityPropReviewDriver.Check (System.Boolean pass, System.String text) [0x0003a] in C:\Users\TX6\Desktop\Vampire-Hunter-main\Vampire-Hunter-main\VampireHunter_Demo_Independent\Assets\Crypt\Editor\CryptUtilityPropVerification.cs:31 
+  at CryptUtilityPropReviewDriver+<Cases>d__11.MoveNext () [0x00357] in C:\Users\TX6\Desktop\Vampire-Hunter-main\Vampire-Hunter-main\VampireHunter_Demo_Independent\Assets\Crypt\Editor\CryptUtilityPropVerification.cs:55 
+  at CryptUtilityPropReviewDriver+<Start>d__9.MoveNext () [0x000a2] in C:\Users\TX6\Desktop\Vampire-Hunter-main\Vampire-Hunter-main\VampireHunter_Demo_Independent\Assets\Crypt\Editor\CryptUtilityPropVerification.cs:35 
+RuntimeErrors=0
+
+Exit=1

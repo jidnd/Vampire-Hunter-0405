@@ -1,0 +1,55 @@
+{
+ "slug": "ancient-altar",
+ "triangles": 22398,
+ "texture_px": 2048,
+ "triangles_light": 12316,
+ "texture_px_light": 1024,
+ "files": {
+  "glb": {
+   "name": "ancient-altar.glb",
+   "bytes": 1196340
+  },
+  "blend": {
+   "name": "ancient-altar.blend",
+   "bytes": 1199950
+  },
+  "fbx": {
+   "name": "ancient-altar.fbx",
+   "bytes": 2220556
+  },
+  "obj": {
+   "name": "ancient-altar-obj.zip",
+   "bytes": 1001549
+  },
+  "usdz": {
+   "name": "ancient-altar.usdz",
+   "bytes": 1864255
+  },
+  "glb_light": {
+   "name": "ancient-altar-light.glb",
+   "bytes": 633156
+  },
+  "fbx_light": {
+   "name": "ancient-altar-light.fbx",
+   "bytes": 1290892
+  }
+ },
+ "extras": {
+  "license": "CC0-1.0",
+  "source": "grab3d.com",
+  "dimensions_m": "1.938 x 1.140 x 1.346",
+  "triangles": 22398,
+  "textures": "PBR 2048px: base color, roughness, metallic, normal (baked)",
+  "generator": "Created by grab3d",
+  "created": "2026-10-25",
+  "real_size": "ancient stone altar, approx. 194 x 114 x 135 cm with candles (table height 97 cm)",
+  "notes": "dolmen-like ancient altar in warm lilac-grey stone: heavy weathered top slab with a broken-off corner (the chunk lies in front) on two soft standing stones on an irregular low dais; carved fantasy ornaments (spiral, circles, triangle, dots) on the supports and a wave band with dots on the slab front, all with glowing cyan inlays (no letters, no real runes, no religious symbols); two groups of burnt-down cream candles with wax puddles and drips, soft glowing flames, a shallow stone bowl with glowing lilac water, moss cushions, pebbles and small glowing mushrooms; emissive parts are separate unbaked meshes",
+  "set": "Cozy Fantasy Dungeon Kit"
+ },
+ "origin": {
+  "method": "procedural",
+  "detail": "Built procedurally with Blender scripts. The scripts were written with the help of an AI coding assistant. No generative AI model produced the geometry or textures directly.",
+  "ai_content": false,
+  "ai_assisted_code": true
+ }
+}

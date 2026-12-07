@@ -1,0 +1,24 @@
+Repository originals referenced directly: Footstep01-04.wav, Land.wav. Jump.wav unused (no jump action).
+CC0 selected clips=22
+DungeonAmbience | seconds=29.750 | channels=2 | source=/dungeon_ambient_1_0.ogg
+FireLoop | seconds=15.750 | channels=1 | source=/fire.wav
+Swish1 | seconds=0.108 | channels=1 | source=swishes.zip/swishes/swish-1.wav
+Swish3 | seconds=0.120 | channels=1 | source=swishes.zip/swishes/swish-3.wav
+Swish10 | seconds=0.120 | channels=1 | source=swishes.zip/swishes/swish-10.wav
+Clash1 | seconds=0.881 | channels=1 | source=sword_clash_-_starninjas_0.zip/sword_clash.1.ogg
+Clash3 | seconds=0.715 | channels=1 | source=sword_clash_-_starninjas_0.zip/sword_clash.3.ogg
+Clash5 | seconds=0.540 | channels=1 | source=sword_clash_-_starninjas_0.zip/sword_clash.5.ogg
+MetalOpen | seconds=0.502 | channels=1 | source=100-CC0-wood-metal-SFX.zip/metal_open_01.ogg
+MetalClose | seconds=0.474 | channels=1 | source=100-CC0-wood-metal-SFX.zip/metal_close_01.ogg
+ChainKeys | seconds=0.302 | channels=1 | source=100-CC0-wood-metal-SFX.zip/keys_01.ogg
+MetalSheet | seconds=0.360 | channels=1 | source=100-CC0-wood-metal-SFX.zip/metal_sheet_01.ogg
+Crack | seconds=0.172 | channels=1 | source=100-CC0-wood-metal-SFX.zip/wood_cracking_01.ogg
+BodyHit | seconds=0.232 | channels=1 | source=100-CC0-wood-metal-SFX.zip/wood_hit_01.ogg
+BloodWet1 | seconds=0.551 | channels=1 | source=water-splash-slime-sfx.zip/slime_03.ogg
+BloodWet2 | seconds=0.437 | channels=1 | source=water-splash-slime-sfx.zip/slime_08.ogg
+BloodSplash | seconds=0.617 | channels=1 | source=water-splash-slime-sfx.zip/splash_02.ogg
+PotionBubble | seconds=0.569 | channels=1 | source=water-splash-slime-sfx.zip/bubble_01.ogg
+GuardianBreath | seconds=0.524 | channels=1 | source=80-CC0-creature-SFX_0.zip/breath.ogg
+GuardianGrunt | seconds=0.717 | channels=1 | source=80-CC0-creature-SFX_0.zip/grunt_01.ogg
+GuardianHurt | seconds=0.397 | channels=1 | source=80-CC0-creature-SFX_0.zip/hurt_01.ogg
+GuardianDeath | seconds=0.319 | channels=1 | source=80-CC0-creature-SFX_0.zip/roar_01.ogg

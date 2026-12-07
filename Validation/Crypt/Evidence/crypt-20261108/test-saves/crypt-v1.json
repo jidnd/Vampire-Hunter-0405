@@ -1,0 +1,21 @@
+{
+    "schemaVersion": 1,
+    "infected": true,
+    "permanentFallen": false,
+    "burstEquipped": true,
+    "cleared": true,
+    "fragment": true,
+    "survivorHeard": true,
+    "essenceConsumed": true,
+    "essenceExpired": false,
+    "killRewardClaimed": true,
+    "beforeCheckpointUsed": false,
+    "afterCheckpointUsed": false,
+    "committedC": 25,
+    "pendingC": 0,
+    "bp": 74,
+    "potions": 2,
+    "checkpoint": 1,
+    "savedHP": 100,
+    "phase": "Cleared"
+}

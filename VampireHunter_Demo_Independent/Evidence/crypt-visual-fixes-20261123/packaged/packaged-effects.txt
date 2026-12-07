@@ -1,0 +1,13 @@
+Unity 2022.3.62f3 / WindowsPlayer / NVIDIA GeForce RTX 5060 Laptop GPU
+PASS telegraph shader survives player stripping and is supported
+PASS circle and directional danger fills are created in the player
+PASS packaged danger material is supported: Blood pulse (temporary)
+PASS packaged danger material is supported: Stylized telegraph fill
+PASS packaged danger material is supported: Guardian heavy strike warning
+PASS packaged danger material is supported: Stylized telegraph fill
+PASS packaged effect emits live particles: Blood burst streaks
+PASS packaged effect emits live particles: Blood burst mist plumes
+PASS packaged effect emits live particles: Shield crystal shards
+PASS packaged effect emits live particles: Shatter energy sparks
+PASS all temporary packaged effects expire
+PASS no runtime errors while creating packaged effects

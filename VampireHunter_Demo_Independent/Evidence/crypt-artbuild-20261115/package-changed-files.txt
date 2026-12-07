@@ -1,0 +1,8 @@
+ART_UPDATE_20261115.txt
+VampireHunter_Crypt_Data/boot.config
+VampireHunter_Crypt_Data/globalgamemanagers
+VampireHunter_Crypt_Data/level0
+VampireHunter_Crypt_Data/sharedassets0.assets
+VampireHunter_Crypt_Data/sharedassets0.assets.resS
+VampireHunter_Crypt_Data/Managed/Assembly-CSharp.dll
+VampireHunter_Crypt_Data/Managed/Assembly-CSharp.pdb

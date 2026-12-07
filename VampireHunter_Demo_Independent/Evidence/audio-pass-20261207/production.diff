@@ -1,0 +1,176 @@
+--- before/Assets/Crypt/Runtime/CryptChapter.cs
++++ after/Assets/Crypt/Runtime/CryptChapter.cs
+@@ -211,11 +211,11 @@
+                     Save();
+                     break;
+                 case "Potion":
+-                    progress.potions--; health.RestoreChapterHealth(health.Health + (progress.infected ? 25 : 45)); Save(); break;
++                    GetComponent<CryptSoundscape>()?.Cue("heal");progress.potions--; health.RestoreChapterHealth(health.Health + (progress.infected ? 25 : 45)); Save(); break;
+                 case "Regeneration":
+-                    if (progress.PayBlood(15,5)) { health.RestoreChapterHealth(health.Health + (progress.Fallen ? 45 : 35)); regenerationReadyAt=Time.time+6; } Save(); break;
++                    if (progress.PayBlood(15,5)) { GetComponent<CryptSoundscape>()?.Cue("regeneration");health.RestoreChapterHealth(health.Health + (progress.Fallen ? 45 : 35)); regenerationReadyAt=Time.time+6; } Save(); break;
+                 case "Essence":
+-                    if (!progress.essenceConsumed && !progress.essenceExpired) { progress.essenceConsumed = true; progress.GainBP(8); health.RestoreChapterHealth(health.Health+35); ApplyWorld(); Save(); }
++                    if (!progress.essenceConsumed && !progress.essenceExpired) { GetComponent<CryptSoundscape>()?.Cue("absorb");progress.essenceConsumed = true; progress.GainBP(8); health.RestoreChapterHealth(health.Health+35); ApplyWorld(); Save(); }
+                     Notice = "Essence absorbed. No Corruption gained."; break;
+             }
+         }
+@@ -446,6 +446,7 @@
+         void ApplyPause()
+         {
+             bool paused=menu || ModalOpen || SessionBlocked || InspectingMotion;
++            GetComponent<CryptSoundscape>()?.RefreshPause();
+             if(paused)GetComponent<CryptCombatDriver>()?.PauseImmediately();
+             if(paused && !ownsPause && !DemoPresentation.Active){previousTimeScale=Time.timeScale;ownsPause=true;Time.timeScale=0;}
+             else if(!paused && ownsPause){ownsPause=false;Time.timeScale=previousTimeScale;}
+--- before/Assets/Crypt/Runtime/CryptCinematics.cs
++++ after/Assets/Crypt/Runtime/CryptCinematics.cs
+@@ -42,6 +42,7 @@
+         float pausedActorSpeed,pausedGuardianSpeed;
+         AudioSource drone,events;
+         readonly Dictionary<string,AudioClip> clips=new Dictionary<string,AudioClip>();
++        readonly List<AudioClip> ownedAudio=new List<AudioClip>();
+         readonly List<Renderer> veins=new List<Renderer>();
+         readonly List<MaterialPropertyBlock> oldVeinBlocks=new List<MaterialPropertyBlock>();
+         bool audioPaused;
+@@ -276,7 +277,9 @@
+             if(drone)return;
+             drone=gameObject.AddComponent<AudioSource>();drone.playOnAwake=false;drone.loop=true;
+             events=gameObject.AddComponent<AudioSource>();events.playOnAwake=false;events.volume=.18f;
+-            foreach(var name in new[]{"drone","drip","step","seal","chain","breath"})clips[name]=MakeAudio(name);
++            foreach(var name in new[]{"drone","drip","step","seal","chain","breath"}){var clip=MakeAudio(name);clips[name]=clip;ownedAudio.Add(clip);}
++            var bank=Resources.Load<CryptAudioBank>("CryptAudioBank");
++            if(bank){if(bank.ambience)clips["drone"]=bank.ambience;if(bank.repositorySteps.Length>0)clips["step"]=bank.repositorySteps[0];var chain=bank.Find("memory");if(chain!=null && chain.clips.Length>0)clips["chain"]=chain.clips[0];}
+         }
+         static AudioClip MakeAudio(string cue)
+         {
+@@ -319,6 +322,6 @@
+             GUI.color=color;GUI.matrix=matrix;
+         }
+         void OnDisable(){if(Current!=CryptSequence.None && Presenter && Presenter.IsPlaying)Presenter.Cancel();Restore();}
+-        void OnDestroy(){if(focus)Destroy(focus.gameObject);foreach(var clip in clips.Values)if(clip)Destroy(clip);}
++        void OnDestroy(){if(focus)Destroy(focus.gameObject);foreach(var clip in ownedAudio)if(clip)Destroy(clip);}
+     }
+ }
+--- before/Assets/Crypt/Runtime/CryptElite.cs
++++ after/Assets/Crypt/Runtime/CryptElite.cs
+@@ -46,6 +46,7 @@
+                 PoseHeavyWindup();
+                 if(Time.time>=attackAt)
+                 {
++                    chapter.GetComponent<CryptSoundscape>()?.PlayAt("heavySwing",transform.position+Vector3.up);
+                     if(ContainsHeavyStrike(player.transform.position))
+                     {
+                         bool blocked=Physics.Linecast(HeavyOrigin+Vector3.up,player.transform.position+Vector3.up,out var hit,Physics.DefaultRaycastLayers,QueryTriggerInteraction.Ignore);
+@@ -68,6 +69,7 @@
+             if(delta.magnitude<=2.1f)
+             {
+                 agent.isStopped=true; attacking=true;attackAt=Time.time+.9f;AttackState="Heavy strike";
++                chapter.GetComponent<CryptSoundscape>()?.PlayAt("heavyWindup",transform.position+Vector3.up);
+                 HeavyOrigin=transform.position;HeavyDirection=delta.sqrMagnitude>.001f?delta.normalized:transform.forward;
+                 transform.rotation=Quaternion.LookRotation(HeavyDirection);
+                 PoseHeavyWindup();
+@@ -101,7 +103,7 @@
+             if(!chapter.progress.InCombat || !body.IsAlive)return;
+             chapter.progress.GainBP(4);
+             if(!Shielded)Damage(amount);
+-            else CryptEffects.Spark(transform.position+Vector3.up);
++            else {CryptEffects.Spark(transform.position+Vector3.up);chapter.GetComponent<CryptSoundscape>()?.PlayAt("shieldHit",transform.position+Vector3.up);}
+         }
+         public void Parried()
+         {
+@@ -122,7 +124,8 @@
+         }
+         void Damage(int amount)
+         {
+-            body.ApplyChapterDamage(amount);
++            int before=body.Health;body.ApplyChapterDamage(amount);
++            if(body.Health<before)chapter.GetComponent<CryptSoundscape>()?.PlayAt(body.IsAlive?"guardianHurt":"guardianDeath",transform.position+Vector3.up);
+             if(!body.IsAlive)chapter.Cleared();
+         }
+     }
+--- before/Assets/Crypt/Runtime/CryptSoundscape.cs
++++ after/Assets/Crypt/Runtime/CryptSoundscape.cs
+@@ -3,39 +3,43 @@
+ 
+ namespace VampireHunter.Crypt
+ {
+-    public sealed class CryptSoundscape : MonoBehaviour
++    public sealed partial class CryptSoundscape : MonoBehaviour
+     {
+         AudioSource ambient,heart,events;
+         bool cinematicPaused;
+         readonly Dictionary<string,AudioClip> clips=new Dictionary<string,AudioClip>();
+         void Start()
+         {
+-            ambient=gameObject.AddComponent<AudioSource>();ambient.loop=true;ambient.volume=.12f;ambient.clip=Make("crypt",4);ambient.Play();
++            Bank=Resources.Load<CryptAudioBank>("CryptAudioBank");
++            ambient=gameObject.AddComponent<AudioSource>();ambient.loop=true;ambient.volume=Bank?.18f:.12f;ambient.clip=Bank && Bank.ambience?Bank.ambience:Make("crypt",4);ambient.Play();
+             heart=gameObject.AddComponent<AudioSource>();heart.loop=true;heart.volume=0;heart.clip=Make("heart",2);heart.Play();
+             events=gameObject.AddComponent<AudioSource>();events.volume=.3f;
+             foreach(var cue in new[]{"burst","crack","warning","pulse","infection","attune","interrupt"})clips[cue]=Make(cue,cue=="infection"?2:1);
+             clips["memory"] = Make("memory", 3);
+             clips["gate"] = Make("gate", 1);
+             clips["backflow"] = Make("backflow", 1);
++            PrepareImportedAudio();
+         }
+         void Update()
+         {
+-            if(cinematicPaused)return;
++            RefreshPause();if(allPaused)return;
+             var chapter=GetComponent<CryptChapter>();
+             if(heart)heart.volume=Mathf.Lerp(heart.volume,chapter.progress.infected?.16f:chapter.Action=="Infection"?.25f:0,Time.unscaledDeltaTime*2);
+-            if(ambient)ambient.volume=chapter.Action=="Infection"?.025f:.12f;
++            if(ambient)ambient.volume=chapter.Action=="Infection"?.025f:Bank?.18f:.12f;
++            TickImportedAudio();
+         }
+         public void SetCinematicPaused(bool paused)
+         {
+             if(cinematicPaused==paused)return;
+             cinematicPaused=paused;
+-            foreach(var source in new[]{ambient,heart,events})
+-            {
+-                if(!source)continue;
+-                if(paused)source.Pause();else source.UnPause();
+-            }
++            RefreshPause();
+         }
+-        public void Cue(string cue){if(!cinematicPaused && events && clips.TryGetValue(cue,out var clip))events.PlayOneShot(clip);}
++        public void Cue(string cue)
++        {
++            if(Blocked || !events)return;
++            if(ImportedCue(cue)){if((cue=="burst" || cue=="crack") && clips.TryGetValue(cue,out var body))events.PlayOneShot(body,.3f);return;}
++            if(clips.TryGetValue(cue,out var clip)){events.PlayOneShot(clip);Recorded(cue,clip);}
++        }
+         static AudioClip Make(string kind,int seconds)
+         {
+             const int rate=22050;var data=new float[rate*seconds];var random=new System.Random(kind.Length*41);float low=0;
+@@ -70,7 +74,8 @@
+         }
+         void OnDestroy()
+         {
+-            if(ambient && ambient.clip)Destroy(ambient.clip);if(heart && heart.clip)Destroy(heart.clip);
++            DisposeImportedAudio();
++            if(ambient && ambient.clip && (!Bank || ambient.clip!=Bank.ambience))Destroy(ambient.clip);if(heart && heart.clip)Destroy(heart.clip);
+             foreach(var clip in clips.Values)if(clip)Destroy(clip);
+         }
+     }
+--- before/Assets/Demo/CombatTest_20261129/CombatArena.cs
++++ after/Assets/Demo/CombatTest_20261129/CombatArena.cs
+@@ -46,6 +46,7 @@
+         readonly List<string> actionLog = new List<string>();
+         AudioSource sound;
+         AudioClip hitTone, guardTone;
++        public System.Action<Vector3,bool> FeedbackAudio;
+         Texture2D lockDot;
+         GUIStyle title, text, small, center;
+         float uiScale = 1;
+@@ -233,7 +234,7 @@
+         public void Feedback(Vector3 position,bool parry)
+         {
+             feedbackPosition=position;feedbackUntil=Time.time+.18f;parryFeedback=parry;
+-            if(sound) sound.PlayOneShot(parry?guardTone:hitTone);
++            if(FeedbackAudio!=null)FeedbackAudio(position,parry);else if(sound)sound.PlayOneShot(parry?guardTone:hitTone);
+         }
+         public void Killed(CombatFighter fighter)
+         {

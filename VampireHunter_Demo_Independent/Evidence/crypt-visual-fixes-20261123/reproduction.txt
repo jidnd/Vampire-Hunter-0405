@@ -1,0 +1,4 @@
+Editor executable: D:/新建文件夹 (2)/Editor/Unity.exe
+Editor arguments: -batchmode -projectPath <absolute-main-project> -executeMethod CryptVisualFixVerification.PrepareAndRun -crypt-development -crypt-player-output <absolute-build-path>/VampireHunter_Crypt.exe -logFile <absolute-evidence-path>/full-regression-build.log
+Player arguments: -batchmode --crypt-verify-effects <absolute-evidence-path>/packaged -logFile <absolute-evidence-path>/packaged/player.log
+All paths containing spaces must be quoted. Both test modes use independent saves.

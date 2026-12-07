@@ -1,0 +1,57 @@
+{
+  "slug": "weathered-pointed-top-gravestone",
+  "name": "Weathered Pointed-Top Gravestone",
+  "category": "seasonal",
+  "tags": [
+    "gravestone",
+    "headstone",
+    "tombstone",
+    "grave",
+    "cemetery",
+    "churchyard",
+    "stone",
+    "halloween",
+    "granite"
+  ],
+  "description": "An upright headstone with a pointed gothic arch top, about 1.3 m tall and 0.6 m wide, in dark granite. Weathered, with lichen, black crust and moss toward the base; the front is blank and worn.",
+  "license": "CC0-1.0",
+  "version": 1,
+  "changes": "First release.",
+  "created": "2026-11-07",
+  "updated": "2026-11-07",
+  "units": "meters",
+  "up": "+Y",
+  "forward": "+Z",
+  "dimensions": {
+    "x": 0.618,
+    "y": 1.309,
+    "z": 0.162
+  },
+  "parts": [],
+  "animations": [],
+  "wind": false,
+  "preview": "/models/weathered-pointed-top-gravestone/v1/preview.webp",
+  "files": [
+    {
+      "lod": 0,
+      "path": "/models/weathered-pointed-top-gravestone/v1/lod0.glb",
+      "bytes": 182904,
+      "sha256": "7e596830e522a981a2454c06a1dfbbc6ef6918144952b7a877465128aed18a00",
+      "triangles": 1500
+    },
+    {
+      "lod": 1,
+      "path": "/models/weathered-pointed-top-gravestone/v1/lod1.glb",
+      "bytes": 68668,
+      "sha256": "711ae27d221685561ba89d52dd8950978e48dcbd4f2cccd39f70a13bf185b90f",
+      "triangles": 420
+    },
+    {
+      "lod": 2,
+      "path": "/models/weathered-pointed-top-gravestone/v1/lod2.glb",
+      "bytes": 33664,
+      "sha256": "915d96ec13863a7eb288931bf295134ff8de3fb7b510cae6ca26e0a7c2e36126",
+      "triangles": 58
+    }
+  ]
+}

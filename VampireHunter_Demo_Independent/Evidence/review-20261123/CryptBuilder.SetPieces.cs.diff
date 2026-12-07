@@ -1,0 +1,31 @@
+--- Validation\Crypt\Assets\Crypt\Editor\CryptBuilder.SetPieces.cs
++++ VampireHunter_Demo_Independent\Assets\Crypt\Editor\CryptBuilder.SetPieces.cs
+@@ -40,16 +40,23 @@
+ 
+     static GameObject DormantTorch(Vector3 position)
+     {
+-        Box("Old processional torch bracket", position + Vector3.down * .28f, new Vector3(.12f, .57f, .12f), iron, false);
++        Box("Old processional torch bracket", position + Vector3.down * .34f, new Vector3(.09f, .56f, .09f), iron, false);
++        Box("Old processional torch cup", position + Vector3.down * .08f, new Vector3(.22f, .11f, .22f), iron, false);
+         var glow = new GameObject("Sealed passage torch flame");
+         glow.transform.SetParent(decor);
+         var flame = GameObject.CreatePrimitive(PrimitiveType.Sphere);
+         flame.transform.SetParent(glow.transform);
+-        flame.transform.position = position;
+-        flame.transform.localScale = new Vector3(.15f, .32f, .15f);
++        flame.transform.position = position + Vector3.up * .02f;
++        flame.transform.localScale = new Vector3(.11f, .16f, .11f);
+         Object.DestroyImmediate(flame.GetComponent<Collider>());
+-        flame.GetComponent<Renderer>().sharedMaterial = Mat("Ember", new Color(.9f, .32f, .06f), 0, new Color(3, 1, .1f));
+-        LightAt(position, new Color(1, .42f, .15f), 2.6f, 5.5f).transform.SetParent(glow.transform, true);
++        flame.GetComponent<Renderer>().sharedMaterial = Mat("Ember", new Color(1f, .42f, .08f), 0, new Color(4.5f, 1.55f, .22f));
++        CreateHaloBillboard("Passage torch halo", glow.transform, position + Vector3.up * .14f, 1.55f, torchHaloMat);
++        CreateTorchFireParticles(glow.transform, position + Vector3.up * .05f, 0.95f);
++        var l = LightAt(position + Vector3.up * .18f, new Color(1f, .44f, .12f), 4.2f, 8.2f);
++        l.transform.SetParent(glow.transform, true);
++        var flicker = l.gameObject.AddComponent<CryptTorchFlicker>();
++        flicker.baseIntensity = 4.2f;
++        flicker.amplitude = 0.6f;
+         glow.SetActive(false);
+         return glow;
+     }

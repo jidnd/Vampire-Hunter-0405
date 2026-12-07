@@ -1,0 +1,14 @@
+{
+  "repository": "https://github.com/JeremiahTaorong/Vampire-Hunter",
+  "date": "2026-12-07 Asia/Taipei",
+  "remotePrologueMeta": "https://raw.githubusercontent.com/JeremiahTaorong/Vampire-Hunter/main/VampireHunter_Demo_Independent/Assets/Demo/Scenes/Prologue_CastleVista.unity.meta",
+  "remotePrologueHTTP": 200,
+  "remotePrologueGUID": "2a638f3553e0e49eba203cf972a1d52c",
+  "localProloguePresent": false,
+  "localGitMetadata": false,
+  "remoteArenaSHA256": "07653a41eafcf7990d5ee2579085a697b50abd25c4be17f504aa91e09e98a47c",
+  "remoteCameraSHA256": "5a7d849c5614f1717b481af938178c05c9f016b62a39c941c0974e9c5d1eceac",
+  "remoteArenaHasChapterHooks": false,
+  "remoteCameraHasObstructionHook": false,
+  "note": "One guessed Courtyard_LibraryHall path returned 404; not treated as proof that the remote chapter is absent. No full remote clone or current-head merge was performed."
+}

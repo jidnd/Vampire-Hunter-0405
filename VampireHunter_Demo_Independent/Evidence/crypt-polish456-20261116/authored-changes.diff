@@ -1,0 +1,281 @@
+--- before/VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptBuilder.cs
++++ after/VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptBuilder.cs
+@@ -42,7 +42,7 @@
+         try
+         {
+             Directory.CreateDirectory(Root);
+-            AssetDatabase.Refresh(); random=new System.Random(405);
++            AssetDatabase.Refresh(); random=new System.Random(405);detailMeshIndex=0;
+             var scene=EditorSceneManager.NewScene(NewSceneSetup.EmptyScene,NewSceneMode.Single);
+             ConfigurePipeline();
+             stone=Mat("Stone",new Color(.17f,.18f,.19f));stoneWarm=Mat("Stone warm",new Color(.192f,.181f,.162f));stoneCold=Mat("Stone cold",new Color(.152f,.172f,.188f));dark=Mat("Charcoal",new Color(.065f,.074f,.082f));trim=Mat("Worn edges",new Color(.24f,.24f,.23f));
+@@ -142,6 +142,7 @@
+             camera.gameObject.AddComponent<DemoPresentation>();
+             camera.gameObject.AddComponent<CryptCinematics>().chapter=chapter;
+             var cutaway=camera.gameObject.AddComponent<CryptCameraCutaway>();cutaway.target=hunter.transform;cutaway.vaultRibs=decor.GetComponentsInChildren<Renderer>().Where(r=>r.name=="Pointed vault rib").ToArray();
++            cutaway.survivorOccluders=decor.GetComponentsInChildren<Renderer>().Concat(architecture.GetComponentsInChildren<Renderer>()).Where(r=>(r.name=="Pier base" || r.name=="Gothic stone pier" || r.name=="Pier moulding" || r.name=="Iron prison bar") && Vector3.Distance(r.bounds.center,new Vector3(9,1,49))<8).ToArray();
+             movement.viewCamera=camera;hunter.GetComponent<SharedPlayerChapterBinding>().chapterCamera=camera;
+             var sun=new GameObject("Cold vaulted light").AddComponent<Light>();sun.type=LightType.Directional;sun.color=new Color(.40f,.50f,.67f);sun.intensity=.78f;sun.shadows=LightShadows.Soft;sun.transform.rotation=Quaternion.Euler(50,-35,0);
+             RenderSettings.ambientMode=AmbientMode.Flat;RenderSettings.ambientLight=new Color(.155f,.17f,.195f);
+@@ -257,9 +258,15 @@
+     }
+     static void Coffin(Vector3 p,float angle)
+     {
+-        var baseGo=Box("Ancient stone sarcophagus",p+Vector3.up*.4f,new Vector3(1.2f,.8f,2.6f),dark,true);baseGo.transform.rotation=Quaternion.Euler(0,angle,0);
+-        var lid=Box("Sarcophagus lid",p+Vector3.up*.88f,new Vector3(1.35f,.2f,2.75f),stone,false);lid.transform.rotation=baseGo.transform.rotation;
+-        Box("Faded hunter cross",p+Vector3.up*1.01f,new Vector3(.1f,.025f,1.2f),gold,false);Box("Faded hunter crossbar",p+new Vector3(0,1.025f,.25f),new Vector3(.6f,.025f,.1f),gold,false);
++        var rotation=Quaternion.Euler(0,angle,0);
++        var baseGo=Box("Ancient stone sarcophagus",p+Vector3.up*.4f,new Vector3(1.2f,.8f,2.6f),dark,true);baseGo.transform.rotation=rotation;baseGo.GetComponent<Renderer>().enabled=false;
++        CarvedBlock("Carved sarcophagus body",p+Vector3.up*.4f,new Vector3(1.23f,.8f,2.6f),dark,angle);
++        CarvedBlock("Chamfered sarcophagus lid",p+Vector3.up*.89f,new Vector3(1.38f,.23f,2.78f),stone,angle);
++        CoffinMark(p,rotation,new Vector3(0,1.012f,0),new Vector3(.065f,.012f,1.22f),gold,"Faded hunter cross");
++        CoffinMark(p,rotation,new Vector3(0,1.018f,.24f),new Vector3(.58f,.012f,.065f),gold,"Faded hunter crossbar");
++        for(int i=0;i<3;i++)CoffinMark(p,rotation,new Vector3(-.15f+i*.14f,1.013f,-.77f),new Vector3(.05f,.012f,.19f+(i%2)*.07f),trim,"Eroded burial inscription");
++        foreach(int side in new[]{-1,1})foreach(float z in new[]{-.72f,.72f})
++        {var handle=Ring("Sarcophagus iron handle",p+rotation*new Vector3(side*.625f,.46f,z),.09f,iron,.025f);handle.transform.rotation=rotation*Quaternion.Euler(0,0,90);}
+     }
+     static Transform Marker(string name,Vector3 point){var go=new GameObject(name);go.transform.position=point;return go.transform;}
+     static void Checkpoint(Vector3 p){Interactable("Hunter checkpoint",p+Vector3.up*.5f,new Vector3(.6f,1,.6f),"checkpoint",gold);LightAt(p+Vector3.up*1.5f,new Color(1,.55f,.25f),1.3f,5);}
+@@ -317,6 +324,6 @@
+             npc.transform.SetParent(null);UnityEngine.Object.DestroyImmediate(staging);
+         }
+         for(int i=0;i<5;i++)Box("Iron prison bar",p+new Vector3(-1+i*.5f,1,-1),new Vector3(.035f,2.1f,.035f),iron,false);
+-        LightAt(p+new Vector3(-1,2,-1),new Color(.7f,.47f,.27f),1.3f,5);
++        LightAt(p+new Vector3(-1,2,-1),new Color(.85f,.57f,.32f),2.4f,5);
+     }
+ }
+--- before/VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptBuilder.Experience.cs
++++ after/VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptBuilder.Experience.cs
+@@ -50,8 +50,14 @@
+             Vein("Hairline blood fissure",sight.transform,new[]{root+new Vector3(-.8f,0,.16f),root+new Vector3(-1.14f,0,-.05f),root+new Vector3(-1.3f,0,-.33f)},.014f,true);
+         }
+         var echo=Interactable("Forgotten hunter seal — attune",new Vector3(-2.4f,.3f,10),new Vector3(.75f,.5f,.75f),"echo",blood);
++        echo.GetComponent<Renderer>().enabled=false;
++        var sigil=CarvedBlock("Forgotten hunter sigil stone",new Vector3(-2.4f,.13f,10),new Vector3(1.1f,.2f,1.1f),stone,-14);sigil.transform.SetParent(sight.transform,true);
++        var stem=Box("Old seal silver cross",new Vector3(-2.4f,.238f,10),new Vector3(.055f,.012f,.6f),gold,false);stem.transform.rotation=Quaternion.Euler(0,-14,0);stem.transform.SetParent(sight.transform,true);
++        var sigilCrossbar=Box("Old seal silver crossbar",new Vector3(-2.425f,.24f,10.1f),new Vector3(.38f,.012f,.055f),gold,false);sigilCrossbar.transform.rotation=Quaternion.Euler(0,-14,0);sigilCrossbar.transform.SetParent(sight.transform,true);
+         var echoRing=Ring("Awakened old seal",new Vector3(-2.4f,.16f,10),.9f,veins,.07f);echoRing.transform.SetParent(sight.transform,true);
+         var perception=chapter.gameObject.AddComponent<CryptPerception>();perception.chapter=chapter;perception.bloodSight=sight;perception.echoInteractable=echo;perception.sealLight=sealLight;chapter.perception=perception;
++        var guidance=chapter.gameObject.AddComponent<CryptGuidance>();guidance.chapter=chapter;guidance.route=points;guidance.pulseMaterial=veins;guidance.destination=echo.transform;
++        chapter.gameObject.AddComponent<CryptInfectionPerformance>();
+         sight.SetActive(false);echo.SetActive(false);chapter.gameObject.AddComponent<CryptSoundscape>();
+         // The one arena mechanic: a telegraphed ground pulse, interruptible at its source.
+         var source=new GameObject("Ritual pulse source");source.transform.SetParent(decor);source.transform.position=new Vector3(0,0,48.8f);
+@@ -65,6 +71,7 @@
+         var ritual=source.AddComponent<CryptRitualPulse>();ritual.chapter=chapter;chapter.ritual=ritual;
+         // Recognizable village belongings carry the investigation into the ritual chamber.
+         for(int i=0;i<5;i++){var belongings=Box("Discarded villagers' belongings",new Vector3(7.1f+i*.27f,.18f,50+i*.35f),new Vector3(.3f,.2f,.22f),i%2==0?cloth:iron,false);belongings.transform.rotation=Quaternion.Euler(0,i*37,10);}
++        PolishAltarAndBelongings(chapter);
+     }
+     static void Vein(string name,Transform parent,Vector3[] points,float width,bool branch=false)
+     {
+--- before/VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptCinematicVerification.cs
++++ after/VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptCinematicVerification.cs
+@@ -11,7 +11,7 @@
+ [InitializeOnLoad]
+ public static class CryptCinematicVerification
+ {
+-    public const string Evidence="Evidence/crypt-flow-fixes-20261116";
++    public const string Evidence="Evidence/crypt-polish456-20261116";
+     static CryptCinematicVerification(){EditorApplication.playModeStateChanged+=Changed;}
+     public static void Run()
+     {
+@@ -134,6 +134,7 @@
+         // Flatten the helper so its failures use the driver's fail/exit path rather than
+         // leaving a failed Unity nested coroutine running in batch mode.
+         var flow=FlowFixChecks();while(flow.MoveNext())yield return flow.Current;
++        var polish=Polish456Checks();while(polish.MoveNext())yield return polish.Current;
+     }
+     static void Shot(string path)
+     {
+--- before/VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptVerification.cs
++++ after/VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptVerification.cs
+@@ -12,7 +12,7 @@
+ public static class CryptVerification
+ {
+     const string Key="CryptVerification.Running";
+-    public const string Evidence="Evidence/crypt-flow-fixes-20261116";
++    public const string Evidence="Evidence/crypt-polish456-20261116";
+     static CryptVerification(){EditorApplication.playModeStateChanged+=Changed;}
+     public static void Run()
+     {
+--- before/VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptCameraCutaway.cs
++++ after/VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptCameraCutaway.cs
+@@ -7,6 +7,8 @@
+     {
+         public Transform target;
+         public Renderer[] vaultRibs;
++        public Renderer[] survivorOccluders;
++        [System.NonSerialized] public bool showSurvivorDetails;
+         void LateUpdate()
+         {
+             if(!target)return;
+@@ -19,7 +21,13 @@
+                 Vector3 sample=aim+direction*Mathf.Clamp(along,0,length);
+                 renderer.forceRenderingOff=along>0 && along<length && Vector3.Distance(renderer.bounds.ClosestPoint(sample),sample)<1;
+             }
++            if(survivorOccluders!=null)foreach(var renderer in survivorOccluders)
++            {
++                if(!renderer)continue;
++                float along=Vector3.Dot(renderer.bounds.center-aim,direction);Vector3 sample=aim+direction*Mathf.Clamp(along,0,length);
++                renderer.forceRenderingOff=showSurvivorDetails && along>0 && along<length && Vector3.Distance(renderer.bounds.ClosestPoint(sample),sample)<.6f;
++            }
+         }
+-        void OnDisable(){if(vaultRibs!=null)foreach(var renderer in vaultRibs)if(renderer)renderer.forceRenderingOff=false;}
++        void OnDisable(){if(vaultRibs!=null)foreach(var renderer in vaultRibs)if(renderer)renderer.forceRenderingOff=false;if(survivorOccluders!=null)foreach(var renderer in survivorOccluders)if(renderer)renderer.forceRenderingOff=false;}
+     }
+ }
+--- before/VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptChapter.cs
++++ after/VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptChapter.cs
+@@ -421,7 +421,7 @@
+             GUI.color=Color.white; GUI.Label(new Rect(42,66,390,24),"CRYPT  /  VAMPIRE HUNTER",smallStyle);
+             if((string.IsNullOrEmpty(Action) || Action=="Basic Attack") && GUI.Button(new Rect(1220,26,190,44),"Preparation / Esc"))TogglePreparation();
+             Panel(new Rect(1098,115,312,178)); GUI.color=gold; GUI.Label(new Rect(1117,130,280,28),"OBJECTIVE",textStyle); GUI.color=Color.white;
+-            string objective=!progress.infected?"Follow the disturbed tombs. Investigate the ancient blood seal.":!progress.echoAttuned?"Return along the revealed veins. Attune the old seal near the entrance.":!progress.cleared?"Equip Blood Burst. Shatter the guardian's shield. Leave marked ground before the ritual pulse.":!progress.fragment?"Recover the antidote fragment.":!progress.survivorHeard?"Speak to the survivor.":"Follow the passage toward the Chapel.";
++            string objective=!progress.infected?"Follow the disturbed tombs. Investigate the ancient blood seal.":!progress.echoAttuned?"Return to the entrance. Follow the pulsing veins to the old hunter seal.":!progress.cleared?(progress.InCombat?(elite && !elite.Shielded?"Shield down: attack now.\nMove out of orange warnings.":"Q: break the blood shield.\nBasic hits restore BP.\nMove out of orange warnings."):"Equip Blood Burst.\nQ: break the blood shield.\nBasic hits restore BP."):!progress.fragment?"Recover the antidote fragment.":!progress.survivorHeard?"Speak to the survivor.":"Follow the passage toward the Chapel.";
+             GUI.Label(new Rect(1117,167,270,110),objective,textStyle);
+             Panel(new Rect(24,790,1386,96));
+             Bar(new Rect(43,811,235,12),health.Health/100f,new Color(.67f,.35f,.28f)); GUI.Label(new Rect(43,836,260,27),"HP  "+health.Health+" / 100",textStyle);
+@@ -438,6 +438,7 @@
+             GUI.Label(new Rect(42,748,1040,38),Notice,textStyle);
+             if(NavigationNotice!=null){GUI.color=gold;GUI.Label(new Rect(42,711,1040,34),NavigationNotice,textStyle);GUI.color=Color.white;}
+             if(InterruptNotice!=null){GUI.color=gold;GUI.Label(new Rect(490,161,580,45),InterruptNotice,textStyle);GUI.color=Color.white;}
++            if(progress.InCombat && ritual && ritual.Warning && ritual.CompletedPulses>0 && InterruptNotice==null){GUI.color=gold;GUI.Label(new Rect(450,120,600,32),"Optional: Q the red conduit to stop this pulse.",textStyle);GUI.color=Color.white;}
+             if(!string.IsNullOrEmpty(Action) && Action!="Basic Attack" && Action!="Hit")
+             {
+                 Panel(new Rect(495,635,450,75)); GUI.Label(new Rect(517,649,410,28),Action=="Infection"?"The seal awakens...":Action+"...",textStyle);
+@@ -467,7 +468,7 @@
+         void DrawPreparation()
+         {
+             Panel(new Rect(330,160,780,550)); GUI.color=gold;GUI.Label(new Rect(370,190,700,55),"PREPARATION",titleStyle);GUI.color=Color.white;
+-            GUI.Label(new Rect(370,255,700,85),progress.infected?"Blood Burst shatters the ritual shield.\n"+GetSkillStatus(CryptSkill.BloodBurst).Cost+" / 3 second cooldown.\nBasic hits restore 4 BP. Equipment changes require safety.":"The crypt lies beyond the library.\nInvestigate the seal and search for the missing villagers.\nYour torch reveals the path through the dark.",textStyle);
++            GUI.Label(new Rect(370,255,700,85),progress.infected?"1. Equip Blood Burst below.   2. Aim Q at the guardian's shield.\n3. Land basic hits to restore BP. Move out of orange warnings.\n"+GetSkillStatus(CryptSkill.BloodBurst).Cost+" / 3 second cooldown.":"The crypt lies beyond the library.\nInvestigate the seal and search for the missing villagers.\nYour torch reveals the path through the dark.",textStyle);
+             if(!progress.InCombat && progress.infected && GUI.Button(new Rect(370,353,700,42),progress.burstEquipped?"Blood Burst equipped — click to unequip":"Equip Blood Burst")){progress.burstEquipped=!progress.burstEquipped;Save();}
+             if(!progress.InCombat && progress.infected && !progress.cleared && InBattlePreparationArea && GUI.Button(new Rect(370,407,700,42),"Begin ritual fight"))BeginBattle();
+             if(DevelopmentEntriesEnabled)
+--- before/VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptCinematics.cs
++++ after/VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptCinematics.cs
+@@ -46,6 +46,7 @@
+         readonly List<MaterialPropertyBlock> oldVeinBlocks=new List<MaterialPropertyBlock>();
+         bool audioPaused;
+         CryptSoundscape soundscape;
++        CryptInfectionPerformance performance;
+         bool watchedLoaded,entranceSeen,guardianSeen;
+         string watchedDirectory;
+         GUIStyle titleStyle,smallStyle;
+@@ -123,6 +124,8 @@
+                 foreach(var renderer in chapter.perception.bloodSight.GetComponentsInChildren<Renderer>(true))
+                 {var block=new MaterialPropertyBlock();renderer.GetPropertyBlock(block);veins.Add(renderer);oldVeinBlocks.Add(block);}
+             PrepareAudio();soundscape=chapter.GetComponent<CryptSoundscape>();Current=kind;lastSeconds=-.01f;audioPaused=false;
++            performance=chapter.GetComponent<CryptInfectionPerformance>();
++            if(kind==CryptSequence.Infection && performance)performance.Begin(actorAnimator,chapter.pulseMaterial);
+             if(!fill){fill=new GameObject("Cinematic soft bounce").AddComponent<Light>();fill.transform.SetParent(transform);fill.type=LightType.Point;fill.shadows=LightShadows.None;fill.range=8;fill.intensity=6.5f;fill.color=new Color(.55f,.62f,.78f);}
+             fill.enabled=true;
+             shieldRenderer=kind==CryptSequence.Guardian && chapter.elite.shield?chapter.elite.shield.GetComponent<Renderer>():null;
+@@ -153,6 +156,8 @@
+         }
+         void Sample(float seconds)
+         {
++            if(performance && Current==CryptSequence.Infection)performance.Sample(seconds);
++            if(cutaway)cutaway.showSurvivorDetails=Current==CryptSequence.Guardian && seconds>=4 && seconds<7;
+             if(Current==CryptSequence.Entrance)
+             {
+                 if(seconds<3)
+@@ -187,8 +192,8 @@
+                 }
+                 else if(seconds<7)
+                 {
+-                    Frame(Vector3.Lerp(new Vector3(5.2f,.5f,49),new Vector3(5.8f,.6f,49),Smooth((seconds-4)/3)),new Vector3(0,8,-8.8f),47);
+-                    fill.transform.position=new Vector3(8.5f,2.7f,47.5f);fill.color=new Color(.8f,.57f,.34f);
++                    Frame(Vector3.Lerp(new Vector3(8.1f,.65f,49.2f),new Vector3(8.8f,.8f,49.1f),Smooth((seconds-4)/3)),new Vector3(0,5.8f,-6.38f),45);
++                    fill.transform.position=new Vector3(8.5f,2.7f,47.5f);fill.color=new Color(.9f,.65f,.41f);
+                     Presenter.Subtitle="A few were kept alive.";
+                 }
+                 else
+@@ -208,17 +213,18 @@
+                 else if(seconds<7)
+                 {
+                     float pulse=Mathf.Sin((seconds-3)*8)*.025f;
+-                    Frame(actorPosition+Vector3.up*.6f+Vector3.right*pulse,new Vector3(0,6.5f,-7.15f),44);
++                    Frame(actorPosition+Vector3.up*.85f+Vector3.right*pulse,new Vector3(0,4.8f,-5.28f),43);
+                     Presenter.Subtitle="";
+                 }
+                 else if(seconds<10)
+                 {
+-                    Frame(Vector3.Lerp(new Vector3(0,.3f,21),new Vector3(-2,.1f,17),Smooth((seconds-7)/3)),new Vector3(0,8,-8.8f),46);
+-                    Presenter.Subtitle="The walls have veins.";
++                    Vector3 target=seconds<8.6f?Vector3.Lerp(new Vector3(0,.3f,21),new Vector3(-2,.1f,17),Smooth((seconds-7)/1.6f)):new Vector3(-2.4f,.3f,10);
++                    Frame(target,new Vector3(0,7,-7.7f),46);
++                    Presenter.Subtitle="Follow the pulse back to the old hunter seal.";
+                 }
+                 else
+                 {
+-                    float t=Smooth((seconds-10)/3);Frame(Vector3.Lerp(actorPosition+Vector3.up*.6f,actorPosition,t),Vector3.Lerp(new Vector3(0,8.5f,-9.35f),normalOffset,t),Mathf.Lerp(45,originalFov,t));
++                    float t=Smooth((seconds-10)/3);Frame(Vector3.Lerp(new Vector3(-2.4f,.3f,10),actorPosition,t),Vector3.Lerp(new Vector3(0,7,-7.7f),normalOffset,t),Mathf.Lerp(46,originalFov,t));
+                     Presenter.Subtitle="";
+                 }
+                 float reveal=Mathf.InverseLerp(7,10,seconds);
+@@ -228,7 +234,7 @@
+                     var block=new MaterialPropertyBlock();renderer.GetPropertyBlock(block);
+                     Color color=renderer.sharedMaterial.GetColor("_BaseColor");color.a*=reveal;block.SetColor("_BaseColor",color);renderer.SetPropertyBlock(block);
+                 }
+-                SoundAt(2.8f,"seal",seconds);SoundAt(7,"breath",seconds);
++                SoundAt(2.8f,"seal",seconds);SoundAt(3.8f,"breath",seconds);SoundAt(5.8f,"breath",seconds);SoundAt(7,"breath",seconds);
+             }
+             lastSeconds=seconds;
+         }
+@@ -240,6 +246,7 @@
+         {
+             if(Current==CryptSequence.None)return;
+             Current=CryptSequence.None;
++            if(performance)performance.End();
+             if(chapter)
+             {
+                 chapter.GetComponent<NavMeshAgent>().Warp(actorPosition);
+@@ -256,7 +263,7 @@
+             for(int i=0;i<veins.Count;i++)if(veins[i])veins[i].SetPropertyBlock(oldVeinBlocks[i]);
+             veins.Clear();oldVeinBlocks.Clear();
+             if(entryBlock)entryBlock.forceRenderingOff=entryBlockHidden;
+-            if(cutaway){cutaway.target=oldCutawayTarget;cutaway.SendMessage("LateUpdate");}
++            if(cutaway){cutaway.showSurvivorDetails=false;cutaway.target=oldCutawayTarget;cutaway.SendMessage("LateUpdate");}
+             if(drone)drone.Stop();if(events)events.Stop();
+             if(soundscape)soundscape.SetCinematicPaused(false);
+         }
+--- before/VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptPerception.cs
++++ after/VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptPerception.cs
+@@ -34,8 +34,8 @@
+             var cinematic=Camera.main?Camera.main.GetComponent<CryptCinematics>():null;
+             bool directed=cinematic && cinematic.Current==CryptSequence.Infection;
+             if(t<=0){painPlayed=recoveryPlayed=false;}
+-            if(t>(directed?3f/13:.18f) && !painPlayed){painPlayed=true;GetComponent<HunterGameplayAnimator>()?.SetState("Hit");}
+-            if(t>(directed?7f/13:.45f) && !recoveryPlayed){recoveryPlayed=true;GetComponent<HunterGameplayAnimator>()?.SetState("Interaction");}
++            if(t>(directed?3f/13:.18f) && !painPlayed){painPlayed=true;if(!directed)GetComponent<HunterGameplayAnimator>()?.SetState("Hit");}
++            if(t>(directed?7f/13:.45f) && !recoveryPlayed){recoveryPlayed=true;if(!directed)GetComponent<HunterGameplayAnimator>()?.SetState("Interaction");}
+             float dim=t>0 ? Mathf.Lerp(1,.12f,Mathf.Sin(Mathf.Min(t,.7f)/.7f*Mathf.PI)) : 1;
+             if(carriedLights!=null)for(int i=0;i<carriedLights.Length;i++)if(carriedLights[i])carriedLights[i].intensity=intensities[i]*dim;
+             if(t>.2f && t<.6f && Camera.main)Camera.main.GetComponent<CryptCameraFeedback>()?.Kick(.025f,.08f);
+--- before/VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptSurvivorPose.cs
++++ after/VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptSurvivorPose.cs
+@@ -6,12 +6,19 @@
+     public sealed class CryptSurvivorPose : MonoBehaviour
+     {
+         public Animator animator;
++        Transform spine,head;Quaternion spineRest,headRest;bool captured;
+         void LateUpdate()
+         {
+             if(!animator || !animator.isHuman)return;
+-            var spine=animator.GetBoneTransform(HumanBodyBones.Spine);var head=animator.GetBoneTransform(HumanBodyBones.Head);
+-            if(spine)spine.localRotation*=Quaternion.Euler(12,0,7);
+-            if(head)head.localRotation*=Quaternion.Euler(10,-10,5);
++            if(!captured)
++            {
++                spine=animator.GetBoneTransform(HumanBodyBones.Spine);head=animator.GetBoneTransform(HumanBodyBones.Head);
++                if(spine)spineRest=spine.localRotation;if(head)headRest=head.localRotation;captured=true;
++            }
++            // Fixed bases prevent additive rotation accumulating while the game clock is frozen.
++            float breath=Mathf.Sin(Time.time*1.7f)*.8f;
++            if(spine)spine.localRotation=spineRest*Quaternion.Euler(14+breath,0,5);
++            if(head)head.localRotation=headRest*Quaternion.Euler(10,-10,5);
+         }
+     }
+ }

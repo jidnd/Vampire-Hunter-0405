@@ -1,0 +1,38 @@
+Unity 2022.3.62f3 / WindowsEditor
+Real camera, renderer visibility, chapter input, animation, blade collision and isolated saves; no OS input playthrough.
+PASS the current saved scene installs chapter visibility without regenerating geometry
+PASS 04 west-wall reproduction hides the close-up body instead of filling the view
+PASS west-wall camera remains outside physical wall geometry
+PASS 04 east-wall reproduction also hides body surfaces behind the near plane
+PASS east-wall repair does not push the camera through the wall
+PASS 05 column close-up uses the same safe near-body visibility
+PASS moving away restores the original character renderers automatically
+PASS default 04 entry no longer renders the obstructing foreground block
+PASS return interaction and solid entrance safety boundary remain active
+PASS E still activates the visually hidden return trigger
+PASS the real entrance cinematic can start with entry visibility active
+PASS cinematic owns its cutaway while chapter visibility restores only its own renderer flags
+PASS gameplay occlusion resumes after the entrance cinematic without leaking its cutaway state
+PASS entry block renders normally again when it is outside the actor sightline
+PASS survivor behind-camera reproduction no longer covers the player with NPC mesh
+PASS the main character remains visible at the survivor's normal camera distance
+PASS visual hiding leaves the survivor interaction target selectable
+PASS actual E investigation still records survivor testimony
+PASS rotating off the NPC restores its original visible modules
+PASS disabling visibility restores every renderer it owns
+PASS original stone-column fixture gives a blocked hint instead of a hold-E target
+PASS the public absorption entry also rejects a solid obstacle
+PASS holding E through the column neither consumes essence nor grants HP/BP
+PASS walking around the actual column restores the correct essence target
+PASS a visible essence starts its normal delayed channel
+PASS visibility checks do not introduce manual cancellation of a started heal
+PASS visible essence commits the original 35 HP and 8 BP exactly once
+PASS consumed essence remains unavailable
+PASS near-wall combat fixture uses a paid chapter shield break
+PASS actual battle fixture is inside the near-wall visibility range
+PASS hidden body still accepts a real sword attack
+PASS hiding renderers preserves animation-driven blade contact and the original 32 damage
+PASS no runtime Error/Exception/Assert in scene repair verification
+RuntimeErrors=0
+
+Exit=0

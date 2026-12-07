@@ -1,0 +1,11 @@
+{
+  "previous_source_files_checked": 199,
+  "changed_existing": [
+    "VampireHunter_Demo_Independent/Assets/Crypt/Editor/CryptCombatIntegration.cs",
+    "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptChapter.cs",
+    "VampireHunter_Demo_Independent/Assets/Crypt/Runtime/CryptCombatDriver.cs"
+  ],
+  "previous_package_files_checked": 256,
+  "previous_package_changes": [],
+  "scene_unchanged": true
+}

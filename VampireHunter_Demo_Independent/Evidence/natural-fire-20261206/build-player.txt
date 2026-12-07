@@ -1,0 +1,4 @@
+Succeeded
+Errors=0
+Warnings=10
+Output=C:\Users\TX6\Desktop\Vampire-Hunter-main\Vampire-Hunter-main\VampireHunter_Demo_Independent\Builds\CryptNaturalFire_20261206\VampireHunter_Crypt.exe
